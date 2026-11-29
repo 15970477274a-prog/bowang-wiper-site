@@ -146,35 +146,32 @@ export default function HomeClient({ locale, featured }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
 {/* REPLACED WITH PROFESSIONAL RAIN-DRIVING BANNER */}
-      <section id="hero" style={{ 
-        padding: "140px 20px", 
-        textAlign: "center", 
-        background: "linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url('/banner.webp') center/cover no-repeat", 
-        color: "white" 
-      }}>
-        <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-          <span style={{ backgroundColor: "var(--accent-strong)", padding: "6px 16px", borderRadius: "20px", fontSize: "12px", fontWeight: "bold", textTransform: "uppercase", marginBottom: "25px", display: "inline-block" }}>{t.heroTag}</span>
-          <h1 style={{ fontSize: "var(--h1-hero, 56px)", fontWeight: 800, marginBottom: "25px", lineHeight: 1.1, textShadow: "0 2px 10px rgba(0,0,0,0.3)" }}>{t.heroTitle}</h1>
-          <p style={{ fontSize: "20px", color: "#cbd5e1", marginBottom: "25px", lineHeight: 1.6 }}>{t.heroSubtitle}</p>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "10px 26px", justifyContent: "center", marginBottom: "32px", fontSize: "15px", fontWeight: 600 }}>
+      <section id="hero" className="hero-home">
+        <div className="hero-home-inner">
+        <div className="hero-home-copy">
+          <span style={{ backgroundColor: "var(--accent-strong)", padding: "6px 16px", borderRadius: "20px", fontSize: "12px", fontWeight: "bold", textTransform: "uppercase", marginBottom: "22px", display: "inline-block", letterSpacing: "0.04em" }}>{t.heroTag}</span>
+          <h1 style={{ fontSize: "var(--h1-hero, 56px)", fontWeight: 800, marginBottom: "22px", lineHeight: 1.12, textShadow: "0 2px 12px rgba(0,0,0,0.35)", maxWidth: "620px" }}>{t.heroTitle}</h1>
+          <p style={{ fontSize: "18px", color: "#dbe4ee", marginBottom: "26px", lineHeight: 1.65, maxWidth: "600px", textShadow: "0 1px 6px rgba(0,0,0,0.3)" }}>{t.heroSubtitle}</p>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "10px 26px", justifyContent: "flex-start", marginBottom: "32px", fontSize: "15px", fontWeight: 600, maxWidth: "600px" }}>
             <span>✓ {t.hpMoq}</span>
             <span>✓ {t.hpLead}</span>
             <span>✓ {t.hpCert}</span>
             <span>✓ {t.hpSample}</span>
           </div>
-          <div style={{ display: "flex", gap: "20px", justifyContent: "center", flexWrap: "wrap" }}>
+          <div style={{ display: "flex", gap: "16px", justifyContent: "flex-start", flexWrap: "wrap" }}>
             <Link href={l("/contact")} className="btn-primary" style={{ padding: "18px 45px", fontSize: "18px", textDecoration: "none", backgroundColor: "var(--accent-strong)", color: "white", borderRadius: "8px", fontWeight: "bold", boxShadow: "0 10px 25px rgba(3, 105, 161, 0.4)" }}>{t.heroInquireBtn}</Link>
             <Link href={l("/products")} className="btn-secondary" style={{ padding: "18px 45px", fontSize: "18px", backgroundColor: "white", color: "#0f172a", textDecoration: "none", borderRadius: "8px", fontWeight: "bold" }}>{t.heroProductsBtn}</Link>
           </div>
-          <p style={{ marginTop: "22px", fontSize: "14px", color: "#94a3b8" }}>
+          <p style={{ marginTop: "20px", fontSize: "14px", color: "#a8b6c6" }}>
             {t.hpHint} <Link href={l("/products/bw-861-multifunction-wiper-blade")} style={{ color: "#fff", textDecoration: "underline" }}>BW-861</Link>
           </p>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "14px", justifyContent: "center", marginTop: "50px" }}>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", justifyContent: "flex-start", marginTop: "44px", maxWidth: "640px" }}>
             {[t.trustMoa, t.trustLeadTime, t.trustShipping, t.trustCert, t.trustSample].map((item, i) => (
               <span key={i} style={{ backgroundColor: "rgba(255,255,255,0.12)", border: "1px solid rgba(255,255,255,0.25)", padding: "10px 18px", borderRadius: "8px", fontSize: "14px", fontWeight: 600 }}>{item}</span>
             ))}
           </div>
           <p style={{ marginTop: "18px", fontSize: "13px", color: "#e2e8f0" }}>{t.trustSampleNote}</p>
+        </div>
         </div>
       </section>
 
