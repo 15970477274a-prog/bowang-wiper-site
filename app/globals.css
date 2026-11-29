@@ -102,6 +102,114 @@ a { color: inherit; text-decoration: none; }
    On desktop a left-to-right gradient darkens only that side, leaving the
    operator and the machine readable. Below 769px `cover` crops the blue away,
    so the overlay becomes uniform instead. */
+
+/* ---------- OEM/ODM process rail ---------- */
+.proc-rail {
+  list-style: none;
+  margin: 46px 0 0;
+  padding: 0;
+  display: flex;
+  gap: 0;
+  position: relative;
+  counter-reset: proc;
+}
+/* the connecting spine sits behind the numbered nodes */
+.proc-rail::before {
+  content: "";
+  position: absolute;
+  top: 26px;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: linear-gradient(90deg, #bae6fd 0%, #0284c7 50%, #bae6fd 100%);
+}
+.proc-step {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 0 12px;
+  text-align: center;
+  position: relative;
+}
+.proc-node {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #0284c7;
+  color: #fff;
+  font-weight: 800;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 0 0 6px #f1f5f9, 0 8px 18px rgba(2, 132, 199, 0.30);
+}
+.proc-title {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.35;
+  color: #0f172a;
+}
+.proc-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #475569;
+}
+.proc-dur {
+  display: inline-block;
+  margin-top: 11px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #0369a1;
+  background: #e0f2fe;
+  border: 1px solid #bae6fd;
+  padding: 4px 11px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* Below 900px five columns collapse into slivers, so switch to a vertical
+   timeline: the spine moves to the left and the nodes sit beside the text. */
+@media (max-width: 900px) {
+  .proc-rail {
+    display: block;
+    margin-top: 34px;
+    padding-left: 2px;
+  }
+  .proc-rail::before {
+    top: 26px;
+    bottom: 30px;
+    left: 25px;
+    right: auto;
+    width: 2px;
+    height: auto;
+    background: #cbd5e1;
+  }
+  .proc-step {
+    display: flex;
+    gap: 18px;
+    text-align: left;
+    padding: 0;
+    margin-bottom: 20px;
+  }
+  .proc-node {
+    flex: 0 0 50px;
+    height: 50px;
+    margin: 0;
+  }
+  .proc-body {
+    flex: 1 1 auto;
+    min-width: 0;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px 18px;
+  }
+}
 .hero-home {
   padding: 150px 20px;
   text-align: left;

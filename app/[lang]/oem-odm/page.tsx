@@ -66,6 +66,24 @@ type Copy = {
 
 
 
+/** Turnaround chips for the process rail.
+ *
+ *  Only numbers the owner has confirmed appear here. Step 2 and step 5 have no
+ *  agreed turnaround, so they deliberately have no chip rather than a guessed
+ *  one:
+ *    1  24h reply window  - confirmed by the owner
+ *    3  7-15 day sampling - already stated in the step copy
+ *    4  7d stock / 15-35d custom - already stated in the step copy
+ */
+const STEP_DURATIONS: Record<string, Record<number, string>> = {
+  en: { 1: "Reply within 24h", 3: "7\u201315 days", 4: "7 d stock \u00b7 15\u201335 d custom" },
+  es: { 1: "Respuesta en 24 h", 3: "7\u201315 d\u00edas", 4: "7 d stock \u00b7 15\u201335 d a medida" },
+  ru: { 1: "\u041e\u0442\u0432\u0435\u0442 \u0437\u0430 24 \u0447", 3: "7\u201315 \u0434\u043d\u0435\u0439", 4: "7 \u0434\u043d. \u0441\u043a\u043b\u0430\u0434 \u00b7 15\u201335 \u0434\u043d. \u0437\u0430\u043a\u0430\u0437" },
+  fr: { 1: "R\u00e9ponse sous 24 h", 3: "7\u201315 jours", 4: "7 j stock \u00b7 15\u201335 j sur mesure" },
+  de: { 1: "Antwort in 24 h", 3: "7\u201315 Tage", 4: "7 Tage Lager \u00b7 15\u201335 Tage Sonder" },
+  zh: { 1: "\u0032\u0034 \u5c0f\u65f6\u5185\u56de\u590d", 3: "7\u201315 \u5929", 4: "\u73b0\u8d27 7 \u5929 \u00b7 \u5b9a\u5236 15\u201335 \u5929" },
+};
+
 const oem: Record<string, Copy> = {
 
   en: {
@@ -164,7 +182,7 @@ const oem: Record<string, Copy> = {
 
         t: "Step 3 · Prototyping & samples",
 
-        d: "Samples are produced and tested for fit, wipe performance and appearance. Sampling: 7–15 days.",
+        d: "Samples are produced and tested for fit, wipe performance and appearance.",
 
       },
 
@@ -172,7 +190,7 @@ const oem: Record<string, Copy> = {
 
         t: "Step 4 · Order confirmation & production",
 
-        d: "On approval we schedule production. In-stock 7 working days; custom 15–35 working days.",
+        d: "On approval we schedule production.",
 
       },
 
@@ -354,7 +372,7 @@ const oem: Record<string, Copy> = {
 
         t: "Paso 3 · Prototipos y muestras",
 
-        d: "Se producen y ensayan muestras de ajuste, rendimiento de barrido y aspecto. Muestreo: 7–15 días.",
+        d: "Se producen y ensayan muestras de ajuste, rendimiento de barrido y aspecto.",
 
       },
 
@@ -362,7 +380,7 @@ const oem: Record<string, Copy> = {
 
         t: "Paso 4 · Confirmación del pedido y producción",
 
-        d: "Tras la aprobación programamos la producción. En stock 7 días laborables; personalizado 15–35 días laborables.",
+        d: "Tras la aprobación programamos la producción.",
 
       },
 
@@ -544,7 +562,7 @@ const oem: Record<string, Copy> = {
 
         t: "Шаг 3 · Опытные образцы",
 
-        d: "Образцы изготавливаются и проверяются на посадку, качество очистки и внешний вид. Изготовление образцов: 7–15 дней.",
+        d: "Образцы изготавливаются и проверяются на посадку, качество очистки и внешний вид.",
 
       },
 
@@ -552,7 +570,7 @@ const oem: Record<string, Copy> = {
 
         t: "Шаг 4 · Подтверждение заказа и производство",
 
-        d: "После утверждения мы планируем производство. Со склада — 7 рабочих дней; индивидуально — 15–35 рабочих дней.",
+        d: "После утверждения мы планируем производство.",
 
       },
 
@@ -722,7 +740,7 @@ const oem: Record<string, Copy> = {
 
         t: "Étape 3 · Prototypes et échantillons",
 
-        d: "Les échantillons sont produits et testés pour l'ajustement, la performance d'essuyage et l'aspect. Échantillonnage : 7–15 jours.",
+        d: "Les échantillons sont produits et testés pour l'ajustement, la performance d'essuyage et l'aspect.",
 
       },
 
@@ -730,7 +748,7 @@ const oem: Record<string, Copy> = {
 
         t: "Étape 4 · Confirmation de commande et production",
 
-        d: "Après validation, nous planifions la production. En stock 7 jours ouvrés ; sur mesure 15–35 jours ouvrés.",
+        d: "Après validation, nous planifions la production.",
 
       },
 
@@ -900,7 +918,7 @@ const oem: Record<string, Copy> = {
 
         t: "Schritt 3 · Prototypen und Muster",
 
-        d: "Muster werden gefertigt und auf Passform, Wischleistung und Aussehen geprüft. Musterzeit: 7–15 Tage.",
+        d: "Muster werden gefertigt und auf Passform, Wischleistung und Aussehen geprüft.",
 
       },
 
@@ -908,7 +926,7 @@ const oem: Record<string, Copy> = {
 
         t: "Schritt 4 · Auftragsbestätigung und Produktion",
 
-        d: "Nach Freigabe planen wir die Produktion. Ab Lager 7 Werktage; Sonderanfertigung 15–35 Werktage.",
+        d: "Nach Freigabe planen wir die Produktion.",
 
       },
 
@@ -1044,9 +1062,9 @@ const oem: Record<string, Copy> = {
 
       { t: "第 2 步 · 图纸与材料确认", d: "我们制作技术图纸，并确认胶料等级、骨架结构与接口类型。" },
 
-      { t: "第 3 步 · 打样与样品", d: "制作样品并测试贴合度、刮拭表现与外观。打样时间：7–15 天。" },
+      { t: "第 3 步 · 打样与样品", d: "制作样品并测试贴合度、刮拭表现与外观。" },
 
-      { t: "第 4 步 · 确认订单与生产", d: "确认后安排生产。现货 7 个工作日；定制 15–35 个工作日。" },
+      { t: "第 4 步 · 确认订单与生产", d: "确认后安排生产。" },
 
       { t: "第 5 步 · 验货、包装与出货", d: "出货前验货、您的品牌包装与运输单据。" },
 
@@ -1485,58 +1503,37 @@ export default function Page() {
         </div>
       </section>
 
-      {/* 6. Process steps + a real production-floor photo */}
+      {/* 6. Process rail.
+             Previously five cards stacked in the left column beside a stock photo
+             of blades on a table. The photo carried no information about the
+             process while taking half the width, and the steps read as five
+             unrelated blocks rather than a sequence.
+             Now: one horizontal rail on desktop so the order is visible at a
+             glance, collapsing to a vertical timeline under 900px where five
+             columns would be unreadable. Turnaround chips surface the numbers a
+             buyer actually scans for. */}
       <section style={{ padding: "90px 20px", backgroundColor: "#f1f5f9" }}>
         <div style={{ maxWidth: "1440px", margin: "0 auto" }}>
           <h2 style={sectionTitle}>{c.stepsTitle}</h2>
           <div style={rule} />
-          <div style={{ ...autoGrid(360), gap: "34px", marginTop: "42px", alignItems: "start" }}>
-            <div>
-              {c.steps.map((s, i) => (
-                <div key={i} style={{ display: "flex", gap: "16px", marginBottom: "18px" }}>
-                  <div
-                    style={{
-                      flex: "0 0 38px",
-                      height: "38px",
-                      borderRadius: "50%",
-                      backgroundColor: "#0284c7",
-                      color: "#ffffff",
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      fontWeight: 800,
-                      fontSize: "15px",
-                    }}
-                  >
-                    {i + 1}
+          <ol className="proc-rail">
+            {c.steps.map((s, i) => {
+              const dur = (STEP_DURATIONS[lang] || STEP_DURATIONS.en)[i + 1];
+              // The copy prefixes each title with "Step N · " / "Paso N · " etc.
+              // The rail already shows the number, so drop the prefix.
+              const title = s.t.replace(/^[^·]{1,14}·\s*/, "");
+              return (
+                <li className="proc-step" key={i}>
+                  <div className="proc-node">{i + 1}</div>
+                  <div className="proc-body">
+                    <h3 className="proc-title">{title}</h3>
+                    <p className="proc-desc">{s.d}</p>
+                    {dur ? <span className="proc-dur">{dur}</span> : null}
                   </div>
-                  <div
-                    style={{
-                      flex: "1 1 auto",
-                      minWidth: 0,
-                      backgroundColor: "#ffffff",
-                      border: "1px solid #e2e8f0",
-                      borderRadius: "12px",
-                      padding: "18px 20px",
-                    }}
-                  >
-                    <h3 style={{ margin: "0 0 8px", fontSize: "17.5px", fontWeight: 800, color: "#0f172a", lineHeight: 1.4 }}>{s.t}</h3>
-                    <p style={{ margin: 0, fontSize: "14.5px", lineHeight: 1.7, color: "#475569" }}>{s.d}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-            <div style={{ borderRadius: "14px", overflow: "hidden", border: "1px solid #e2e8f0", boxShadow: "0 14px 34px rgba(15,23,42,0.10)" }}>
-              <Image
-                src="/products/ABUIABACGAAgpOjVxAYosPzphAIwgBs4gBI.jpg"
-                alt={ui.workshopAlt}
-                width={800}
-                height={533}
-                sizes="(max-width: 900px) 100vw, 500px"
-                style={{ width: "100%", height: "auto", display: "block" }}
-              />
-            </div>
-          </div>
+                </li>
+              );
+            })}
+          </ol>
         </div>
       </section>
 
