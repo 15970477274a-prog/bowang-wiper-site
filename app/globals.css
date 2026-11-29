@@ -106,28 +106,22 @@ a { color: inherit; text-decoration: none; }
 /* ---------- OEM/ODM process rail ---------- */
 .proc-rail {
   list-style: none;
-  margin: 56px 0 0;
-  padding: 0 4px 8px;
+  margin: 52px 0 0;
+  padding: 0 4px 6px;
   display: flex;
-  gap: 20px;
+  gap: 22px;
   position: relative;
   counter-reset: proc;
 }
-/* connecting spine: fades at both ends, sits behind the numbered nodes */
+/* muted hairline spine */
 .proc-rail::before {
   content: "";
   position: absolute;
-  top: 27px;
-  left: 40px;
-  right: 40px;
-  height: 2px;
-  background: linear-gradient(
-    90deg,
-    rgba(2, 132, 199, 0) 0%,
-    rgba(2, 132, 199, 0.40) 14%,
-    rgba(2, 132, 199, 0.40) 86%,
-    rgba(2, 132, 199, 0) 100%
-  );
+  top: 26px;
+  left: 36px;
+  right: 36px;
+  height: 1px;
+  background: #cbd5e1;
 }
 .proc-step {
   flex: 1 1 0;
@@ -139,58 +133,52 @@ a { color: inherit; text-decoration: none; }
   position: relative;
 }
 .proc-node {
-  width: 54px;
-  height: 54px;
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
-  background: #ffffff;
-  border: 2px solid #0284c7;
-  color: #0284c7;
-  font-weight: 800;
-  font-size: 17px;
+  background: #0f172a;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 0.01em;
   display: flex;
   align-items: center;
   justify-content: center;
   position: relative;
   z-index: 2;
-  box-shadow: 0 0 0 7px #f1f5f9, 0 6px 16px rgba(2, 132, 199, 0.22);
-  transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 0 0 6px #f1f5f9;
 }
 .proc-body {
   position: relative;
   flex: 1 1 auto;
   width: 100%;
-  margin-top: -27px;
-  padding: 48px 22px 24px;
+  margin-top: -26px;
+  padding: 46px 24px 22px;
   background: #ffffff;
-  border: 1px solid #e7ecf3;
-  border-radius: 16px;
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 14px 34px -18px rgba(15, 23, 42, 0.14);
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
-  overflow: hidden;
-  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  transition: border-color 0.18s ease;
 }
-/* ghost index "01 … 05" watermark, top-right editorial detail */
+/* small formal overline above the title */
 .proc-body::before {
-  content: counter(proc, decimal-leading-zero);
-  position: absolute;
-  top: 14px;
-  right: 16px;
-  font-size: 46px;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: -0.03em;
-  color: #eef2f7;
-  pointer-events: none;
+  content: "STEP " counter(proc, decimal-leading-zero);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #94a3b8;
+  margin-bottom: 10px;
 }
 .proc-title {
-  margin: 0 0 10px;
-  font-size: 15.5px;
+  margin: 0 0 9px;
+  font-size: 15px;
   font-weight: 700;
-  letter-spacing: -0.01em;
-  line-height: 1.4;
+  letter-spacing: -0.005em;
+  line-height: 1.42;
   color: #0f172a;
 }
 .proc-desc {
@@ -201,36 +189,28 @@ a { color: inherit; text-decoration: none; }
   color: #64748b;
 }
 .proc-dur {
-  margin-top: 16px;
+  margin-top: 15px;
   display: inline-flex;
   align-items: center;
   font-size: 11.5px;
   font-weight: 700;
   letter-spacing: 0.02em;
   color: #0369a1;
-  background: #f0f9ff;
-  border: 1px solid #dbeafe;
+  background: #ffffff;
+  border: 1px solid #bae6fd;
   padding: 5px 13px;
-  border-radius: 999px;
+  border-radius: 6px;
   white-space: nowrap;
 }
 .proc-step:hover .proc-body {
-  transform: translateY(-4px);
-  border-color: #bae6fd;
-  box-shadow: 0 2px 4px rgba(15, 23, 42, 0.05), 0 24px 48px -18px rgba(2, 132, 199, 0.28);
-}
-.proc-step:hover .proc-node {
-  background: #0284c7;
-  color: #ffffff;
-  box-shadow: 0 0 0 7px #f1f5f9, 0 10px 22px rgba(2, 132, 199, 0.34);
+  border-color: #94a3b8;
 }
 
-/* Below 900px five columns collapse, so switch to a vertical timeline: the
-   spine moves to the left and the node sits beside the text. */
+/* Below 900px: vertical timeline, flat cards, overline hidden. */
 @media (max-width: 900px) {
   .proc-rail {
     display: block;
-    margin-top: 34px;
+    margin-top: 32px;
     padding: 0 2px;
   }
   .proc-rail::before {
@@ -238,7 +218,7 @@ a { color: inherit; text-decoration: none; }
     bottom: 30px;
     left: 25px;
     right: auto;
-    width: 2px;
+    width: 1px;
     height: auto;
     background: #cbd5e1;
   }
@@ -248,7 +228,7 @@ a { color: inherit; text-decoration: none; }
     gap: 18px;
     text-align: left;
     padding: 0;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
   }
   .proc-node {
     flex: 0 0 50px;
@@ -259,10 +239,9 @@ a { color: inherit; text-decoration: none; }
   .proc-body {
     margin-top: 0;
     padding: 16px 18px;
-    border-radius: 12px;
+    border-radius: 10px;
     align-items: flex-start;
     text-align: left;
-    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 20px -14px rgba(15, 23, 42, 0.12);
   }
   .proc-body::before {
     display: none;
