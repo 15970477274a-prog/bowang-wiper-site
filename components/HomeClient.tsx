@@ -117,7 +117,7 @@ export default function HomeClient({ locale, featured }: Props) {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Ningbo Zhenhai Bowang Autoparts Co., Ltd.",
-    "image": "https://www.lelionautopart.com/banner.webp",
+    "image": "https://www.lelionautopart.com/hero-factory-2026.webp",
     "@id": "https://www.lelionautopart.com/",
     "url": "https://www.lelionautopart.com/",
     "telephone": "+8618867886795",
@@ -142,7 +142,7 @@ export default function HomeClient({ locale, featured }: Props) {
       {/* LCP: the hero background is a CSS url() inside an inline style, which the
           preload scanner cannot discover. Declaring it explicitly lets the browser
           start the fetch with the HTML instead of waiting for style resolution. */}
-      <link rel="preload" as="image" href="/banner.webp" fetchPriority="high" />
+      <link rel="preload" as="image" href="/hero-factory-2026.webp" fetchPriority="high" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
 {/* REPLACED WITH PROFESSIONAL RAIN-DRIVING BANNER */}
@@ -257,7 +257,7 @@ export default function HomeClient({ locale, featured }: Props) {
           )})}
         </div>
         <div style={{ textAlign: "center", marginTop: "60px" }}>
-           <Link href={l("/products")} style={{ background: "linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url('/banner.webp') center/cover no-repeat", color: "white", padding: "15px 40px", borderRadius: "8px", textDecoration: "none", fontWeight: "bold" }}>{t.enterProductCenter}</Link>
+           <Link href={l("/products")} style={{ background: "linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url('/hero-factory-2026.webp') center/cover no-repeat", color: "white", padding: "15px 40px", borderRadius: "8px", textDecoration: "none", fontWeight: "bold" }}>{t.enterProductCenter}</Link>
         </div>
       </section>
 
