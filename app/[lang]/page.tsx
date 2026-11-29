@@ -22,16 +22,35 @@ export default async function Page({ params }: Props) {
     ? (lang as Locale)
     : "en";
 
-  const featured: FeaturedProduct[] = allProducts.slice(0, 3).map((product) => {
-    const translation = getProductTranslation(product.id, locale);
-    return {
-      id: product.id,
-      name: translation?.name || product.name,
-      desc: translation?.desc || product.desc,
-      image: product.image,
-      moq: product.moq,
-    };
-  });
+  // Deliberately curated, not `slice(0, 3)`. The three cards are the shop
+  // window for the whole catalogue, so they need to be the products that best
+  // represent what the factory actually sells:
+  //   BW-861  multi-adapter system — the "fewer SKUs, 98% coverage" pitch
+  //   BW-802  universal frameless — the volume bread-and-butter line
+  //   BW-026  Toyota Yaris/Vitz arm, supplied in RHD *and* LHD
+  // The previous third card was BW-027 (Corolla 1993-1996, RHD only), which
+  // read as a narrow legacy-parts catalogue rather than a full-range supplier.
+  // Keeping an explicit list also means the home page no longer shifts whenever
+  // the catalogue order changes.
+  const FEATURED_IDS = [
+    "bw-861-multifunction-wiper-blade",
+    "bw-802-universal-wiper-blade",
+    "bw-026-toyota-vitz-yaris-front-wiper-arm-8521152520",
+  ];
+
+  const featured: FeaturedProduct[] = FEATURED_IDS
+    .map((id) => allProducts.find((p) => p.id === id))
+    .filter((product): product is NonNullable<typeof product> => Boolean(product))
+    .map((product) => {
+      const translation = getProductTranslation(product.id, locale);
+      return {
+        id: product.id,
+        name: translation?.name || product.name,
+        desc: translation?.desc || product.desc,
+        image: product.image,
+        moq: product.moq,
+      };
+    });
 
   return <HomeClient locale={locale} featured={featured} />;
 }
