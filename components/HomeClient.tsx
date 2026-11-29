@@ -146,18 +146,9 @@ export default function HomeClient({ locale, featured }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
 {/* REPLACED WITH PROFESSIONAL RAIN-DRIVING BANNER */}
-      <section id="hero" style={{ 
-        padding: "150px 20px", 
-        textAlign: "left", 
-        background: "linear-gradient(90deg, rgba(15, 23, 42, 0.72) 0%, rgba(15, 23, 42, 0.58) 34%, rgba(15, 23, 42, 0.32) 58%, rgba(15, 23, 42, 0.18) 100%), url('/banner.webp') center/cover no-repeat", 
-        color: "white" 
-      }}>
-        {/* The banner leaves its left 40% as flat blue, so the copy is aligned
-            left and capped at 640px: it fills that space instead of sitting on
-            top of the machine and the operator. On narrow screens the gradient
-            above darkens the whole frame, so the text stays readable. */}
-        <div style={{ maxWidth: "1440px", margin: "0 auto" }}>
-        <div style={{ maxWidth: "640px" }}>
+      <section id="hero" className="hero-home">
+        <div className="hero-home-inner">
+        <div className="hero-home-copy">
           <span style={{ backgroundColor: "var(--accent-strong)", padding: "6px 16px", borderRadius: "20px", fontSize: "12px", fontWeight: "bold", textTransform: "uppercase", marginBottom: "22px", display: "inline-block", letterSpacing: "0.04em" }}>{t.heroTag}</span>
           <h1 style={{ fontSize: "var(--h1-hero, 56px)", fontWeight: 800, marginBottom: "22px", lineHeight: 1.12, textShadow: "0 2px 12px rgba(0,0,0,0.35)", maxWidth: "620px" }}>{t.heroTitle}</h1>
           <p style={{ fontSize: "18px", color: "#dbe4ee", marginBottom: "26px", lineHeight: 1.65, maxWidth: "600px", textShadow: "0 1px 6px rgba(0,0,0,0.3)" }}>{t.heroSubtitle}</p>
