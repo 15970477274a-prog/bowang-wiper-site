@@ -60,8 +60,15 @@ const nextConfig = {
           "form-action 'self'",
         ].join("; ") },
       ] },
+      // Images are content-stable: replacing one means a new file, and Vercel
+      // appends ?dpl=<deployment> to every public asset URL in the HTML, so a
+      // deploy changes the URL and busts the cache by itself. A one-day TTL only
+      // bought revalidation traffic: PageSpeed Insights (2026-11-30) counted
+      // 87 KiB (mobile) / 275 KiB (desktop) of repeat downloads that a longer
+      // lifetime would have served from cache. One year + immutable is what the
+      // audit asks for, and the ?dpl= query keeps it safe to publish.
       { source: "/:path*.(png|jpg|jpeg|gif|webp|avif|ico|svg)", headers: [
-        { key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" },
+        { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
       ] },
       { source: "/:path*.(pdf|woff|woff2)", headers: [
         { key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" },
