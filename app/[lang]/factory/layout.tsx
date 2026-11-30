@@ -14,7 +14,7 @@ const SEO: Record<string, { title: string; desc: string }> = {
 };
 
 const LOCALES = ["en", "es", "ru", "fr", "de", "zh"];
-const OG_IMG = "https://sc02.alicdn.com/kf/H2533c3c14bc74cd3afe116f60a8357f4U.jpg";
+const OG_IMG = "https://www.lelionautopart.com/media/og-cover.webp";
 
 export async function generateMetadata(
   { params }: { params: Promise<{ lang: string }> }
@@ -36,7 +36,7 @@ export async function generateMetadata(
       title: s.title,
       description: s.desc,
       url,
-      images: [{ url: OG_IMG, width: 800, height: 600, alt: "Lelion Wiper Blades" }],
+      images: [{ url: OG_IMG, width: 1200, height: 630, alt: "Lelion Wiper Blades" }],
       locale: lang === "en" ? "en_US" : lang,
     },
     twitter: {

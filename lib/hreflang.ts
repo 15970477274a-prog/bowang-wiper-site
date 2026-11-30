@@ -11,12 +11,12 @@ const locales = ["en", "es", "ru", "fr", "de", "zh"] as const;
  * their social shares rendered as a bare link with no preview. Each route can
  * still override this with a more specific image — this is only the default.
  */
-export const DEFAULT_OG_IMAGE = "https://sc02.alicdn.com/kf/H2533c3c14bc74cd3afe116f60a8357f4U.jpg";
+export const DEFAULT_OG_IMAGE = "https://www.lelionautopart.com/media/og-cover.webp";
 export const DEFAULT_OG_IMAGE_ALT = "Lelion Autoparts — wiper blade manufacturer in Ningbo, China";
 
 /** Ready-made `openGraph.images` value for the default card image. */
 export const defaultOgImages = [
-  { url: DEFAULT_OG_IMAGE, width: 800, height: 600, alt: DEFAULT_OG_IMAGE_ALT },
+  { url: DEFAULT_OG_IMAGE, width: 1200, height: 630, alt: DEFAULT_OG_IMAGE_ALT },
 ] as const;
 
 /**

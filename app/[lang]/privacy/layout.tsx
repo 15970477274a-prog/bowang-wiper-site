@@ -10,7 +10,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = t.footerPrivacy + " | Lelion Autoparts";
   const description = "How Lelion Autoparts collects, uses and protects your data when you submit an inquiry or use this site.";
   const canonicalPath = "/" + lang + "/privacy";
-  const ogImage = "https://sc02.alicdn.com/kf/H2533c3c14bc74cd3afe116f60a8357f4U.jpg";
+  const ogImage = "https://www.lelionautopart.com/media/og-cover.webp";
 
   return {
     metadataBase: new URL("https://www.lelionautopart.com"),
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title,
       description,
       url: "https://www.lelionautopart.com" + canonicalPath,
-      images: [{ url: ogImage, width: 800, height: 600, alt: "Lelion Autoparts" }],
+      images: [{ url: ogImage, width: 1200, height: 630, alt: "Lelion Autoparts" }],
     },
     twitter: {
       card: "summary_large_image",

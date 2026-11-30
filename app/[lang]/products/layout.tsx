@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = buildTitle(t.productsBannerTitle);
   const description = t.productsBannerSub;
   const canonicalPath = "/" + lang + "/products";
-  const ogImage = "https://sc02.alicdn.com/kf/Hb0410965e6194f008a583d7f500e1b7at.png";
+  const ogImage = "https://www.lelionautopart.com/media/og-cover.webp";
 
   return {
     metadataBase: new URL("https://www.lelionautopart.com"),
@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title,
       description,
       url: "https://www.lelionautopart.com" + canonicalPath,
-      images: [{ url: ogImage, width: 800, height: 600, alt: "Lelion Wiper Blade Product Range" }],
+      images: [{ url: ogImage, width: 1200, height: 630, alt: "Lelion Wiper Blade Product Range" }],
     },
     twitter: {
       card: "summary_large_image",

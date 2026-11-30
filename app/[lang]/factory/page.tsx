@@ -78,7 +78,7 @@ export default function FactoryPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       {/* Hero — conclusion first with all headline capacity figures */}
-      <section style={{ padding: "90px 20px", background: "linear-gradient(rgba(15, 23, 42, 0.88), rgba(12, 74, 110, 0.88)), url('https://sc02.alicdn.com/kf/H2533c3c14bc74cd3afe116f60a8357f4U.jpg') center/cover no-repeat", color: "white", textAlign: "center" }}>
+      <section style={{ padding: "90px 20px", background: "linear-gradient(rgba(15, 23, 42, 0.88), rgba(12, 74, 110, 0.88)), url('/media/factory-ningbo-plant.webp') center/cover no-repeat", color: "white", textAlign: "center" }}>
         <div style={{ maxWidth: "920px", margin: "0 auto" }}>
           <h1 style={{ fontSize: "var(--h1-about, 48px)", fontWeight: 800, marginBottom: "20px", lineHeight: 1.2 }}>
             {c.heroTitle}
