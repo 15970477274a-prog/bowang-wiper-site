@@ -2094,7 +2094,7 @@ Note on sources: this guide references public verification channels including th
 
     tags: ["silicone wiper", "wiper blade materials", "wiper blade quality"],
 
-    image: "/blog/coated-silicone-wiper-hero-16x9.png",
+    image: "/media/blog-coated-silicone-hero.webp",
 
     imageAlt: "Coated silicone wiper blade on a windshield with rain beading and rolling off the glass",
 
@@ -2188,7 +2188,7 @@ The one-line description is worth unpacking, because both jobs use the same moti
 
 
 
-![Diagram of a coated silicone wiper strip: water-repellent agent mixed inside the silicone at manufacture, transferred to the glass with each sweep](/blog/coated-silicone-wiper-coating-transfer-diagram-3x2.png|1536x1024)
+![Diagram of a coated silicone wiper strip: water-repellent agent mixed inside the silicone at manufacture, transferred to the glass with each sweep](/media/blog-coated-silicone-diagram.webp|1536x1024)
 
 
 
@@ -2310,7 +2310,7 @@ Rain pulls into beads and rolls away instead of smearing into a film. At night, 
 
     tags: ["hybrid wiper blades", "beam wiper blades", "wiper blade comparison", "windshield wiper sourcing", "wiper blade assortment", "distributor stocking plan"],
 
-    image: "/blog/hybrid-vs-beam-stocking-hero-16x9.png",
+    image: "/media/blog-hybrid-vs-beam-hero.webp",
 
     imageAlt: "Beam and hybrid wiper blades arranged as a distributor stock range",
 
@@ -2394,7 +2394,7 @@ Most catalogue arguments waste time trying to name a single winner. Distributors
 
 
 
-![Distributor stocking decision flow for BW-808 hybrid and BW-802 beam wiper blades](/blog/hybrid-vs-beam-stocking-decision-flow.png|1200x675)
+![Distributor stocking decision flow for BW-808 hybrid and BW-802 beam wiper blades](/media/blog-hybrid-vs-beam-flow.webp|1200x675)
 
 
 
