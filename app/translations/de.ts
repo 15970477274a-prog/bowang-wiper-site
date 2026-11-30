@@ -9,6 +9,7 @@ export const de: TranslationDict = {
     navGetQuote: "Kontakt",
     navBlog: "Blog",
     navCatalog: "Katalog (PDF)",
+  navPacking: "Verpackung",
     heroTag: "ISO9001-Zertifizierte Fabrik",
     heroTitle: "Professioneller Scheibenwischer-Hersteller aus China",
     heroSubtitle: "Ningbo Zhenhai Bowang Autoparts Co., Ltd. ist auf die OEM- und ODM-Produktion von Hochleistungs-Scheibenwischerblättern spezialisiert. Wir liefern erstklassige Haltbarkeit, perfektes Wischen und globale Exportlogistik.",

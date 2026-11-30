@@ -1179,19 +1179,19 @@ ISO 9001 质量管理体系是底线。出口欧盟要按正确的产品指令�
   "hybrid-vs-beam-wiper-blades-stocking-guide": {
     es: {
       title: "Escobillas híbridas vs tipo viga: guía de aprovisionamiento para distribuidores",
-      excerpt: "La comparación técnica ya está resuelta. Esta guía cubre lo que un distribuidor realmente tiene que decidir: qué mezcla de escobillas tipo viga e híbridas almacenar, cuántas referencias merecen su espacio en el almacén, cómo las devoluciones y el embalaje cambian el coste unitario real y qué exigir a un proveedor antes de comprometer volumen."
+      excerpt: "La comparación técnica ya está resuelta. La decisión real es qué mezcla de escobillas tipo viga e híbridas almacenar y cuántas referencias merecen espacio. Cubre además cómo las devoluciones y el embalaje cambian el coste unitario real y qué exigir a un proveedor antes de comprometer volumen."
     },
     ru: {
       title: "Гибридные и бескаркасные щётки: руководство по закупкам для дистрибьюторов",
-      excerpt: "Техническое сравнение уже сделано. Это руководство о том, что действительно решает дистрибьютор: какую смесь бескаркасных и гибридных щёток держать на складе, сколько артикулов заслуживают места, как возвраты и упаковка меняют реальную себестоимость единицы и что требовать от поставщика до заказа объёма."
+      excerpt: "Техническое сравнение уже сделано. Реальное решение — какую смесь бескаркасных и гибридных щёток держать на складе и сколько артикулов заслуживают места. Разбирается также, как возвраты и упаковка меняют реальную себестоимость единицы и что требовать от поставщика до заказа объёма."
     },
     fr: {
       title: "Balais hybrides vs balais beam : guide d'approvisionnement pour distributeurs",
-      excerpt: "La comparaison technique est déjà faite. Ce guide traite de ce qu'un distributeur doit réellement décider : quelle combinaison de balais beam et hybrides stocker, combien de références méritent leur place, comment les retours et l'emballage modifient le coût unitaire réel et ce qu'il faut exiger d'un fournisseur avant d'engager du volume."
+      excerpt: "La comparaison technique est déjà faite. Reste à décider quelle combinaison de balais beam et hybrides stocker et combien de références garder en stock. Il traite aussi de l'effet des retours et de l'emballage sur le coût unitaire réel, et de ce qu'il faut exiger d'un fournisseur avant d'engager du volume."
     },
     de: {
       title: "Hybrid- vs. Flachbalkenwischer: Einkaufsleitfaden für Distributoren",
-      excerpt: "Der technische Vergleich ist bereits geklärt. Dieser Leitfaden behandelt, was ein Distributor tatsächlich entscheiden muss: welche Mischung aus Flachbalken- und Hybridwischern ins Lager gehört, wie viele Artikel ihren Platz verdienen, wie Retouren und Verpackung die echten Stückkosten verändern und was von einem Lieferanten zu verlangen ist, bevor Volumen beauftragt wird."
+      excerpt: "Der technische Vergleich ist geklärt; entscheidend ist, wie viel Flachbalken- und Hybridwischer ins Lager gehören und wie viele Artikel sich rechnen. Der Leitfaden behandelt außerdem, wie Retouren und Verpackung die echten Stückkosten verändern und was von einem Lieferanten zu verlangen ist, bevor Volumen beauftragt wird."
     },
     zh: {
       title: "混动 vs 无骨雨刮片：分销商备货实战指南",

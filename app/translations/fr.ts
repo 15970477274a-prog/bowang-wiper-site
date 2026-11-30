@@ -9,6 +9,7 @@ export const fr: TranslationDict = {
     navGetQuote: "Contact",
     navBlog: "Blog",
     navCatalog: "Catalogue (PDF)",
+  navPacking: "Emballage",
     heroTag: "Usine Certifiée ISO9001",
     heroTitle: "Fabricant Professionnel d'Essuie-Glaces en Chine",
     heroSubtitle: "Ningbo Zhenhai Bowang Autoparts Co., Ltd. est spécialisé dans la fabrication OEM & ODM de balais d'essuie-glace haute performance. Nous offrons une durabilité supérieure, un essuyage parfait et une logistique d'exportation mondiale.",

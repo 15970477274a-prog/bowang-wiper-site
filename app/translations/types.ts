@@ -9,6 +9,7 @@ export interface TranslationDict {
   navGetQuote: string;
   navBlog: string;
   navCatalog: string;
+  navPacking: string;
   heroTag: string;
   heroTitle: string;
   heroSubtitle: string;

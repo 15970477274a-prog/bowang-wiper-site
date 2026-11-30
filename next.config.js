@@ -108,6 +108,11 @@ module.exports = { ...nextConfig, async redirects() { return [
   // meaning, but the acceptance criteria for this change name 301 explicitly.
   { source: "/about-us", destination: "/about", statusCode: 301 },
   { source: "/contact-us", destination: "/contact", statusCode: 301 },
+  // Old slugs reached with a language prefix, e.g. /en/about-us or /de/contact-us.
+  // The two rules above only match the bare path, so these cover all six locales.
+  // statusCode 301 keeps the code exact — permanent:true would publish a 308.
+  { source: "/:lang/about-us", destination: "/:lang/about", statusCode: 301 },
+  { source: "/:lang/contact-us", destination: "/:lang/contact", statusCode: 301 },
   // Product 8512900000-124 was renamed to bw-866-multifunction-wiper-blade.
   // statusCode 301 (rather than permanent:true, which Next maps to 308) matches the
   // requested permanent-redirect status exactly. :lang keeps the language prefix.

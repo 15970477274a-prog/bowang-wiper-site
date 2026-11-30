@@ -9,6 +9,7 @@ export const zh: TranslationDict = {
     navGetQuote: "联系我们",
     navBlog: "博客",
     navCatalog: "电子目录 (PDF)",
+  navPacking: "箱规参考",
     heroTag: "ISO9001 认证工厂",
     heroTitle: "来自中国的专业雨刮片制造商",
     heroSubtitle: "宁波镇海博王汽车配件有限公司专注于高性能雨刮片的OEM和ODM生产。我们提供卓越的耐用性、完美的刮拭效果和全球出口物流。",

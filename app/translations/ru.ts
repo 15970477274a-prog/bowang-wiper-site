@@ -9,6 +9,7 @@ export const ru: TranslationDict = {
     navGetQuote: "Контакты",
     navBlog: "Блог",
     navCatalog: "Каталог (PDF)",
+  navPacking: "Упаковка",
     heroTag: "Завод сертифицирован по ISO9001",
     heroTitle: "Профессиональный производитель щеток стеклоочистителя из Китая",
     heroSubtitle: "Ningbo Zhenhai Bowang Autoparts Co., Ltd. специализируется на OEM и ODM производстве высококачественных щеток стеклоочистителя. Мы гарантируем превосходную долговечность, идеальную очистку и глобальную экспортную логистику.",

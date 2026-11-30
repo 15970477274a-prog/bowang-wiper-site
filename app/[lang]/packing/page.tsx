@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { translations, Locale } from "../../translations";
 import { busTruckRows, cartonRows } from "../../data/cartonReference";
 
@@ -5,11 +6,30 @@ export default async function PackingPage({ params }: { params: Promise<{ lang: 
   const { lang } = await params;
   const t = translations[(lang as Locale)] || translations.en;
   const innerBoxLabel = (key: string) => (key === "ppGreen" ? t.packingBoxPpGreen : key);
+  const l = (path: string) => "/" + lang + path;
+
+  // BreadcrumbList: the only structural page that was missing it.
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": t.navHome, "item": "https://www.lelionautopart.com/" + lang },
+      { "@type": "ListItem", "position": 2, "name": t.navPacking, "item": "https://www.lelionautopart.com/" + lang + "/packing" }
+    ]
+  };
 
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <section className="banner-dark">
         <div className="container">
+          {/* Visible breadcrumb. Inside the dark banner because the page opens on it;
+              light colours keep the contrast readable there. */}
+          <nav aria-label="Breadcrumb" style={{ fontSize: "13px", marginBottom: "14px", color: "#94a3b8" }}>
+            <Link href={l("/")} style={{ color: "#e2e8f0", textDecoration: "underline" }}>{t.navHome}</Link>
+            {" / "}
+            <span aria-current="page">{t.navPacking}</span>
+          </nav>
           <h1 className="banner-title">{t.packingPageTitle}</h1>
           <p className="banner-subtitle">{t.packingSubtitle}</p>
         </div>
