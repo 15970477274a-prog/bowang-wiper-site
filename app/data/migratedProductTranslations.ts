@@ -17971,7 +17971,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Limpiaparabrisas trasero Baldes para Fiat Europe Sedici 2002. Repuesto premium de posventa de LELION, un fabricante líder chino de limpiaparabrisas OEM/ODM. Precio directo de fábrica con logística de exportación global.",
       "specs": [
         "Modelo del producto: BW1703P",
-        "Tamaño: Estándar",
+        "Tamaño: 12\"",
         "Color: Negro",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -17986,7 +17986,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW1703P",
         "Categoría": "Escobilla Trasera",
-        "Tamaño": "Estándar",
+        "Tamaño": "12\"",
         "Color": "Negro",
         "Aplicación": "Limpiaparabrisas trasero Baldes para Fiat Europe Sedici 2002",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -17998,7 +17998,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Щетки заднего стеклоочистителя для Fiat Europe Sedici 2002. Премиальная вторичная замена от LELION, ведущего китайского производителя дворников OEM/ODM. Прямые цены от производителя с глобальной экспортной логистикой.",
       "specs": [
         "Модель продукта: BW1703P",
-        "Размер: Стандартный",
+        "Размер: 12\"",
         "Цвет: Черный",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -18013,7 +18013,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW1703P",
         "Категория": "Задняя Щетка",
-        "Размер": "Стандартный",
+        "Размер": "12\"",
         "Цвет": "Черный",
         "Применяемость": "Щетки заднего стеклоочистителя для Fiat Europe Sedici 2002",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -18025,7 +18025,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Balais d'essuie-glace arrière pour Fiat Europe Sedici 2002. Remplacement premium du marché secondaire par LELION, un fabricant OEM/ODM chinois leader en essuie-glaces. Prix directs d'usine avec logistique d'exportation mondiale.",
       "specs": [
         "Modèle du produit: BW1703P",
-        "Taille: Standard",
+        "Taille: 12\"",
         "Couleur: Noir",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -18040,7 +18040,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW1703P",
         "Catégorie": "Balai Arrière",
-        "Taille": "Standard",
+        "Taille": "12\"",
         "Couleur": "Noir",
         "Application": "Balais d'essuie-glace arrière pour Fiat Europe Sedici 2002",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -18052,7 +18052,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Heckscheibenwischerblätter für Fiat Europe Sedici 2002. Premium Aftermarket-Ersatz von LELION, einem führenden chinesischen OEM/ODM Hersteller von Wischerblättern. Werksdirektpreis mit globaler Exportlogistik.",
       "specs": [
         "Produktmodell: BW1703P",
-        "Größe: Standard",
+        "Größe: 12\"",
         "Farbe: Schwarz",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -18067,7 +18067,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW1703P",
         "Kategorie": "Heckwischer",
-        "Größe": "Standard",
+        "Größe": "12\"",
         "Farbe": "Schwarz",
         "Fahrzeuganwendung": "Heckscheibenwischerblätter für Fiat Europe Sedici 2002",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -18079,7 +18079,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "适用于菲亚特欧洲Sedici 2002的后挡风玻璃雨刷片。LELION 提供的高端后市场替换产品，中国领先的 OEM/ODM 雨刷制造商。工厂直供价格，全球出口物流。",
       "specs": [
         "产品型号：BW1703P",
-        "尺寸：标准",
+        "尺寸：12\"",
         "颜色：黑色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -18094,7 +18094,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW1703P",
         "分类": "后雨刮片",
-        "尺寸": "标准",
+        "尺寸": "12\"",
         "颜色": "黑色",
         "适用车型": "适用于菲亚特欧洲Sedici 2002的后挡风玻璃雨刷片",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -22492,7 +22492,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Limpiaparabrisas trasero para MINI R56 COOPER 2006-2013. Limpiaparabrisas trasero para MINI R56 COOPER 2006--2013",
       "specs": [
         "Modelo del producto: BW0831P",
-        "Tamaño: Estándar",
+        "Tamaño: 10\"",
         "Color: Negro",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -22507,7 +22507,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW0831P",
         "Categoría": "Escobilla Trasera",
-        "Tamaño": "Estándar",
+        "Tamaño": "10\"",
         "Color": "Negro",
         "Aplicación": "Limpiaparabrisas trasero para MINI R56 COOPER 2006-2013",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -22519,7 +22519,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Задние щетки стеклоочистителя для MINI R56 COOPER 2006-2013. Задние щетки стеклоочистителя для MINI R56 COOPER 2006–2013",
       "specs": [
         "Модель продукта: BW0831P",
-        "Размер: Стандартный",
+        "Размер: 10\"",
         "Цвет: Черный",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -22534,7 +22534,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW0831P",
         "Категория": "Задняя Щетка",
-        "Размер": "Стандартный",
+        "Размер": "10\"",
         "Цвет": "Черный",
         "Применяемость": "Задние щетки стеклоочистителя для MINI R56 COOPER 2006-2013",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -22546,7 +22546,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Lames d'essuie-glace arrière pour MINI R56 COOPER 2006-2013. Lames d'essuie-glace arrière pour MINI R56 COOPER 2006-2013",
       "specs": [
         "Modèle du produit: BW0831P",
-        "Taille: Standard",
+        "Taille: 10\"",
         "Couleur: Noir",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -22561,7 +22561,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW0831P",
         "Catégorie": "Balai Arrière",
-        "Taille": "Standard",
+        "Taille": "10\"",
         "Couleur": "Noir",
         "Application": "Lames d'essuie-glace arrière pour MINI R56 COOPER 2006-2013",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -22573,7 +22573,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Heckscheibenwischerblätter für MINI R56 COOPER 2006-2013. Heckscheibenwischerblätter für MINI R56 COOPER 2006–2013",
       "specs": [
         "Produktmodell: BW0831P",
-        "Größe: Standard",
+        "Größe: 10\"",
         "Farbe: Schwarz",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -22588,7 +22588,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW0831P",
         "Kategorie": "Heckwischer",
-        "Größe": "Standard",
+        "Größe": "10\"",
         "Farbe": "Schwarz",
         "Fahrzeuganwendung": "Heckscheibenwischerblätter für MINI R56 COOPER 2006-2013",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -22600,7 +22600,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "迷你 R56 COOPER 2006-2013 后挡风玻璃雨刷片。MINI R56 Cooper 2006--2013后挡风玻璃雨刷片",
       "specs": [
         "产品型号：BW0831P",
-        "尺寸：标准",
+        "尺寸：10\"",
         "颜色：黑色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -22615,7 +22615,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW0831P",
         "分类": "后雨刮片",
-        "尺寸": "标准",
+        "尺寸": "10\"",
         "颜色": "黑色",
         "适用车型": "迷你 R56 COOPER 2006-2013 后挡风玻璃雨刷片",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
