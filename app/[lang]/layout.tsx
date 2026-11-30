@@ -336,10 +336,6 @@ export default async function LangLayout({ children, params }: { children: React
 
       <head>
 
-        <link rel="preconnect" href="https://sc02.alicdn.com" />
-
-        <link rel="dns-prefetch" href="https://sc02.alicdn.com" />
-
         <link rel="preconnect" href="https://www.googletagmanager.com" />
 
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
