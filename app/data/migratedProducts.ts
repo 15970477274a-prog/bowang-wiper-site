@@ -2566,11 +2566,11 @@ export const migratedProducts: Product[] = [
     moq: "500 PCS",
     desc: "Rear Windshield Wiper Blades for Infiniti QX56 2008-2016",
     longDesc: "Rear Windshield Wiper Blades for Infiniti QX56 2008-2016. Premium aftermarket replacement from LELION, a leading Chinese OEM/ODM wiper blade manufacturer. Factory-direct pricing with global export logistics.",
-    specs: ["Product Model: BW0523P", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
+    specs: ["Product Model: BW0523P", "Size: 10\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
     tag: "Factory Direct",
     image: "/products/ABUIABACGAAgivHlwAYov4G55wYw6Ac46Ac.jpg",
     gallery: [],
-    technicalDetails: {"Product Model":"BW0523P","Category":"Rear Wiper","Size":"Standard","Color":"Black","Fitment":"Rear Windshield Wiper Blades for Infiniti QX56 2008-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW0523P","Category":"Rear Wiper","Size":"10\"","Color":"Black","Fitment":"Rear Windshield Wiper Blades for Infiniti QX56 2008-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
     keywords: ["Rear Windshield Wiper Blades", "Rear Windshield Wiper Blades for Infiniti QX56 2008-2016"],
     applications: ["Aftermarket Replacement", "Passenger Vehicles", "Wholesale / B2B Distribution", "Global Export Markets"],
     features: ["Model BW0523P for reliable, streak-free wiping performance", "Built for rear wiper applications", "Factory-direct OEM/ODM service with custom branding and packaging", "Tested for durability and all-weather performance"]

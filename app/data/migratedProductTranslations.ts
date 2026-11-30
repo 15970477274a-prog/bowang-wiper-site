@@ -21807,7 +21807,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Limpiaparabrisas trasero para Infiniti QX56 2008-2016. Repuesto premium de posventa de LELION, un fabricante líder chino de limpiaparabrisas OEM/ODM. Precio directo de fábrica con logística de exportación global.",
       "specs": [
         "Modelo del producto: BW0523P",
-        "Tamaño: Estándar",
+        "Tamaño: 10\"",
         "Color: Negro",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -21822,7 +21822,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW0523P",
         "Categoría": "Escobilla Trasera",
-        "Tamaño": "Estándar",
+        "Tamaño": "10\"",
         "Color": "Negro",
         "Aplicación": "Limpiaparabrisas trasero para Infiniti QX56 2008-2016",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -21834,7 +21834,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Задние щетки стеклоочистителя для Infiniti QX56 2008-2016. Премиальная вторичная замена от LELION, ведущего китайского производителя дворников OEM/ODM. Прямые цены от производителя с глобальной экспортной логистикой.",
       "specs": [
         "Модель продукта: BW0523P",
-        "Размер: Стандартный",
+        "Размер: 10\"",
         "Цвет: Черный",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -21849,7 +21849,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW0523P",
         "Категория": "Задняя Щетка",
-        "Размер": "Стандартный",
+        "Размер": "10\"",
         "Цвет": "Черный",
         "Применяемость": "Задние щетки стеклоочистителя для Infiniti QX56 2008-2016",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -21861,7 +21861,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Lames d'essuie-glace arrière pour Infiniti QX56 2008-2016. Remplacement premium du marché secondaire par LELION, un fabricant OEM/ODM chinois leader en essuie-glaces. Prix directs d'usine avec logistique d'exportation mondiale.",
       "specs": [
         "Modèle du produit: BW0523P",
-        "Taille: Standard",
+        "Taille: 10\"",
         "Couleur: Noir",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -21876,7 +21876,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW0523P",
         "Catégorie": "Balai Arrière",
-        "Taille": "Standard",
+        "Taille": "10\"",
         "Couleur": "Noir",
         "Application": "Lames d'essuie-glace arrière pour Infiniti QX56 2008-2016",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -21888,7 +21888,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Heckscheibenwischerblätter für Infiniti QX56 2008-2016. Premium Aftermarket-Ersatz von LELION, einem führenden chinesischen OEM/ODM Hersteller von Wischerblättern. Werksdirektpreis mit globaler Exportlogistik.",
       "specs": [
         "Produktmodell: BW0523P",
-        "Größe: Standard",
+        "Größe: 10\"",
         "Farbe: Schwarz",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -21903,7 +21903,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW0523P",
         "Kategorie": "Heckwischer",
-        "Größe": "Standard",
+        "Größe": "10\"",
         "Farbe": "Schwarz",
         "Fahrzeuganwendung": "Heckscheibenwischerblätter für Infiniti QX56 2008-2016",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -21915,7 +21915,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "英菲尼迪 QX56 2008-2016 后挡风玻璃雨刷片。LELION 提供的高端后市场替换产品，中国领先的 OEM/ODM 雨刷制造商。工厂直供价格，全球出口物流。",
       "specs": [
         "产品型号：BW0523P",
-        "尺寸：标准",
+        "尺寸：10\"",
         "颜色：黑色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -21930,7 +21930,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW0523P",
         "分类": "后雨刮片",
-        "尺寸": "标准",
+        "尺寸": "10\"",
         "颜色": "黑色",
         "适用车型": "英菲尼迪 QX56 2008-2016 后挡风玻璃雨刷片",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
