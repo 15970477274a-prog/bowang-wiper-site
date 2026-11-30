@@ -15,9 +15,19 @@ export type FeaturedProduct = {
   moq: string;
 };
 
+/** Only the fields an insight card renders — keeps the payload tiny. */
+export type BlogCard = {
+  id: string;
+  title: string;
+  excerpt: string;
+  image: string;
+  date: string;
+};
+
 type Props = {
   locale: Locale;
   featured: FeaturedProduct[];
+  posts: BlogCard[];
 };
 
 /**
@@ -30,7 +40,7 @@ type Props = {
  * three featured cards. The page is now a server component (app/[lang]/page.tsx)
  * that passes only those three products down as props.
  */
-export default function HomeClient({ locale, featured }: Props) {
+export default function HomeClient({ locale, featured, posts }: Props) {
   const urlLang = locale;
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [playVideo, setPlayVideo] = useState(false);
@@ -295,6 +305,42 @@ export default function HomeClient({ locale, featured }: Props) {
         </div>
       </section>
 
+
+      {/* Related insights — real article links, three hops saved. Previously the only
+          route from the front page into the blog was the nav item. */}
+      {posts.length > 0 && (
+        <section style={{ padding: "90px 20px", backgroundColor: "#ffffff" }}>
+          <div style={{ maxWidth: "1440px", margin: "0 auto" }}>
+            <div style={{ textAlign: "center", marginBottom: "55px" }}>
+              <h2 style={{ fontSize: "34px", fontWeight: 800, color: "#0f172a" }}>{t.relatedInsightsTitle}</h2>
+              <div style={{ height: "4px", width: "60px", backgroundColor: "#0284c7", margin: "15px auto" }}></div>
+              <p style={{ color: "#64748b" }}>{t.relatedInsightsSubtitle}</p>
+            </div>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(320px, 100%), 1fr))", gap: "28px" }}>
+              {posts.map((post) => (
+                <div key={post.id} style={{ backgroundColor: "#ffffff", borderRadius: "12px", overflow: "hidden", border: "1px solid #e2e8f0", display: "flex", flexDirection: "column" }}>
+                  <Link href={l(`/blog/${post.id}`)} style={{ display: "block", backgroundColor: "#f1f5f9" }}>
+                    <Image src={post.image} alt={post.title} width={400} height={225} sizes="(max-width: 640px) 100vw, 400px" style={{ width: "100%", height: "auto", display: "block" }} loading="lazy" />
+                  </Link>
+                  <div style={{ padding: "26px", display: "flex", flexDirection: "column", flexGrow: 1 }}>
+                    <div style={{ color: "#94a3b8", fontSize: "13px", marginBottom: "10px" }}>{post.date}</div>
+                    <h3 style={{ fontSize: "19px", fontWeight: 800, lineHeight: 1.4, margin: "0 0 12px 0" }}>
+                      <Link href={l(`/blog/${post.id}`)} style={{ color: "#0f172a", textDecoration: "none" }}>{post.title}</Link>
+                    </h3>
+                    <p style={{ color: "#64748b", fontSize: "14.5px", lineHeight: 1.7, margin: 0, flexGrow: 1 }}>{post.excerpt}</p>
+                    <p style={{ margin: "18px 0 0 0" }}>
+                      <Link href={l(`/blog/${post.id}`)} style={{ color: "var(--accent-strong)", fontWeight: 600, fontSize: "14.5px", textDecoration: "none" }}>{t.readMore}</Link>
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <p style={{ textAlign: "center", marginTop: "45px", marginBottom: 0 }}>
+              <Link href={l("/blog")} style={{ color: "var(--accent-strong)", fontWeight: 600, textDecoration: "none" }}>{t.navBlog} →</Link>
+            </p>
+          </div>
+        </section>
+      )}
 
       <section style={{ padding: "100px 20px", backgroundColor: "#f8fafc" }}>
         <div style={{ maxWidth: "1100px", margin: "0 auto" }}>

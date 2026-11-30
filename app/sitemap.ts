@@ -1,6 +1,6 @@
 import { MetadataRoute } from "next";
 import { allProducts } from "./data/products";
-import { CATEGORY_SLUGS } from "./data/categories";
+import { CATEGORY_SLUGS, CATEGORY_MAP } from "./data/categories";
 import { blogPosts } from "./data/blog";
 
 const locales = ["en", "es", "ru", "fr", "de", "zh"];
@@ -9,6 +9,19 @@ const baseUrl = "https://www.lelionautopart.com";
 // Products: 2026-07-27 (image migration commit); blog posts use their publish date.
 const PRODUCT_LASTMOD = new Date("2026-09-10");
 const categorySlugs = CATEGORY_SLUGS;
+
+// How many products each series holds, keyed by slug. Only series with more
+// products than a single listing page can show are worth a separate /all URL —
+// for the small ones the /all page would just duplicate the category page.
+const PER_PAGE = 12;
+const seriesCount: Record<string, number> = {};
+for (const product of allProducts) {
+  for (const cat of categorySlugs) {
+    if (CATEGORY_MAP[cat] === product.category) {
+      seriesCount[cat] = (seriesCount[cat] || 0) + 1;
+    }
+  }
+}
 
 // Build a complete, reciprocal hreflang map for any locale-neutral path.
 // e.g. hreflangFor("/products/bw-861") returns:
@@ -50,6 +63,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       { url: baseUrl + prefix + "/exhibitions", lastModified: now, changeFrequency: "monthly" as const, priority: 0.5, alternates: { languages: hreflangFor("/exhibitions") } },
     );
 
+    // Full-catalogue listing. The page existed but was missing from the sitemap, so
+    // the 343 product anchors it carries had no discovery path from Google.
+    entries.push({
+      url: baseUrl + prefix + "/products/all",
+      lastModified: PRODUCT_LASTMOD,
+      changeFrequency: "weekly" as const,
+      priority: 0.7,
+      alternates: { languages: hreflangFor("/products/all") },
+    });
+
     // Category routes
     for (const cat of categorySlugs) {
       entries.push({
@@ -58,6 +81,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
         changeFrequency: "weekly" as const,
         priority: 0.7,
         alternates: { languages: hreflangFor("/products/category/" + cat) },
+      });
+    }
+
+    // Per-series full listings — every product of the series on one crawlable page.
+    // Listed only where pagination actually hides products from the category page.
+    for (const cat of categorySlugs) {
+      if ((seriesCount[cat] || 0) <= PER_PAGE) continue;
+      entries.push({
+        url: baseUrl + prefix + "/products/category/" + cat + "/all",
+        lastModified: PRODUCT_LASTMOD,
+        changeFrequency: "weekly" as const,
+        priority: 0.6,
+        alternates: { languages: hreflangFor("/products/category/" + cat + "/all") },
       });
     }
 

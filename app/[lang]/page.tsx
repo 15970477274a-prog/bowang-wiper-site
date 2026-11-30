@@ -1,6 +1,7 @@
 import { allProducts } from "../data/products";
 import { getProductTranslation } from "../data/productTranslations";
-import HomeClient, { type FeaturedProduct } from "../../components/HomeClient";
+import HomeClient, { type FeaturedProduct, type BlogCard } from "../../components/HomeClient";
+import { blogListItems } from "../data/blogList";
 
 type Props = { params: Promise<{ lang: string }> };
 
@@ -52,5 +53,17 @@ export default async function Page({ params }: Props) {
       };
     });
 
-  return <HomeClient locale={locale} featured={featured} />;
+  // Three newest posts. The home page used to reach the blog only through the
+  // navigation, so no article was ever one hop from the front page.
+  const posts: BlogCard[] = blogListItems(locale)
+    .slice(0, 3)
+    .map((post) => ({
+      id: post.id,
+      title: post.title,
+      excerpt: post.excerpt,
+      image: post.image,
+      date: post.date,
+    }));
+
+  return <HomeClient locale={locale} featured={featured} posts={posts} />;
 }

@@ -14,7 +14,11 @@ export default function ProductCategoryClient({ locale, slug, products }: Props)
   const urlLang = locale;
   const category = CATEGORY_MAP[slug];
   const [currentPage, setCurrentPage] = useState(1);
-  const ITEMS_PER_PAGE = 6;
+  // 12 (was 6): doubles the product anchors a single server-rendered page
+  // carries. The whole series is additionally reachable from the /all listing
+  // linked under the pager below — the pager itself is client-side, so page 2..n
+  // products would otherwise have no href anywhere in the HTML.
+  const ITEMS_PER_PAGE = 12;
 
   useEffect(() => {
     localStorage.setItem("lelion_lang", urlLang);
@@ -143,6 +147,20 @@ export default function ProductCategoryClient({ locale, slug, products }: Props)
                     prevLabel={t.prev}
                     nextLabel={t.next}
                   />
+
+                  {/* Crawlable path to every product in this series. The pager above is
+                      client-side (buttons, no href), so without this link the products on
+                      later pages are unreachable by crawlers, not just hard to find. */}
+                  {filtered.length > ITEMS_PER_PAGE && (
+                    <p style={{textAlign:"center",marginTop:"30px"}}>
+                      <Link href={l("/products/category/" + slug + "/all")}
+                        style={{display:"inline-block",padding:"12px 26px",border:"1px solid #0284c7",
+                          borderRadius:"8px",color:"var(--accent-strong)",fontWeight:600,
+                          fontSize:"15px",textDecoration:"none",backgroundColor:"#ffffff"}}>
+                        {t.viewAllInSeries} ({filtered.length}) →
+                      </Link>
+                    </p>
+                  )}
                 </>
               )}
             </div>

@@ -14,7 +14,9 @@ export default function ProductsClient({ locale, products }: Props) {
   const urlLang = locale;
   const [activeCategory, setActiveCategory] = useState("All");
   const [currentPage, setCurrentPage] = useState(1);
-  const ITEMS_PER_PAGE = 6;
+  // 12 (was 6): doubles the anchors per page. /products/all (linked below and in
+  // the sitemap) carries the other 331 products as real hrefs.
+  const ITEMS_PER_PAGE = 12;
 
   useEffect(() => {
     localStorage.setItem("lelion_lang", urlLang);
@@ -141,6 +143,17 @@ export default function ProductsClient({ locale, products }: Props) {
                 prevLabel={t.prev}
                 nextLabel={t.next}
               />
+            )}
+
+            {/* Crawlable path into the rest of the catalogue: the pager is client-side,
+                so page 2..n products have no href in the HTML at all. */}
+            {filteredProducts.length > ITEMS_PER_PAGE && (
+              <p style={{ textAlign: "center", marginTop: "30px" }}>
+                <Link href={l("/products/all")}
+                  style={{ display: "inline-block", padding: "12px 26px", border: "1px solid #0284c7", borderRadius: "8px", color: "var(--accent-strong)", fontWeight: 600, fontSize: "15px", textDecoration: "none", backgroundColor: "#ffffff" }}>
+                  {t.viewFullCatalog} ({filteredProducts.length}) →
+                </Link>
+              </p>
             )}
           </div>
 
