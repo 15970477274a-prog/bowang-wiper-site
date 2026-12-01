@@ -3244,7 +3244,7 @@ export const migratedProducts: Product[] = [
     specs: ["Product Model: BW-026", "Size: 24\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
     tag: "Factory Direct",
     image: "/media/bw-026-wiper-arm-main.webp",
-    gallery: ["/products/ABUIABAEGAAgnd7oygYo_NGU7gYw6Ac46Ac.jpg", "/products/ABUIABACGAAgwsG2vQYosOuBpQMw6Ac46Ac.jpg", "/products/ABUIABAEGAAgxOHoygYo0I2lswEw6Ac46Ac.jpg"],
+    gallery: ["/media/bw-026-wiper-arm-gallery-1.webp", "/media/bw-026-wiper-arm-gallery-2.webp", "/products/ABUIABAEGAAgxOHoygYo0I2lswEw6Ac46Ac.jpg"],
     technicalDetails: {"Product Model":"BW-026","Category":"Wiper Arm","Size":"24\"","Color":"Black","Fitment":"Toyota Yaris Vitz Front Wiper Arm | 85211-52520 (RHD) & 85221-52480 (LHD)","OEM Service":"Custom Logo / Custom Packaging Available"},
     keywords: ["85211-52520", "85221-52480", "Toyota Vitz wiper arm", "Toyota Yaris wiper arm", "RHD wiper arm", "LHD wiper arm", "BW-026R", "BW-026L"],
     applications: ["Aftermarket Replacement", "Passenger Vehicles", "Wholesale / B2B Distribution", "Global Export Markets"],
