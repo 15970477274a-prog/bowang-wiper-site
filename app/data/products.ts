@@ -56,7 +56,7 @@ export const allProducts: Product[] = [
 
     tag: "High Efficiency",
 
-    image: "/media/bw-861-multifunction-wiper-blade.webp",
+    image: "/media/bw-861-main-adapter-grid.webp",
 
     gallery: [
 
