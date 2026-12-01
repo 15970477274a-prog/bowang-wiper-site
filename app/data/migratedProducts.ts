@@ -5365,4 +5365,21 @@ export const migratedProducts: Product[] = [
     applications: ["Aftermarket Replacement", "Passenger Vehicles", "Wholesale / B2B Distribution", "Global Export Markets"],
     features: ["Model BW1740P for reliable, streak-free wiping performance", "Built for rear wiper applications", "Factory-direct OEM/ODM service with custom branding and packaging", "Tested for durability and all-weather performance"]
   },
+
+  {
+    id: "bw-850-frameless-wiper-bw-85",
+    category: "Universal",
+    name: "LELION Universal Car Wiper Frameless Windshield Wiper BW-850",
+    moq: "500 PCS",
+    desc: "Universal frameless wiper blade, supplied in any length from 14 to 28 inches. Even-pressure beam profile for streak-free, quiet wiping on passenger cars. OEM/ODM branding and retail packaging available on bulk orders.",
+    longDesc: "LELION Universal Car Wiper Frameless Windshield Wiper BW-850. A frameless beam blade supplied in any length from 14 to 28 inches, built for passenger cars with an even-pressure profile that keeps the rubber flat against the glass. Silent, streak-free wiping in all weather. OEM/ODM branding and retail packaging available on bulk orders.",
+    specs: ["Product Model: BW-850", "Size: 14-28\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
+    tag: "Factory Direct",
+    image: "/media/bw-850-main-universal-frameless.webp",
+    gallery: [],
+    technicalDetails: {"Product Model":"BW-850","Category":"Universal","Size":"14-28\"","Color":"Black","Fitment":"LELION Universal Car Wiper Frameless Windshield Wiper BW-850","MOQ":"500 PCS","OEM Service":"Custom Logo / Custom Packaging Available"},
+    keywords: ["wiper blades", "windshield wipers", "car accessories", "all-season wiper", "streak-free", "easy installation", "universal fit", "premium natural rubber", "quiet wipers", "OEM quality"],
+    applications: ["Aftermarket Replacement", "Passenger Vehicles", "Wholesale / B2B Distribution", "Global Export Markets"],
+    features: ["Model BW-850 for reliable, streak-free wiping performance", "Built for universal applications", "Factory-direct OEM/ODM service with custom branding and packaging", "Tested for durability and all-weather performance"]
+  },
 ];

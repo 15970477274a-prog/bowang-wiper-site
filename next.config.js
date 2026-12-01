@@ -144,7 +144,6 @@ module.exports = { ...nextConfig, async redirects() { return [
   { source: "/:lang/products/category/frameless-wiper/all", destination: "/:lang/products/category/specific-fit", statusCode: 301 },
   { source: "/:lang/products/category/frameless-wiper", destination: "/:lang/products/category/specific-fit", statusCode: 301 },
   { source: "/:lang/products/bw-802l-frameless-wiper-blade-factory-bw-802l", destination: "/:lang/products/category/specific-fit", statusCode: 301 },
-  { source: "/:lang/products/bw-850-frameless-wiper-bw-85", destination: "/:lang/products/category/specific-fit", statusCode: 301 },
   // --- Duplicate model numbers, 2026-10-12 (one page kept per model) ---
   // Each losing page points at the kept page for the same model, so link equity
   // follows the entry that stays. statusCode 301 keeps the code exact.

@@ -45780,5 +45780,147 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
       }
     }
-  }
+  },
+  "bw-850-frameless-wiper-bw-85": {
+    "es": {
+      "name": "Limpiaparabrisas sin marco LELION Universal Car Wiper BW-850",
+      "desc": "Mejora tu seguridad al conducir con nuestras escobillas de limpiaparabrisas de primera calidad. Con fácil instalación, ajuste universal y caucho natural duradero para un rendimiento silencioso y sin rayas en cualquier clima.",
+      "longDesc": "Limpiaparabrisas sin marco LELION Universal Car Wiper BW-850. Mejora tu seguridad al conducir con nuestras escobillas de limpiaparabrisas de primera calidad. Con fácil instalación, ajuste universal y caucho natural duradero para un rendimiento silencioso y sin rayas en cualquier clima.",
+      "specs": [
+        "Modelo del producto: BW-850",
+        "Tamaño: 14-28\"",
+        "Color: Negro",
+        "Marca y embalaje personalizados OEM/ODM disponibles",
+        "Precios de fábrica al por mayor",
+        "Calidad de fabricación ISO 9001"
+      ],
+      "features": [
+        "Modelo BW-850 para un rendimiento de limpieza fiable y sin rayas",
+        "Diseñado para aplicaciones universales",
+        "Servicio OEM/ODM directo de fábrica con marca y embalaje personalizados",
+        "Probado para durabilidad y rendimiento en todo clima"
+      ],
+      "technicalDetails": {
+        "Modelo del producto": "BW-850",
+        "Categoría": "Escobilla Universal",
+        "Tamaño": "14-28\"",
+        "Color": "Negro",
+        "Aplicación": "Limpiaparabrisas sin marco LELION Universal Car Wiper BW-850",
+        "MOQ": "500 PCS",
+        "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
+      }
+    },
+    "ru": {
+      "name": "LELION Универсальная бескаркасная щетка стеклоочистителя BW-850",
+      "desc": "Повышайте безопасность вождения с нашими премиальными щетками для автомобильных стеклоочистителей. Отличаются легкой установкой, универсальной совместимостью и прочной натуральной резиной для бесшумной работы без полос в любых погодных условиях.",
+      "longDesc": "LELION Универсальная бескаркасная щетка стеклоочистителя BW-850. Повышайте безопасность вождения с нашими премиальными щетками для автомобильных стеклоочистителей. Отличаются легкой установкой, универсальной совместимостью и прочной натуральной резиной для бесшумной работы без полос в любых погодных условиях.",
+      "specs": [
+        "Модель продукта: BW-850",
+        "Размер: 14-28\"",
+        "Цвет: Черный",
+        "Доступны индивидуальная маркировка и упаковка OEM/ODM",
+        "Прямые заводские оптовые цены",
+        "Качество производства ISO 9001"
+      ],
+      "features": [
+        "Модель BW-850 для надежной очистки без разводов",
+        "Создан для универсального применения",
+        "Прямой заводской сервис OEM/ODM с индивидуальной маркировкой и упаковкой",
+        "Проверено на долговечность и всепогодную работу"
+      ],
+      "technicalDetails": {
+        "Модель продукта": "BW-850",
+        "Категория": "Универсальный Стеклоочиститель",
+        "Размер": "14-28\"",
+        "Цвет": "Черный",
+        "Применяемость": "LELION Универсальная бескаркасная щетка стеклоочистителя BW-850",
+        "MOQ": "500 PCS",
+        "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
+      }
+    },
+    "fr": {
+      "name": "LELION Essuie-Glace Universel sans Cadre BW-850",
+      "desc": "Améliorez votre sécurité au volant avec nos essuie-glaces de pare-brise de voiture premium. Installation facile, ajustement universel et caoutchouc naturel durable pour un essuyage silencieux et sans traces par tous les temps.",
+      "longDesc": "LELION Essuie-Glace Universel sans Cadre BW-850. Améliorez votre sécurité au volant avec nos essuie-glaces de pare-brise de voiture premium. Installation facile, ajustement universel et caoutchouc naturel durable pour un essuyage silencieux et sans traces par tous les temps.",
+      "specs": [
+        "Modèle du produit: BW-850",
+        "Taille: 14-28\"",
+        "Couleur: Noir",
+        "Marque et emballage personnalisés OEM/ODM disponibles",
+        "Prix de gros directs d'usine",
+        "Qualité de fabrication ISO 9001"
+      ],
+      "features": [
+        "Modèle BW-850 pour un essuyage fiable et sans traces",
+        "Conçu pour les applications universelles",
+        "Service OEM/ODM direct d'usine avec marque et emballage personnalisés",
+        "Testé pour la durabilité et les performances par tous les temps"
+      ],
+      "technicalDetails": {
+        "Modèle du produit": "BW-850",
+        "Catégorie": "Balai Universel",
+        "Taille": "14-28\"",
+        "Couleur": "Noir",
+        "Application": "LELION Essuie-Glace Universel sans Cadre BW-850",
+        "MOQ": "500 PCS",
+        "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
+      }
+    },
+    "de": {
+      "name": "LELION Universelle Auto Wischer Rahmungsloser Scheibenwischer BW-850",
+      "desc": "Verbessern Sie Ihre Fahrsicherheit mit unseren Premium-Auto-Windschutzscheibenwischerblättern. Ausgestattet mit einfacher Installation, universeller Passform und langlebigem Naturgummi für streifenfreie, geräuscharme Leistung bei jedem Wetter. Rahmungsloses Wischblatt, in jeder Länge von 14 bis 28 Zoll lieferbar.",
+      "longDesc": "LELION Universelle Auto Wischer Rahmungsloser Scheibenwischer BW-850. Verbessern Sie Ihre Fahrsicherheit mit unseren Premium-Auto-Windschutzscheibenwischerblättern. Ausgestattet mit einfacher Installation, universeller Passform und langlebigem Naturgummi für streifenfreie, geräuscharme Leistung bei jedem Wetter. Rahmungsloses Wischblatt, in jeder Länge von 14 bis 28 Zoll lieferbar.",
+      "specs": [
+        "Produktmodell: BW-850",
+        "Größe: 14-28\"",
+        "Farbe: Schwarz",
+        "OEM/ODM individuelles Branding & Verpackung verfügbar",
+        "Fabrikdirekte Großhandelspreise",
+        "ISO 9001 Fertigungsqualität"
+      ],
+      "features": [
+        "Modell BW-850 für zuverlässiges, streifenfreies Wischen",
+        "Gebaut für universelle Anwendungen",
+        "Fabrikdirekter OEM/ODM-Service mit individuellem Branding und Verpackung",
+        "Getestet für Langlebigkeit und Allwetter-Leistung"
+      ],
+      "technicalDetails": {
+        "Produktmodell": "BW-850",
+        "Kategorie": "Universal-Wischerblatt",
+        "Größe": "14-28\"",
+        "Farbe": "Schwarz",
+        "Fahrzeuganwendung": "LELION Universelle Auto Wischer Rahmungsloser Scheibenwischer BW-850",
+        "MOQ": "500 PCS",
+        "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
+      }
+    },
+    "zh": {
+      "name": "LELION 通用汽车无框雨刷片 挡风玻璃雨刷 BW-850",
+      "desc": "使用我们的高级汽车挡风玻璃雨刷提升驾驶安全。具有易安装、通用适配、耐用天然橡胶，任何天气下均可实现无条痕、静音性能。",
+      "longDesc": "LELION 通用汽车无框雨刷片 挡风玻璃雨刷 BW-850。使用我们的高级汽车挡风玻璃雨刷提升驾驶安全。具有易安装、通用适配、耐用天然橡胶，任何天气下均可实现无条痕、静音性能。",
+      "specs": [
+        "产品型号：BW-850",
+        "尺寸：14-28\"",
+        "颜色：黑色",
+        "支持 OEM/ODM 定制品牌与包装",
+        "工厂直销批发价",
+        "ISO 9001 制造质量"
+      ],
+      "features": [
+        "型号 BW-850，刮拭可靠、无水痕",
+        "适用于通用雨刮片应用",
+        "工厂直供 OEM/ODM 服务，支持定制品牌与包装",
+        "经耐久性与全天候性能测试"
+      ],
+      "technicalDetails": {
+        "产品型号": "BW-850",
+        "分类": "通用雨刮片",
+        "尺寸": "14-28\"",
+        "颜色": "黑色",
+        "适用车型": "LELION 通用汽车无框雨刷片 挡风玻璃雨刷 BW-850",
+        "MOQ": "500 PCS",
+        "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
+      }
+    }
+  },
 };

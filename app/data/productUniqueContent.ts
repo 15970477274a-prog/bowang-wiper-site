@@ -8,6 +8,17 @@ export interface UniqueProductContent {
   faq: { q: string; a: string }[]; oemLines: string[]; whySub: string; reviewNote: string;
 }
 export const productUniqueContent: Record<string, UniqueProductContent> = {
+  "bw-850-frameless-wiper-bw-85": {
+    longDesc: "The frameless universal blade BW-850 is built for passenger cars that take a 14 to 28 inch blade. You are ordering model BW-850, supplied in any single length across that 14-28 inch range. BW-850 uses an even-pressure beam profile instead of a metal frame, so the blade follows the curve of the windscreen without lifting at speed. BW-850 is built for quiet, streak-free wiping. Because it is a universal blade rather than a vehicle-specific one, we confirm the length you need and the adapter type before the order is packed. OEM/ODM branding and retail packaging are available on bulk orders.",
+    desc: "The frameless universal blade BW-850 fits 14 to 28 inch applications across passenger cars.",
+    features: ["Frameless beam profile — even pressure across the whole blade, no frame to ice up.", "LELION model BW-850, supplied in any length from 14 to 28 inches.", "Universal fitting — confirm the length and adapter type for your vehicle before ordering.", "BW-850 is built for quiet, streak-free wiping."],
+    specs: ["Model: BW-850", "Size: 14-28\""],
+    brand: "", years: "", oem: "", model: "BW-850",
+    faq: [{ q: "What sizes does BW-850 come in?", a: "BW-850 is a universal frameless blade supplied in every length from 14 to 28 inches. Tell us the length your vehicle needs and we pack that size." }, { q: "Is BW-850 a direct fit for my car?", a: "BW-850 is a universal blade, not a vehicle-specific one. It fits the great majority of passenger cars once the correct length and adapter type are matched — send us your vehicle details and we will confirm both." }, { q: "Can BW-850 be ordered with custom branding?", a: "Yes — BW-850 supports OEM/ODM branding and retail packaging on bulk orders (MOQ applies)." }],
+    oemLines: ["BW-850 — OEM/ODM branding available on bulk orders.", "Private-label packaging for universal blade orders.", "MOQ and lead time quoted per order for BW-850."],
+    whySub: "Why choose LELION BW-850 for universal applications?",
+    reviewNote: "Fitment and build notes reviewed for BW-850 (universal frameless blade).",
+  },
   "bw-861-multifunction-wiper-blade": {
     longDesc: "Listed as BW-861 23 Adapters, a multi-adapter universal blade for BW-861 23 Adapters. You are ordering model BW-861. Even contact pressure comes from the profile of BW-861. BW-861 is checked for a consistent wipe edge. We match BW-861 to its fitment record at packing.",
     desc: "Listed as BW-861 23 Adapters, a multi-adapter universal blade for BW-861 23 Adapters.",
