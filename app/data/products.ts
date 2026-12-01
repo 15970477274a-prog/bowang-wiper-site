@@ -56,13 +56,13 @@ export const allProducts: Product[] = [
 
     tag: "High Efficiency",
 
-    image: "/media/bw-861-main-adapter-grid.webp",
+    image: "/media/bw-861-main-adapter-grid-logo.webp",
 
     gallery: [
 
       "/media/bw-861-gallery-1.webp",
 
-      "/media/bw-861-gallery-2.webp"
+      "/media/bw-861-gallery-3-install-steps.webp"
 
     ],
 
