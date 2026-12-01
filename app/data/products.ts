@@ -132,7 +132,7 @@ export const allProducts: Product[] = [
 
     tag: "New Arrival",
 
-    image: "/media/bw-802-universal-wiper-blade.webp",
+    image: "/media/bw-802-main-universal-frameless.webp",
 
     gallery: [
 
