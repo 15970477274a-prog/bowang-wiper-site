@@ -41,7 +41,7 @@ export const es: TranslationDict = {
     multifunctionDesc: "Equipadas con adaptadores intercambiables. Resuelven problemas de inventario adaptándose a más de 15 brazos de limpiaparabrisas diferentes con solo unos pocos modelos SKU.",
     multifunctionSpec1: "Silicona / Caucho Natural",
     multifunctionSpec2: '12" a 30"',
-    multifunctionSpec3: "Más de 10 adaptadores incluidos",
+    multifunctionSpec3: "23 adaptadores incluidos",
     multifunctionSpec4: "Reducción drástica del costo de inventario",
     getCatalogBtn: "Obtener Catálogo y Precios",
     whyTitle: "Ventajas de Fabricación Directa",

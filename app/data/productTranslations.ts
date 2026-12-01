@@ -26,10 +26,10 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
   // ===== BW-201 Specific Fit Tesla Model X =====
   "bw-861-multifunction-wiper-blade": {
     es: {
-      name: "BW-861 Escobilla Multifunción Universal con 22 Adaptadores",
-      desc: "Sistema premium de escobilla con múltiples adaptadores que se ajusta al 98% de los vehículos del mundo con 22 adaptadores incluidos - ideal para distribuidores.",
+      name: "BW-861 Escobilla Multifunción Universal con 23 Adaptadores",
+      desc: "Sistema premium de escobilla con múltiples adaptadores que se ajusta al 98% de los vehículos del mundo con 23 adaptadores incluidos - ideal para distribuidores.",
       specs: [
-        "Sistema de buje multiadaptador con 22 adaptadores (se ajusta al 98%+ de vehículos)",
+        "Sistema de buje multiadaptador con 23 adaptadores (se ajusta al 98%+ de vehículos)",
         "Diseño aerodinámico de viga con alerón integrado",
         "Borde de goma natural de primera calidad con recubrimiento de teflón",
         "Marco de acero elástico con memoria de forma flexible",
@@ -38,7 +38,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "Certificado ISO 9001"
       ],
       features: [
-        "El sistema de 22 adaptadores cubre más del 98% de los vehículos a nivel mundial",
+        "El sistema de 23 adaptadores cubre más del 98% de los vehículos a nivel mundial",
         "El diseño aerodinámico de la viga reduce el ruido del viento a velocidades de autopista",
         "El borde de goma recubierto de teflón garantiza un funcionamiento suave y silencioso",
         "El marco de acero con memoria mantiene una presión constante en toda la curva del parabrisas",
@@ -47,10 +47,10 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
       ]
     },
     ru: {
-      name: "BW-861 Многофункциональный универсальный стеклоочиститель с 22 адаптерами",
-      desc: "Премиальная система стеклоочистителей с несколькими адаптерами, подходящая для 98% мировых автомобилей с 22 адаптерами в комплекте - идеально для дистрибьюторов.",
+      name: "BW-861 Многофункциональный универсальный стеклоочиститель с 23 адаптерами",
+      desc: "Премиальная система стеклоочистителей с несколькими адаптерами, подходящая для 98% мировых автомобилей с 23 адаптерами в комплекте - идеально для дистрибьюторов.",
       specs: [
-        "Система мультиадаптерной ступицы с 22 адаптерами (подходит для 98%+ автомобилей)",
+        "Система мультиадаптерной ступицы с 23 адаптерами (подходит для 98%+ автомобилей)",
         "Аэродинамическая балочная конструкция со встроенным спойлером",
         "Премиальная резиновая кромка из натурального каучука с тефлоновым покрытием",
         "Гибкий стальной каркас из пружинной стали с эффектом памяти",
@@ -59,7 +59,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "Сертифицировано ISO 9001"
       ],
       features: [
-        "Система с 22 адаптерами охватывает более 98% автомобилей по всему миру",
+        "Система с 23 адаптерами охватывает более 98% автомобилей по всему миру",
         "Аэродинамическая балочная конструкция снижает шум ветра на скоростях шоссе",
         "Резиновая кромка с тефлоновым покрытием обеспечивает плавную и тихую работу",
         "Стальной каркас с эффектом памяти поддерживает равномерное давление по всей кривизне лобового стекла",
@@ -68,10 +68,10 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
       ]
     },
     fr: {
-      name: "BW-861 Balai d'Essuie-glace Multifonction Universel avec 22 Adaptateurs",
-      desc: "Système de balai d'essuie-glace premium à adaptateurs multiples couvrant 98% des véhicules mondiaux avec 22 adaptateurs inclus - idéal pour les distributeurs.",
+      name: "BW-861 Balai d'Essuie-glace Multifonction Universel avec 23 Adaptateurs",
+      desc: "Système de balai d'essuie-glace premium à adaptateurs multiples couvrant 98% des véhicules mondiaux avec 23 adaptateurs inclus - idéal pour les distributeurs.",
       specs: [
-        "Système de moyeu multi-adaptateur avec 22 adaptateurs (couvre 98%+ des véhicules)",
+        "Système de moyeu multi-adaptateur avec 23 adaptateurs (couvre 98%+ des véhicules)",
         "Conception aérodynamique en poutre avec spoiler intégré",
         "Bord d'essuyage en caoutchouc naturel premium avec revêtement téflon",
         "Cadre flexible en acier à ressort à mémoire de forme",
@@ -80,7 +80,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "Certifié ISO 9001"
       ],
       features: [
-        "Le système à 22 adaptateurs couvre plus de 98% des véhicules dans le monde",
+        "Le système à 23 adaptateurs couvre plus de 98% des véhicules dans le monde",
         "La conception aérodynamique en poutre réduit le bruit du vent à vitesse d'autoroute",
         "Le bord en caoutchouc revêtu de téflon assure un fonctionnement fluide et silencieux",
         "Le cadre en acier à mémoire maintient une pression constante sur toute la courbe du pare-brise",
@@ -89,10 +89,10 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
       ]
     },
     de: {
-      name: "BW-861 Multifunktions-Universal-Wischerblatt mit 22 Adaptern",
-      desc: "Premium-Wischerblattsystem mit mehreren Adaptern, das 98% der weltweiten Fahrzeuge mit 22 mitgelieferten Adaptern abdeckt - ideal für Distributoren.",
+      name: "BW-861 Multifunktions-Universal-Wischerblatt mit 23 Adaptern",
+      desc: "Premium-Wischerblattsystem mit mehreren Adaptern, das 98% der weltweiten Fahrzeuge mit 23 mitgelieferten Adaptern abdeckt - ideal für Distributoren.",
       specs: [
-        "Multi-Adapter-Nabensystem mit 22 Adaptern (passt für 98%+ Fahrzeuge)",
+        "Multi-Adapter-Nabensystem mit 23 Adaptern (passt für 98%+ Fahrzeuge)",
         "Aerodynamisches Balkendesign mit integriertem Spoiler",
         "Premium-Naturkautschuk-Wischkante mit Teflonbeschichtung",
         "Flexibler Memory-Federstahlrahmen",
@@ -101,7 +101,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "ISO 9001 zertifiziert"
       ],
       features: [
-        "Das 22-Adapter-System deckt über 98% der Fahrzeuge weltweit ab",
+        "Das 23-Adapter-System deckt über 98% der Fahrzeuge weltweit ab",
         "Aerodynamisches Balkendesign reduziert Windgeräusche bei Autobahngeschwindigkeit",
         "Teflonbeschichtete Gummikante sorgt für reibungslosen und leisen Betrieb",
         "Memory-Stahlrahmen hält konstanten Druck über die gesamte Windschutzscheibenkrümmung",
@@ -110,10 +110,10 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
       ]
     },
     zh: {
-      name: "BW-861 多功能通用雨刮片（含22个适配器）",
-      desc: "高级多适配器雨刮片系统，配备22个适配器，可适配全球98%的车辆 - 理想的分销商选择。",
+      name: "BW-861 多功能通用雨刮片（含23个适配器）",
+      desc: "高级多适配器雨刮片系统，配备23个适配器，可适配全球98%的车辆 - 理想的分销商选择。",
       specs: [
-        "多适配器集线系统，含22个适配器（适配98%以上车辆）",
+        "多适配器集线系统，含23个适配器（适配98%以上车辆）",
         "集成扰流板的空气动力学梁式设计",
         "优质天然橡胶刮拭边缘，特氟龙涂层",
         "柔性记忆弹簧钢框架",
@@ -122,7 +122,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "ISO 9001认证"
       ],
       features: [
-        "22个适配器系统覆盖全球98%以上车辆",
+        "23个适配器系统覆盖全球98%以上车辆",
         "空气动力学梁式设计降低高速公路风噪",
         "特氟龙涂层橡胶边缘确保顺滑安静的运行",
         "记忆钢框架在整个挡风玻璃曲面上保持恒定压力",

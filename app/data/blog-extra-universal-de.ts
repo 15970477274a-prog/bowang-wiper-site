@@ -113,7 +113,7 @@ Die Verpackung unterscheidet sich ebenfalls nach Typ: Universal- und Beam-Blätt
 
 ## Wie Lelion alle drei Typen unterstützt
 
-Lelion Autoparts fertigt Universal-, Beam-, Hybrid- und passgenaue Wischblätter in zwei nach ISO 9001 zertifizierten Fabriken mit zusammen 20,000+ m². Sie können alle drei Typen von einem einzigen Lieferanten beziehen — das vereinfacht Qualitätskontrolle, Verpackungskonsistenz und Containerkonsolidierung. Beispiele aus unserem Katalog: das [universelle rahmenlose Blatt BW-802](/products/bw-802-universal-wiper-blade), das [Multifunktionsblatt BW-861 mit 22 Adaptern](/products/bw-861-multifunction-wiper-blade) und passgenaue Modelle wie das [BW-201 für Tesla Model X](/products/bw-201-spray-wiper-blade-tesla-modelx).
+Lelion Autoparts fertigt Universal-, Beam-, Hybrid- und passgenaue Wischblätter in zwei nach ISO 9001 zertifizierten Fabriken mit zusammen 20,000+ m². Sie können alle drei Typen von einem einzigen Lieferanten beziehen — das vereinfacht Qualitätskontrolle, Verpackungskonsistenz und Containerkonsolidierung. Beispiele aus unserem Katalog: das [universelle rahmenlose Blatt BW-802](/products/bw-802-universal-wiper-blade), das [Multifunktionsblatt BW-861 mit 23 Adaptern](/products/bw-861-multifunction-wiper-blade) und passgenaue Modelle wie das [BW-201 für Tesla Model X](/products/bw-201-spray-wiper-blade-tesla-modelx).
 
 Alle Modelle unterstützen Eigenmarken, kundenspezifische Verpackungen und Vorproduktionsmuster vor Großaufträgen.
 

@@ -41,7 +41,7 @@ export const zh: TranslationDict = {
     multifunctionDesc: "配备可互换适配器。只需少量SKU型号即可适配15种以上不同的雨刮臂，解决库存问题。",
     multifunctionSpec1: "硅胶/天然橡胶",
     multifunctionSpec2: "12英寸至30英寸",
-    multifunctionSpec3: "含22个适配器",
+    multifunctionSpec3: "含23个适配器",
     multifunctionSpec4: "大幅降低库存成本",
     getCatalogBtn: "获取目录和价格",
     whyTitle: "工厂制造优势",

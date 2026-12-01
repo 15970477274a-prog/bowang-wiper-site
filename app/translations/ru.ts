@@ -41,7 +41,7 @@ export const ru: TranslationDict = {
     multifunctionDesc: "Оснащены сменными адаптерами. Решают проблему складских запасов, позволяя закрыть более 15 типов поводков всего несколькими моделями SKU.",
     multifunctionSpec1: "Силикон / Натуральный каучук",
     multifunctionSpec2: 'от 12" до 30"',
-    multifunctionSpec3: "Более 10 адаптеров в комплекте",
+    multifunctionSpec3: "23 адаптера в комплекте",
     multifunctionSpec4: "Радикальное снижение затрат на склад",
     getCatalogBtn: "Получить каталог и цены",
     whyTitle: "Преимущества прямого производства",

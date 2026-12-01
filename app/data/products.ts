@@ -44,15 +44,15 @@ export const allProducts: Product[] = [
 
     category: "Multifunction",
 
-    name: "BW-861 Multi-Function Universal Wiper Blade with 22 Adapters",
+    name: "BW-861 Multi-Function Universal Wiper Blade with 23 Adapters",
 
     moq: "500 PCS",
 
-    desc: "Premium multi-adapter wiper blade system fitting 98% of global vehicles with 22 included adapters - ideal for distributors.",
+    desc: "Premium multi-adapter wiper blade system fitting 98% of global vehicles with 23 included adapters - ideal for distributors.",
 
-    longDesc: "The BW-861 is a master-class engineering solution designed for diverse global markets. Featuring a patented multi-adapter hub system, this premium wiper blade effortlessly transitions between different wiper arm types including U-Hook (9x3, 9x4), Push Button, Side Pin, Pinch Tab, and BMW/Hook types. With 22 adapters included in every package, it covers over 98% of vehicles on the road worldwide. The high-performance aerodynamic design features a premium natural rubber wiping edge with Teflon coating, ensuring crystal-clear visibility and whisper-quiet operation under all weather conditions - from tropical heat to arctic cold. The flexible memory spring steel frame maintains consistent pressure across the entire windshield curve. Perfect for wholesale distributors and importers looking to minimize SKU inventory while maximizing vehicle coverage. As a trusted China wiper blade supplier, we offer full OEM/ODM support including custom branding, retail packaging, and private label services for the BW-861.",
+    longDesc: "The BW-861 is a master-class engineering solution designed for diverse global markets. Featuring a patented multi-adapter hub system, this premium wiper blade effortlessly transitions between different wiper arm types including U-Hook (9x3, 9x4), Push Button, Side Pin, Pinch Tab, and BMW/Hook types. With 23 adapters included in every package, it covers over 98% of vehicles on the road worldwide. The high-performance aerodynamic design features a premium natural rubber wiping edge with Teflon coating, ensuring crystal-clear visibility and whisper-quiet operation under all weather conditions - from tropical heat to arctic cold. The flexible memory spring steel frame maintains consistent pressure across the entire windshield curve. Perfect for wholesale distributors and importers looking to minimize SKU inventory while maximizing vehicle coverage. As a trusted China wiper blade supplier, we offer full OEM/ODM support including custom branding, retail packaging, and private label services for the BW-861.",
 
-    specs: ["Multi-Adapter Hub System with 22 Adapters (Fits 98%+ Vehicles)", "A-Grade Natural Rubber with Teflon Coating", "All-Weather Performance (-40°C to +100°C)", "Tested for 1.5 Million Wipes Durability", "Aerodynamic Frameless Design", "Flexible Memory Spring Steel Frame", "Custom OEM Branding Available"],
+    specs: ["Multi-Adapter Hub System with 23 Adapters (Fits 98%+ Vehicles)", "A-Grade Natural Rubber with Teflon Coating", "All-Weather Performance (-40°C to +100°C)", "Tested for 1.5 Million Wipes Durability", "Aerodynamic Frameless Design", "Flexible Memory Spring Steel Frame", "Custom OEM Branding Available"],
 
     tag: "High Efficiency",
 
@@ -78,7 +78,7 @@ export const allProducts: Product[] = [
 
       "Frame Material": "Flexible Memory Spring Steel (High Carbon)",
 
-      "Adapters Included": "22 pcs (U-Hook 9x3, 9x4, Push Button, Side Pin, Pinch Tab, BMW, etc.)",
+      "Adapters Included": "23 pcs (U-Hook 9x3, 9x4, Push Button, Side Pin, Pinch Tab, BMW, etc.)",
 
       "Size Range": '12" - 30" (300mm - 750mm) Available',
 
@@ -98,7 +98,7 @@ export const allProducts: Product[] = [
 
     features: [
 
-      "22 multi-adapters eliminate complex inventory management - one SKU fits 98%+ vehicles",
+      "23 multi-adapters eliminate complex inventory management - one SKU fits 98%+ vehicles",
 
       "Frameless aerodynamic design reduces wind noise and snow/ice buildup",
 

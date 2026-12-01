@@ -113,7 +113,7 @@ El embalaje también varía según el tipo: las escobillas universales y de haz 
 
 ## Cómo Lelion admite los tres tipos
 
-Lelion Autoparts fabrica escobillas universales, de haz, híbridas y de ajuste específico en dos fábricas certificadas ISO 9001 que suman 20,000+ m². Puede abastecerse de los tres tipos con un único proveedor, lo que simplifica el control de calidad, la coherencia del embalaje y la consolidación de contenedores. Ejemplos de nuestro catálogo: la [escobilla universal sin marco BW-802](/products/bw-802-universal-wiper-blade), la [escobilla multifunción BW-861 con 22 adaptadores](/products/bw-861-multifunction-wiper-blade) y modelos de ajuste específico como la [BW-201 para Tesla Model X](/products/bw-201-spray-wiper-blade-tesla-modelx).
+Lelion Autoparts fabrica escobillas universales, de haz, híbridas y de ajuste específico en dos fábricas certificadas ISO 9001 que suman 20,000+ m². Puede abastecerse de los tres tipos con un único proveedor, lo que simplifica el control de calidad, la coherencia del embalaje y la consolidación de contenedores. Ejemplos de nuestro catálogo: la [escobilla universal sin marco BW-802](/products/bw-802-universal-wiper-blade), la [escobilla multifunción BW-861 con 23 adaptadores](/products/bw-861-multifunction-wiper-blade) y modelos de ajuste específico como la [BW-201 para Tesla Model X](/products/bw-201-spray-wiper-blade-tesla-modelx).
 
 Todos los modelos admiten marca propia, embalaje personalizado y muestras de preproducción antes de los pedidos al por mayor.
 

@@ -38,7 +38,7 @@ export const CATEGORY_META_DESCRIPTIONS_EN: Record<string, string> = {
   "specific-fit":
     "Vehicle-specific wiper blades for Tesla, Mercedes, Audi, Toyota and more. ISO 9001 certified Chinese factory, OEM/ODM, MOQ 500 pcs per order (100 pcs per size), free samples.",
   multifunction:
-    "Multifunction wiper blades with 22 interchangeable adapters, fitting 98% of vehicles. Factory-direct wholesale, ISO 9001 certified, OEM/ODM, MOQ 500 pcs per order (100 pcs per size).",
+    "Multifunction wiper blades with 23 interchangeable adapters, fitting 98% of vehicles. Factory-direct wholesale, ISO 9001 certified, OEM/ODM, MOQ 500 pcs per order (100 pcs per size).",
   "wiper-arm":
     "OEM wiper arms for Audi Q7, Mercedes-Benz, Toyota Corolla and other models. Factory-direct wholesale from an ISO 9001 certified manufacturer, MOQ from 10 pcs per order.",
   hybrid:

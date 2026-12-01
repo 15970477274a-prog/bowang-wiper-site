@@ -41,7 +41,7 @@ export const de: TranslationDict = {
     multifunctionDesc: "Ausgestattet mit austauschbaren Adaptern. Löst Lagerprobleme, indem es mit nur wenigen SKU-Modellen auf über 15 verschiedene Wischerarme passt.",
     multifunctionSpec1: "Silikon / Naturkautschuk",
     multifunctionSpec2: '12" bis 30"',
-    multifunctionSpec3: "Über 10 Adapter im Lieferumfang enthalten",
+    multifunctionSpec3: "23 Adapter im Lieferumfang enthalten",
     multifunctionSpec4: "Drastische Reduzierung der Lagerkosten",
     getCatalogBtn: "Katalog & Preise anfordern",
     whyTitle: "Vorteile der Direktbeschaffung ab Werk",

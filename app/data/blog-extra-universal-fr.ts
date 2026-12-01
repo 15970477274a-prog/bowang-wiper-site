@@ -113,7 +113,7 @@ L'emballage varie également selon le type : les lames universelles et beam se p
 
 ## Comment Lelion prend en charge les trois types
 
-Lelion Autoparts fabrique des essuie-glaces universels, beam, hybrides et sur mesure dans deux usines certifiées ISO 9001 totalisant 20,000+ m². Vous pouvez vous approvisionner en trois types chez un seul fournisseur — ce qui simplifie le contrôle qualité, la cohérence de l'emballage et la consolidation des conteneurs. Quelques exemples de notre catalogue : la [lame universelle sans armature BW-802](/products/bw-802-universal-wiper-blade), la [lame multifonction BW-861 avec 22 adaptateurs](/products/bw-861-multifunction-wiper-blade) et des modèles sur mesure comme la [BW-201 pour Tesla Model X](/products/bw-201-spray-wiper-blade-tesla-modelx).
+Lelion Autoparts fabrique des essuie-glaces universels, beam, hybrides et sur mesure dans deux usines certifiées ISO 9001 totalisant 20,000+ m². Vous pouvez vous approvisionner en trois types chez un seul fournisseur — ce qui simplifie le contrôle qualité, la cohérence de l'emballage et la consolidation des conteneurs. Quelques exemples de notre catalogue : la [lame universelle sans armature BW-802](/products/bw-802-universal-wiper-blade), la [lame multifonction BW-861 avec 23 adaptateurs](/products/bw-861-multifunction-wiper-blade) et des modèles sur mesure comme la [BW-201 pour Tesla Model X](/products/bw-201-spray-wiper-blade-tesla-modelx).
 
 Tous les modèles acceptent la marque propre, un emballage personnalisé et des échantillons de préproduction avant les commandes en volume.
 

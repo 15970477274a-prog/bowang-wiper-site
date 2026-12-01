@@ -41,7 +41,7 @@ export const fr: TranslationDict = {
     multifunctionDesc: "Équipés d'adaptateurs interchangeables. Résolvent les problèmes de stock en s'adaptant à plus de 15 bras d'essuie-glace différents avec seulement quelques modèles de SKU.",
     multifunctionSpec1: "Silicone / Caoutchouc Naturel",
     multifunctionSpec2: '12" à 30"',
-    multifunctionSpec3: "Plus de 10 adaptateurs inclus",
+    multifunctionSpec3: "23 adaptateurs inclus",
     multifunctionSpec4: "Réduction drastique des coûts de stockage",
     getCatalogBtn: "Obtenir le Catalogue & Tarifs",
     whyTitle: "Avantages de la Fabrication en Direct d'Usine",
