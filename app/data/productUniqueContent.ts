@@ -9,15 +9,15 @@ export interface UniqueProductContent {
 }
 export const productUniqueContent: Record<string, UniqueProductContent> = {
   "bw-861-multifunction-wiper-blade": {
-    longDesc: "Listed as BW-861 22 Adapters, a multi-adapter universal blade for BW-861 22 Adapters. You are ordering model BW-861. Even contact pressure comes from the profile of BW-861. BW-861 is checked for a consistent wipe edge. We match BW-861 to its fitment record at packing.",
-    desc: "Listed as BW-861 22 Adapters, a multi-adapter universal blade for BW-861 22 Adapters.",
-    features: ["22 Adapters design — check the fitment row before ordering.", "LELION model BW-861, quoted against the fitment above.", "BW-861 is checked for a consistent wipe edge."],
+    longDesc: "Listed as BW-861 23 Adapters, a multi-adapter universal blade for BW-861 23 Adapters. You are ordering model BW-861. Even contact pressure comes from the profile of BW-861. BW-861 is checked for a consistent wipe edge. We match BW-861 to its fitment record at packing.",
+    desc: "Listed as BW-861 23 Adapters, a multi-adapter universal blade for BW-861 23 Adapters.",
+    features: ["23 Adapters design — check the fitment row before ordering.", "LELION model BW-861, quoted against the fitment above.", "BW-861 is checked for a consistent wipe edge."],
     specs: ["Model: BW-861"],
     brand: "", years: "", oem: "", model: "BW-861",
-    faq: [{ q: "Is BW-861 a direct fit for BW-861 22 Adapters?", a: "Model BW-861 is listed for the application above. Check the fitment row against your vehicle first." }, { q: "What reference does BW-861 carry?", a: "Model BW-861 is the reference; match it against the fitment data above." }, { q: "Can BW-861 be ordered with custom branding?", a: "Yes — BW-861 supports OEM/ODM branding and retail packaging on bulk orders (MOQ applies)." }],
-    oemLines: ["BW-861 — OEM/ODM branding available on bulk orders.", "Private-label packaging for BW-861 22 Adapters orders.", "MOQ and lead time quoted per order for BW-861."],
-    whySub: "Why choose LELION BW-861 for BW-861 22 Adapters?",
-    reviewNote: "Fitment and build notes reviewed for BW-861 (BW-861 22 Adapters).",
+    faq: [{ q: "Is BW-861 a direct fit for BW-861 23 Adapters?", a: "Model BW-861 is listed for the application above. Check the fitment row against your vehicle first." }, { q: "What reference does BW-861 carry?", a: "Model BW-861 is the reference; match it against the fitment data above." }, { q: "Can BW-861 be ordered with custom branding?", a: "Yes — BW-861 supports OEM/ODM branding and retail packaging on bulk orders (MOQ applies)." }],
+    oemLines: ["BW-861 — OEM/ODM branding available on bulk orders.", "Private-label packaging for BW-861 23 Adapters orders.", "MOQ and lead time quoted per order for BW-861."],
+    whySub: "Why choose LELION BW-861 for BW-861 23 Adapters?",
+    reviewNote: "Fitment and build notes reviewed for BW-861 (BW-861 23 Adapters).",
   },
   "bw-802-universal-wiper-blade": {
     longDesc: "Listed as BW-802 U-Hook, a frameless universal blade for BW-802 U-Hook. Specifications: model BW-802, size 12\". The rubber edge on BW-802 resists hardening and chatter. Even contact pressure comes from the profile of BW-802. Each BW-802 is fit-checked before dispatch.",
