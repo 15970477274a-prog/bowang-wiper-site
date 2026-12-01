@@ -27559,9 +27559,9 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
   },
   "bw-026-toyota-vitz-yaris-front-wiper-arm-8521152520": {
     "es": {
-      "name": "Brazo del limpiaparabrisas delantero Toyota Yaris Vitz | 85211-52520 y 85221-52480 Fabricante",
+      "name": "Brazo Limpiaparabrisas Yaris RHD/LHD 85211-52520/85221-52480",
       "desc": "Brazos de limpiaparabrisas delanteros de alta calidad al por mayor para Toyota Vitz/Yaris. Se adapta a OE 85211-52520 (RHD) y 85221-52480 (LHD). Suministro directo de fábrica con revestimiento anticorrosivo.",
-      "longDesc": "Brazo del limpiaparabrisas delantero Toyota Yaris Vitz | 85211-52520 y 85221-52480 Fabricante. Brazos de limpiaparabrisas delanteros de alta calidad al por mayor para Toyota Vitz/Yaris. Se adapta a OE 85211-52520 (RHD) y 85221-52480 (LHD). Suministro directo de fábrica con revestimiento anticorrosivo.",
+      "longDesc": "Brazo del limpiaparabrisas delantero Toyota Yaris Vitz | 85211-52520 (RHD) y 85221-52480 (LHD). Brazos de limpiaparabrisas delanteros de alta calidad al por mayor para Toyota Vitz/Yaris. Se adapta a OE 85211-52520 (RHD) y 85221-52480 (LHD). Suministro directo de fábrica con revestimiento anticorrosivo.",
       "specs": [
         "Modelo del producto: BW-026",
         "Tamaño: 24\"",
@@ -27581,14 +27581,14 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
         "Categoría": "Brazo Limpiaparabrisas",
         "Tamaño": "24\"",
         "Color": "Negro",
-        "Aplicación": "Brazo del limpiaparabrisas delantero Toyota Yaris Vitz | 85211-52520 y 85221-52480 Fabricante",
+        "Aplicación": "Brazo del limpiaparabrisas delantero Toyota Yaris Vitz | 85211-52520 (RHD) y 85221-52480 (LHD)",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
       }
     },
     "ru": {
-      "name": "Передний рычаг стеклоочистителя Toyota Yaris Vitz | 85211-52520 & 85221-52480 Производитель",
+      "name": "Рычаг стеклоочистителя Yaris RHD/LHD 85211-52520/85221-52480",
       "desc": "Оптовая продажа высококачественных передних рычагов дворников для Toyota Vitz/Yaris. Подходит под OE 85211-52520 (правый руль) и 85221-52480 (левый руль). Прямые поставки с завода с антикоррозийным покрытием.",
-      "longDesc": "Передний рычаг стеклоочистителя Toyota Yaris Vitz | 85211-52520 & 85221-52480 Производитель. Оптовая продажа высококачественных передних рычагов дворников для Toyota Vitz/Yaris. Подходит под OE 85211-52520 (правый руль) и 85221-52480 (левый руль). Прямые поставки с завода с антикоррозийным покрытием.",
+      "longDesc": "Передний рычаг стеклоочистителя Toyota Yaris Vitz | 85211-52520 (RHD) & 85221-52480 (LHD). Оптовая продажа высококачественных передних рычагов дворников для Toyota Vitz/Yaris. Подходит под OE 85211-52520 (правый руль) и 85221-52480 (левый руль). Прямые поставки с завода с антикоррозийным покрытием.",
       "specs": [
         "Модель продукта: BW-026",
         "Размер: 24\"",
@@ -27608,14 +27608,14 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
         "Категория": "Рычаг Стеклоочистителя",
         "Размер": "24\"",
         "Цвет": "Черный",
-        "Применяемость": "Передний рычаг стеклоочистителя Toyota Yaris Vitz | 85211-52520 & 85221-52480 Производитель",
+        "Применяемость": "Передний рычаг стеклоочистителя Toyota Yaris Vitz | 85211-52520 (RHD) & 85221-52480 (LHD)",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
       }
     },
     "fr": {
-      "name": "Toyota Yaris Vitz Bras d'essuie-glace avant | Fabricant 85211-52520 & 85221-52480",
+      "name": "Bras essuie-glace Yaris Vitz RHD/LHD 85211-52520/85221-52480",
       "desc": "Bras d’essuie-glace avant de haute qualité en gros pour Toyota Vitz/Yaris. Compatible avec OE 85211-52520 (RHD) et 85221-52480 (LHD). Fourniture directe d’usine avec revêtement anti-corrosion.",
-      "longDesc": "Toyota Yaris Vitz Bras d'essuie-glace avant | Fabricant 85211-52520 & 85221-52480. Bras d’essuie-glace avant de haute qualité en gros pour Toyota Vitz/Yaris. Compatible avec OE 85211-52520 (RHD) et 85221-52480 (LHD). Fourniture directe d’usine avec revêtement anti-corrosion.",
+      "longDesc": "Toyota Yaris Vitz Bras d'essuie-glace avant | 85211-52520 (RHD) & 85221-52480 (LHD). Bras d’essuie-glace avant de haute qualité en gros pour Toyota Vitz/Yaris. Compatible avec OE 85211-52520 (RHD) et 85221-52480 (LHD). Fourniture directe d’usine avec revêtement anti-corrosion.",
       "specs": [
         "Modèle du produit: BW-026",
         "Taille: 24\"",
@@ -27635,14 +27635,14 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
         "Catégorie": "Bras d'Essuie-glace",
         "Taille": "24\"",
         "Couleur": "Noir",
-        "Application": "Toyota Yaris Vitz Bras d'essuie-glace avant | Fabricant 85211-52520 & 85221-52480",
+        "Application": "Toyota Yaris Vitz Bras d'essuie-glace avant | 85211-52520 (RHD) & 85221-52480 (LHD)",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
       }
     },
     "de": {
-      "name": "Toyota Yaris Vitz Frontwischerarm | 85211-52520 & 85221-52480 Hersteller",
+      "name": "Wischerarm Toyota Yaris Vitz RHD/LHD 85211-52520 85221-52480",
       "desc": "Großhandel hochwertige vordere Wischerarme für Toyota Vitz/Yaris. Passt zu OE 85211-52520 (RHD) und 85221-52480 (LHD). Direkte Werkslieferung mit Korrosionsschutzbeschichtung.",
-      "longDesc": "Toyota Yaris Vitz Frontwischerarm | 85211-52520 & 85221-52480 Hersteller. Großhandel hochwertige vordere Wischerarme für Toyota Vitz/Yaris. Passt zu OE 85211-52520 (RHD) und 85221-52480 (LHD). Direkte Werkslieferung mit Korrosionsschutzbeschichtung.",
+      "longDesc": "Toyota Yaris Vitz Frontwischerarm | 85211-52520 (RHD) & 85221-52480 (LHD). Großhandel hochwertige vordere Wischerarme für Toyota Vitz/Yaris. Passt zu OE 85211-52520 (RHD) und 85221-52480 (LHD). Direkte Werkslieferung mit Korrosionsschutzbeschichtung.",
       "specs": [
         "Produktmodell: BW-026",
         "Größe: 24\"",
@@ -27662,14 +27662,14 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
         "Kategorie": "Wischerarm",
         "Größe": "24\"",
         "Farbe": "Schwarz",
-        "Fahrzeuganwendung": "Toyota Yaris Vitz Frontwischerarm | 85211-52520 & 85221-52480 Hersteller",
+        "Fahrzeuganwendung": "Toyota Yaris Vitz Frontwischerarm | 85211-52520 (RHD) & 85221-52480 (LHD)",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
       }
     },
     "zh": {
-      "name": "丰田 Yaris Vitz 前雨刷臂 | 85211-52520 & 85221-52480 厂家直供",
+      "name": "丰田 Yaris Vitz 前雨刷臂 RHD/LHD 85211-52520 85221-52480",
       "desc": "丰田Vitz/Yaris高品质批发前挡风玻璃雨刷臂。适用于原厂件85211-52520（右舵）和85221-52480（左舵）。直接工厂供应，带防腐涂层。",
-      "longDesc": "丰田 Yaris Vitz 前雨刷臂 | 85211-52520 & 85221-52480 厂家直供。丰田Vitz/Yaris高品质批发前挡风玻璃雨刷臂。适用于原厂件85211-52520（右舵）和85221-52480（左舵）。直接工厂供应，带防腐涂层。",
+      "longDesc": "丰田 Yaris Vitz 前雨刷臂 | 85211-52520（右舵）& 85221-52480（左舵）。丰田Vitz/Yaris高品质批发前挡风玻璃雨刷臂。适用于原厂件85211-52520（右舵）和85221-52480（左舵）。直接工厂供应，带防腐涂层。",
       "specs": [
         "产品型号：BW-026",
         "尺寸：24\"",
@@ -27689,7 +27689,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
         "分类": "雨刮臂",
         "尺寸": "24\"",
         "颜色": "黑色",
-        "适用车型": "丰田 Yaris Vitz 前雨刷臂 | 85211-52520 & 85221-52480 厂家直供",
+        "适用车型": "丰田 Yaris Vitz 前雨刷臂 | 85211-52520（右舵）& 85221-52480（左舵）",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
       }
     }

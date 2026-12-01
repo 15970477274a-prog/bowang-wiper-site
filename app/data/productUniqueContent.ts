@@ -2330,7 +2330,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-028 (Toyota 1993-1997).",
   },
   "bw-026-toyota-vitz-yaris-front-wiper-arm-8521152520": {
-    longDesc: "This front wiper arm assembly (BW-026 Wiper Arm) is supplied for Toyota Wiper Arm. Ordering details — model BW-026, size 24\". BW-026 is checked for a consistent wipe edge. The rubber edge on BW-026 resists hardening and chatter. BW-026 is load-bearing; the pivot tolerance and finish are what keep the blade at its original angle. Listed for Toyota Yaris Vitz Front Wiper Arm | 85211-52520 & 85221-52480 Manufacturer. A fitment check is included with every BW-026.",
+    longDesc: "This front wiper arm assembly (BW-026 Wiper Arm) is supplied for Toyota Wiper Arm. Ordering details — model BW-026, size 24\". BW-026 is checked for a consistent wipe edge. The rubber edge on BW-026 resists hardening and chatter. BW-026 is load-bearing; the pivot tolerance and finish are what keep the blade at its original angle. Listed for Toyota Yaris Vitz Front Wiper Arm | 85211-52520 (RHD) & 85221-52480 (LHD). A fitment check is included with every BW-026.",
     desc: "This front wiper arm assembly (BW-026 Wiper Arm) is supplied for Toyota Wiper Arm.",
     features: ["Wiper Arm design — check the fitment row before ordering.", "LELION model BW-026, quoted against the fitment above.", "Supplied in 24\"; compare with the blade removed from your vehicle.", "The rubber edge on BW-026 resists hardening and chatter."],
     specs: ["Model: BW-026", "Size: 24\""],
