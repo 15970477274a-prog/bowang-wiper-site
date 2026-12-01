@@ -1681,7 +1681,7 @@ export const migratedProducts: Product[] = [
     longDesc: "LELION Wholesale Wiper Blades Universal Front Flat Windshield Soft Wiper Blades for Cars. universal wiper blade",
     specs: ["Product Model: BW-801", "Size: 14-28\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
     tag: "Factory Direct",
-    image: "/products/ABUIABACGAAgxaCEvgYo6PeRuAcwuBc4uBc.jpg",
+    image: "/media/bw-801-universal-wiper-blade-main.webp",
     gallery: ["/products/ABUIABACGAAgxaCEvgYo4K6qAzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxaCEvgYooKLWgwcwuBc4uBc.jpg", "/products/ABUIABACGAAgxaCEvgYo6IOeLzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxaCEvgYo2MiOkwMwuBc4uBc.jpg", "/products/ABUIABACGAAgxaCEvgYo3KiU-AYwuBc4uBc.jpg"],
     technicalDetails: {"Product Model":"BW-801","Category":"Universal","Size":"14-28\"","Color":"Black","Fitment":"LELION Wholesale Wiper Blades Universal Front Flat Windshield Soft Wiper Blades for Cars","OEM Service":"Custom Logo / Custom Packaging Available"},
     keywords: ["car wiper blade", "windscreen wiper", "wiper blade", "car wiper", "windshield wiper"],
