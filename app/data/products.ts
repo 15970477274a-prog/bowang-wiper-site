@@ -486,9 +486,11 @@ export const allProducts: Product[] = [
 
     tag: "Rear Wiper",
 
-    image: "/products/ABUIABAEGAAgwpPQxAYooJLKoQQwuBc4uBc.jpg",
+    image: "/media/bw-160-rear-wiper-blade-main.webp",
 
     gallery: [
+
+      "/products/ABUIABAEGAAgwpPQxAYooJLKoQQwuBc4uBc.jpg",
 
       "/products/ABUIABAEGAAgmZ7QxAYosMW1iwUwuBc4uBc.jpg",
 
