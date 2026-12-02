@@ -162,7 +162,7 @@ export const es: TranslationDict = {
     details: "Detalles",
     prev: "← Anterior",
     packagingTitle: "Soluciones de Embalaje OEM y Marca Privada",
-    packagingDesc: "Opciones de embalaje flexibles para distribución minorista, mayorista y posventa, incluyendo cajas de color, blísteres, impresión de logotipos, etiquetas de códigos de barras, instrucciones multilingües y marcado de cajas de exportación.",
+    packagingDesc: "Opciones de embalaje flexibles para distribución de marca, mayorista y posventa, incluyendo cajas de color, blísteres, impresión de logotipos, etiquetas de códigos de barras, instrucciones multilingües y marcado de cajas de exportación.",
     next: "Siguiente →",
     categoryBannerSub: "Escobillas al por mayor de un fabricante líder chino OEM/ODM.",
     categoryNotFoundDesc: "No se encontraron productos en esta categoría.",

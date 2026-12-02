@@ -162,7 +162,7 @@ export const fr: TranslationDict = {
     details: "Détails",
     prev: "← Précédent",
     packagingTitle: "Solutions d'Emballage OEM et Marque Privée",
-    packagingDesc: "Options d'emballage flexibles pour la distribution au détail, en gros et après-vente, y compris boîtes couleur, blisters, impression de logos, étiquettes code-barres, instructions multilingues et marquage des cartons d'exportation.",
+    packagingDesc: "Options d'emballage flexibles pour la distribution de marque, en gros et après-vente, y compris boîtes couleur, blisters, impression de logos, étiquettes code-barres, instructions multilingues et marquage des cartons d'exportation.",
     next: "Suivant →",
     categoryBannerSub: "Balais d'essuie-glace en gros d'un fabricant chinois leader OEM/ODM.",
     categoryNotFoundDesc: "Aucun produit trouvé dans cette catégorie.",
