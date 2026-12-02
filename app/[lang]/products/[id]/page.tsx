@@ -159,11 +159,18 @@ const relatedBlog = blogPosts
   const absoluteImage = (src: string) =>
     /^https?:\/\//i.test(src) ? src : SITE_URL + src;
   const productImageUrls = images.filter(Boolean).map(absoluteImage);
-  const productSpecsForSchema = Object.entries(productTechnicalDetails).map(([key, value]) => ({
-    "@type": "PropertyValue",
-    "name": key,
-    "value": String(value)
-  }));
+  const productSpecsForSchema = [
+    ...Object.entries(productTechnicalDetails).map(([key, value]) => ({
+      "@type": "PropertyValue",
+      "name": key,
+      "value": String(value)
+    })),
+    ...extraSpecRows.map(([key, value]) => ({
+      "@type": "PropertyValue",
+      "name": key,
+      "value": String(value)
+    }))
+  ];
 
   const productSchema = {
     "@context": "https://schema.org",
