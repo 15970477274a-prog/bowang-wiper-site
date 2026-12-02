@@ -15,6 +15,7 @@ import { handLocalized } from "../../../data/handLocalized";
 import { applicationLabels } from "../../../data/applicationLabels";
 import { CATEGORY_LABEL_KEYS } from "../../../data/categories";
 import { buildDescription } from "../../../../lib/seo";
+import { productPageCopy, hsCodeForCategory, drivingSteerFor } from "../../../data/productPageCopy";
 
 // Wholesale-status claim ("Factory Direct / In Stock / Ready to Ship") is only
 // shown for the flagship product the owner asked to keep it on. Every other
@@ -68,6 +69,23 @@ export default function ProductDetail() {
   const productSpecs = unique?.specs || productTrans?.specs || product?.specs || [];
   const productFeatures = unique?.features || productTrans?.features || product?.features || [];
   const images = (product?.gallery && product.gallery.length > 0) ? [product.image, ...product.gallery] : [product?.image || ""];
+
+  // Trade-info rows, evidence links and anchor-nav copy (six languages).
+  const pc = productPageCopy[lang];
+  const hsCode = hsCodeForCategory(product?.category || "");
+  const driveSteer = drivingSteerFor(id, productName);
+  const driveSteerText =
+    driveSteer === "both" ? pc.drivingSteerBoth :
+    driveSteer === "rhd" ? pc.drivingSteerRhd :
+    driveSteer === "lhd" ? pc.drivingSteerLhd : pc.drivingSteerUniversal;
+  const hasHsCode = Object.keys(productTechnicalDetails).includes(pc.hsCodeLabel);
+  const extraSpecRows: [string, string][] = [
+    ...(hasHsCode ? [] : [[pc.hsCodeLabel, hsCode]] as [string, string][]),
+    [pc.tradeTermsLabel, pc.tradeTermsValue],
+    [pc.packagingLabel, pc.packagingValue],
+    [pc.drivingSteerLabel, driveSteerText],
+  ];
+
 
   // Product-specific FAQ — the question text carries this product's own model,
   // vehicle and OE reference so it differs from page to page (good for GEO/AI).
@@ -199,7 +217,22 @@ const relatedBlog = blogPosts
         {" / "}
         <span aria-current="page" style={{ fontWeight: 600 }}>{productName}</span>
       </nav>
-      <section className="section product-detail-layout" style={{maxWidth:"1200px",margin:"0 auto"}}>
+      {/* In-page anchor navigation */}
+      <nav aria-label="Sections" style={{maxWidth:"1200px",margin:"0 auto",padding:"14px 20px 0"}}>
+        <div style={{display:"flex",gap:"8px",flexWrap:"wrap"}}>
+          {[
+            ["overview", pc.anchorOverview],
+            ["specs", pc.anchorSpecs],
+            ["quality", pc.anchorQuality],
+            ["packaging", pc.anchorPackaging],
+            ["faq", pc.anchorFaq],
+            ["inquiry", pc.anchorInquiry],
+          ].map(([href, label]) => (
+            <a key={href} href={"#" + href} style={{padding:"8px 14px",borderRadius:"999px",border:"1px solid var(--border-light)",background:"#fff",color:"#334155",fontSize:"13px",fontWeight:600,textDecoration:"none"}}>{label}</a>
+          ))}
+        </div>
+      </nav>
+      <section className="section product-detail-layout" id="overview" style={{maxWidth:"1200px",margin:"0 auto"}}>
         {/* Image */}
         <div className="product-image-box">
           <div className="gallery-main" onClick={() => setLightboxOpen(true)}>
@@ -311,7 +344,7 @@ const relatedBlog = blogPosts
       </section>
 
       {/* Technical Specifications */}
-      <section className="section section-alt">
+      <section className="section section-alt" id="specs">
         <div className="container">
           <h2 className="section-title">{t.techSpecsTitle} {modelNo}</h2>
            <p className="section-subtitle">{t.techSpecsSubtitle} {modelNo}{" "}{categoryLabel} {t.wiperBladesWord}.</p>
@@ -319,6 +352,12 @@ const relatedBlog = blogPosts
             <tbody>
               {Object.entries(productTechnicalDetails).map(([key, value], idx) => (
                 <tr key={key} style={{backgroundColor: idx % 2 === 0 ? "#fafafa" : "transparent"}}>
+                  <td style={{padding:"15px 25px",fontWeight:600,color:"#0f172a",width:"35%",borderBottom:"1px solid var(--border-light)"}}>{key}</td>
+                  <td style={{padding:"15px 25px",color:"#475569",borderBottom:"1px solid var(--border-light)"}}>{value}</td>
+                </tr>
+              ))}
+              {extraSpecRows.map(([key, value], idx) => (
+                <tr key={"extra-" + key} style={{backgroundColor: (Object.keys(productTechnicalDetails).length + idx) % 2 === 0 ? "#fafafa" : "transparent"}}>
                   <td style={{padding:"15px 25px",fontWeight:600,color:"#0f172a",width:"35%",borderBottom:"1px solid var(--border-light)"}}>{key}</td>
                   <td style={{padding:"15px 25px",color:"#475569",borderBottom:"1px solid var(--border-light)"}}>{value}</td>
                 </tr>
@@ -342,6 +381,31 @@ const relatedBlog = blogPosts
         </div>
       </section>
 
+      {/* Quality & compliance evidence links */}
+      <section className="section section-white" id="quality">
+        <div className="container">
+          <h2 className="section-title">{pc.evidenceTitle}</h2>
+          <div className="grid-2col" style={{maxWidth:"900px",margin:"0 auto",gap:"16px"}}>
+            <Link href={l("/certifications")} className="card" style={{padding:"22px",textDecoration:"none",color:"inherit",display:"block"}}>
+              <div style={{fontWeight:700,color:"#0f172a",marginBottom:"6px"}}>{pc.evidenceCert}</div>
+              <div style={{color:"#64748b",fontSize:"14px"}}>{t.viewDetails}</div>
+            </Link>
+            <Link href={l("/factory")} className="card" style={{padding:"22px",textDecoration:"none",color:"inherit",display:"block"}}>
+              <div style={{fontWeight:700,color:"#0f172a",marginBottom:"6px"}}>{pc.evidenceFactory}</div>
+              <div style={{color:"#64748b",fontSize:"14px"}}>{t.viewDetails}</div>
+            </Link>
+            <Link href={l("/quality")} className="card" style={{padding:"22px",textDecoration:"none",color:"inherit",display:"block"}}>
+              <div style={{fontWeight:700,color:"#0f172a",marginBottom:"6px"}}>{pc.evidenceQuality}</div>
+              <div style={{color:"#64748b",fontSize:"14px"}}>{t.viewDetails}</div>
+            </Link>
+            <Link href={l(isBusTruckBlade ? "/packing#above-28-inches" : "/packing")} id="packaging" className="card" style={{padding:"22px",textDecoration:"none",color:"inherit",display:"block"}}>
+              <div style={{fontWeight:700,color:"#0f172a",marginBottom:"6px"}}>{pc.anchorPackaging}</div>
+              <div style={{color:"#64748b",fontSize:"14px"}}>{t.viewDetails}</div>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Features Section */}
       <section className="section section-white">
         <div className="container">
@@ -361,7 +425,7 @@ const relatedBlog = blogPosts
       </section>
 
       {/* Product FAQ Section */}
-      <section className="section section-alt">
+      <section className="section section-alt" id="faq">
         <div className="container">
           <h2 className="section-title">{t.faqSectionTitle} {modelNo}</h2>
            <p className="section-subtitle">{t.faqSectionSubtitle} {product.category.toLowerCase()} {t.wiperBladesWord}.</p>
@@ -462,7 +526,7 @@ const relatedBlog = blogPosts
       )}
 
       {/* Final CTA */}
-      <section className="section section-lg text-center" style={{background:"linear-gradient(rgba(15,23,42,0.92),rgba(15,23,42,0.92))",color:"white"}}>
+      <section className="section section-lg text-center" id="inquiry" style={{background:"linear-gradient(rgba(15,23,42,0.92),rgba(15,23,42,0.92))",color:"white"}}>
         <div className="container-narrow">
           <h2 style={{fontSize:"32px",fontWeight:800,marginBottom:"15px"}}>{t.finalCtaTitle}</h2>
           <p style={{color:"#cbd5e1",marginBottom:"35px",fontSize:"17px"}}>{t.finalCtaSub} {modelNo}.</p>
