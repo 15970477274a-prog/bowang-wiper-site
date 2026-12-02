@@ -8,9 +8,11 @@ import { useLanguage } from "../../../../components/LanguageContext";
 import { translations } from "../../../translations";
 import { allProducts } from "../../../data/products";
 import { blogPosts } from "../../../data/blog";
+import { getBlogTranslation } from "../../../data/blogTranslations";
 import { getProductTranslation } from "../../../data/productTranslations";
 import { productUniqueContent } from "../../../data/productUniqueContent";
 import { handLocalized } from "../../../data/handLocalized";
+import { applicationLabels } from "../../../data/applicationLabels";
 import { CATEGORY_LABEL_KEYS } from "../../../data/categories";
 import { buildDescription } from "../../../../lib/seo";
 
@@ -276,7 +278,7 @@ const relatedBlog = blogPosts
             <h2 style={{fontSize:"16px",marginBottom:"15px",color:"#0f172a"}}>{t.targetMarkets}</h2>
             <div style={{display:"flex",gap:"8px",flexWrap:"wrap"}}>
               {product.applications.map((app, i) => (
-                <span key={i} className="tag">{app}</span>
+                <span key={i} className="tag">{applicationLabels[app]?.[lang] || app}</span>
               ))}
             </div>
           </div>
@@ -444,12 +446,12 @@ const relatedBlog = blogPosts
                 <Link key={post.id} href={l("/blog/" + post.id)} style={{textDecoration:"none",color:"inherit"}}>
                   <div className="blog-card" style={{margin:0}}>
                     <div className="blog-card-img">
-                      <Image src={post.image} alt={post.title} width={400} height={225} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                      <Image src={post.image} alt={(getBlogTranslation(post.id, lang)?.title || post.title)} width={400} height={225} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                     </div>
                     <div className="blog-card-body">
                       <span className="card-tag">{post.category}</span>
-                      <h3 style={{fontSize:"15px",fontWeight:700,margin:"10px 0 8px",lineHeight:1.4}}>{post.title}</h3>
-                      <p className="card-text">{post.excerpt.substring(0, 100)}...</p>
+                      <h3 style={{fontSize:"15px",fontWeight:700,margin:"10px 0 8px",lineHeight:1.4}}>{(getBlogTranslation(post.id, lang)?.title || post.title)}</h3>
+                      <p className="card-text">{(getBlogTranslation(post.id, lang)?.excerpt || post.excerpt).substring(0, 100)}...</p>
                     </div>
                   </div>
                 </Link>
