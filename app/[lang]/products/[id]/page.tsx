@@ -86,6 +86,22 @@ export default function ProductDetail() {
     [pc.drivingSteerLabel, driveSteerText],
   ];
 
+  // Owner asked to move the anchor nav above "Technical Specifications" and to
+  // trial it on a single product before syncing the rest. The nav is therefore
+  // rendered above the spec table for this pilot product and kept at the legacy
+  // top position for every other product until the owner signs off.
+  const isPilotProduct = id === "bw-861-multifunction-wiper-blade";
+  const anchorLinks = [
+    ["overview", pc.anchorOverview],
+    ["specs", pc.anchorSpecs],
+    ["quality", pc.anchorQuality],
+    ["packaging", pc.anchorPackaging],
+    ["faq", pc.anchorFaq],
+    ["inquiry", pc.anchorInquiry],
+  ].map(([href, label]) => (
+    <a key={href} href={"#" + href} style={{padding:"8px 14px",borderRadius:"999px",border:"1px solid var(--border-light)",background:"#fff",color:"#334155",fontSize:"13px",fontWeight:600,textDecoration:"none"}}>{label}</a>
+  ));
+
 
   // Product-specific FAQ — the question text carries this product's own model,
   // vehicle and OE reference so it differs from page to page (good for GEO/AI).
@@ -224,21 +240,15 @@ const relatedBlog = blogPosts
         {" / "}
         <span aria-current="page" style={{ fontWeight: 600 }}>{productName}</span>
       </nav>
-      {/* In-page anchor navigation */}
-      <nav aria-label="Sections" style={{maxWidth:"1200px",margin:"0 auto",padding:"14px 20px 0"}}>
-        <div style={{display:"flex",gap:"8px",flexWrap:"wrap"}}>
-          {[
-            ["overview", pc.anchorOverview],
-            ["specs", pc.anchorSpecs],
-            ["quality", pc.anchorQuality],
-            ["packaging", pc.anchorPackaging],
-            ["faq", pc.anchorFaq],
-            ["inquiry", pc.anchorInquiry],
-          ].map(([href, label]) => (
-            <a key={href} href={"#" + href} style={{padding:"8px 14px",borderRadius:"999px",border:"1px solid var(--border-light)",background:"#fff",color:"#334155",fontSize:"13px",fontWeight:600,textDecoration:"none"}}>{label}</a>
-          ))}
-        </div>
-      </nav>
+      {/* In-page anchor navigation — legacy top position for all products
+          except the pilot (BW-861), whose nav moved above the spec table. */}
+      {!isPilotProduct && (
+        <nav aria-label="Sections" style={{maxWidth:"1200px",margin:"0 auto",padding:"14px 20px 0"}}>
+          <div style={{display:"flex",gap:"8px",flexWrap:"wrap"}}>
+            {anchorLinks}
+          </div>
+        </nav>
+      )}
       <section className="section product-detail-layout" id="overview" style={{maxWidth:"1200px",margin:"0 auto"}}>
         {/* Image */}
         <div className="product-image-box">
@@ -353,6 +363,13 @@ const relatedBlog = blogPosts
       {/* Technical Specifications */}
       <section className="section section-alt" id="specs">
         <div className="container">
+          {/* Pilot product only: anchor nav sits above the spec table so it reads
+              as a section jump-bar rather than a top-of-page toolbar. */}
+          {isPilotProduct && (
+            <nav aria-label="Sections" style={{maxWidth:"900px",margin:"0 auto 24px",display:"flex",gap:"8px",flexWrap:"wrap",justifyContent:"center"}}>
+              {anchorLinks}
+            </nav>
+          )}
           <h2 className="section-title">{t.techSpecsTitle} {modelNo}</h2>
            <p className="section-subtitle">{t.techSpecsSubtitle} {modelNo}{" "}{categoryLabel} {t.wiperBladesWord}.</p>
           <table className="spec-table" style={{maxWidth:"900px",margin:"0 auto",backgroundColor:"var(--bg-white)",borderRadius:"12px",overflow:"hidden",boxShadow:"var(--shadow-sm)"}}>
