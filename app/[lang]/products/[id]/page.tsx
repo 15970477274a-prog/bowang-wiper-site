@@ -15,7 +15,7 @@ import { handLocalized } from "../../../data/handLocalized";
 import { applicationLabels } from "../../../data/applicationLabels";
 import { CATEGORY_LABEL_KEYS } from "../../../data/categories";
 import { buildDescription } from "../../../../lib/seo";
-import { productPageCopy, hsCodeForCategory, drivingSteerFor } from "../../../data/productPageCopy";
+import { productPageCopy, hsCodeForCategory, drivingSteerFor, FITMENT_BRANDS, SIZE_OPTIONS, COMPANY_METRICS } from "../../../data/productPageCopy";
 
 // Wholesale-status claim ("Factory Direct / In Stock / Ready to Ship") is only
 // shown for the flagship product the owner asked to keep it on. Every other
@@ -104,6 +104,15 @@ export default function ProductDetail() {
       {label}
     </a>
   ));
+  const productExtrasStyles = `
+    .size-chip { display:inline-flex; align-items:center; padding:7px 13px; border-radius:8px; border:1px solid #d6e4f0; background:#fff; color:#1e3a5f; font-size:14px; font-weight:700; line-height:1; cursor:default; transition:all .15s ease; }
+    .size-chip:hover { border-color:#0369a1; color:#0369a1; background:#f0f9ff; }
+    .fit-chip { display:inline-flex; align-items:center; padding:5px 12px; border-radius:6px; background:#eef4fb; color:#2c3e50; font-size:13px; font-weight:600; line-height:1.3; }
+    .cert-badge { display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px; border-radius:10px; background:#0369a1; color:#fff; font-size:15px; font-weight:800; letter-spacing:.5px; margin-bottom:14px; }
+    .metrics-grid { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:16px; max-width:1100px; margin:0 auto; }
+    @media (max-width: 900px) { .metrics-grid { grid-template-columns:repeat(2, minmax(0,1fr)); } }
+    @media (max-width: 520px) { .metrics-grid { grid-template-columns:1fr; } }
+  `;
   const anchorStyles = `
     .anchor-bar { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; }
     .anchor-pill { display:inline-flex; align-items:center; gap:10px; padding:13px 24px; border-radius:12px; border:1px solid #d6e4f0; background:linear-gradient(180deg,#ffffff,#f1f6fb); color:#1e3a5f; font-size:15px; font-weight:700; line-height:1; text-decoration:none; box-shadow:0 2px 6px -2px rgba(15,23,42,.12); transition:all .18s ease; }
@@ -242,6 +251,7 @@ const relatedBlog = blogPosts
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(detailBreadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productFaqSchema) }} />
+      <style dangerouslySetInnerHTML={{ __html: productExtrasStyles }} />
       {/* Visible breadcrumb — internal links to home + products hub */}
       <nav aria-label="Breadcrumb" style={{ maxWidth: "1200px", margin: "0 auto", padding: "16px 20px 0", fontSize: "13px", color: "#64748b" }}>
         <Link href={l("/")} style={{ color: "var(--accent-strong)", textDecoration: "underline" }}>{t.navHome}</Link>
@@ -301,6 +311,41 @@ const relatedBlog = blogPosts
         <div className="product-info-box">
           <span className="tag-category">{categoryLabel}</span>
           <h1 style={{fontSize:"36px",fontWeight:800,margin:"10px 0 20px",color:"#0f172a",lineHeight:1.2}}>{productName}</h1>
+
+          {/* Pilot product only (BW-861): these two blocks carry this SKU's own
+              data — a 23-adapter fitment claim and a 12-30 inch size range — so
+              they are hidden on every other product until the owner signs off on
+              syncing them. Certifications & company metrics below are site-wide. */}
+          {isPilotProduct && (
+            <>
+              {/* Available sizes — mirrors the size-SKU selector buyers see on
+                  marketplaces, without pretending to be a live stock selector. */}
+              <div style={{marginBottom:"22px"}}>
+                <div style={{fontSize:"14px",fontWeight:800,color:"#0f172a",marginBottom:"10px"}}>{pc.sizeTitle}</div>
+                <div style={{display:"flex",gap:"8px",flexWrap:"wrap"}}>
+                  {SIZE_OPTIONS.map((sz) => (
+                    <span key={sz} className="size-chip">{sz}″</span>
+                  ))}
+                </div>
+                <div style={{color:"#64748b",fontSize:"12px",marginTop:"8px"}}>{pc.sizeNote}</div>
+              </div>
+
+              {/* Vehicle fitment — brand-level coverage claim (generic, verifiable)
+                  instead of a per-model table we cannot confirm for this SKU. */}
+              <div style={{marginBottom:"25px",padding:"18px",backgroundColor:"#f8fafc",borderRadius:"12px",border:"1px solid #e8eef6"}}>
+                <div style={{display:"flex",alignItems:"center",gap:"10px",marginBottom:"12px",flexWrap:"wrap"}}>
+                  <h2 style={{fontSize:"16px",fontWeight:800,color:"#0f172a",margin:0}}>{pc.fitmentTitle}</h2>
+                  <span style={{backgroundColor:"#e0f2fe",color:"#0369a1",fontSize:"12px",fontWeight:700,padding:"3px 10px",borderRadius:"999px"}}>{pc.fitmentCoverage}</span>
+                </div>
+                <div style={{display:"flex",gap:"6px",flexWrap:"wrap"}}>
+                  {FITMENT_BRANDS.map((b) => (
+                    <span key={b} className="fit-chip">{b}</span>
+                  ))}
+                </div>
+                <p style={{color:"#64748b",fontSize:"13px",margin:"12px 0 0",lineHeight:1.6}}>{pc.fitmentSubtitle}</p>
+              </div>
+            </>
+          )}
 
           {/* Wholesale status box */}
           <div style={{backgroundColor:"#f8fafc",padding:"25px",borderRadius:"12px",marginBottom:"30px",borderLeft:"4px solid var(--accent)"}}>
@@ -412,6 +457,42 @@ const relatedBlog = blogPosts
               </Link>
             </p>
           )}
+        </div>
+      </section>
+
+      {/* Certifications — owner-verified certificate numbers, linked to the
+          /certifications evidence page. */}
+      <section className="section section-white">
+        <div className="container">
+          <h2 className="section-title">{pc.certTitle}</h2>
+          <div className="grid-2col" style={{maxWidth:"900px",margin:"0 auto",gap:"16px"}}>
+            <Link href={l("/certifications")} className="card" style={{padding:"26px",textDecoration:"none",color:"inherit",display:"block"}}>
+              <div className="cert-badge">ISO</div>
+              <div style={{fontWeight:700,color:"#0f172a",marginBottom:"6px",lineHeight:1.4}}>{pc.certIso}</div>
+              <div style={{color:"#64748b",fontSize:"14px"}}>{t.viewDetails}</div>
+            </Link>
+            <Link href={l("/certifications")} className="card" style={{padding:"26px",textDecoration:"none",color:"inherit",display:"block"}}>
+              <div className="cert-badge">CE</div>
+              <div style={{fontWeight:700,color:"#0f172a",marginBottom:"6px",lineHeight:1.4}}>{pc.certCe}</div>
+              <div style={{color:"#64748b",fontSize:"14px"}}>{t.viewDetails}</div>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Company strengths — owner-confirmed figures (60+ countries / 15+ years /
+          20,000+㎡ two plants / 8,000㎡ Ningbo-port warehouse). */}
+      <section className="section section-white">
+        <div className="container">
+          <h2 className="section-title">{pc.companyTitle}</h2>
+          <div className="metrics-grid">
+            {COMPANY_METRICS.map((m) => (
+              <div key={m.value} className="card" style={{padding:"24px",textAlign:"center"}}>
+                <div style={{fontSize:"30px",fontWeight:800,color:"var(--accent-strong)",lineHeight:1.1}}>{m.value}</div>
+                <div style={{color:"#64748b",fontSize:"14px",marginTop:"8px"}}>{pc[m.label]}</div>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
