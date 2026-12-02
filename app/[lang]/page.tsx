@@ -27,7 +27,7 @@ export default async function Page({ params }: Props) {
   // window for the whole catalogue, so they need to be the products that best
   // represent what the factory actually sells:
   //   BW-861  multi-adapter system — the "fewer SKUs, 98% coverage" pitch
-  //   BW-802  universal frameless — the volume bread-and-butter line
+  //   BW-160  multi-adapter rear blade — one SKU, 98% rear-arm coverage
   //   BW-026  Toyota Yaris/Vitz arm, supplied in RHD *and* LHD
   // The previous third card was BW-027 (Corolla 1993-1996, RHD only), which
   // read as a narrow legacy-parts catalogue rather than a full-range supplier.
@@ -35,7 +35,7 @@ export default async function Page({ params }: Props) {
   // the catalogue order changes.
   const FEATURED_IDS = [
     "bw-861-multifunction-wiper-blade",
-    "bw-802-universal-wiper-blade",
+    "bw-160-rear-wiper-blade",
     "bw-026-toyota-vitz-yaris-front-wiper-arm-8521152520",
   ];
 
