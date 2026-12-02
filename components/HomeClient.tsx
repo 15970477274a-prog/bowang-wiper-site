@@ -179,6 +179,100 @@ export default function HomeClient({ locale, featured, posts }: Props) {
           .hg-3 { grid-template-columns: 1fr; }
           .hg-3 > *:last-child:nth-child(odd) { width: 100%; }
         }
+        /* Featured product cards. The product photos are 1:1 on pure white, so a
+           1:1 white shot area with no padding and object-fit:contain fills the
+           frame edge to edge, keeps all three cards the same height, and needs no
+           per-image cropping. No zoom-on-hover: BW-861's artwork reaches within
+           0.2% of the left edge, so any scale() would clip the product. */
+        .feat-card {
+          display: flex;
+          flex-direction: column;
+          background: #ffffff;
+          border: 1px solid #e8eef6;
+          border-radius: 16px;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+          transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
+        }
+        .feat-card:hover {
+          transform: translateY(-5px);
+          border-color: #cfe3f5;
+          box-shadow: 0 20px 38px -18px rgba(15, 23, 42, 0.28);
+        }
+        .feat-shot {
+          aspect-ratio: 1 / 1;
+          background: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          overflow: hidden;
+        }
+        .feat-body {
+          display: flex;
+          flex-direction: column;
+          flex: 1;
+          padding: clamp(16px, 2vw, 22px) clamp(16px, 2vw, 22px) clamp(18px, 2.2vw, 24px);
+          text-align: center;
+          border-top: 1px solid #f2f6fb;
+        }
+        .feat-name {
+          font-size: clamp(15.5px, 1.5vw, 17.5px);
+          font-weight: 700;
+          line-height: 1.45;
+          color: #0f172a;
+          margin: 0 0 9px;
+          min-height: 2.9em;
+          display: -webkit-box;
+          -webkit-line-clamp: 2;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+        }
+        .feat-desc {
+          color: #64748b;
+          font-size: 13.5px;
+          line-height: 1.65;
+          margin: 0 0 14px;
+          min-height: 2.7em;
+          display: -webkit-box;
+          -webkit-line-clamp: 2;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+        }
+        .feat-pills {
+          display: flex;
+          gap: 7px;
+          justify-content: center;
+          flex-wrap: wrap;
+          margin: 0 0 16px;
+        }
+        .feat-pill {
+          font-size: 11.5px;
+          font-weight: 600;
+          color: #0f172a;
+          background: #f1f5f9;
+          border-radius: 999px;
+          padding: 5px 10px;
+          white-space: nowrap;
+        }
+        .feat-pill-lead { color: #0369a1; background: #e0f2fe; }
+        .feat-cta {
+          margin-top: auto;
+          display: block;
+          padding: 11px 14px;
+          border: 1px solid #cbd9e8;
+          border-radius: 9px;
+          color: #0369a1;
+          font-weight: 700;
+          font-size: 13.5px;
+          text-decoration: none;
+          transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+        .feat-card:hover .feat-cta,
+        .feat-cta:hover {
+          background: #0284c7;
+          border-color: #0284c7;
+          color: #ffffff;
+        }
       `}</style>
 {/* REPLACED WITH PROFESSIONAL RAIN-DRIVING BANNER */}
       <section id="hero" className="hero-home">
@@ -278,15 +372,15 @@ export default function HomeClient({ locale, featured, posts }: Props) {
               const pName = p.name;
               const pDesc = p.desc;
               return (
-            <div key={p.id} style={{ backgroundColor: "white", borderRadius: "12px", overflow: "hidden", border: "1px solid #e2e8f0", textAlign: "center" }}>
-               <div style={{ height: "clamp(200px, 25vw, 300px)", backgroundColor: "#f8fafc", display: "flex", alignItems: "center", justifyContent: "center", padding: "20px" }}>
-                 <Image src={p.image} alt={pName} width={400} height={300} style={{ maxWidth: "100%", maxHeight: "100%", width: "auto", height: "auto", objectFit: "contain" }} loading="lazy" />
+            <div key={p.id} className="feat-card">
+               <div className="feat-shot">
+                 <Image src={p.image} alt={pName} width={400} height={400} sizes="(max-width: 699px) 92vw, (max-width: 1019px) 45vw, 30vw" style={{ width: "100%", height: "100%", objectFit: "contain" }} loading="lazy" />
                </div>
-               <div style={{ padding: "clamp(18px, 2.5vw, 30px)" }}>
-                 <h3 style={{ fontSize: "clamp(18px, 2vw, 22px)", fontWeight: 700, marginBottom: "15px" }}>{pName}</h3>
-                 <p style={{ color: "#64748b", fontSize: "15px", marginBottom: "25px", minHeight: "45px" }}>{pDesc}</p>
-                <div style={{ display: "flex", justifyContent: "center", gap: "18px", marginBottom: "20px", color: "#64748b", fontSize: "14px", fontWeight: 600 }}><span>MOQ: {p.moq}{t.perOrder}</span><span>{t.leadTimeLabel}: {t.leadTimeValue}</span></div>
-                 <Link href={l(`/products/${p.id}`)} style={{ color: "var(--accent-strong)", fontWeight: "bold", textDecoration: "none", fontSize: "15px" }}>{t.viewProducts}</Link>
+               <div className="feat-body">
+                 <h3 className="feat-name">{pName}</h3>
+                 <p className="feat-desc">{pDesc}</p>
+                 <div className="feat-pills"><span className="feat-pill">MOQ {p.moq}{t.perOrder}</span><span className="feat-pill feat-pill-lead">{t.leadTimeLabel} {t.leadTimeValue}</span></div>
+                 <Link href={l(`/products/${p.id}`)} className="feat-cta">{t.viewProducts}</Link>
                </div>
             </div>
           )})}
