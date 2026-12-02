@@ -292,4 +292,11 @@ export const applicationLabels: Record<string, Record<string, string>> = {
     de: "Großhandel / B2B-Distribution",
     zh: "批发 / B2B 分销",
   },
+  "OEM / Private Label Programs": {
+    es: "Programas OEM / marca propia",
+    ru: "Программы OEM / private label",
+    fr: "Programmes OEM / marque privée",
+    de: "OEM- / Private-Label-Programme",
+    zh: "OEM / 贴牌定制",
+  },
 };
