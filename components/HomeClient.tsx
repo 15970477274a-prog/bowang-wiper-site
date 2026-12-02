@@ -155,6 +155,31 @@ export default function HomeClient({ locale, featured, posts }: Props) {
       <link rel="preload" as="image" href="/hero-factory-2026.webp" fetchPriority="high" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+      <style>{`
+        /* Three-up card grids (featured products, reviews, blog).
+           auto-fit drops to two columns at mid widths and then strands the
+           third card alone with a hole beside it, so the breakpoints are
+           pinned; the odd last card spans the row and is centred at exactly
+           one column's width so it lines up with the row above. */
+        .hg-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        .hg-feat { gap: 30px; }
+        .hg-rev  { gap: 25px; }
+        .hg-blog { gap: 28px; }
+        @media (max-width: 1019px) {
+          .hg-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+          .hg-3 > *:last-child:nth-child(odd) {
+            grid-column: 1 / -1;
+            justify-self: center;
+          }
+          .hg-feat > *:last-child:nth-child(odd) { width: calc(50% - 15px); }
+          .hg-rev  > *:last-child:nth-child(odd) { width: calc(50% - 12.5px); }
+          .hg-blog > *:last-child:nth-child(odd) { width: calc(50% - 14px); }
+        }
+        @media (max-width: 699px) {
+          .hg-3 { grid-template-columns: 1fr; }
+          .hg-3 > *:last-child:nth-child(odd) { width: 100%; }
+        }
+      `}</style>
 {/* REPLACED WITH PROFESSIONAL RAIN-DRIVING BANNER */}
       <section id="hero" className="hero-home">
         <div className="hero-home-inner">
@@ -248,7 +273,7 @@ export default function HomeClient({ locale, featured, posts }: Props) {
           <h2 style={{ fontSize: "clamp(25px, 3.2vw, 36px)", fontWeight: 800, color: "#0f172a" }}>{t.featuredCategories}</h2>
           <div style={{ height: "4px", width: "60px", backgroundColor: "#0284c7", margin: "15px auto" }}></div>
         </div>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(350px, 100%), 1fr))", gap: "30px" }}>
+        <div className="hg-3 hg-feat">
           {featured.map(p => {
               const pName = p.name;
               const pDesc = p.desc;
@@ -259,7 +284,7 @@ export default function HomeClient({ locale, featured, posts }: Props) {
                </div>
                <div style={{ padding: "clamp(18px, 2.5vw, 30px)" }}>
                  <h3 style={{ fontSize: "clamp(18px, 2vw, 22px)", fontWeight: 700, marginBottom: "15px" }}>{pName}</h3>
-                 <p style={{ color: "#64748b", fontSize: "15px", marginBottom: "25px", height: "45px", overflow: "hidden" }}>{pDesc}</p>
+                 <p style={{ color: "#64748b", fontSize: "15px", marginBottom: "25px", minHeight: "45px" }}>{pDesc}</p>
                 <div style={{ display: "flex", justifyContent: "center", gap: "18px", marginBottom: "20px", color: "#64748b", fontSize: "14px", fontWeight: 600 }}><span>MOQ: {p.moq}{t.perOrder}</span><span>{t.leadTimeLabel}: {t.leadTimeValue}</span></div>
                  <Link href={l(`/products/${p.id}`)} style={{ color: "var(--accent-strong)", fontWeight: "bold", textDecoration: "none", fontSize: "15px" }}>{t.viewProducts}</Link>
                </div>
@@ -289,7 +314,7 @@ export default function HomeClient({ locale, featured, posts }: Props) {
             <div style={{ height: "4px", width: "60px", backgroundColor: "#0284c7", margin: "15px auto" }}></div>
             <p style={{ color: "#64748b" }}>{t.reviewsSubtitle}</p>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(300px, 100%), 1fr))", gap: "25px" }}>
+          <div className="hg-3 hg-rev">
             {reviews.map((r, i) => (
               <div key={i} style={{ backgroundColor: "#ffffff", borderRadius: "12px", border: "1px solid #e2e8f0", padding: "clamp(18px, 2.5vw, 30px)", display: "flex", flexDirection: "column" }}>
                 <div style={{ color: "#f59e0b", fontSize: "clamp(15px, 1.6vw, 18px)", letterSpacing: "2px", marginBottom: "15px" }}>★★★★★</div>
@@ -316,7 +341,7 @@ export default function HomeClient({ locale, featured, posts }: Props) {
               <div style={{ height: "4px", width: "60px", backgroundColor: "#0284c7", margin: "15px auto" }}></div>
               <p style={{ color: "#64748b" }}>{t.relatedInsightsSubtitle}</p>
             </div>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(320px, 100%), 1fr))", gap: "28px" }}>
+            <div className="hg-3 hg-blog">
               {posts.map((post) => (
                 <div key={post.id} style={{ backgroundColor: "#ffffff", borderRadius: "12px", overflow: "hidden", border: "1px solid #e2e8f0", display: "flex", flexDirection: "column" }}>
                   <Link href={l(`/blog/${post.id}`)} style={{ display: "block", backgroundColor: "#f1f5f9" }}>
