@@ -1021,11 +1021,11 @@ export const migratedProducts: Product[] = [
     moq: "500 PCS",
     desc: "Bus Wiper Blades",
     longDesc: "LELION Factory Wholesale Car Windshield Wiper Blade Bus Front Wiper Blades Oem Multi Size Wiper. Bus Wiper Blades",
-    specs: ["Product Model: BW-904", "Size: 28\"30\"31\"32\"40", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
+    specs: ["Product Model: BW-904", "Size: 28\"30\"31\"32\"40\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
     tag: "Factory Direct",
     image: "/products/ABUIABACGAAgvb2EvgYoy9yRqQUwuBc4uBc.jpg",
     gallery: ["/products/ABUIABACGAAgvL2EvgYoqsar5gQwuBc4uBc.jpg", "/products/ABUIABACGAAgvb2EvgYo6LGb7wMwuBc4uBc.jpg", "/products/ABUIABACGAAgvb2EvgYoiPj2QDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgvb2EvgYogd7CxQQwuBc4uBc.jpg", "/products/ABUIABACGAAgvb2EvgYo7PbY0wEwuBc4uBc.jpg"],
-    technicalDetails: {"Product Model":"BW-904","Category":"Bus Truck Wiper","Size":"28\"30\"31\"32\"40","Color":"Black","Fitment":"LELION Factory Wholesale Car Windshield Wiper Blade Bus Front Wiper Blades Oem Multi Size Wiper","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-904","Category":"Bus Truck Wiper","Size":"28\"30\"31\"32\"40\"","Color":"Black","Fitment":"LELION Factory Wholesale Car Windshield Wiper Blade Bus Front Wiper Blades Oem Multi Size Wiper","OEM Service":"Custom Logo / Custom Packaging Available"},
     keywords: ["Bus Wiper Blades", "car wiper blade", "windscreen wiper", "wiper blade", "car wiper", "windshield wiper"],
     applications: ["Aftermarket Replacement", "Commercial Vehicles", "Wholesale / B2B Distribution", "Global Export Markets"],
     features: ["Model BW-904 for reliable, streak-free wiping performance", "Built for bus truck wiper applications", "Factory-direct OEM/ODM service with custom branding and packaging", "Tested for durability and all-weather performance"]

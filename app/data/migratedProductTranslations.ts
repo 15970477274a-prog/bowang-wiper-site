@@ -8646,7 +8646,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Factory Al por mayor Coche Limpiaparabrisas Limpiaparabrisas Autobuses Limpiaparabrisas delantero OEM Limpiaparabrisas multitamaño. Cuchillas de limpiaparabrisas de autobús",
       "specs": [
         "Modelo del producto: BW-904",
-        "Tamaño: 28\"30\"31\"32\"40",
+        "Tamaño: 28\"30\"31\"32\"40\"",
         "Color: Negro",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -8661,7 +8661,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-904",
         "Categoría": "Escobilla para Autobús y Camión",
-        "Tamaño": "28\"30\"31\"32\"40",
+        "Tamaño": "28\"30\"31\"32\"40\"",
         "Color": "Negro",
         "Aplicación": "LELION Factory Al por mayor Coche Limpiaparabrisas Limpiaparabrisas Autobuses Limpiaparabrisas delantero OEM Limpiaparabrisas multitamaño",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -8673,7 +8673,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Заводская оптовая продажа щеток для переднего стекла автобусов Несколько размеров. Щетки для автобусов",
       "specs": [
         "Модель продукта: BW-904",
-        "Размер: 28\"30\"31\"32\"40",
+        "Размер: 28\"30\"31\"32\"40\"",
         "Цвет: Черный",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -8688,7 +8688,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-904",
         "Категория": "Щетка для автобусов и грузовиков",
-        "Размер": "28\"30\"31\"32\"40",
+        "Размер": "28\"30\"31\"32\"40\"",
         "Цвет": "Черный",
         "Применяемость": "LELION Заводская оптовая продажа щеток для переднего стекла автобусов Несколько размеров",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -8700,7 +8700,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Vente en gros en usine Lames d'essuie-glace pour pare-brise de voiture Lames d'essuie-glace avant pour bus OEM Lames d'essuie-glace multi-tailles. Essuie-glaces pour bus",
       "specs": [
         "Modèle du produit: BW-904",
-        "Taille: 28\"30\"31\"32\"40",
+        "Taille: 28\"30\"31\"32\"40\"",
         "Couleur: Noir",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -8715,7 +8715,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-904",
         "Catégorie": "Balai Bus et Camion",
-        "Taille": "28\"30\"31\"32\"40",
+        "Taille": "28\"30\"31\"32\"40\"",
         "Couleur": "Noir",
         "Application": "LELION Vente en gros en usine Lames d'essuie-glace pour pare-brise de voiture Lames d'essuie-glace avant pour bus OEM Lames d'essuie-glace multi-tailles",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -8727,7 +8727,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Fabrik Großhandel Autoscheibenwischer-Lamellen Bus Frontwischer Lamellen OEM Multi-Size Wischer. Bus-Wischerblätter",
       "specs": [
         "Produktmodell: BW-904",
-        "Größe: 28\"30\"31\"32\"40",
+        "Größe: 28\"30\"31\"32\"40\"",
         "Farbe: Schwarz",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -8742,7 +8742,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-904",
         "Kategorie": "Bus- und LKW-Wischerblatt",
-        "Größe": "28\"30\"31\"32\"40",
+        "Größe": "28\"30\"31\"32\"40\"",
         "Farbe": "Schwarz",
         "Fahrzeuganwendung": "LELION Fabrik Großhandel Autoscheibenwischer-Lamellen Bus Frontwischer Lamellen OEM Multi-Size Wischer",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -8754,7 +8754,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION 工厂批发汽车挡风玻璃雨刷片 公交车前雨刷 OEM 多尺寸雨刷。巴士雨刷",
       "specs": [
         "产品型号：BW-904",
-        "尺寸：28\"30\"31\"32\"40",
+        "尺寸：28\"30\"31\"32\"40\"",
         "颜色：黑色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -8769,7 +8769,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-904",
         "分类": "巴士卡车雨刮片",
-        "尺寸": "28\"30\"31\"32\"40",
+        "尺寸": "28\"30\"31\"32\"40\"",
         "颜色": "黑色",
         "适用车型": "LELION 工厂批发汽车挡风玻璃雨刷片 公交车前雨刷 OEM 多尺寸雨刷",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
