@@ -14,6 +14,15 @@ import { translations, Locale } from "../../translations";
 
 
 
+const aboutNav: Record<string, { products: string; factory: string; certifications: string }> = {
+  en: { products: "Products", factory: "Factory", certifications: "Certifications" },
+  es: { products: "Productos", factory: "Fábrica", certifications: "Certificaciones" },
+  ru: { products: "Продукция", factory: "Завод", certifications: "Сертификаты" },
+  fr: { products: "Produits", factory: "Usine", certifications: "Certifications" },
+  de: { products: "Produkte", factory: "Fabrik", certifications: "Zertifizierungen" },
+  zh: { products: "产品中心", factory: "工厂", certifications: "认证" },
+};
+
 export default function AboutPage() {
 
   const params = useParams();
@@ -316,6 +325,8 @@ export default function AboutPage() {
 
   const aboutText = a[lang] || a.en;
 
+  const nav = aboutNav[lang] || aboutNav.en;
+
 
 
   const certificates = [
@@ -566,6 +577,11 @@ export default function AboutPage() {
 
       </section>
 
+<nav aria-label="Related links" style={{ marginTop: "48px", paddingTop: "28px", borderTop: "1px solid #e2e8f0", display: "flex", flexWrap: "wrap", gap: "10px" }}>
+          <Link href={"/" + lang + "/products"} style={{ display: "inline-block", padding: "9px 18px", borderRadius: "8px", border: "1px solid #e2e8f0", backgroundColor: "#f8fafc", color: "#0284c7", fontSize: "14px", fontWeight: 600, textDecoration: "none" }}>{nav.products}</Link>
+          <Link href={"/" + lang + "/factory"} style={{ display: "inline-block", padding: "9px 18px", borderRadius: "8px", border: "1px solid #e2e8f0", backgroundColor: "#f8fafc", color: "#0284c7", fontSize: "14px", fontWeight: 600, textDecoration: "none" }}>{nav.factory}</Link>
+          <Link href={"/" + lang + "/certifications"} style={{ display: "inline-block", padding: "9px 18px", borderRadius: "8px", border: "1px solid #e2e8f0", backgroundColor: "#f8fafc", color: "#0284c7", fontSize: "14px", fontWeight: 600, textDecoration: "none" }}>{nav.certifications}</Link>
+        </nav>
 </main>
 
   );

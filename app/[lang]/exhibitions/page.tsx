@@ -16,12 +16,22 @@ import { exhibitionsI18n, ExhibitionsLang } from "../../data/exhibitionsI18n";
 
 const languages: ExhibitionsLang[] = ["en", "es", "ru", "fr", "de", "zh"];
 
+const exhibNav: Record<string, { products: string; certifications: string }> = {
+  en: { products: "Products", certifications: "Certifications" },
+  es: { products: "Productos", certifications: "Certificaciones" },
+  ru: { products: "Продукция", certifications: "Сертификаты" },
+  fr: { products: "Produits", certifications: "Certifications" },
+  de: { products: "Produkte", certifications: "Zertifizierungen" },
+  zh: { products: "产品中心", certifications: "认证" },
+};
+
 export default function ExhibitionsPage() {
   const params = useParams();
   const urlLang = (params.lang as ExhibitionsLang) || "en";
   const lang: ExhibitionsLang = languages.includes(urlLang) ? urlLang : "en";
   const c = exhibitionsI18n[lang];
   const labels = c.navLabels;
+  const nav = exhibNav[lang] || exhibNav.en;
   const pageUrl = "https://www.lelionautopart.com/" + lang + "/exhibitions";
 
   const organizationSchema = {
@@ -205,6 +215,10 @@ export default function ExhibitionsPage() {
           <Link href={"/" + lang + "/contact"} style={{ display: "inline-block", backgroundColor: "#0284c7", color: "white", padding: "14px 30px", borderRadius: "6px", fontWeight: 700, textDecoration: "none" }}>{labels.contact}</Link>
         </div>
       </section>
-    </main>
+    <nav aria-label="Related links" style={{ marginTop: "48px", paddingTop: "28px", borderTop: "1px solid #e2e8f0", display: "flex", flexWrap: "wrap", gap: "10px" }}>
+          <Link href={"/" + lang + "/products"} style={{ display: "inline-block", padding: "9px 18px", borderRadius: "8px", border: "1px solid #e2e8f0", backgroundColor: "#f8fafc", color: "#0284c7", fontSize: "14px", fontWeight: 600, textDecoration: "none" }}>{nav.products}</Link>
+          <Link href={"/" + lang + "/certifications"} style={{ display: "inline-block", padding: "9px 18px", borderRadius: "8px", border: "1px solid #e2e8f0", backgroundColor: "#f8fafc", color: "#0284c7", fontSize: "14px", fontWeight: 600, textDecoration: "none" }}>{nav.certifications}</Link>
+        </nav>
+</main>
   );
 }

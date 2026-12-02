@@ -206,6 +206,15 @@ const results = [
   { k: "res_ozone", v: "No crack" }
 ];
 
+const testingNav: Record<string, { products: string; quality: string; certifications: string }> = {
+  en: { products: "Products", quality: "Quality Control", certifications: "Certifications" },
+  es: { products: "Productos", quality: "Control de Calidad", certifications: "Certificaciones" },
+  ru: { products: "Продукция", quality: "Контроль качества", certifications: "Сертификаты" },
+  fr: { products: "Produits", quality: "Contrôle Qualité", certifications: "Certifications" },
+  de: { products: "Produkte", quality: "Qualitätskontrolle", certifications: "Zertifizierungen" },
+  zh: { products: "产品中心", quality: "质量控制", certifications: "认证" },
+};
+
 export default function TestingPage() {
   const params = useParams();
   const urlLang = (params.lang as Locale) || "en";
@@ -217,6 +226,7 @@ export default function TestingPage() {
   }, [urlLang]);
 
   const t = content[lang] || content.en;
+  const nav = testingNav[lang] || testingNav.en;
   const l = (path: string) => "/" + lang + path;
 
   const tableRow = (label: string, value: string, bold = false) => (
@@ -273,6 +283,11 @@ export default function TestingPage() {
           <Link href={l("/contact")} style={{ display: "inline-block", backgroundColor: "var(--accent-strong)", color: "white", padding: "14px 30px", borderRadius: "8px", textDecoration: "none", fontWeight: 700 }}>{t.ctaBtn}</Link>
         </div>
       </section>
-    </main>
+    <nav aria-label="Related links" style={{ marginTop: "48px", paddingTop: "28px", borderTop: "1px solid #e2e8f0", display: "flex", flexWrap: "wrap", gap: "10px" }}>
+          <Link href={l("/products")} style={{ display: "inline-block", padding: "9px 18px", borderRadius: "8px", border: "1px solid #e2e8f0", backgroundColor: "#f8fafc", color: "#0284c7", fontSize: "14px", fontWeight: 600, textDecoration: "none" }}>{nav.products}</Link>
+          <Link href={l("/quality")} style={{ display: "inline-block", padding: "9px 18px", borderRadius: "8px", border: "1px solid #e2e8f0", backgroundColor: "#f8fafc", color: "#0284c7", fontSize: "14px", fontWeight: 600, textDecoration: "none" }}>{nav.quality}</Link>
+          <Link href={l("/certifications")} style={{ display: "inline-block", padding: "9px 18px", borderRadius: "8px", border: "1px solid #e2e8f0", backgroundColor: "#f8fafc", color: "#0284c7", fontSize: "14px", fontWeight: 600, textDecoration: "none" }}>{nav.certifications}</Link>
+        </nav>
+</main>
   );
 }

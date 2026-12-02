@@ -99,6 +99,12 @@ export default async function PackingPage({ params }: { params: Promise<{ lang: 
           <p className="packing-note">{t.packingBusNote}</p>
         </div>
       </section>
+
+<nav aria-label="Related links" style={{ marginTop: "48px", paddingTop: "28px", borderTop: "1px solid #e2e8f0", display: "flex", flexWrap: "wrap", gap: "10px" }}>
+          <Link href={l("/")} style={{ display: "inline-block", padding: "9px 18px", borderRadius: "8px", border: "1px solid #e2e8f0", backgroundColor: "#f8fafc", color: "#0284c7", fontSize: "14px", fontWeight: 600, textDecoration: "none" }}>{t.navHome}</Link>
+          <Link href={l("/products")} style={{ display: "inline-block", padding: "9px 18px", borderRadius: "8px", border: "1px solid #e2e8f0", backgroundColor: "#f8fafc", color: "#0284c7", fontSize: "14px", fontWeight: 600, textDecoration: "none" }}>{t.navProducts}</Link>
+          <Link href={l("/oem-odm")} style={{ display: "inline-block", padding: "9px 18px", borderRadius: "8px", border: "1px solid #e2e8f0", backgroundColor: "#f8fafc", color: "#0284c7", fontSize: "14px", fontWeight: 600, textDecoration: "none" }}>{t.navOemOdm}</Link>
+        </nav>
     </main>
   );
 }
