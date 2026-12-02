@@ -98,9 +98,19 @@ export default function ProductDetail() {
     ["packaging", pc.anchorPackaging],
     ["faq", pc.anchorFaq],
     ["inquiry", pc.anchorInquiry],
-  ].map(([href, label]) => (
-    <a key={href} href={"#" + href} style={{padding:"8px 14px",borderRadius:"999px",border:"1px solid var(--border-light)",background:"#fff",color:"#334155",fontSize:"13px",fontWeight:600,textDecoration:"none"}}>{label}</a>
+  ].map(([href, label], idx) => (
+    <a key={href} href={"#" + href} className="anchor-pill">
+      <span className="anchor-num">{idx + 1}</span>
+      {label}
+    </a>
   ));
+  const anchorStyles = `
+    .anchor-bar { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+    .anchor-pill { display:inline-flex; align-items:center; gap:9px; padding:10px 18px; border-radius:999px; border:1px solid #e2e8f0; background:#fff; color:#334155; font-size:14px; font-weight:600; line-height:1; text-decoration:none; transition:all .18s ease; }
+    .anchor-num { display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; border-radius:50%; background:#e0f2fe; color:#0369a1; font-size:12px; font-weight:800; transition:all .18s ease; }
+    .anchor-pill:hover { background:var(--accent-strong, #0369a1); border-color:var(--accent-strong, #0369a1); color:#fff; transform:translateY(-2px); box-shadow:0 12px 24px -12px rgba(2,132,199,.55); }
+    .anchor-pill:hover .anchor-num { background:rgba(255,255,255,.25); color:#fff; }
+  `;
 
 
   // Product-specific FAQ — the question text carries this product's own model,
@@ -244,9 +254,8 @@ const relatedBlog = blogPosts
           except the pilot (BW-861), whose nav moved above the spec table. */}
       {!isPilotProduct && (
         <nav aria-label="Sections" style={{maxWidth:"1200px",margin:"0 auto",padding:"14px 20px 0"}}>
-          <div style={{display:"flex",gap:"8px",flexWrap:"wrap"}}>
-            {anchorLinks}
-          </div>
+          <style dangerouslySetInnerHTML={{ __html: anchorStyles }} />
+          <div className="anchor-bar">{anchorLinks}</div>
         </nav>
       )}
       <section className="section product-detail-layout" id="overview" style={{maxWidth:"1200px",margin:"0 auto"}}>
@@ -366,8 +375,9 @@ const relatedBlog = blogPosts
           {/* Pilot product only: anchor nav sits above the spec table so it reads
               as a section jump-bar rather than a top-of-page toolbar. */}
           {isPilotProduct && (
-            <nav aria-label="Sections" style={{maxWidth:"900px",margin:"0 auto 24px",display:"flex",gap:"8px",flexWrap:"wrap",justifyContent:"center"}}>
-              {anchorLinks}
+            <nav aria-label="Sections" style={{maxWidth:"900px",margin:"0 auto 28px"}}>
+              <style dangerouslySetInnerHTML={{ __html: anchorStyles }} />
+              <div className="anchor-bar">{anchorLinks}</div>
             </nav>
           )}
           <h2 className="section-title">{t.techSpecsTitle} {modelNo}</h2>
