@@ -34,7 +34,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "Borde de goma natural de primera calidad con recubrimiento de teflón",
         "Marco de acero elástico con memoria de forma flexible",
         "Operación sin ruido y sin rayas",
-        "Listo para venta al por menor con caja de marca personalizada",
+        "Embalaje de marca con caja personalizada",
         "Certificado ISO 9001"
       ],
       features: [
@@ -42,7 +42,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "El diseño aerodinámico de la viga reduce el ruido del viento a velocidades de autopista",
         "El borde de goma recubierto de teflón garantiza un funcionamiento suave y silencioso",
         "El marco de acero con memoria mantiene una presión constante en toda la curva del parabrisas",
-        "Embalaje listo para venta al por menor con opciones de marca personalizada disponibles",
+        "Embalaje de marca con opciones personalizadas disponibles",
         "Perfecto para distribuidores que buscan minimizar el inventario de SKU y maximizar la cobertura"
       ]
     },
@@ -55,7 +55,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "Премиальная резиновая кромка из натурального каучука с тефлоновым покрытием",
         "Гибкий стальной каркас из пружинной стали с эффектом памяти",
         "Бесшумная работа без разводов",
-        "Готовая розничная упаковка с индивидуальным брендированием",
+        "Готовая фирменная упаковка с индивидуальным брендированием",
         "Сертифицировано ISO 9001"
       ],
       features: [
@@ -63,7 +63,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "Аэродинамическая балочная конструкция снижает шум ветра на скоростях шоссе",
         "Резиновая кромка с тефлоновым покрытием обеспечивает плавную и тихую работу",
         "Стальной каркас с эффектом памяти поддерживает равномерное давление по всей кривизне лобового стекла",
-        "Готовая розничная упаковка с возможностью индивидуального брендирования",
+        "Готовая фирменная упаковка с возможностью индивидуального брендирования",
         "Идеально для дистрибьюторов, стремящихся минимизировать складские запасы при максимальном охвате"
       ]
     },
@@ -76,7 +76,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "Bord d'essuyage en caoutchouc naturel premium avec revêtement téflon",
         "Cadre flexible en acier à ressort à mémoire de forme",
         "Fonctionnement silencieux et sans traces",
-        "Emballage prêt pour la vente au détail avec marque personnalisée",
+        "Emballage de marque prêt à l'emploi avec marque personnalisée",
         "Certifié ISO 9001"
       ],
       features: [
@@ -84,7 +84,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "La conception aérodynamique en poutre réduit le bruit du vent à vitesse d'autoroute",
         "Le bord en caoutchouc revêtu de téflon assure un fonctionnement fluide et silencieux",
         "Le cadre en acier à mémoire maintient une pression constante sur toute la courbe du pare-brise",
-        "Emballage prêt pour la vente au détail avec options de marque personnalisée disponibles",
+        "Emballage de marque prêt à l'emploi avec options de marque personnalisée disponibles",
         "Parfait pour les distributeurs cherchant à minimiser les SKU tout en maximisant la couverture"
       ]
     },
@@ -97,7 +97,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "Premium-Naturkautschuk-Wischkante mit Teflonbeschichtung",
         "Flexibler Memory-Federstahlrahmen",
         "Geräuschloses und streifenfreies Wischen",
-        "Einzelhandelsfertige Verpackung mit individuellem Branding",
+        "Markenfertige Verpackung mit individuellem Branding",
         "ISO 9001 zertifiziert"
       ],
       features: [
@@ -105,7 +105,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "Aerodynamisches Balkendesign reduziert Windgeräusche bei Autobahngeschwindigkeit",
         "Teflonbeschichtete Gummikante sorgt für reibungslosen und leisen Betrieb",
         "Memory-Stahlrahmen hält konstanten Druck über die gesamte Windschutzscheibenkrümmung",
-        "Einzelhandelsfertige Verpackung mit Optionen für individuelles Branding",
+        "Markenfertige Verpackung mit Optionen für individuelles Branding",
         "Perfekt für Distributoren, die SKU-Inventar minimieren und Abdeckung maximieren möchten"
       ]
     },
@@ -118,7 +118,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "优质天然橡胶刮拭边缘，特氟龙涂层",
         "柔性记忆弹簧钢框架",
         "无噪音无痕刮拭",
-        "零售级包装，可定制品牌",
+        "成品品牌包装，可定制品牌",
         "ISO 9001认证"
       ],
       features: [
@@ -126,7 +126,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "空气动力学梁式设计降低高速公路风噪",
         "特氟龙涂层橡胶边缘确保顺滑安静的运行",
         "记忆钢框架在整个挡风玻璃曲面上保持恒定压力",
-        "零售级包装，可选定制品牌",
+        "成品品牌包装，可选定制品牌",
         "完美适合希望减少SKU库存同时最大化覆盖范围的分销商"
       ]
     }
@@ -478,7 +478,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "Diseño compacto optimizado para la curvatura del parabrisas trasero",
         "Borde de goma premium para una limpieza suave y sin ruido",
         "Instalación rápida sin necesidad de herramientas especiales",
-        "Embalaje listo para venta al por menor con marca personalizada opcional",
+        "Embalaje de marca con opciones personalizadas",
         "Perfecto para distribuidores que buscan consolidar el inventario de escobillas traseras"
       ]
     },
@@ -499,7 +499,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "Компактная конструкция, оптимизированная для кривизны заднего стекла",
         "Премиальная резиновая кромка для плавной и бесшумной очистки",
         "Быстрая установка без специальных инструментов",
-        "Готовая розничная упаковка с возможностью индивидуального брендирования",
+        "Готовая фирменная упаковка с возможностью индивидуального брендирования",
         "Идеально для дистрибьюторов, стремящихся консолидировать запасы задних щеток"
       ]
     },
@@ -520,7 +520,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "Conception compacte optimisée pour la courbure du pare-brise arrière",
         "Bord en caoutchouc premium pour un essuyage fluide et silencieux",
         "Installation rapide sans outils spéciaux nécessaires",
-        "Emballage prêt pour la vente au détail avec marque personnalisée en option",
+        "Emballage de marque prêt à l'emploi avec marque personnalisée en option",
         "Parfait pour les distributeurs cherchant à consolider l'inventaire des balais arrière"
       ]
     },
@@ -541,7 +541,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "Kompaktes Design, optimiert für die Heckscheibenkrümmung",
         "Premium-Gummikante für reibungsloses und leises Wischen",
         "Schnelle Installation ohne Spezialwerkzeug",
-        "Einzelhandelsfertige Verpackung mit optionalem individuellem Branding",
+        "Markenfertige Verpackung mit optionalem individuellem Branding",
         "Perfekt für Distributoren, die Heckwischer-Inventar konsolidieren möchten"
       ]
     },
@@ -562,7 +562,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
         "紧凑设计，优化后挡风玻璃曲面适配",
         "优质橡胶边缘，顺滑静音刮拭",
         "无需特殊工具，快速安装",
-        "零售级包装，可选定制品牌",
+        "成品品牌包装，可选定制品牌",
         "完美适合希望整合后雨刮库存的分销商"
       ]
     }

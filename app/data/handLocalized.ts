@@ -22,7 +22,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Opciones de color": "Armazón negro + goma negra (colores personalizados disponibles)",
         "Durabilidad": "1,5 millones de barridos verificados",
         "Código HS": "85124000",
-        "Servicio B2B": "Logo de marca OEM / embalaje minorista a medida / marca blanca",
+        "Servicio B2B": "Logo de marca OEM / embalaje de marca a medida / marca blanca",
       },
     },
     ru: {
@@ -54,7 +54,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Options de couleur": "Armature noire + caoutchouc noir (couleurs sur mesure disponibles)",
         "Durabilité": "1,5 million de balayages vérifiés",
         "Code SH": "85124000",
-        "Service B2B": "Logo de marque OEM / emballage détail personnalisé / marque blanche",
+        "Service B2B": "Logo de marque OEM / emballage de marque personnalisé / marque blanche",
       },
     },
     de: {
@@ -86,7 +86,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "颜色选项": "黑色骨架 + 黑色胶条（可定制颜色）",
         "耐久性": "经实测 150 万次刮拭",
         "HS 编码": "85124000",
-        "B2B 服务": "OEM 品牌 logo / 定制零售包装 / 贴牌",
+        "B2B 服务": "OEM 品牌 logo / 定制品牌包装 / 贴牌",
       },
     },
   },
@@ -105,7 +105,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Temperatura de trabajo": "-40 °C a +100 °C",
         "Normas de ensayo": "ISO 9001, niebla salina, ozono y flexibilidad en frío",
         "Código HS": "85124000",
-        "Servicios OEM": "Logo láser personalizado / embalaje minorista a medida / marca blanca",
+        "Servicios OEM": "Logo láser personalizado / embalaje de marca a medida / marca blanca",
       },
     },
     ru: {
@@ -139,7 +139,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Température de service": "de -40 °C à +100 °C",
         "Normes d’essai": "ISO 9001, brouillard salin, ozone, flexibilité à froid",
         "Code SH": "85124000",
-        "Services OEM": "Logo laser sur mesure / emballage détail personnalisé / marque blanche",
+        "Services OEM": "Logo laser sur mesure / emballage de marque personnalisé / marque blanche",
       },
     },
     de: {
@@ -173,7 +173,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "工作温度": "-40°C 至 +100°C",
         "测试标准": "ISO 9001、盐雾测试、臭氧测试、低温柔韧测试",
         "HS 编码": "85124000",
-        "OEM 服务": "激光定制 logo / 定制零售包装 / 贴牌",
+        "OEM 服务": "激光定制 logo / 定制品牌包装 / 贴牌",
       },
     },
   },
