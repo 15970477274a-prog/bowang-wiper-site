@@ -10,6 +10,7 @@ import { allProducts } from "../../../data/products";
 import { blogPosts } from "../../../data/blog";
 import { getProductTranslation } from "../../../data/productTranslations";
 import { productUniqueContent } from "../../../data/productUniqueContent";
+import { handLocalized } from "../../../data/handLocalized";
 import { CATEGORY_LABEL_KEYS } from "../../../data/categories";
 import { buildDescription } from "../../../../lib/seo";
 
@@ -34,10 +35,16 @@ export default function ProductDetail() {
   const t = translations[lang];
   const l = (p: string) => "/" + lang + p;
   const productTrans = getProductTranslation(id, lang);
-  // Per-SEO 2026-11: every product renders unique, data-derived copy from this map.
-  // Shared translations remain as a fallback only. Declared here so every later
-  // reference (desc/longDesc/specs/features/FAQ) is safe from temporal-dead-zone errors.
-  const unique = productUniqueContent[id || ""];
+  // Per-SEO 2026-11 every product renders unique, data-derived copy from this map.
+  // CAVEAT: that map is written in English only. Rendering it on a /zh, /es, /ru,
+  // /de or /fr page printed whole English paragraphs inside a localized document
+  // (measured: 37-59% of the visible body words), so it is now applied to the
+  // English page alone. Other locales read their own translation below.
+  const unique = lang === "en" ? productUniqueContent[id || ""] : undefined;
+  // The nine hand-written products predate the migration pipeline and carry no
+  // longDesc / technicalDetails in productTranslations.ts, so their localized
+  // long copy and spec table live in their own table.
+  const handLoc = handLocalized[id || ""]?.[lang];
   const productName = productTrans?.name || product?.name || "";
   const productDesc = unique?.desc || productTrans?.desc || product?.desc || "";
   // MOQ is derived from product.moq, never read from technicalDetails: the two
@@ -45,7 +52,8 @@ export default function ProductDetail() {
   // re-inserted at its original place — before HS Code when present, otherwise
   // at index 5, which is where every migrated product carried it.
   const productTechnicalDetails = (() => {
-    const source = productTrans?.technicalDetails || product?.technicalDetails || {};
+    const source =
+      productTrans?.technicalDetails || handLoc?.technicalDetails || product?.technicalDetails || {};
     const entries = Object.entries(source).filter(([key]) => key !== "MOQ");
     if (!product) return Object.fromEntries(entries);
     const hsIndex = entries.findIndex(([key]) => key === "HS Code");
@@ -53,7 +61,8 @@ export default function ProductDetail() {
     entries.splice(insertAt, 0, ["MOQ", product.moq]);
     return Object.fromEntries(entries);
   })();
-  const productLongDesc = unique?.longDesc || productTrans?.longDesc || product?.longDesc || "";
+  const productLongDesc =
+    unique?.longDesc || productTrans?.longDesc || handLoc?.longDesc || product?.longDesc || "";
   const productSpecs = unique?.specs || productTrans?.specs || product?.specs || [];
   const productFeatures = unique?.features || productTrans?.features || product?.features || [];
   const images = (product?.gallery && product.gallery.length > 0) ? [product.image, ...product.gallery] : [product?.image || ""];
