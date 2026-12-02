@@ -2342,7 +2342,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "BW-867 Limpiaparabrisas Multifuncional Híbrido Premium | LELION. Descubre el LELION BW-867, un limpiaparabrisas multifuncional híbrido de primera calidad que combina la presión de los limpiaparabrisas tradicionales con la durabilidad de las escobillas de haz. 22 adaptadores para una cobertura del 99%.",
       "specs": [
         "Modelo del producto: BW-867",
-        "Tamaño: 14\"- 28\"",
+        "Tamaño: 14-28\"",
         "Color: Negro",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -2357,7 +2357,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-867",
         "Categoría": "Escobilla Multifunción",
-        "Tamaño": "14\"- 28\"",
+        "Tamaño": "14-28\"",
         "Color": "Negro",
         "Aplicación": "BW-867 Limpiaparabrisas Multifuncional Híbrido Premium | LELION",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -2369,7 +2369,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Щетка стеклоочистителя BW-867 премиум-гибридная многофункциональная | LELION. Откройте для себя LELION BW-867, премиальный гибридный многофункциональный дворник, сочетающий давление традиционных дворников с долговечностью бескаркасных щеток. 22 адаптера для покрытия 99% автомобилей.",
       "specs": [
         "Модель продукта: BW-867",
-        "Размер: 14\"- 28\"",
+        "Размер: 14-28\"",
         "Цвет: Черный",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -2384,7 +2384,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-867",
         "Категория": "Многофункциональный Стеклоочиститель",
-        "Размер": "14\"- 28\"",
+        "Размер": "14-28\"",
         "Цвет": "Черный",
         "Применяемость": "Щетка стеклоочистителя BW-867 премиум-гибридная многофункциональная | LELION",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -2396,7 +2396,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Lame d'essuie-glace hybride multifonction haut de gamme BW-867 | LELION. Découvrez le LELION BW-867, une lame d’essuie-glace hybride multifonctionnelle haut de gamme combinant la pression des essuie-glaces traditionnels avec la durabilité des pales à faisceau. 22 adaptateurs pour une couverture de 99 %.",
       "specs": [
         "Modèle du produit: BW-867",
-        "Taille: 14\"- 28\"",
+        "Taille: 14-28\"",
         "Couleur: Noir",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -2411,7 +2411,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-867",
         "Catégorie": "Balai Multifonction",
-        "Taille": "14\"- 28\"",
+        "Taille": "14-28\"",
         "Couleur": "Noir",
         "Application": "Lame d'essuie-glace hybride multifonction haut de gamme BW-867 | LELION",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -2423,7 +2423,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "BW-867 Premium Hybrid Multifunktionales Wischerblatt | LELION. Entdecken Sie die LELION BW-867, eine hochwertige hybride multifunktionale Wischerklinge, die den Druck herkömmlicher Scheibenwischer mit der Haltbarkeit von Strahlblättern verbindet. 22 Adapter für 99 % Abdeckung.",
       "specs": [
         "Produktmodell: BW-867",
-        "Größe: 14\"- 28\"",
+        "Größe: 14-28\"",
         "Farbe: Schwarz",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -2438,7 +2438,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-867",
         "Kategorie": "Multifunktions-Wischerblatt",
-        "Größe": "14\"- 28\"",
+        "Größe": "14-28\"",
         "Farbe": "Schwarz",
         "Fahrzeuganwendung": "BW-867 Premium Hybrid Multifunktionales Wischerblatt | LELION",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -2450,7 +2450,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "BW-867高级混合多功能雨刷片 | LELION。发现 LELION BW-867，这是一款高端混合多功能雨刷片，将传统雨刷的压力与无骨雨刷的耐用性结合。配备 22 个适配器，覆盖率 99%。",
       "specs": [
         "产品型号：BW-867",
-        "尺寸：14\"- 28\"",
+        "尺寸：14-28\"",
         "颜色：黑色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -2465,7 +2465,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-867",
         "分类": "多功能雨刮片",
-        "尺寸": "14\"- 28\"",
+        "尺寸": "14-28\"",
         "颜色": "黑色",
         "适用车型": "BW-867高级混合多功能雨刷片 | LELION",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -4260,7 +4260,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Limpiaparabrisas de coche - Ningbo Zhenhai Bowang Auto Parts Co., Ltd. Descubra los limpiaparabrisas de alta calidad de Ningbo Zhenhai Bowang Auto Parts Co., Ltd. Nuestros productos garantizan una visión clara durante los días de lluvia.",
       "specs": [
         "Modelo del producto: BW-866",
-        "Tamaño: 12\" 13\" 14\" 15\" 16\" 17\" 18\" 19\" 20\" 21\" 22\" 23\" 24\" 25\" 26\" 27\" 28\"",
+        "Tamaño: 14-28\"",
         "Color: Negro",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -4275,7 +4275,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-866",
         "Categoría": "Escobilla Multifunción",
-        "Tamaño": "12\" 13\" 14\" 15\" 16\" 17\" 18\" 19\" 20\" 21\" 22\" 23\" 24\" 25\" 26\" 27\" 28\"",
+        "Tamaño": "14-28\"",
         "Color": "Negro",
         "Aplicación": "Limpiaparabrisas de coche - Ningbo Zhenhai Bowang Auto Parts Co., Ltd",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -4287,7 +4287,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Дворники для автомобилей - Ningbo Zhenhai Bowang Auto Parts Co., Ltd. Откройте для себя высококачественные автомобильные щетки стеклоочистителя от Ningbo Zhenhai Bowang Auto Parts Co., Ltd. Наши продукты обеспечивают четкий обзор в дождливую погоду.",
       "specs": [
         "Модель продукта: BW-866",
-        "Размер: 12\" 13\" 14\" 15\" 16\" 17\" 18\" 19\" 20\" 21\" 22\" 23\" 24\" 25\" 26\" 27\" 28\"",
+        "Размер: 14-28\"",
         "Цвет: Черный",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -4302,7 +4302,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-866",
         "Категория": "Многофункциональный Стеклоочиститель",
-        "Размер": "12\" 13\" 14\" 15\" 16\" 17\" 18\" 19\" 20\" 21\" 22\" 23\" 24\" 25\" 26\" 27\" 28\"",
+        "Размер": "14-28\"",
         "Цвет": "Черный",
         "Применяемость": "Дворники для автомобилей - Ningbo Zhenhai Bowang Auto Parts Co., Ltd",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -4314,7 +4314,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Essuie-Glace de Pare-Brise - Ningbo Zhenhai Bowang Auto Parts Co., Ltd. Découvrez des essuie-glaces de voiture de haute qualité de Ningbo Zhenhai Bowang Auto Parts Co., Ltd. Nos produits garantissent une vision claire pendant les jours de pluie.",
       "specs": [
         "Modèle du produit: BW-866",
-        "Taille: 12\" 13\" 14\" 15\" 16\" 17\" 18\" 19\" 20\" 21\" 22\" 23\" 24\" 25\" 26\" 27\" 28\"",
+        "Taille: 14-28\"",
         "Couleur: Noir",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -4329,7 +4329,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-866",
         "Catégorie": "Balai Multifonction",
-        "Taille": "12\" 13\" 14\" 15\" 16\" 17\" 18\" 19\" 20\" 21\" 22\" 23\" 24\" 25\" 26\" 27\" 28\"",
+        "Taille": "14-28\"",
         "Couleur": "Noir",
         "Application": "Essuie-Glace de Pare-Brise - Ningbo Zhenhai Bowang Auto Parts Co., Ltd",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -4341,7 +4341,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Scheibenwischer - Ningbo Zhenhai Bowang Auto Parts Co., Ltd. Entdecken Sie hochwertige Autoscheibenwischer von Ningbo Zhenhai Bowang Auto Parts Co., Ltd. Unsere Produkte sorgen bei Regentagen für klare Sicht.",
       "specs": [
         "Produktmodell: BW-866",
-        "Größe: 12\" 13\" 14\" 15\" 16\" 17\" 18\" 19\" 20\" 21\" 22\" 23\" 24\" 25\" 26\" 27\" 28\"",
+        "Größe: 14-28\"",
         "Farbe: Schwarz",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -4356,7 +4356,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-866",
         "Kategorie": "Multifunktions-Wischerblatt",
-        "Größe": "12\" 13\" 14\" 15\" 16\" 17\" 18\" 19\" 20\" 21\" 22\" 23\" 24\" 25\" 26\" 27\" 28\"",
+        "Größe": "14-28\"",
         "Farbe": "Schwarz",
         "Fahrzeuganwendung": "Scheibenwischer - Ningbo Zhenhai Bowang Auto Parts Co., Ltd",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -4368,7 +4368,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "挡风玻璃雨刮 - 宁波镇海博王汽车配件有限公司。发现宁波镇海博王汽车零部件有限公司的高品质汽车挡风玻璃雨刷。我们的产品确保雨天驾驶视野清晰。",
       "specs": [
         "产品型号：BW-866",
-        "尺寸：12\" 13\" 14\" 15\" 16\" 17\" 18\" 19\" 20\" 21\" 22\" 23\" 24\" 25\" 26\" 27\" 28\"",
+        "尺寸：14-28\"",
         "颜色：黑色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -4383,7 +4383,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-866",
         "分类": "多功能雨刮片",
-        "尺寸": "12\" 13\" 14\" 15\" 16\" 17\" 18\" 19\" 20\" 21\" 22\" 23\" 24\" 25\" 26\" 27\" 28\"",
+        "尺寸": "14-28\"",
         "颜色": "黑色",
         "适用车型": "挡风玻璃雨刮 - 宁波镇海博王汽车配件有限公司",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -4397,7 +4397,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Limpiaparabrisas multifuncionales de colores | Estilo de coche vibrante | LELION. Añade un toque de color a tu experiencia de conducción. Los coloridos limpiaparabrisas multifuncionales de LELION combinan un rendimiento de limpieza de primera calidad con un estilo vibrante. 99% de cobertura con adaptadores fáciles.",
       "specs": [
         "Modelo del producto: BW-842",
-        "Tamaño: 14\"- 28\"",
+        "Tamaño: 14-28\"",
         "Color: Color",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -4412,7 +4412,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-842",
         "Categoría": "Escobilla de Color",
-        "Tamaño": "14\"- 28\"",
+        "Tamaño": "14-28\"",
         "Color": "Color",
         "Aplicación": "Limpiaparabrisas multifuncionales de colores | Estilo de coche vibrante | LELION",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -4424,7 +4424,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Цветные многофункциональные дворники | Яркий стиль для автомобиля | LELION. Добавьте ярких красок в свой опыт вождения. Многофункциональные цветные щетки LELION сочетают премиальную производительность очистки с ярким стилем. 99% покрытия с легкими адаптерами.",
       "specs": [
         "Модель продукта: BW-842",
-        "Размер: 14\"- 28\"",
+        "Размер: 14-28\"",
         "Цвет: Цвет",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -4439,7 +4439,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-842",
         "Категория": "Цветная щетка",
-        "Размер": "14\"- 28\"",
+        "Размер": "14-28\"",
         "Цвет": "Цвет",
         "Применяемость": "Цветные многофункциональные дворники | Яркий стиль для автомобиля | LELION",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -4451,7 +4451,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Lames d'Essuie-Glace Colorées Multifonctions | Style Auto Vibrant | LELION. Ajoutez une touche de couleur à votre expérience de conduite. Les essuie-glaces multifonctionnels et colorés de LELION combinent des performances de nettoyage haut de gamme avec un style éclatant. Couverture à 99 % avec des adaptateurs faciles.",
       "specs": [
         "Modèle du produit: BW-842",
-        "Taille: 14\"- 28\"",
+        "Taille: 14-28\"",
         "Couleur: Couleur",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -4466,7 +4466,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-842",
         "Catégorie": "Balai Coloré",
-        "Taille": "14\"- 28\"",
+        "Taille": "14-28\"",
         "Couleur": "Couleur",
         "Application": "Lames d'Essuie-Glace Colorées Multifonctions | Style Auto Vibrant | LELION",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -4478,7 +4478,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Bunte Multifunktionale Wischerblätter | Lebhafte Auto-Styling | LELION. Fügen Sie Ihrer Fahrerfahrung einen Farbtupfer hinzu. LELIONs bunte, multifunktionale Scheibenwischer verbinden erstklassige Wischleistung mit lebendigem Stil. 99 % Abdeckung mit einfachen Adaptern.",
       "specs": [
         "Produktmodell: BW-842",
-        "Größe: 14\"- 28\"",
+        "Größe: 14-28\"",
         "Farbe: Farbe",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -4493,7 +4493,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-842",
         "Kategorie": "Farbiges Wischerblatt",
-        "Größe": "14\"- 28\"",
+        "Größe": "14-28\"",
         "Farbe": "Farbe",
         "Fahrzeuganwendung": "Bunte Multifunktionale Wischerblätter | Lebhafte Auto-Styling | LELION",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -4505,7 +4505,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "多彩多功能雨刮片 | 充满活力的汽车造型 | LELION。为您的驾驶体验增添一抹色彩。LELION 彩色多功能雨刷结合了优质擦拭性能和鲜艳风格。99% 覆盖率，配有简便适配器。",
       "specs": [
         "产品型号：BW-842",
-        "尺寸：14\"- 28\"",
+        "尺寸：14-28\"",
         "颜色：颜色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -4520,7 +4520,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-842",
         "分类": "彩色雨刮片",
-        "尺寸": "14\"- 28\"",
+        "尺寸": "14-28\"",
         "颜色": "颜色",
         "适用车型": "多彩多功能雨刮片 | 充满活力的汽车造型 | LELION",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -5906,7 +5906,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Escobilla de limpiaparabrisas híbrida BW-808 Silver Edition adaptada al brazo de limpiaparabrisas con gancho en U. Limpiaparabrisas híbrido BW-808 plateado con estructura de tres secciones y cubierta aerodinámica. Diseñado para brazos de gancho en U, ofrece un rendimiento suave, silencioso y sin rayas para el suministro mayorista y OEM.",
       "specs": [
         "Modelo del producto: BW-808",
-        "Tamaño: 14\"- 28\"",
+        "Tamaño: 14-28\"",
         "Color: Plateado",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -5921,7 +5921,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-808",
         "Categoría": "Escobilla Híbrida",
-        "Tamaño": "14\"- 28\"",
+        "Tamaño": "14-28\"",
         "Color": "Plateado",
         "Aplicación": "Escobilla de limpiaparabrisas híbrida BW-808 Silver Edition adaptada al brazo de limpiaparabrisas con gancho en U",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -5933,7 +5933,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Гибридная щетка стеклоочистителя BW-808 Silver Edition, подходит для крючковой рычаговой щетки. Гибридная серебристая щетка BW-808 с трехсекционной структурой и аэродинамическим кожухом. Предназначена для рычагов типа U-крюк, обеспечивает плавную, тихую работу без полос, для оптовых и OEM поставок.",
       "specs": [
         "Модель продукта: BW-808",
-        "Размер: 14\"- 28\"",
+        "Размер: 14-28\"",
         "Цвет: Серебристый",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -5948,7 +5948,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-808",
         "Категория": "Гибридный Стеклоочиститель",
-        "Размер": "14\"- 28\"",
+        "Размер": "14-28\"",
         "Цвет": "Серебристый",
         "Применяемость": "Гибридная щетка стеклоочистителя BW-808 Silver Edition, подходит для крючковой рычаговой щетки",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -5960,7 +5960,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Essuie-glace hybride BW-808 Édition Argent Compatible avec bras d'essuie-glace en forme de U. Lame d'essuie-glace hybride argent BW-808 avec structure en trois sections et cache aérodynamique. Conçue pour les bras en U, offrant une performance fluide, silencieuse et sans traces pour la vente en gros et la fourniture OEM.",
       "specs": [
         "Modèle du produit: BW-808",
-        "Taille: 14\"- 28\"",
+        "Taille: 14-28\"",
         "Couleur: Argenté",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -5975,7 +5975,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-808",
         "Catégorie": "Balai Hybride",
-        "Taille": "14\"- 28\"",
+        "Taille": "14-28\"",
         "Couleur": "Argenté",
         "Application": "Essuie-glace hybride BW-808 Édition Argent Compatible avec bras d'essuie-glace en forme de U",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -5987,7 +5987,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Hybrid-Wischerblatt BW-808 Silber Edition passend für U-Haken Wischerarm. BW-808 Silber Hybrid-Scheibenwischerblatt mit Dreiteiliger Struktur und aerodynamischer Abdeckung. Entwickelt für U-Haken-Arme, bietet glatte, geräuscharme und streifenfreie Leistung für Großhandel und OEM-Lieferung.",
       "specs": [
         "Produktmodell: BW-808",
-        "Größe: 14\"- 28\"",
+        "Größe: 14-28\"",
         "Farbe: Silber",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -6002,7 +6002,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-808",
         "Kategorie": "Hybrid-Wischerblatt",
-        "Größe": "14\"- 28\"",
+        "Größe": "14-28\"",
         "Farbe": "Silber",
         "Fahrzeuganwendung": "Hybrid-Wischerblatt BW-808 Silber Edition passend für U-Haken Wischerarm",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -6014,7 +6014,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "混合雨刮片 BW-808 银色版 适用于U型雨刮臂。BW-808银色混合雨刷刀片，三段结构和空气动力学罩。专为U型钩臂设计，提供顺畅、安静且无痕迹的性能，适用于批发和原厂供应。",
       "specs": [
         "产品型号：BW-808",
-        "尺寸：14\"- 28\"",
+        "尺寸：14-28\"",
         "颜色：银色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -6029,7 +6029,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-808",
         "分类": "混合雨刮片",
-        "尺寸": "14\"- 28\"",
+        "尺寸": "14-28\"",
         "颜色": "银色",
         "适用车型": "混合雨刮片 BW-808 银色版 适用于U型雨刮臂",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -6043,7 +6043,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Accesorios para automóviles Limpiaparabrisas BW-405. Mejora tu visibilidad con el set de escobillas de limpiaparabrisas LELION Classic (12\"-28\"). Calidad OEM, acero galvanizado, caucho natural de primera calidad, silencioso y duradero. Ajuste universal, fácil instalación, warran de 6 meses",
       "specs": [
         "Modelo del producto: BW-405",
-        "Tamaño: 14-28”",
+        "Tamaño: 14-28\"",
         "Color: Negro",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -6058,7 +6058,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-405",
         "Categoría": "Escobilla de Marco",
-        "Tamaño": "14-28”",
+        "Tamaño": "14-28\"",
         "Color": "Negro",
         "Aplicación": "LELION Accesorios para automóviles Limpiaparabrisas BW-405",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -6070,7 +6070,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Автомобильные аксессуары LELION, щетки стеклоочистителя рамочного типа BW-405. Улучшите видимость с набором щеток LELION Classic Frame (12\"–28\"). Качество OEM, оцинкованная сталь, премиальная натуральная резина, тихие и долговечные. Универсальная установка, легкая установка, гарантия 6 месяцев.",
       "specs": [
         "Модель продукта: BW-405",
-        "Размер: 14-28”",
+        "Размер: 14-28\"",
         "Цвет: Черный",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -6085,7 +6085,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-405",
         "Категория": "Каркасная щетка",
-        "Размер": "14-28”",
+        "Размер": "14-28\"",
         "Цвет": "Черный",
         "Применяемость": "Автомобильные аксессуары LELION, щетки стеклоочистителя рамочного типа BW-405",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -6097,7 +6097,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Accessoires Auto Cadre de pare-brise Essuie-glaces BW-405. Améliorez votre visibilité avec le jeu de lames d'essuie-glace à cadre classique LELION (12\"–28\"). Qualité OEM, acier galvanisé, caoutchouc naturel de haute qualité, silencieuse et durable. Ajustement universel, installation facile, garantie de 6 mois.",
       "specs": [
         "Modèle du produit: BW-405",
-        "Taille: 14-28”",
+        "Taille: 14-28\"",
         "Couleur: Noir",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -6112,7 +6112,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-405",
         "Catégorie": "Balai à Armature",
-        "Taille": "14-28”",
+        "Taille": "14-28\"",
         "Couleur": "Noir",
         "Application": "LELION Accessoires Auto Cadre de pare-brise Essuie-glaces BW-405",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -6124,7 +6124,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Autozubehör Windschutzscheiben-Rahmen Wischerblätter BW-405. Verbessern Sie Ihre Sicht mit dem LELION Classic Frame Wischerblatt-Set (12\"–28\"). OEM-Qualität, verzinkter Stahl, hochwertiger Naturgummi, leise und langlebig. Universelle Passform, einfache Installation, 6 Monate Garantie.",
       "specs": [
         "Produktmodell: BW-405",
-        "Größe: 14-28”",
+        "Größe: 14-28\"",
         "Farbe: Schwarz",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -6139,7 +6139,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-405",
         "Kategorie": "Rahmenwischerblatt",
-        "Größe": "14-28”",
+        "Größe": "14-28\"",
         "Farbe": "Schwarz",
         "Fahrzeuganwendung": "LELION Autozubehör Windschutzscheiben-Rahmen Wischerblätter BW-405",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -6151,7 +6151,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION汽车配件挡风玻璃框雨刮片 BW-405。用LELION Classic Frame雨刷刀片套装（12“-28”）提升视野。原厂质量，镀锌钢，优质天然橡胶，安静耐用。通用贴合，安装简便，6个月防水",
       "specs": [
         "产品型号：BW-405",
-        "尺寸：14-28”",
+        "尺寸：14-28\"",
         "颜色：黑色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -6166,7 +6166,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-405",
         "分类": "有骨雨刮片",
-        "尺寸": "14-28”",
+        "尺寸": "14-28\"",
         "颜色": "黑色",
         "适用车型": "LELION汽车配件挡风玻璃框雨刮片 BW-405",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -7961,7 +7961,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Tipo de personalización Escobilla de limpiaparabrisas azul Limpiaparabrisas universal. LELION escobilla limpiaparabrisas de haz azul de alta visibilidad con gancho en U 9x3/9x4 de ajuste rápido, goma recubierta de grafito, alerón aerodinámico de bajo ruido, tamaños de 12 a 26 pulgadas, más de 500 k de durabilidad.",
       "specs": [
         "Modelo del producto: BW-802-Blue",
-        "Tamaño: 14\"- 28\"",
+        "Tamaño: 14-28\"",
         "Color: Azul",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -7976,7 +7976,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-802-Blue",
         "Categoría": "Escobilla de Color",
-        "Tamaño": "14\"- 28\"",
+        "Tamaño": "14-28\"",
         "Color": "Azul",
         "Aplicación": "LELION Tipo de personalización Escobilla de limpiaparabrisas azul Limpiaparabrisas universal",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -7988,7 +7988,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Настраиваемая синяя щетка универсальная щетка для лобового стекла. Щетка LELION с высокой видимостью синего цвета для крюка U 9x3/9x4, быстрая установка, резина с графитовым покрытием, аэродинамический бесшумный спойлер, размеры 12–26 дюймов, долговечность до 500 000 протирок.",
       "specs": [
         "Модель продукта: BW-802-Blue",
-        "Размер: 14\"- 28\"",
+        "Размер: 14-28\"",
         "Цвет: Синий",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -8003,7 +8003,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-802-Blue",
         "Категория": "Цветная щетка",
-        "Размер": "14\"- 28\"",
+        "Размер": "14-28\"",
         "Цвет": "Синий",
         "Применяемость": "LELION Настраиваемая синяя щетка универсальная щетка для лобового стекла",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -8015,7 +8015,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Lame d'essuie-glace universelle de type personnalisé bleue pour pare-brise. Lame d'essuie-glace à faisceau bleu haute visibilité LELION avec U-Hook 9x3/9x4, caoutchouc revêtu de graphite, spoiler aérodynamique à faible bruit, tailles 12–26 pouces, durabilité 500k passages.",
       "specs": [
         "Modèle du produit: BW-802-Blue",
-        "Taille: 14\"- 28\"",
+        "Taille: 14-28\"",
         "Couleur: Bleu",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -8030,7 +8030,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-802-Blue",
         "Catégorie": "Balai Coloré",
-        "Taille": "14\"- 28\"",
+        "Taille": "14-28\"",
         "Couleur": "Bleu",
         "Application": "LELION Lame d'essuie-glace universelle de type personnalisé bleue pour pare-brise",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -8042,7 +8042,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Anpassungstyp Blaue Wischerblätter Universeller Scheibenwischer. LELION hochsichtbares blaues Wischerblatt mit U-Haken 9x3/9x4 Schnellmontage, grafitbeschichteter Gummi, aerodynamischer geräuscharmer Spoiler, Größen 12–26 Zoll, 500.000 Wischdauer.",
       "specs": [
         "Produktmodell: BW-802-Blue",
-        "Größe: 14\"- 28\"",
+        "Größe: 14-28\"",
         "Farbe: Blau",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -8057,7 +8057,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-802-Blue",
         "Kategorie": "Farbiges Wischerblatt",
-        "Größe": "14\"- 28\"",
+        "Größe": "14-28\"",
         "Farbe": "Blau",
         "Fahrzeuganwendung": "LELION Anpassungstyp Blaue Wischerblätter Universeller Scheibenwischer",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -8069,7 +8069,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION 定制款蓝色雨刷片 通用挡风玻璃雨刷。LELION 高可见度蓝光束雨刷叶片，配备 U-Hook 9x3/9x4 快速安装，石墨涂层橡胶，空气动力学低噪扰流板，尺寸 12–26 英寸，擦拭耐久性 500k。",
       "specs": [
         "产品型号：BW-802-Blue",
-        "尺寸：14\"- 28\"",
+        "尺寸：14-28\"",
         "颜色：蓝色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -8084,7 +8084,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-802-Blue",
         "分类": "彩色雨刮片",
-        "尺寸": "14\"- 28\"",
+        "尺寸": "14-28\"",
         "颜色": "蓝色",
         "适用车型": "LELION 定制款蓝色雨刷片 通用挡风玻璃雨刷",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -8098,7 +8098,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Tipo de personalización Escobilla limpiaparabrisas verde Limpiaparabrisas universal. LELION escobilla limpiaparabrisas DE gancho EN U verde DE alta visibilidad (12\"–26\"). Goma recubierta de grafito, limpieza silenciosa para todas las estaciones, más de 500k pruebas de durabilidad, venta al por mayor de OEM, instalación rápida.",
       "specs": [
         "Modelo del producto: BW-861-Green",
-        "Tamaño: 14\"- 28\"",
+        "Tamaño: 14-28\"",
         "Color: Verde",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -8113,7 +8113,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-861-Green",
         "Categoría": "Escobilla de Color",
-        "Tamaño": "14\"- 28\"",
+        "Tamaño": "14-28\"",
         "Color": "Verde",
         "Aplicación": "LELION Tipo de personalización Escobilla limpiaparabrisas verde Limpiaparabrisas universal",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -8125,7 +8125,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Настраиваемая зеленая щетка универсальная щетка для лобового стекла. Щетка LELION с высокой видимостью зеленого цвета для крюка U (12\"–26\"). Резина с графитовым покрытием, тихая всесезонная очистка, прочность до 500 000 протирок, OEM опт, быстрая установка.",
       "specs": [
         "Модель продукта: BW-861-Green",
-        "Размер: 14\"- 28\"",
+        "Размер: 14-28\"",
         "Цвет: Зеленый",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -8140,7 +8140,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-861-Green",
         "Категория": "Цветная щетка",
-        "Размер": "14\"- 28\"",
+        "Размер": "14-28\"",
         "Цвет": "Зеленый",
         "Применяемость": "LELION Настраиваемая зеленая щетка универсальная щетка для лобового стекла",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -8152,7 +8152,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Lame d'essuie-glace universelle de type personnalisé verte pour pare-brise. Lame d'essuie-glace à faisceau vert haute visibilité LELION U-Hook (12\"–26\"). Caoutchouc revêtu de graphite, essuyage silencieux toutes saisons, tests de durabilité 500k, vente en gros OEM, installation rapide.",
       "specs": [
         "Modèle du produit: BW-861-Green",
-        "Taille: 14\"- 28\"",
+        "Taille: 14-28\"",
         "Couleur: Vert",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -8167,7 +8167,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-861-Green",
         "Catégorie": "Balai Coloré",
-        "Taille": "14\"- 28\"",
+        "Taille": "14-28\"",
         "Couleur": "Vert",
         "Application": "LELION Lame d'essuie-glace universelle de type personnalisé verte pour pare-brise",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -8179,7 +8179,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Anpassungstyp Grüne Wischerblätter Universeller Scheibenwischer. LELION grün hochsichtbares U-Haken Wischerblatt (12\"–26\"). Grafitbeschichteter Gummi, leises Allwetterwischen, 500.000 Haltbarkeitstests, OEM-Großhandel, schnelle Montage.",
       "specs": [
         "Produktmodell: BW-861-Green",
-        "Größe: 14\"- 28\"",
+        "Größe: 14-28\"",
         "Farbe: Grün",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -8194,7 +8194,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-861-Green",
         "Kategorie": "Farbiges Wischerblatt",
-        "Größe": "14\"- 28\"",
+        "Größe": "14-28\"",
         "Farbe": "Grün",
         "Fahrzeuganwendung": "LELION Anpassungstyp Grüne Wischerblätter Universeller Scheibenwischer",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -8206,7 +8206,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION 定制款绿色雨刷片 通用挡风玻璃雨刷。LELION 绿色高可见度U型钩梁雨刷刀片（12英寸–26英寸）。石墨涂层橡胶，全季节静音，50万耐久测试，原厂批发，安装快速。",
       "specs": [
         "产品型号：BW-861-Green",
-        "尺寸：14\"- 28\"",
+        "尺寸：14-28\"",
         "颜色：绿色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -8221,7 +8221,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-861-Green",
         "分类": "彩色雨刮片",
-        "尺寸": "14\"- 28\"",
+        "尺寸": "14-28\"",
         "颜色": "绿色",
         "适用车型": "LELION 定制款绿色雨刷片 通用挡风玻璃雨刷",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -8235,7 +8235,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Tipo de personalización Limpiaparabrisas universal de escobilla púrpura. LELION escobilla limpiaparabrisas DE alta visibilidad morada para brazos U-Hook 9x3/9x4. Caucho recubierto de grafito, claridad silenciosa para todas las estaciones. Tamaños 12\"-26\", probadas 500.000 toallitas. Solicite una muestra morada hoy mismo.",
       "specs": [
         "Modelo del producto: BW-802-Purple",
-        "Tamaño: 14\"- 28\"",
+        "Tamaño: 14-28\"",
         "Color: Morado",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -8250,7 +8250,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-802-Purple",
         "Categoría": "Escobilla de Color",
-        "Tamaño": "14\"- 28\"",
+        "Tamaño": "14-28\"",
         "Color": "Morado",
         "Aplicación": "LELION Tipo de personalización Limpiaparabrisas universal de escobilla púrpura",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -8262,7 +8262,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Настраиваемая фиолетовая щетка универсальная щетка для лобового стекла. Щетка LELION с высокой видимостью фиолетового цвета для крюков U 9x3/9x4. Резина с графитовым покрытием, тихая всесезонная очистка. Размеры 12\"-26\", испытано на 500 000 протирок. Запросите фиолетовый образец сегодня.",
       "specs": [
         "Модель продукта: BW-802-Purple",
-        "Размер: 14\"- 28\"",
+        "Размер: 14-28\"",
         "Цвет: Фиолетовый",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -8277,7 +8277,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-802-Purple",
         "Категория": "Цветная щетка",
-        "Размер": "14\"- 28\"",
+        "Размер": "14-28\"",
         "Цвет": "Фиолетовый",
         "Применяемость": "LELION Настраиваемая фиолетовая щетка универсальная щетка для лобового стекла",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -8289,7 +8289,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Lame d'essuie-glace universelle de type personnalisé violette pour pare-brise. LELION lame d'essuie-glace à faisceau haute visibilité violette pour bras en U 9x3/9x4. Caoutchouc revêtu de graphite, performance silencieuse toute saison. Tailles 12\"-26\", testée à 500 000 essuyages. Demandez un échantillon violet dès aujourd'hui.",
       "specs": [
         "Modèle du produit: BW-802-Purple",
-        "Taille: 14\"- 28\"",
+        "Taille: 14-28\"",
         "Couleur: Violet",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -8304,7 +8304,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-802-Purple",
         "Catégorie": "Balai Coloré",
-        "Taille": "14\"- 28\"",
+        "Taille": "14-28\"",
         "Couleur": "Violet",
         "Application": "LELION Lame d'essuie-glace universelle de type personnalisé violette pour pare-brise",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -8316,7 +8316,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Anpassungstyp Lila Wischerblätter Universeller Scheibenwischer. LELION lila Sichtbarkeits-Balken-Wischerblatt für U-Haken 9x3/9x4 Arme. Graphitbeschichtetes Gummi, leise, klare Leistung bei allen Jahreszeiten. Größen 12\"-26\", getestet auf 500.000 Wischvorgänge. Fordern Sie noch heute ein lila Muster an.",
       "specs": [
         "Produktmodell: BW-802-Purple",
-        "Größe: 14\"- 28\"",
+        "Größe: 14-28\"",
         "Farbe: Lila",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -8331,7 +8331,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-802-Purple",
         "Kategorie": "Farbiges Wischerblatt",
-        "Größe": "14\"- 28\"",
+        "Größe": "14-28\"",
         "Farbe": "Lila",
         "Fahrzeuganwendung": "LELION Anpassungstyp Lila Wischerblätter Universeller Scheibenwischer",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -8343,7 +8343,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION 定制款紫色雨刷片 通用挡风玻璃雨刷。LELION紫色高可见性U型钩9x3/9x4臂式无骨雨刷。石墨涂层橡胶，安静全季节清晰。尺寸12\"-26\"，经测试可擦拭500,000次。今天就可申请紫色样品。",
       "specs": [
         "产品型号：BW-802-Purple",
-        "尺寸：14\"- 28\"",
+        "尺寸：14-28\"",
         "颜色：紫色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -8358,7 +8358,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-802-Purple",
         "分类": "彩色雨刮片",
-        "尺寸": "14\"- 28\"",
+        "尺寸": "14-28\"",
         "颜色": "紫色",
         "适用车型": "LELION 定制款紫色雨刷片 通用挡风玻璃雨刷",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -8372,7 +8372,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Tipo de personalización Escobilla de limpiaparabrisas amarilla Limpiaparabrisas universal. Limpiaparabrisas de haz de gancho en U amarillo LELION: goma recubierta de grafito con más de 500.000 toallitas, cobertura de 12–26 pulgadas, se adapta a los brazos de gancho en U 9x3/9x4, instalación rápida, rendimiento silencioso sin rayas, color y logotipo personalizados.",
       "specs": [
         "Modelo del producto: BW-802-Yellow",
-        "Tamaño: 14\"- 28\"",
+        "Tamaño: 14-28\"",
         "Color: Amarillo",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -8387,7 +8387,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-802-Yellow",
         "Categoría": "Escobilla de Color",
-        "Tamaño": "14\"- 28\"",
+        "Tamaño": "14-28\"",
         "Color": "Amarillo",
         "Aplicación": "LELION Tipo de personalización Escobilla de limpiaparabrisas amarilla Limpiaparabrisas universal",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -8399,7 +8399,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Настраиваемая желтая щетка универсальная щетка для лобового стекла. Щетка LELION желтого цвета для крюка U: резина с графитовым покрытием, до 500 000 протирок, покрытия от 12 до 26 дюймов, подходит для крюков U 9x3/9x4, быстрая установка, тихая без полос, индивидуальный цвет и логотип.",
       "specs": [
         "Модель продукта: BW-802-Yellow",
-        "Размер: 14\"- 28\"",
+        "Размер: 14-28\"",
         "Цвет: Желтый",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -8414,7 +8414,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-802-Yellow",
         "Категория": "Цветная щетка",
-        "Размер": "14\"- 28\"",
+        "Размер": "14-28\"",
         "Цвет": "Желтый",
         "Применяемость": "LELION Настраиваемая желтая щетка универсальная щетка для лобового стекла",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -8426,7 +8426,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Lame d'essuie-glace universelle de type personnalisé jaune pour pare-brise. LELION essuie-glace à faisceau jaune pour crochets en U : caoutchouc revêtu de graphite, testé à 500 000 essuyages, couverture de 12 à 26 pouces, compatible avec bras en U 9x3/9x4, installation rapide, performance silencieuse sans traces, couleur et logo personnalisés.",
       "specs": [
         "Modèle du produit: BW-802-Yellow",
-        "Taille: 14\"- 28\"",
+        "Taille: 14-28\"",
         "Couleur: Jaune",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -8441,7 +8441,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-802-Yellow",
         "Catégorie": "Balai Coloré",
-        "Taille": "14\"- 28\"",
+        "Taille": "14-28\"",
         "Couleur": "Jaune",
         "Application": "LELION Lame d'essuie-glace universelle de type personnalisé jaune pour pare-brise",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -8453,7 +8453,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Anpassungstyp Gelbe Wischerblätter Universeller Scheibenwischer. LELION gelber U-Haken-Balkenwischer: Graphitbeschichtetes Gummi, bewertet für 500.000 Wischvorgänge, 12–26 Zoll Abdeckung, passend für U-Haken 9x3/9x4 Arme, schnelle Montage, leise, streifenfreie Leistung, individuelle Farbe & Logo.",
       "specs": [
         "Produktmodell: BW-802-Yellow",
-        "Größe: 14\"- 28\"",
+        "Größe: 14-28\"",
         "Farbe: Gelb",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -8468,7 +8468,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-802-Yellow",
         "Kategorie": "Farbiges Wischerblatt",
-        "Größe": "14\"- 28\"",
+        "Größe": "14-28\"",
         "Farbe": "Gelb",
         "Fahrzeuganwendung": "LELION Anpassungstyp Gelbe Wischerblätter Universeller Scheibenwischer",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -8480,7 +8480,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION 定制款黄色雨刷片 通用挡风玻璃雨刷。LELION黄色U型钩无骨雨刷：石墨涂层橡胶，可擦拭500,000次，覆盖12–26英寸，适配U型钩9x3/9x4臂，快速安装，安静无条痕性能，自定义颜色和标志。",
       "specs": [
         "产品型号：BW-802-Yellow",
-        "尺寸：14\"- 28\"",
+        "尺寸：14-28\"",
         "颜色：黄色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -8495,7 +8495,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-802-Yellow",
         "分类": "彩色雨刮片",
-        "尺寸": "14\"- 28\"",
+        "尺寸": "14-28\"",
         "颜色": "黄色",
         "适用车型": "LELION 定制款黄色雨刷片 通用挡风玻璃雨刷",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -8646,7 +8646,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Factory Al por mayor Coche Limpiaparabrisas Limpiaparabrisas Autobuses Limpiaparabrisas delantero OEM Limpiaparabrisas multitamaño. Cuchillas de limpiaparabrisas de autobús",
       "specs": [
         "Modelo del producto: BW-904",
-        "Tamaño: 32\"",
+        "Tamaño: 28\"30\"31\"32\"40",
         "Color: Negro",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -8661,7 +8661,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-904",
         "Categoría": "Escobilla para Autobús y Camión",
-        "Tamaño": "32\"",
+        "Tamaño": "28\"30\"31\"32\"40",
         "Color": "Negro",
         "Aplicación": "LELION Factory Al por mayor Coche Limpiaparabrisas Limpiaparabrisas Autobuses Limpiaparabrisas delantero OEM Limpiaparabrisas multitamaño",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -8673,7 +8673,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Заводская оптовая продажа щеток для переднего стекла автобусов Несколько размеров. Щетки для автобусов",
       "specs": [
         "Модель продукта: BW-904",
-        "Размер: 32\"",
+        "Размер: 28\"30\"31\"32\"40",
         "Цвет: Черный",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -8688,7 +8688,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-904",
         "Категория": "Щетка для автобусов и грузовиков",
-        "Размер": "32\"",
+        "Размер": "28\"30\"31\"32\"40",
         "Цвет": "Черный",
         "Применяемость": "LELION Заводская оптовая продажа щеток для переднего стекла автобусов Несколько размеров",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -8700,7 +8700,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Vente en gros en usine Lames d'essuie-glace pour pare-brise de voiture Lames d'essuie-glace avant pour bus OEM Lames d'essuie-glace multi-tailles. Essuie-glaces pour bus",
       "specs": [
         "Modèle du produit: BW-904",
-        "Taille: 32\"",
+        "Taille: 28\"30\"31\"32\"40",
         "Couleur: Noir",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -8715,7 +8715,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-904",
         "Catégorie": "Balai Bus et Camion",
-        "Taille": "32\"",
+        "Taille": "28\"30\"31\"32\"40",
         "Couleur": "Noir",
         "Application": "LELION Vente en gros en usine Lames d'essuie-glace pour pare-brise de voiture Lames d'essuie-glace avant pour bus OEM Lames d'essuie-glace multi-tailles",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -8727,7 +8727,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Fabrik Großhandel Autoscheibenwischer-Lamellen Bus Frontwischer Lamellen OEM Multi-Size Wischer. Bus-Wischerblätter",
       "specs": [
         "Produktmodell: BW-904",
-        "Größe: 32\"",
+        "Größe: 28\"30\"31\"32\"40",
         "Farbe: Schwarz",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -8742,7 +8742,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-904",
         "Kategorie": "Bus- und LKW-Wischerblatt",
-        "Größe": "32\"",
+        "Größe": "28\"30\"31\"32\"40",
         "Farbe": "Schwarz",
         "Fahrzeuganwendung": "LELION Fabrik Großhandel Autoscheibenwischer-Lamellen Bus Frontwischer Lamellen OEM Multi-Size Wischer",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -8754,7 +8754,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION 工厂批发汽车挡风玻璃雨刷片 公交车前雨刷 OEM 多尺寸雨刷。巴士雨刷",
       "specs": [
         "产品型号：BW-904",
-        "尺寸：32\"",
+        "尺寸：28\"30\"31\"32\"40",
         "颜色：黑色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -8769,7 +8769,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-904",
         "分类": "巴士卡车雨刮片",
-        "尺寸": "32\"",
+        "尺寸": "28\"30\"31\"32\"40",
         "颜色": "黑色",
         "适用车型": "LELION 工厂批发汽车挡风玻璃雨刷片 公交车前雨刷 OEM 多尺寸雨刷",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -8783,7 +8783,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Limpiaparabrisas de coche sin marco Limpiaparabrisas delantero Limpiaparabrisas de color universal Limpiaparabrisas para coches. Limpiaparabrisas de color para coches",
       "specs": [
         "Modelo del producto: BW-861",
-        "Tamaño: 14\"- 28\"",
+        "Tamaño: 14-28\"",
         "Color: Rosa",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -8798,7 +8798,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-861",
         "Categoría": "Escobilla de Color",
-        "Tamaño": "14\"- 28\"",
+        "Tamaño": "14-28\"",
         "Color": "Rosa",
         "Aplicación": "LELION Limpiaparabrisas de coche sin marco Limpiaparabrisas delantero Limpiaparabrisas de color universal Limpiaparabrisas para coches",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -8810,7 +8810,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Бескаркасные щетки для автомобиля Передние универсальные щетки разных цветов для авто. Цветные щетки-дворники для автомобилей",
       "specs": [
         "Модель продукта: BW-861",
-        "Размер: 14\"- 28\"",
+        "Размер: 14-28\"",
         "Цвет: Розовый",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -8825,7 +8825,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-861",
         "Категория": "Цветная щетка",
-        "Размер": "14\"- 28\"",
+        "Размер": "14-28\"",
         "Цвет": "Розовый",
         "Применяемость": "LELION Бескаркасные щетки для автомобиля Передние универсальные щетки разных цветов для авто",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -8837,7 +8837,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Lames d'essuie-glace sans cadre pour pare-brise de voiture Lame d'essuie-glace avant Lames d'essuie-glace colorées universelles pour voitures. Essuie-glaces colorés pour voitures",
       "specs": [
         "Modèle du produit: BW-861",
-        "Taille: 14\"- 28\"",
+        "Taille: 14-28\"",
         "Couleur: Rose",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -8852,7 +8852,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-861",
         "Catégorie": "Balai Coloré",
-        "Taille": "14\"- 28\"",
+        "Taille": "14-28\"",
         "Couleur": "Rose",
         "Application": "LELION Lames d'essuie-glace sans cadre pour pare-brise de voiture Lame d'essuie-glace avant Lames d'essuie-glace colorées universelles pour voitures",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -8864,7 +8864,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Rahmenlose Autoscheibenwischer-Lamellen Frontwischer Universelle Farbige Wischerblätter für Autos. Farben Wischerblätter für Autos",
       "specs": [
         "Produktmodell: BW-861",
-        "Größe: 14\"- 28\"",
+        "Größe: 14-28\"",
         "Farbe: Rosa",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -8879,7 +8879,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-861",
         "Kategorie": "Farbiges Wischerblatt",
-        "Größe": "14\"- 28\"",
+        "Größe": "14-28\"",
         "Farbe": "Rosa",
         "Fahrzeuganwendung": "LELION Rahmenlose Autoscheibenwischer-Lamellen Frontwischer Universelle Farbige Wischerblätter für Autos",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -8891,7 +8891,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION 无骨汽车挡风玻璃雨刷片 前雨刷片 通用彩色雨刷片 适用于汽车。汽车彩色雨刷",
       "specs": [
         "产品型号：BW-861",
-        "尺寸：14\"- 28\"",
+        "尺寸：14-28\"",
         "颜色：粉色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -8906,7 +8906,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-861",
         "分类": "彩色雨刮片",
-        "尺寸": "14\"- 28\"",
+        "尺寸": "14-28\"",
         "颜色": "粉色",
         "适用车型": "LELION 无骨汽车挡风玻璃雨刷片 前雨刷片 通用彩色雨刷片 适用于汽车",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -12483,7 +12483,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Venta al por mayor Accesorios externos para automóviles U/J Hoja universal para limpiaparabrisas de invierno. Repuesto premium de posventa de LELION, un fabricante líder chino de limpiaparabrisas OEM/ODM. Precio directo de fábrica con logística de exportación global.",
       "specs": [
         "Modelo del producto: BW-891",
-        "Tamaño: 14-28”",
+        "Tamaño: 14-28\"",
         "Color: Negro",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -12498,7 +12498,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-891",
         "Categoría": "Escobilla para Nieve",
-        "Tamaño": "14-28”",
+        "Tamaño": "14-28\"",
         "Color": "Negro",
         "Aplicación": "LELION Venta al por mayor Accesorios externos para automóviles U/J Hoja universal para limpiaparabrisas de invierno",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -12510,7 +12510,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION оптом Внешние автомобильные аксессуары U/J Крючок Универсальные зимние щетки стеклоочистителя для снега. Премиальная вторичная замена от LELION, ведущего китайского производителя дворников OEM/ODM. Прямые цены от производителя с глобальной экспортной логистикой.",
       "specs": [
         "Модель продукта: BW-891",
-        "Размер: 14-28”",
+        "Размер: 14-28\"",
         "Цвет: Черный",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -12525,7 +12525,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-891",
         "Категория": "Зимняя щетка",
-        "Размер": "14-28”",
+        "Размер": "14-28\"",
         "Цвет": "Черный",
         "Применяемость": "LELION оптом Внешние автомобильные аксессуары U/J Крючок Универсальные зимние щетки стеклоочистителя для снега",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -12537,7 +12537,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Accessoires Externes de Voiture de Gros Balais d'essuie-glace universels d'hiver U/J Hook. Remplacement premium du marché secondaire par LELION, un fabricant OEM/ODM chinois leader en essuie-glaces. Prix directs d'usine avec logistique d'exportation mondiale.",
       "specs": [
         "Modèle du produit: BW-891",
-        "Taille: 14-28”",
+        "Taille: 14-28\"",
         "Couleur: Noir",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -12552,7 +12552,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-891",
         "Catégorie": "Balai Neige",
-        "Taille": "14-28”",
+        "Taille": "14-28\"",
         "Couleur": "Noir",
         "Application": "LELION Accessoires Externes de Voiture de Gros Balais d'essuie-glace universels d'hiver U/J Hook",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -12564,7 +12564,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Großhandel Auto externe Zubehör U/J Haken Universal Winter-Schnee-Wischerblätter. Premium Aftermarket-Ersatz von LELION, einem führenden chinesischen OEM/ODM Hersteller von Wischerblättern. Werksdirektpreis mit globaler Exportlogistik.",
       "specs": [
         "Produktmodell: BW-891",
-        "Größe: 14-28”",
+        "Größe: 14-28\"",
         "Farbe: Schwarz",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -12579,7 +12579,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-891",
         "Kategorie": "Schneewischer",
-        "Größe": "14-28”",
+        "Größe": "14-28\"",
         "Farbe": "Schwarz",
         "Fahrzeuganwendung": "LELION Großhandel Auto externe Zubehör U/J Haken Universal Winter-Schnee-Wischerblätter",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -12591,7 +12591,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION 批发汽车外部配件 U/J 钩通用冬季雪地雨刷片。LELION 提供的高端后市场替换产品，中国领先的 OEM/ODM 雨刷制造商。工厂直供价格，全球出口物流。",
       "specs": [
         "产品型号：BW-891",
-        "尺寸：14-28”",
+        "尺寸：14-28\"",
         "颜色：黑色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -12606,7 +12606,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-891",
         "分类": "雪地雨刮片",
-        "尺寸": "14-28”",
+        "尺寸": "14-28\"",
         "颜色": "黑色",
         "适用车型": "LELION 批发汽车外部配件 U/J 钩通用冬季雪地雨刷片",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -13306,7 +13306,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Al por mayor Limpiaparabrisas multifunción para nieve Limpiaparabrisas delantero Limpiaparabrisas de invierno. escobilla limpiaparabrisas invierno nieve",
       "specs": [
         "Modelo del producto: BW-892",
-        "Tamaño: 14-28”",
+        "Tamaño: 14-28\"",
         "Color: Negro",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -13321,7 +13321,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-892",
         "Categoría": "Escobilla para Nieve",
-        "Tamaño": "14-28”",
+        "Tamaño": "14-28\"",
         "Color": "Negro",
         "Aplicación": "LELION Al por mayor Limpiaparabrisas multifunción para nieve Limpiaparabrisas delantero Limpiaparabrisas de invierno",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -13333,7 +13333,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION оптовая продажа многофункциональных зимних щёток для снега для лобового стекла. щетка для снега и зимы",
       "specs": [
         "Модель продукта: BW-892",
-        "Размер: 14-28”",
+        "Размер: 14-28\"",
         "Цвет: Черный",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -13348,7 +13348,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-892",
         "Категория": "Зимняя щетка",
-        "Размер": "14-28”",
+        "Размер": "14-28\"",
         "Цвет": "Черный",
         "Применяемость": "LELION оптовая продажа многофункциональных зимних щёток для снега для лобового стекла",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -13360,7 +13360,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Balais d'essuie-glace multifonction pour neige, essuie-glace avant pour hiver. Balai d'essuie-glace hiver pour neige",
       "specs": [
         "Modèle du produit: BW-892",
-        "Taille: 14-28”",
+        "Taille: 14-28\"",
         "Couleur: Noir",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -13375,7 +13375,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-892",
         "Catégorie": "Balai Neige",
-        "Taille": "14-28”",
+        "Taille": "14-28\"",
         "Couleur": "Noir",
         "Application": "LELION Balais d'essuie-glace multifonction pour neige, essuie-glace avant pour hiver",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -13387,7 +13387,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION Großhandel Multifunktionales Schneewischerblatt Frontscheibe Winterwischerblätter. Schnee Winter Scheibenwischerblatt",
       "specs": [
         "Produktmodell: BW-892",
-        "Größe: 14-28”",
+        "Größe: 14-28\"",
         "Farbe: Schwarz",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -13402,7 +13402,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-892",
         "Kategorie": "Schneewischer",
-        "Größe": "14-28”",
+        "Größe": "14-28\"",
         "Farbe": "Schwarz",
         "Fahrzeuganwendung": "LELION Großhandel Multifunktionales Schneewischerblatt Frontscheibe Winterwischerblätter",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -13414,7 +13414,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "LELION 批发多功能雪地雨刷片 前风挡玻璃冬季雨刷。雪地冬季雨刷片",
       "specs": [
         "产品型号：BW-892",
-        "尺寸：14-28”",
+        "尺寸：14-28\"",
         "颜色：黑色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -13429,7 +13429,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-892",
         "分类": "雪地雨刮片",
-        "尺寸": "14-28”",
+        "尺寸": "14-28\"",
         "颜色": "黑色",
         "适用车型": "LELION 批发多功能雪地雨刷片 前风挡玻璃冬季雨刷",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -15773,7 +15773,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Escobilla metálica para limpiaparabrisas BW-410. Escobilla de limpiaparabrisas con marco metálico BW-410 diseñada para brazos de limpiaparabrisas con gancho en U. Limpiaparabrisas convencional duradero para el suministro al por mayor, que ofrece un rendimiento estable y un reemplazo rentable en el mercado de accesorios.",
       "specs": [
         "Modelo del producto: BW-410",
-        "Tamaño: 14\"- 28\"",
+        "Tamaño: 14-28\"",
         "Color: Negro",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -15788,7 +15788,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-410",
         "Categoría": "Escobilla de Marco",
-        "Tamaño": "14\"- 28\"",
+        "Tamaño": "14-28\"",
         "Color": "Negro",
         "Aplicación": "Escobilla metálica para limpiaparabrisas BW-410",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -15800,7 +15800,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Металлическая рамка щетки стеклоочистителя BW-410. Щетка стеклоочистителя с металлическим каркасом BW-410, предназначенная для дворников с U-образным крюком. Прочная стандартная щетка стеклоочистителя для оптовых поставок, обеспечивающая стабильную работу и экономичную замену на вторичном рынке.",
       "specs": [
         "Модель продукта: BW-410",
-        "Размер: 14\"- 28\"",
+        "Размер: 14-28\"",
         "Цвет: Черный",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -15815,7 +15815,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-410",
         "Категория": "Каркасная щетка",
-        "Размер": "14\"- 28\"",
+        "Размер": "14-28\"",
         "Цвет": "Черный",
         "Применяемость": "Металлическая рамка щетки стеклоочистителя BW-410",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -15827,7 +15827,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Lame d'essuie-glace à cadre métallique BW-410. Balai d'essuie-glace BW-410 à cadre métallique conçu pour bras d'essuie-glace à crochets en U. Essuie-glace conventionnel durable pour pare-brise, fourni en gros, offrant performance stable et remplacement après-vente rentable.",
       "specs": [
         "Modèle du produit: BW-410",
-        "Taille: 14\"- 28\"",
+        "Taille: 14-28\"",
         "Couleur: Noir",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -15842,7 +15842,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-410",
         "Catégorie": "Balai à Armature",
-        "Taille": "14\"- 28\"",
+        "Taille": "14-28\"",
         "Couleur": "Noir",
         "Application": "Lame d'essuie-glace à cadre métallique BW-410",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -15854,7 +15854,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Metallrahmen Scheibenwischerblatt BW-410. BW-410 Metallrahmen-Scheibenwischerblatt, entwickelt für U-Haken-Wischerarme. Langlebiger, herkömmlicher Scheibenwischer für den Großhandel, bietet stabile Leistung und kostengünstigen Ersatz im Aftermarket.",
       "specs": [
         "Produktmodell: BW-410",
-        "Größe: 14\"- 28\"",
+        "Größe: 14-28\"",
         "Farbe: Schwarz",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -15869,7 +15869,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-410",
         "Kategorie": "Rahmenwischerblatt",
-        "Größe": "14\"- 28\"",
+        "Größe": "14-28\"",
         "Farbe": "Schwarz",
         "Fahrzeuganwendung": "Metallrahmen Scheibenwischerblatt BW-410",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -15881,7 +15881,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "金属框架挡风玻璃雨刷片 BW-410。BW-410 金属框架雨刷片，适用于 U 型钩雨刷臂。耐用的常规挡风玻璃雨刷片，批发供应，提供稳定性能且性价比高的售后替换件。",
       "specs": [
         "产品型号：BW-410",
-        "尺寸：14\"- 28\"",
+        "尺寸：14-28\"",
         "颜色：黑色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -15896,7 +15896,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-410",
         "分类": "有骨雨刮片",
-        "尺寸": "14\"- 28\"",
+        "尺寸": "14-28\"",
         "颜色": "黑色",
         "适用车型": "金属框架挡风玻璃雨刷片 BW-410",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -15910,7 +15910,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Hoja limpiaparabrisas de marco metálico BW-407 para brazo de limpiaparabrisas con gancho en U. Limpiaparabrisas de silicona metálica de alta calidad adecuados para varios modelos de coches. Los precios al por mayor, duraderos, garantizan una visibilidad clara. Directamente del fabricante, las consultas son bienvenidas.",
       "specs": [
         "Modelo del producto: BW-407",
-        "Tamaño: 14\"- 28\"",
+        "Tamaño: 14-28\"",
         "Color: Negro",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -15925,7 +15925,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-407",
         "Categoría": "Escobilla de Marco",
-        "Tamaño": "14\"- 28\"",
+        "Tamaño": "14-28\"",
         "Color": "Negro",
         "Aplicación": "Hoja limpiaparabrisas de marco metálico BW-407 para brazo de limpiaparabrisas con gancho en U",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -15937,7 +15937,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Металлическая рамка щетки BW-407 для рычага с U-образным крюком. Высококачественные щетки стеклоочистителя из металла с силиконовым покрытием, подходящие для различных моделей автомобилей. Оптовые цены, долговечные, обеспечивают хорошую видимость. Прямо от производителя, запросы приветствуются.",
       "specs": [
         "Модель продукта: BW-407",
-        "Размер: 14\"- 28\"",
+        "Размер: 14-28\"",
         "Цвет: Черный",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -15952,7 +15952,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-407",
         "Категория": "Каркасная щетка",
-        "Размер": "14\"- 28\"",
+        "Размер": "14-28\"",
         "Цвет": "Черный",
         "Применяемость": "Металлическая рамка щетки BW-407 для рычага с U-образным крюком",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -15964,7 +15964,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Lame d'essuie-glace à cadre métallique BW-407 pour bras d'essuie-glace en crochet en U. Essuie-glaces en silicone métalliques de haute qualité, adaptés à divers modèles de voitures. Prix de gros, durables, assurent une visibilité claire. Directement du fabricant, demandes bienvenues.",
       "specs": [
         "Modèle du produit: BW-407",
-        "Taille: 14\"- 28\"",
+        "Taille: 14-28\"",
         "Couleur: Noir",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -15979,7 +15979,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-407",
         "Catégorie": "Balai à Armature",
-        "Taille": "14\"- 28\"",
+        "Taille": "14-28\"",
         "Couleur": "Noir",
         "Application": "Lame d'essuie-glace à cadre métallique BW-407 pour bras d'essuie-glace en crochet en U",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -15991,7 +15991,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Metallrahmen Wischerblatt BW-407 für U-Haken Wischerarm. Hochwertige Metall-Silikon-Scheibenwischer, geeignet für verschiedene Automodelle. Großhandelspreise, langlebig, sorgt für klare Sicht. Direkt vom Hersteller, Anfragen willkommen.",
       "specs": [
         "Produktmodell: BW-407",
-        "Größe: 14\"- 28\"",
+        "Größe: 14-28\"",
         "Farbe: Schwarz",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -16006,7 +16006,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-407",
         "Kategorie": "Rahmenwischerblatt",
-        "Größe": "14\"- 28\"",
+        "Größe": "14-28\"",
         "Farbe": "Schwarz",
         "Fahrzeuganwendung": "Metallrahmen Wischerblatt BW-407 für U-Haken Wischerarm",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -16018,7 +16018,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "金属框架雨刷片 BW-407 适用于 U 型钩雨刷臂。高品质金属硅胶雨刷片，适用于各种车型。批发价格，耐用，确保清晰视野。直接厂家供货，欢迎咨询。",
       "specs": [
         "产品型号：BW-407",
-        "尺寸：14\"- 28\"",
+        "尺寸：14-28\"",
         "颜色：黑色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -16033,7 +16033,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-407",
         "分类": "有骨雨刮片",
-        "尺寸": "14\"- 28\"",
+        "尺寸": "14-28\"",
         "颜色": "黑色",
         "适用车型": "金属框架雨刷片 BW-407 适用于 U 型钩雨刷臂",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -28935,7 +28935,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Al por mayor Accesorios externos para coches Limpiaparabrisas para autobuses y trenes Limpiaparabrisas para camiones pesados. Limpiaparabrisas para autobuses y trenes",
       "specs": [
         "Modelo del producto: BW-901",
-        "Tamaño: 32\"",
+        "Tamaño: 20-28\"",
         "Color: Negro",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -28950,7 +28950,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-901",
         "Categoría": "Escobilla para Autobús y Camión",
-        "Tamaño": "32\"",
+        "Tamaño": "20-28\"",
         "Color": "Negro",
         "Aplicación": "Al por mayor Accesorios externos para coches Limpiaparabrisas para autobuses y trenes Limpiaparabrisas para camiones pesados",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -28962,7 +28962,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Оптовая продажа автомобильных внешних аксессуаров: дворники для автобусов и поездов, прочные дворники для грузовиков. Дворники для автобусов и поездов",
       "specs": [
         "Модель продукта: BW-901",
-        "Размер: 32\"",
+        "Размер: 20-28\"",
         "Цвет: Черный",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -28977,7 +28977,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-901",
         "Категория": "Щетка для автобусов и грузовиков",
-        "Размер": "32\"",
+        "Размер": "20-28\"",
         "Цвет": "Черный",
         "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров: дворники для автобусов и поездов, прочные дворники для грузовиков",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -28989,7 +28989,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Accessoires externes de voiture en gros Balais d'essuie-glace pour bus et train Balais d'essuie-glace pour camion lourd. Essuie-glaces pour bus et train",
       "specs": [
         "Modèle du produit: BW-901",
-        "Taille: 32\"",
+        "Taille: 20-28\"",
         "Couleur: Noir",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -29004,7 +29004,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-901",
         "Catégorie": "Balai Bus et Camion",
-        "Taille": "32\"",
+        "Taille": "20-28\"",
         "Couleur": "Noir",
         "Application": "Accessoires externes de voiture en gros Balais d'essuie-glace pour bus et train Balais d'essuie-glace pour camion lourd",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -29016,7 +29016,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Großhandel Autoteile Außen Zubehör Bus- und Zugscheibenwischer Schwerlast-Lkw-Scheibenwischer. Bus- und Zug-Wischerblätter",
       "specs": [
         "Produktmodell: BW-901",
-        "Größe: 32\"",
+        "Größe: 20-28\"",
         "Farbe: Schwarz",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -29031,7 +29031,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-901",
         "Kategorie": "Bus- und LKW-Wischerblatt",
-        "Größe": "32\"",
+        "Größe": "20-28\"",
         "Farbe": "Schwarz",
         "Fahrzeuganwendung": "Großhandel Autoteile Außen Zubehör Bus- und Zugscheibenwischer Schwerlast-Lkw-Scheibenwischer",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -29043,7 +29043,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "批发汽车外部配件 公交车和火车雨刷 重型卡车雨刷。公交车和火车雨刷片",
       "specs": [
         "产品型号：BW-901",
-        "尺寸：32\"",
+        "尺寸：20-28\"",
         "颜色：黑色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -29058,7 +29058,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-901",
         "分类": "巴士卡车雨刮片",
-        "尺寸": "32\"",
+        "尺寸": "20-28\"",
         "颜色": "黑色",
         "适用车型": "批发汽车外部配件 公交车和火车雨刷 重型卡车雨刷",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -36470,7 +36470,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero Cuchillas para autobús. escobillas de limpiaparabrisas de autobús",
       "specs": [
         "Modelo del producto: BW-903",
-        "Tamaño: 32\"",
+        "Tamaño: 28\"32\"26\"",
         "Color: Negro",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -36485,7 +36485,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-903",
         "Categoría": "Escobilla para Autobús y Camión",
-        "Tamaño": "32\"",
+        "Tamaño": "28\"32\"26\"",
         "Color": "Negro",
         "Aplicación": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero Cuchillas para autobús",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -36497,7 +36497,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Оптовая продажа внешних автомобильных аксессуаров: передние щетки стеклоочистителя для автобуса. Дворники для автобусов",
       "specs": [
         "Модель продукта: BW-903",
-        "Размер: 32\"",
+        "Размер: 28\"32\"26\"",
         "Цвет: Черный",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -36512,7 +36512,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-903",
         "Категория": "Щетка для автобусов и грузовиков",
-        "Размер": "32\"",
+        "Размер": "28\"32\"26\"",
         "Цвет": "Черный",
         "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров: передние щетки стеклоочистителя для автобуса",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -36524,7 +36524,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Accessoires externes pour voitures en gros Balais d'essuie-glace avant pour bus. Essuie-glaces pour bus",
       "specs": [
         "Modèle du produit: BW-903",
-        "Taille: 32\"",
+        "Taille: 28\"32\"26\"",
         "Couleur: Noir",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -36539,7 +36539,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-903",
         "Catégorie": "Balai Bus et Camion",
-        "Taille": "32\"",
+        "Taille": "28\"32\"26\"",
         "Couleur": "Noir",
         "Application": "Accessoires externes pour voitures en gros Balais d'essuie-glace avant pour bus",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -36551,7 +36551,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Großhandel Auto Exterieur Zubehör Frontscheibenwischerblätter für Bus. Bus Wischerblätter",
       "specs": [
         "Produktmodell: BW-903",
-        "Größe: 32\"",
+        "Größe: 28\"32\"26\"",
         "Farbe: Schwarz",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -36566,7 +36566,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-903",
         "Kategorie": "Bus- und LKW-Wischerblatt",
-        "Größe": "32\"",
+        "Größe": "28\"32\"26\"",
         "Farbe": "Schwarz",
         "Fahrzeuganwendung": "Großhandel Auto Exterieur Zubehör Frontscheibenwischerblätter für Bus",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -36578,7 +36578,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "批发汽车外部配件前挡风玻璃雨刷片，适用于公交车。公交车雨刷片",
       "specs": [
         "产品型号：BW-903",
-        "尺寸：32\"",
+        "尺寸：28\"32\"26\"",
         "颜色：黑色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -36593,7 +36593,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-903",
         "分类": "巴士卡车雨刮片",
-        "尺寸": "32\"",
+        "尺寸": "28\"32\"26\"",
         "颜色": "黑色",
         "适用车型": "批发汽车外部配件前挡风玻璃雨刷片，适用于公交车",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
@@ -42500,7 +42500,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Venta al por mayor Accesorios externos para automóviles Camión Limpiaparabrisas Peluca Pieza de goma Recambio Lelión de metal Acceso para automóviles. Cuchilla de limpiaparabrisas para camión",
       "specs": [
         "Modelo del producto: BW-902",
-        "Tamaño: 28-32\"",
+        "Tamaño: 20-28\"",
         "Color: Negro",
         "Marca y embalaje personalizados OEM/ODM disponibles",
         "Precios de fábrica al por mayor",
@@ -42515,7 +42515,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modelo del producto": "BW-902",
         "Categoría": "Escobilla para Autobús y Camión",
-        "Tamaño": "28-32\"",
+        "Tamaño": "20-28\"",
         "Color": "Negro",
         "Aplicación": "Venta al por mayor Accesorios externos para automóviles Camión Limpiaparabrisas Peluca Pieza de goma Recambio Lelión de metal Acceso para automóviles",
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
@@ -42527,7 +42527,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Оптовая продажа внешних автомобильных аксессуаров Дворники для грузовиков, резиновый наполнитель, металлический LELION Автомобильные аксессуары. Лезвие дворника грузовика",
       "specs": [
         "Модель продукта: BW-902",
-        "Размер: 28-32\"",
+        "Размер: 20-28\"",
         "Цвет: Черный",
         "Доступны индивидуальная маркировка и упаковка OEM/ODM",
         "Прямые заводские оптовые цены",
@@ -42542,7 +42542,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Модель продукта": "BW-902",
         "Категория": "Щетка для автобусов и грузовиков",
-        "Размер": "28-32\"",
+        "Размер": "20-28\"",
         "Цвет": "Черный",
         "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров Дворники для грузовиков, резиновый наполнитель, металлический LELION Автомобильные аксессуары",
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
@@ -42554,7 +42554,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Accessoires externes de voiture en gros Lame d'essuie-glace de camion pièce supplémentaire caoutchouc recharge Metal LELION Car Access. Lame d'essuie-glace pour camion",
       "specs": [
         "Modèle du produit: BW-902",
-        "Taille: 28-32\"",
+        "Taille: 20-28\"",
         "Couleur: Noir",
         "Marque et emballage personnalisés OEM/ODM disponibles",
         "Prix de gros directs d'usine",
@@ -42569,7 +42569,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Modèle du produit": "BW-902",
         "Catégorie": "Balai Bus et Camion",
-        "Taille": "28-32\"",
+        "Taille": "20-28\"",
         "Couleur": "Noir",
         "Application": "Accessoires externes de voiture en gros Lame d'essuie-glace de camion pièce supplémentaire caoutchouc recharge Metal LELION Car Access",
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
@@ -42581,7 +42581,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "Großhandel Autoexterne Zubehörteile LKW-Wischerblatt Wig-Stück Gummi-Nachfüllung Metall LELION Autozubehör. LKW Wischerblatt",
       "specs": [
         "Produktmodell: BW-902",
-        "Größe: 28-32\"",
+        "Größe: 20-28\"",
         "Farbe: Schwarz",
         "OEM/ODM individuelles Branding & Verpackung verfügbar",
         "Fabrikdirekte Großhandelspreise",
@@ -42596,7 +42596,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "Produktmodell": "BW-902",
         "Kategorie": "Bus- und LKW-Wischerblatt",
-        "Größe": "28-32\"",
+        "Größe": "20-28\"",
         "Farbe": "Schwarz",
         "Fahrzeuganwendung": "Großhandel Autoexterne Zubehörteile LKW-Wischerblatt Wig-Stück Gummi-Nachfüllung Metall LELION Autozubehör",
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
@@ -42608,7 +42608,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "longDesc": "批发汽车外部配件 卡车雨刷片插片橡胶补充件 金属LELION汽车配件。卡车雨刷片",
       "specs": [
         "产品型号：BW-902",
-        "尺寸：28-32\"",
+        "尺寸：20-28\"",
         "颜色：黑色",
         "支持 OEM/ODM 定制品牌与包装",
         "工厂直销批发价",
@@ -42623,7 +42623,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
       "technicalDetails": {
         "产品型号": "BW-902",
         "分类": "巴士卡车雨刮片",
-        "尺寸": "28-32\"",
+        "尺寸": "20-28\"",
         "颜色": "黑色",
         "适用车型": "批发汽车外部配件 卡车雨刷片插片橡胶补充件 金属LELION汽车配件",
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"

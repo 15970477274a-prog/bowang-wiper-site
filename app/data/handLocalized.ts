@@ -23,6 +23,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Durabilidad": "1,5 millones de barridos verificados",
         "Código HS": "85124000",
         "Servicio B2B": "Logo de marca OEM / embalaje de marca a medida / marca blanca",
+        "Medidas disponibles": "14 a 28 pulgadas",
       },
     },
     ru: {
@@ -39,6 +40,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Долговечность": "Подтверждено 1,5 млн циклов",
         "Код ТН ВЭД": "85124000",
         "Услуги для бизнеса": "Логотип OEM / индивидуальная упаковка / private label",
+        "Доступные размеры": "от 14 до 28 дюймов",
       },
     },
     fr: {
@@ -55,6 +57,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Durabilité": "1,5 million de balayages vérifiés",
         "Code SH": "85124000",
         "Service B2B": "Logo de marque OEM / emballage de marque personnalisé / marque blanche",
+        "Tailles disponibles": "de 14 à 28 pouces",
       },
     },
     de: {
@@ -71,6 +74,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Haltbarkeit": "Nachgewiesene 1,5 Mio. Wischvorgänge",
         "HS-Code": "85124000",
         "B2B-Service": "OEM-Markenlogo / eigene Verkaufsverpackung / Private Label",
+        "Verfügbare Größen": "14 bis 28 Zoll",
       },
     },
     zh: {
@@ -87,6 +91,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "耐久性": "经实测 150 万次刮拭",
         "HS 编码": "85124000",
         "B2B 服务": "OEM 品牌 logo / 定制品牌包装 / 贴牌",
+        "可选尺寸": "14–28 英寸",
       },
     },
   },
@@ -106,6 +111,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Normas de ensayo": "ISO 9001, niebla salina, ozono y flexibilidad en frío",
         "Código HS": "85124000",
         "Servicios OEM": "Logo láser personalizado / embalaje de marca a medida / marca blanca",
+        "Medidas disponibles": "14 a 28 pulgadas",
       },
     },
     ru: {
@@ -123,6 +129,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Стандарты испытаний": "ISO 9001, соляной туман, озон, гибкость на холоде",
         "Код ТН ВЭД": "85124000",
         "Услуги OEM": "Лазерный логотип / индивидуальная упаковка / private label",
+        "Доступные размеры": "от 14 до 28 дюймов",
       },
     },
     fr: {
@@ -140,6 +147,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Normes d’essai": "ISO 9001, brouillard salin, ozone, flexibilité à froid",
         "Code SH": "85124000",
         "Services OEM": "Logo laser sur mesure / emballage de marque personnalisé / marque blanche",
+        "Tailles disponibles": "de 14 à 28 pouces",
       },
     },
     de: {
@@ -157,6 +165,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Prüfnormen": "ISO 9001, Salzsprühtest, Ozontest, Kälteflexibilität",
         "HS-Code": "85124000",
         "OEM-Services": "Individuelles Laserl-Logo / eigene Verkaufsverpackung / Private Label",
+        "Verfügbare Größen": "14 bis 28 Zoll",
       },
     },
     zh: {
@@ -174,6 +183,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "测试标准": "ISO 9001、盐雾测试、臭氧测试、低温柔韧测试",
         "HS 编码": "85124000",
         "OEM 服务": "激光定制 logo / 定制品牌包装 / 贴牌",
+        "可选尺寸": "14–28 英寸",
       },
     },
   },
@@ -270,7 +280,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Material de la goma": "Caucho natural con recubrimiento de grafito",
         "Tipo de adaptador": "U-Hook universal (válido para 9x3 y 9x4)",
         "Cobertura de vehículos": "95 % de vehículos con brazos tipo gancho",
-        "Medidas disponibles": "12 a 28 pulgadas",
+        "Medidas disponibles": "14 a 28 pulgadas",
         "Temperatura de trabajo": "-40 °C a +100 °C",
         "Series compatibles": "Denso Hybrid, Trico Sentry, Michelin Stealth, Bosch Vantage",
         "Código HS": "85124000",
@@ -287,7 +297,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Материал резины": "Натуральный каучук с графитовым покрытием",
         "Тип адаптера": "Универсальный U-Hook (9x3 и 9x4)",
         "Покрытие автомобилей": "95 % автомобилей с крючковыми поводками",
-        "Доступные размеры": "от 12 до 28 дюймов",
+        "Доступные размеры": "от 14 до 28 дюймов",
         "Рабочая температура": "от -40 °C до +100 °C",
         "Совместимые серии": "Denso Hybrid, Trico Sentry, Michelin Stealth, Bosch Vantage",
         "Код ТН ВЭД": "85124000",
@@ -304,7 +314,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Matériau du caoutchouc": "Caoutchouc naturel revêtu de graphite",
         "Type d’adaptateur": "U-Hook universel (9x3 et 9x4)",
         "Couverture véhicules": "95 % des véhicules à bras crochet",
-        "Tailles disponibles": "de 12 à 28 pouces",
+        "Tailles disponibles": "de 14 à 28 pouces",
         "Température de service": "de -40 °C à +100 °C",
         "Séries compatibles": "Denso Hybrid, Trico Sentry, Michelin Stealth, Bosch Vantage",
         "Code SH": "85124000",
@@ -321,7 +331,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Gummimaterial": "Naturkautschuk mit Graphitbeschichtung",
         "Adaptertyp": "Universeller U-Hook (9x3 und 9x4)",
         "Fahrzeugabdeckung": "95 % der Fahrzeuge mit Hakenarm",
-        "Verfügbare Größen": "12 bis 28 Zoll",
+        "Verfügbare Größen": "14 bis 28 Zoll",
         "Betriebstemperatur": "-40 °C bis +100 °C",
         "Kompatible Serien": "Denso Hybrid, Trico Sentry, Michelin Stealth, Bosch Vantage",
         "HS-Code": "85124000",
@@ -338,7 +348,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "胶条材质": "石墨涂层天然橡胶",
         "适配器类型": "通用 U 型钩（兼容 9x3 与 9x4）",
         "适配覆盖": "适配 95% 的 U 型钩臂车型",
-        "可选尺寸": "12–28 英寸",
+        "可选尺寸": "14–28 英寸",
         "工作温度": "-40°C 至 +100°C",
         "可替代系列": "Denso Hybrid, Trico Sentry, Michelin Stealth, Bosch Vantage",
         "HS 编码": "85124000",
@@ -361,6 +371,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Instalación": "Clip rápido, sin herramientas",
         "Código HS": "85124000",
         "Servicio OEM": "Logo personalizado / embalaje personalizado disponible",
+        "Medidas disponibles": "9 a 16 pulgadas",
       },
     },
     ru: {
@@ -377,6 +388,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Установка": "Быстрая защёлка, без инструментов",
         "Код ТН ВЭД": "85124000",
         "Услуга OEM": "Индивидуальный логотип / упаковка",
+        "Доступные размеры": "от 9 до 16 дюймов",
       },
     },
     fr: {
@@ -393,6 +405,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Installation": "Clip rapide, sans outil",
         "Code SH": "85124000",
         "Service OEM": "Logo personnalisé / emballage personnalisé disponible",
+        "Tailles disponibles": "de 9 à 16 pouces",
       },
     },
     de: {
@@ -409,6 +422,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Montage": "Schnellclip, werkzeuglos",
         "HS-Code": "85124000",
         "OEM-Service": "Individuelles Logo / individuelle Verpackung möglich",
+        "Verfügbare Größen": "9 bis 16 Zoll",
       },
     },
     zh: {
@@ -425,6 +439,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "安装方式": "卡扣快装，免工具",
         "HS 编码": "85124000",
         "OEM 服务": "可定制 logo / 可定制包装",
+        "可选尺寸": "9–16 英寸",
       },
     },
   },
@@ -441,6 +456,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Cobertura de vehículos": "Montaje universal · la mayoría de vehículos",
         "Código HS": "85124000",
         "Servicio OEM": "Logo personalizado / embalaje personalizado disponible",
+        "Medidas disponibles": "9 a 16 pulgadas",
       },
     },
     ru: {
@@ -455,6 +471,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Покрытие автомобилей": "Универсальная установка · большинство автомобилей",
         "Код ТН ВЭД": "85124000",
         "Услуга OEM": "Индивидуальный логотип / упаковка",
+        "Доступные размеры": "от 9 до 16 дюймов",
       },
     },
     fr: {
@@ -469,6 +486,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Couverture véhicules": "Montage universel · la plupart des véhicules",
         "Code SH": "85124000",
         "Service OEM": "Logo personnalisé / emballage personnalisé disponible",
+        "Tailles disponibles": "de 9 à 16 pouces",
       },
     },
     de: {
@@ -483,6 +501,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "Fahrzeugabdeckung": "Universalmontage · die meisten Fahrzeuge",
         "HS-Code": "85124000",
         "OEM-Service": "Individuelles Logo / individuelle Verpackung möglich",
+        "Verfügbare Größen": "9 bis 16 Zoll",
       },
     },
     zh: {
@@ -497,6 +516,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
         "适配覆盖": "通用安装 · 适配多数车型",
         "HS 编码": "85124000",
         "OEM 服务": "可定制 logo / 可定制包装",
+        "可选尺寸": "9–16 英寸",
       },
     },
   },

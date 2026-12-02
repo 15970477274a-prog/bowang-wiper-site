@@ -80,7 +80,7 @@ export const allProducts: Product[] = [
 
       "Adapters Included": "23 pcs (U-Hook 9x3, 9x4, Push Button, Side Pin, Pinch Tab, BMW, etc.)",
 
-      "Size Range": '12" - 30" (300mm - 750mm) Available',
+      "Size Range": '14" - 28" (350mm - 700mm) Available',
 
       "Color Options": "Black Frame + Black Rubber (Custom Colors Available)",
 
@@ -154,7 +154,7 @@ export const allProducts: Product[] = [
 
       "Steel Frame": "Memory High-Elastic Spring Steel (65Mn Carbon Steel)",
 
-      "Size Range": '12" - 28" (300mm - 700mm) Available',
+      "Size Range": '14" - 28" (350mm - 700mm) Available',
 
       "Connection Type": "Pre-installed U-Hook (9x3 & 9x4 Compatible)",
 
@@ -342,7 +342,7 @@ export const allProducts: Product[] = [
 
       "Temperature Range: -40°C to +100°C",
 
-      "Available Sizes: 12 to 28 inch",
+      "Available Sizes: 14 to 28 inch",
 
       "Compatible: Denso Hybrid, Trico Sentry, Michelin Stealth, Bosch Vantage",
 
@@ -376,7 +376,7 @@ export const allProducts: Product[] = [
 
       "Vehicle Coverage": "95% of Vehicles with Hook-Type Arms",
 
-      "Available Sizes": "12 to 28 inch",
+      "Available Sizes": "14 to 28 inch",
 
       "Operating Temperature": "-40°C to +100°C",
 
@@ -518,6 +518,8 @@ export const allProducts: Product[] = [
 
       "Installation": "Quick Clip-On, Tool-Free",
 
+      "Size Range": '9" - 16" (230mm - 400mm) Available',
+
       "HS Code": "85124000",
 
       "OEM Service": "Custom Logo / Custom Packaging Available"
@@ -645,6 +647,8 @@ export const allProducts: Product[] = [
       "Rubber Material": "Durable Synthetic Rubber",
 
       "Vehicle Coverage": "Universal Fit - Most Vehicles",
+
+      "Size Range": '9" - 16" (230mm - 400mm) Available',
 
       "HS Code": "85124000",
 
