@@ -86,10 +86,10 @@ export default function ProductDetail() {
     [pc.drivingSteerLabel, driveSteerText],
   ];
 
-  // Owner asked to move the anchor nav above "Technical Specifications" and to
-  // trial it on a single product before syncing the rest. The nav is therefore
-  // rendered above the spec table for this pilot product and kept at the legacy
-  // top position for every other product until the owner signs off.
+  // The anchor nav renders above "Technical Specifications" on every product
+  // (site-wide). isPilotProduct now gates only the SKU-specific blocks — the
+  // 23-adapter fitment claim and the 12-30 inch size range — which carry data
+  // that belongs to BW-861 alone and must not be cloned onto other SKUs.
   const isPilotProduct = id === "bw-861-multifunction-wiper-blade";
   const anchorLinks = [
     ["overview", pc.anchorOverview],
@@ -260,14 +260,8 @@ const relatedBlog = blogPosts
         {" / "}
         <span aria-current="page" style={{ fontWeight: 600 }}>{productName}</span>
       </nav>
-      {/* In-page anchor navigation — legacy top position for all products
-          except the pilot (BW-861), whose nav moved above the spec table. */}
-      {!isPilotProduct && (
-        <nav aria-label="Sections" style={{maxWidth:"1200px",margin:"0 auto",padding:"14px 20px 0"}}>
-          <style dangerouslySetInnerHTML={{ __html: anchorStyles }} />
-          <div className="anchor-bar">{anchorLinks}</div>
-        </nav>
-      )}
+      {/* In-page anchor navigation — renders above the spec table (see below)
+          on every product. */}
       <section className="section product-detail-layout" id="overview" style={{maxWidth:"1200px",margin:"0 auto"}}>
         {/* Image */}
         <div className="product-image-box">
@@ -417,14 +411,12 @@ const relatedBlog = blogPosts
       {/* Technical Specifications */}
       <section className="section section-alt" id="specs">
         <div className="container">
-          {/* Pilot product only: anchor nav sits above the spec table so it reads
-              as a section jump-bar rather than a top-of-page toolbar. */}
-          {isPilotProduct && (
-            <nav aria-label="Sections" style={{maxWidth:"900px",margin:"0 auto 28px"}}>
-              <style dangerouslySetInnerHTML={{ __html: anchorStyles }} />
-              <div className="anchor-bar">{anchorLinks}</div>
-            </nav>
-          )}
+          {/* Anchor nav sits above the spec table so it reads as a section
+              jump-bar rather than a top-of-page toolbar (site-wide). */}
+          <nav aria-label="Sections" style={{maxWidth:"900px",margin:"0 auto 28px"}}>
+            <style dangerouslySetInnerHTML={{ __html: anchorStyles }} />
+            <div className="anchor-bar">{anchorLinks}</div>
+          </nav>
           <h2 className="section-title">{t.techSpecsTitle} {modelNo}</h2>
            <p className="section-subtitle">{t.techSpecsSubtitle} {modelNo}{" "}{categoryLabel} {t.wiperBladesWord}.</p>
           <table className="spec-table" style={{maxWidth:"900px",margin:"0 auto",backgroundColor:"var(--bg-white)",borderRadius:"12px",overflow:"hidden",boxShadow:"var(--shadow-sm)"}}>
