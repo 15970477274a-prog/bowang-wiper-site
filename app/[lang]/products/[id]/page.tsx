@@ -13,6 +13,14 @@ import { productUniqueContent } from "../../../data/productUniqueContent";
 import { CATEGORY_LABEL_KEYS } from "../../../data/categories";
 import { buildDescription } from "../../../../lib/seo";
 
+// Wholesale-status claim ("Factory Direct / In Stock / Ready to Ship") is only
+// shown for the flagship product the owner asked to keep it on. Every other
+// product page omits the two lines; the MOQ block below them stays on all
+// products because it is verifiable data, not a marketing claim.
+const WHOLESALE_STATUS_PRODUCT_IDS = new Set<string>([
+  "bw-026-toyota-vitz-yaris-front-wiper-arm-8521152520",
+]);
+
 export default function ProductDetail() {
   const params = useParams();
   const id = params.id as string;
@@ -22,6 +30,7 @@ export default function ProductDetail() {
   const [showFaq, setShowFaq] = useState<number | null>(null);
 
   const product = allProducts.find(p => p.id === id);
+  const showWholesaleStatus = WHOLESALE_STATUS_PRODUCT_IDS.has(id);
   const t = translations[lang];
   const l = (p: string) => "/" + lang + p;
   const productTrans = getProductTranslation(id, lang);
@@ -225,9 +234,13 @@ const relatedBlog = blogPosts
 
           {/* Wholesale status box */}
           <div style={{backgroundColor:"#f8fafc",padding:"25px",borderRadius:"12px",marginBottom:"30px",borderLeft:"4px solid var(--accent)"}}>
-            <span className="text-muted" style={{fontWeight:600}}>{t.wholesaleStatus}</span>
-            <p style={{fontSize:"20px",fontWeight:700,color:"#1e293b",margin:"5px 0"}}>{t.wholesaleStatusValue}</p>
-            <div style={{marginTop:"10px"}}>
+            {showWholesaleStatus && (
+              <>
+                <span className="text-muted" style={{fontWeight:600}}>{t.wholesaleStatus}</span>
+                <p style={{fontSize:"20px",fontWeight:700,color:"#1e293b",margin:"5px 0"}}>{t.wholesaleStatusValue}</p>
+              </>
+            )}
+            <div style={{marginTop:showWholesaleStatus ? "10px" : "0"}}>
               <span className="text-muted">{t.minOrderQty}</span>
               <p style={{fontSize:"16px",fontWeight:800,color:"var(--accent-strong)",margin:"2px 0"}}>{product.moq}{t.perOrder}</p>
               <span className="text-muted" style={{fontSize:"13px"}}>{t.moqPerSize}</span>
