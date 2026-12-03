@@ -3142,7 +3142,7 @@ export const migratedProducts: Product[] = [
 
     category: "Universal",
 
-    name: "LELION Wholesale Wiper Blades Universal Front Flat Windshield Soft Wiper Blades for Cars",
+    name: "BW-801 Universal Flat Wiper Blade 14-28\"",
 
     moq: "500 PCS",
 

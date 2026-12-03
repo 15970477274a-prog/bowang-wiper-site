@@ -26611,7 +26611,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Limpiaparabrisas al por mayor LELION Limpiaparabrisas delantero plano universal Limpiaparabrisas blandos para automóviles",
+      "name": "BW-801 Escobilla Plana Universal 14-28\"",
 
       "desc": "escobilla de limpiaparabrisas",
 
@@ -26665,7 +26665,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION оптовая продажа универсальных мягких щёток переднего стекла для автомобилей",
+      "name": "BW-801 Универсальная бескаркасная щетка 14-28\"",
 
       "desc": "универсальная щетка дворника",
 
@@ -26719,7 +26719,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Essuie-glaces en gros Essuie-glace avant universel plat souple pour voitures",
+      "name": "BW-801 Balai Plat Universel 14-28\"",
 
       "desc": "Balai d'essuie-glace universel",
 
@@ -26773,7 +26773,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Großhandel Scheibenwischer Universelle Front-Flachscheibenweicher für Autos",
+      "name": "BW-801 Universal Flachwischerblatt 14-28\"",
 
       "desc": "universeller Scheibenwischer",
 
@@ -26827,7 +26827,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 批发雨刷片 通用前挡风玻璃软雨刷片 适用于汽车",
+      "name": "BW-801 通用无骨雨刮片 14-28\"",
 
       "desc": "通用雨刷片",
 

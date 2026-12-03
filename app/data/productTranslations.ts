@@ -462,7 +462,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
   // ===== BW-160 Rear Wiper =====
   "bw-160-rear-wiper-blade": {
     es: {
-      name: "BW-160 Escobilla Trasera Multifuncional - Ajuste Universal (98% de Cobertura)",
+      name: "BW-160 Escobilla Trasera Universal 98% Cobertura",
       desc: "Escobilla trasera multifuncional premium con sistema de adaptador universal que cubre el 98% de los vehículos. Ideal para distribuidores mayoristas.",
       specs: [
         "Sistema de adaptador universal multiconector",
@@ -483,7 +483,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
       ]
     },
     ru: {
-      name: "BW-160 Многофункциональный задний стеклоочиститель - Универсальная установка (98% охват)",
+      name: "BW-160 Универсальная задняя щетка 98% охват",
       desc: "Премиальный многофункциональный задний стеклоочиститель с универсальной адаптерной системой, охватывающей 98% автомобилей. Идеально для оптовых дистрибьюторов.",
       specs: [
         "Универсальная мультиразъемная адаптерная система",
@@ -504,7 +504,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
       ]
     },
     fr: {
-      name: "BW-160 Balai d'Essuie-glace Arrière Multifonction - Montage Universel (98% de Couverture)",
+      name: "BW-160 Balai Arrière Universel 98% Couverture",
       desc: "Balai d'essuie-glace arrière multifonction premium avec système d'adaptateur universel couvrant 98% des véhicules. Idéal pour les distributeurs en gros.",
       specs: [
         "Système d'adaptateur universel multi-connecteur",
@@ -525,7 +525,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
       ]
     },
     de: {
-      name: "BW-160 Multifunktionales Heckwischerblatt - Universalpassform (98% Abdeckung)",
+      name: "BW-160 Universal-Heckwischerblatt 98% Abdeckung",
       desc: "Premium multifunktionales Heckwischerblatt mit universellem Adaptersystem, das 98% der Fahrzeuge abdeckt. Ideal für Großhandelsdistributoren.",
       specs: [
         "Universelles Multi-Stecker-Adapter-System",
@@ -546,7 +546,7 @@ export const productTranslations: Record<string, Record<string, ProductTranslati
       ]
     },
     zh: {
-      name: "BW-160 多功能后雨刮片 - 通用安装（98%覆盖率）",
+      name: "BW-160 通用后雨刮片 98% 覆盖率",
       desc: "高级多功能后雨刮片，配备通用适配器系统，覆盖98%车辆。理想适用于批发分销商。",
       specs: [
         "通用多连接器适配器系统",

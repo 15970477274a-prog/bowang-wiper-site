@@ -1020,17 +1020,6 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     whySub: "Why choose LELION BW-712 for Honda Odyssey 2005 - 2008?",
     reviewNote: "Fitment and build notes reviewed for BW-712 (Honda Odyssey 2005 - 2008).",
   },
-  "bw-841-front-wiper-bade-vw-golfvii-2012-2020": {
-    longDesc: "The vehicle-specific front wiper blade BW-841 Soft is built for VW GOLF VIIC. Specifications: model BW-841, size 26+18. A spring-curved spine keeps BW-841 seated on the glass. BW-841 uses an even-pressure beam profile for a clean sweep. Fitment — LELION Wholesale 18+26 Inches Car Front Cleaning Windshield Screen Soft Wiper Bades for VW GOLF VIIC. Each BW-841 is fit-checked before dispatch.",
-    desc: "The vehicle-specific front wiper blade BW-841 Soft is built for VW GOLF VIIC.",
-    features: ["Soft design — check the fitment row before ordering.", "LELION model BW-841, quoted against the fitment above.", "Supplied in 26+18; compare with the blade removed from your vehicle.", "BW-841 uses an even-pressure beam profile for a clean sweep."],
-    specs: ["Model: BW-841", "Size: 26+18"],
-    brand: "VW", years: "", oem: "", model: "BW-841",
-    faq: [{ q: "Is BW-841 a direct fit for VW GOLF VIIC?", a: "Model BW-841 is listed for the application above. Check the fitment row against your vehicle first." }, { q: "What reference does BW-841 carry?", a: "Model BW-841 is the reference; match it against the fitment data above." }, { q: "Can BW-841 be ordered with custom branding?", a: "Yes — BW-841 supports OEM/ODM branding and branded packaging on bulk orders (MOQ applies)." }],
-    oemLines: ["BW-841 — OEM/ODM branding available on bulk orders.", "Private-label packaging for VW GOLF VIIC orders.", "MOQ and lead time quoted per order for BW-841."],
-    whySub: "Why choose LELION BW-841 for VW GOLF VIIC?",
-    reviewNote: "Fitment and build notes reviewed for BW-841 (VW GOLF VIIC).",
-  },
   "bw-829-183": {
     longDesc: "The vehicle-specific front wiper blade BW-829 is built for SKODA FABIA 2007-2014. Specifications: model BW-829. A spring-curved spine keeps BW-829 seated on the glass. BW-829 uses an even-pressure beam profile for a clean sweep. Fitment — LELION Wholesale 21+21 Inches Car Front Windshield Special Wiper Blades for SKODA FABIA 2007-2014. Each BW-829 is fit-checked before dispatch.",
     desc: "The vehicle-specific front wiper blade BW-829 is built for SKODA FABIA 2007-2014.",
@@ -3617,7 +3606,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-827 (Renault MEGANE IV 2016-2020).",
   },
   "bw-841-vw-golf7-5g1-mk7-variant-wiper-2012-2020": {
-    longDesc: "This vehicle-specific front wiper blade (BW-841 Soft) is supplied for VW GOLF VII 7 Mk7. Ordering details — model BW-841, size 26+18. BW-841 is checked for a consistent wipe edge. The rubber edge on BW-841 resists hardening and chatter. Listed for Wholesale Front Cleaning Windshield 18+26 Inches Soft Wiper Bades for VW GOLF VII 7 Mk7. A fitment check is included with every BW-841.",
+    longDesc: "This vehicle-specific front wiper blade (BW-841 Soft) is supplied for VW GOLF VII 7 Mk7. Ordering details — model BW-841, size 26+18. BW-841 is checked for a consistent wipe edge. The rubber edge on BW-841 resists hardening and chatter. Listed for Wholesale Front Cleaning Windshield 18+26 Inches Soft Wiper Blades for VW GOLF VII 7 Mk7. A fitment check is included with every BW-841.",
     desc: "This vehicle-specific front wiper blade (BW-841 Soft) is supplied for VW GOLF VII 7 Mk7.",
     features: ["Soft design — check the fitment row before ordering.", "LELION model BW-841, quoted against the fitment above.", "Supplied in 26+18; compare with the blade removed from your vehicle.", "The rubber edge on BW-841 resists hardening and chatter."],
     specs: ["Model: BW-841", "Size: 26+18"],
