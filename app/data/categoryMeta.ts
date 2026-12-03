@@ -1,8 +1,9 @@
 // 14 category descriptions (6 languages) rendered as an SEO block on each
 // category page. Keyed by CATEGORY_MAP slug. Imported by ProductCategoryClient.
-import type { Locale } from "../translations";
+// Self-contained local type (like handLocalized.ts) so this file has no imports.
+export type CategoryLang = "en" | "es" | "ru" | "fr" | "de" | "zh";
 
-export const categoryMeta: Record<string, Record<Locale, string>> = {
+export const categoryMeta: Record<string, Record<CategoryLang, string>> = {
   "universal": {
     en: "Universal wiper blades are engineered to fit the widest range of vehicles through a multi-adapter system, covering hook, side-pin, push-button and pinch-tab arms. Our flat and conventional universal blades are built from natural rubber and high-carbon steel for a quiet, streak-free wipe in all weather. Choose from 12\" to 32\" lengths and order factory-direct with OEM/ODM branding available.",
     es: "Las escobillas universales están diseñadas para adaptarse a la mayor variedad de vehículos mediante un sistema multiadaptador que cubre brazos de gancho, pasador lateral, pulsador y pinza. Nuestras escobillas planas y convencionales están fabricadas con caucho natural y acero de alto carbono para un barrido silencioso y sin rayas en cualquier clima. Elija entre 12\" y 32\" y compre directo de fábrica con marca OEM/ODM disponible.",
