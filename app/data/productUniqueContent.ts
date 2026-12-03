@@ -658,7 +658,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-862 (BW-862 Soft).",
   },
   "bw2002-rear-wiper-combination-bw2002": {
-    longDesc: "For BMW X5 E70 2007-2013, this rear blade-and-arm assembly carries model BW2002 Rear. You are ordering model BW2002. BW2002 uses an even-pressure beam profile for a clean sweep. BW2002 is built for quiet, streak-free wiping. Supplying BW2002 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: LELION Car Cleaning Windshield Wiper Rear Wiper Blade Arm Car Rear Wiper for BMW X5 E70 2007-2013. We match BW2002 to its fitment record at packing.",
+    longDesc: "For BMW X5 E70 2007-2013, this rear blade-and-arm assembly carries model BW2002 Rear. You are ordering model BW2002. BW2002 uses an even-pressure beam profile for a clean sweep. BW2002 is built for quiet, streak-free wiping. Supplying BW2002 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Rear Wiper Blade and Arm Set for BMW X5 E70 2007-2013. We match BW2002 to its fitment record at packing.",
     desc: "For BMW X5 E70 2007-2013, this rear blade-and-arm assembly carries model BW2002 Rear.",
     features: ["Designed for BMW 2007-2013 — verify the fitment row before ordering.", "LELION model BW2002, quoted against the fitment above.", "BW2002 is built for quiet, streak-free wiping."],
     specs: ["Model: BW2002", "Fitment: BMW 2007-2013"],
@@ -691,7 +691,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW1101 (Peugeot 206 1998-2012).",
   },
   "bw0506-274": {
-    longDesc: "For Nissan Livina 2007, this rear blade-and-arm assembly carries model BW0506. Ordering details — model BW0506. BW0506 is built for quiet, streak-free wiping. A spring-curved spine keeps BW0506 seated on the glass. Supplying BW0506 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for LELION Car Windshield Wiper Blade and Arm Wholesale Special Wiper Combination for Nissan Livina 2007. A fitment check is included with every BW0506.",
+    longDesc: "For Nissan Livina 2007, this rear blade-and-arm assembly carries model BW0506. Ordering details — model BW0506. BW0506 is built for quiet, streak-free wiping. A spring-curved spine keeps BW0506 seated on the glass. Supplying BW0506 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Rear Wiper Blade and Arm Set for Nissan Livina 2007. A fitment check is included with every BW0506.",
     desc: "For Nissan Livina 2007, this rear blade-and-arm assembly carries model BW0506.",
     features: ["Designed for Nissan 2007 — verify the fitment row before ordering.", "LELION model BW0506, quoted against the fitment above.", "A spring-curved spine keeps BW0506 seated on the glass."],
     specs: ["Model: BW0506", "Fitment: Nissan 2007"],
@@ -713,7 +713,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW8001 (Tata Nexon).",
   },
   "bw1742-rear-wiper-combination-bw1742": {
-    longDesc: "Model BW1742 — a rear blade-and-arm assembly matched to Alfa Romeo MITO 2008-2017. Specifications: model BW1742. A spring-curved spine keeps BW1742 seated on the glass. BW1742 uses an even-pressure beam profile for a clean sweep. Supplying BW1742 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Fitment — LELION Car Windshield Wiper Blade and Arm Wholesale Special Wiper Set for Alfa Romeo MITO 2008-2017. Each BW1742 is fit-checked before dispatch.",
+    longDesc: "Model BW1742 — a rear blade-and-arm assembly matched to Alfa Romeo MITO 2008-2017. Specifications: model BW1742. A spring-curved spine keeps BW1742 seated on the glass. BW1742 uses an even-pressure beam profile for a clean sweep. Supplying BW1742 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Fitment — Rear Wiper Blade and Arm Set for Alfa Romeo MiTo 2008-2017. Each BW1742 is fit-checked before dispatch.",
     desc: "Model BW1742 — a rear blade-and-arm assembly matched to Alfa Romeo MITO 2008-2017.",
     features: ["Designed for Alfa Romeo 2008-2017 — verify the fitment row before ordering.", "LELION model BW1742, quoted against the fitment above.", "BW1742 uses an even-pressure beam profile for a clean sweep."],
     specs: ["Model: BW1742", "Fitment: Alfa Romeo 2008-2017"],
@@ -735,7 +735,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW3310 (JEEP Cherokee 2014-2019).",
   },
   "bw-829-229": {
-    longDesc: "Model BW-829 — a vehicle-specific front wiper blade matched to Car BMW. You are ordering model BW-829. BW-829 uses an even-pressure beam profile for a clean sweep. BW-829 is built for quiet, streak-free wiping. Check fitment: LELION Car Wiper Front Windshield Wiper Auto Parts 24+20 Inch Wiper Blades Manufacturers for Car BMW. We match BW-829 to its fitment record at packing.",
+    longDesc: "Model BW-829 — a vehicle-specific front wiper blade matched to Car BMW. You are ordering model BW-829. BW-829 uses an even-pressure beam profile for a clean sweep. BW-829 is built for quiet, streak-free wiping. Check fitment: 24+20 Inch Front Wiper Blades for BMW. We match BW-829 to its fitment record at packing.",
     desc: "Model BW-829 — a vehicle-specific front wiper blade matched to Car BMW.",
     features: ["LELION model BW-829, quoted against the fitment above.", "BW-829 is built for quiet, streak-free wiping."],
     specs: ["Model: BW-829"],
@@ -801,7 +801,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-802-Yellow (BW-802-Yellow).",
   },
   "bw-849-165": {
-    longDesc: "The vehicle-specific front wiper blade BW-849 Soft is built for BMW X1 X5 X. Specifications: model BW-849. The rubber edge on BW-849 resists hardening and chatter. Even contact pressure comes from the profile of BW-849. Fitment — LELION Customized 18+22 Inches Special Wiper Blades Car Front Windshield Soft Wipers for BMW X1 X5 X. Each BW-849 is fit-checked before dispatch.",
+    longDesc: "The vehicle-specific front wiper blade BW-849 Soft is built for BMW X1 X5 X. Specifications: model BW-849. The rubber edge on BW-849 resists hardening and chatter. Even contact pressure comes from the profile of BW-849. Fitment — 18+22 Inch Front Wiper Blades for BMW X1 X5. Each BW-849 is fit-checked before dispatch.",
     desc: "The vehicle-specific front wiper blade BW-849 Soft is built for BMW X1 X5 X.",
     features: ["Soft design — check the fitment row before ordering.", "LELION model BW-849, quoted against the fitment above.", "Even contact pressure comes from the profile of BW-849."],
     specs: ["Model: BW-849"],
@@ -812,7 +812,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-849 (BMW X1 X5 X).",
   },
   "bw-904-267": {
-    longDesc: "Listed as BW-904 Bus, a heavy-duty commercial-vehicle wiper blade for BW-904 Bus. Specifications: model BW-904, size 32\". A spring-curved spine keeps BW-904 seated on the glass. BW-904 uses an even-pressure beam profile for a clean sweep. BW-904 uses a reinforced spine for the long, high-speed sweeps of a bus or truck screen. Fitment — LELION Factory Wholesale Car Windshield Wiper Blade Bus Front Wiper Blades Oem Multi Size Wiper. Each BW-904 is fit-checked before dispatch.",
+    longDesc: "Listed as BW-904 Bus, a heavy-duty commercial-vehicle wiper blade for BW-904 Bus. Specifications: model BW-904, size 32\". A spring-curved spine keeps BW-904 seated on the glass. BW-904 uses an even-pressure beam profile for a clean sweep. BW-904 uses a reinforced spine for the long, high-speed sweeps of a bus or truck screen. Fitment — Bus Truck Front Wiper Blades. Each BW-904 is fit-checked before dispatch.",
     desc: "Listed as BW-904 Bus, a heavy-duty commercial-vehicle wiper blade for BW-904 Bus.",
     features: ["Bus design — check the fitment row before ordering.", "LELION model BW-904, quoted against the fitment above.", "Supplied in 32\"; compare with the blade removed from your vehicle.", "BW-904 uses an even-pressure beam profile for a clean sweep."],
     specs: ["Model: BW-904", "Size: 32\""],
@@ -823,7 +823,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-904 (BW-904 Bus).",
   },
   "bw-861-color-wiper-blade-pink": {
-    longDesc: "Model BW-861 Frameless — a coloured styling wiper blade matched to Cars. Specifications: model BW-861, size 14\". A spring-curved spine keeps BW-861 seated on the glass. BW-861 uses an even-pressure beam profile for a clean sweep. BW-861 changes only the visible finish; the wiping geometry is unchanged. Fitment — LELION Frameless Car Windshield Wiper Blades Front Wiper Blade Universal Color Wiper Blades for Cars. Each BW-861 is fit-checked before dispatch.",
+    longDesc: "Model BW-861 Frameless — a coloured styling wiper blade matched to Cars. Specifications: model BW-861, size 14\". A spring-curved spine keeps BW-861 seated on the glass. BW-861 uses an even-pressure beam profile for a clean sweep. BW-861 changes only the visible finish; the wiping geometry is unchanged. Fitment — Colored Front Wiper Blades. Each BW-861 is fit-checked before dispatch.",
     desc: "Model BW-861 Frameless — a coloured styling wiper blade matched to Cars.",
     features: ["Frameless design — check the fitment row before ordering.", "LELION model BW-861, quoted against the fitment above.", "Supplied in 14\"; compare with the blade removed from your vehicle.", "BW-861 uses an even-pressure beam profile for a clean sweep."],
     specs: ["Model: BW-861", "Size: 14\""],
@@ -834,7 +834,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-861 (Cars).",
   },
   "bw-831-233": {
-    longDesc: "Listed as BW-831, a vehicle-specific front wiper blade for VW TOURAN L TIGUAN L. Specifications: model BW-831. The rubber edge on BW-831 resists hardening and chatter. Even contact pressure comes from the profile of BW-831. Fitment — LELION Front Wholesale Wipers Car Wiper Boneless Wiper Blades Manufacturers for VW TOURAN L TIGUAN L. Each BW-831 is fit-checked before dispatch.",
+    longDesc: "Listed as BW-831, a vehicle-specific front wiper blade for VW TOURAN L TIGUAN L. Specifications: model BW-831. The rubber edge on BW-831 resists hardening and chatter. Even contact pressure comes from the profile of BW-831. Fitment — Front Wiper Blades for VW Touran L Tiguan L. Each BW-831 is fit-checked before dispatch.",
     desc: "Listed as BW-831, a vehicle-specific front wiper blade for VW TOURAN L TIGUAN L.",
     features: ["LELION model BW-831, quoted against the fitment above.", "Even contact pressure comes from the profile of BW-831."],
     specs: ["Model: BW-831"],
@@ -889,7 +889,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-829 (Buick Encore 2013-2022).",
   },
   "bw-844-232": {
-    longDesc: "Model BW-844 Soft — a vehicle-specific front wiper blade matched to BENZ C. Specifications: model BW-844, size 22\". A spring-curved spine keeps BW-844 seated on the glass. BW-844 uses an even-pressure beam profile for a clean sweep. Fitment — LELION Front Windshield Wiper Blades Window Soft 22\"+22\" Inch Wiper Blades Manufacturers for BENZ C. Each BW-844 is fit-checked before dispatch.",
+    longDesc: "Model BW-844 Soft — a vehicle-specific front wiper blade matched to BENZ C. Specifications: model BW-844, size 22\". A spring-curved spine keeps BW-844 seated on the glass. BW-844 uses an even-pressure beam profile for a clean sweep. Fitment — 22+22 Inch Front Wiper Blades for Mercedes-Benz C-Class. Each BW-844 is fit-checked before dispatch.",
     desc: "Model BW-844 Soft — a vehicle-specific front wiper blade matched to BENZ C.",
     features: ["Soft design — check the fitment row before ordering.", "LELION model BW-844, quoted against the fitment above.", "Supplied in 22\"; compare with the blade removed from your vehicle.", "BW-844 uses an even-pressure beam profile for a clean sweep."],
     specs: ["Model: BW-844", "Size: 22\""],
@@ -900,7 +900,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-844 (BENZ C).",
   },
   "bw-824-162": {
-    longDesc: "This vehicle-specific front wiper blade (BW-824 Frameless) is supplied for BMW 3 Series 2004-2009. Ordering details — model BW-824. BW-824 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-824 seated on the glass. Listed for LELION Front Wiper Blades Silicone Frameless Wiper Blades Manufacturers for BMW 3 Series 2004-2009. A fitment check is included with every BW-824.",
+    longDesc: "This vehicle-specific front wiper blade (BW-824 Frameless) is supplied for BMW 3 Series 2004-2009. Ordering details — model BW-824. BW-824 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-824 seated on the glass. Listed for Front Wiper Blades for BMW 3 Series 2004-2009. A fitment check is included with every BW-824.",
     desc: "This vehicle-specific front wiper blade (BW-824 Frameless) is supplied for BMW 3 Series 2004-2009.",
     features: ["Designed for BMW 2004-2009 — verify the fitment row before ordering.", "LELION model BW-824, quoted against the fitment above.", "A spring-curved spine keeps BW-824 seated on the glass."],
     specs: ["Model: BW-824", "Fitment: BMW 2004-2009"],
@@ -922,7 +922,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW2011 (BMW 5 Series E39 1995-2003).",
   },
   "bw0508-345": {
-    longDesc: "The rear blade-and-arm assembly BW0508 Rear is built for INFINITI FX 2007. You are ordering model BW0508. BW0508 uses an even-pressure beam profile for a clean sweep. BW0508 is built for quiet, streak-free wiping. Supplying BW0508 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: LELION High Quality Wholesale Windshield Wiper Blade Car Rear Wiper Combination for INFINITI FX 2007. We match BW0508 to its fitment record at packing.",
+    longDesc: "The rear blade-and-arm assembly BW0508 Rear is built for INFINITI FX 2007. You are ordering model BW0508. BW0508 uses an even-pressure beam profile for a clean sweep. BW0508 is built for quiet, streak-free wiping. Supplying BW0508 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Rear Wiper Blade and Arm Set for Infiniti FX 2007. We match BW0508 to its fitment record at packing.",
     desc: "The rear blade-and-arm assembly BW0508 Rear is built for INFINITI FX 2007.",
     features: ["Designed for Infiniti 2007 — verify the fitment row before ordering.", "LELION model BW0508, quoted against the fitment above.", "BW0508 is built for quiet, streak-free wiping."],
     specs: ["Model: BW0508", "Fitment: Infiniti 2007"],
@@ -933,7 +933,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW0508 (INFINITI FX 2007).",
   },
   "bw4204-rear-wiper-combination-bw4204": {
-    longDesc: "This rear blade-and-arm assembly (BW4204 Rear) is supplied for Skoda 2004-2013. Specifications: model BW4204. The rubber edge on BW4204 resists hardening and chatter. Even contact pressure comes from the profile of BW4204. Supplying BW4204 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Fitment — LELION Hot Sale Car Glass Wiper Blade Car Rear Windshield Wiper and Arm Skoda Octavia 2004-2013. Each BW4204 is fit-checked before dispatch.",
+    longDesc: "This rear blade-and-arm assembly (BW4204 Rear) is supplied for Skoda 2004-2013. Specifications: model BW4204. The rubber edge on BW4204 resists hardening and chatter. Even contact pressure comes from the profile of BW4204. Supplying BW4204 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Fitment — Rear Wiper Blade and Arm Set for Skoda Octavia 2004-2013. Each BW4204 is fit-checked before dispatch.",
     desc: "This rear blade-and-arm assembly (BW4204 Rear) is supplied for Skoda 2004-2013.",
     features: ["Designed for Skoda 2004-2013 — verify the fitment row before ordering.", "LELION model BW4204, quoted against the fitment above.", "Even contact pressure comes from the profile of BW4204."],
     specs: ["Model: BW4204", "Fitment: Skoda 2004-2013"],
@@ -966,7 +966,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW2019 (bmw X5 E53 1999-2006).",
   },
   "bw-829-230": {
-    longDesc: "This vehicle-specific front wiper blade (BW-829 Soft) is supplied for Peugeot 307 2004-2008. You are ordering model BW-829. Even contact pressure comes from the profile of BW-829. BW-829 is checked for a consistent wipe edge. Check fitment: LELION Quality Rubber Car Front Windshield Soft Wiper Blades Manufacturers for Peugeot 307 2004-2008. We match BW-829 to its fitment record at packing.",
+    longDesc: "This vehicle-specific front wiper blade (BW-829 Soft) is supplied for Peugeot 307 2004-2008. You are ordering model BW-829. Even contact pressure comes from the profile of BW-829. BW-829 is checked for a consistent wipe edge. Check fitment: Front Wiper Blades for Peugeot 307 2004-2008. We match BW-829 to its fitment record at packing.",
     desc: "This vehicle-specific front wiper blade (BW-829 Soft) is supplied for Peugeot 307 2004-2008.",
     features: ["Designed for Peugeot 2004-2008 — verify the fitment row before ordering.", "LELION model BW-829, quoted against the fitment above.", "BW-829 is checked for a consistent wipe edge."],
     specs: ["Model: BW-829", "Fitment: Peugeot 2004-2008"],
@@ -988,7 +988,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW0202 (TOYOTA YARIS 2008-2013).",
   },
   "bw0801-rear-wiper-combination-bw0801": {
-    longDesc: "For Hyundai Tucson 2004-2015, this rear blade-and-arm assembly carries model BW0801 Rear. Ordering details — model BW0801. BW0801 is checked for a consistent wipe edge. The rubber edge on BW0801 resists hardening and chatter. Supplying BW0801 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for LELION Rubber Car Silicone Windshield Wiper Blade Arm Car Rear Wiper for Hyundai Tucson 2004-2015. A fitment check is included with every BW0801.",
+    longDesc: "For Hyundai Tucson 2004-2015, this rear blade-and-arm assembly carries model BW0801 Rear. Ordering details — model BW0801. BW0801 is checked for a consistent wipe edge. The rubber edge on BW0801 resists hardening and chatter. Supplying BW0801 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Rear Wiper Blade and Arm Set for Hyundai Tucson 2004-2015. A fitment check is included with every BW0801.",
     desc: "For Hyundai Tucson 2004-2015, this rear blade-and-arm assembly carries model BW0801 Rear.",
     features: ["Designed for Hyundai 2004-2015 — verify the fitment row before ordering.", "LELION model BW0801, quoted against the fitment above.", "The rubber edge on BW0801 resists hardening and chatter."],
     specs: ["Model: BW0801", "Fitment: Hyundai 2004-2015"],
@@ -1021,7 +1021,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-712 (Honda Odyssey 2005 - 2008).",
   },
   "bw-829-183": {
-    longDesc: "The vehicle-specific front wiper blade BW-829 is built for SKODA FABIA 2007-2014. Specifications: model BW-829. A spring-curved spine keeps BW-829 seated on the glass. BW-829 uses an even-pressure beam profile for a clean sweep. Fitment — LELION Wholesale 21+21 Inches Car Front Windshield Special Wiper Blades for SKODA FABIA 2007-2014. Each BW-829 is fit-checked before dispatch.",
+    longDesc: "The vehicle-specific front wiper blade BW-829 is built for SKODA FABIA 2007-2014. Specifications: model BW-829. A spring-curved spine keeps BW-829 seated on the glass. BW-829 uses an even-pressure beam profile for a clean sweep. Fitment — 21+21 Inch Front Wiper Blades for Skoda Fabia 2007-2014. Each BW-829 is fit-checked before dispatch.",
     desc: "The vehicle-specific front wiper blade BW-829 is built for SKODA FABIA 2007-2014.",
     features: ["Designed for Skoda 2007-2014 — verify the fitment row before ordering.", "LELION model BW-829, quoted against the fitment above.", "BW-829 uses an even-pressure beam profile for a clean sweep."],
     specs: ["Model: BW-829", "Fitment: Skoda 2007-2014"],
@@ -1032,7 +1032,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-829 (SKODA FABIA 2007-2014).",
   },
   "bw-825-front-wiper-blade-bmw-3series-2012-2016": {
-    longDesc: "Listed as BW-825, a vehicle-specific front wiper blade for BMW 3 Series F30 F31 F34 F35 E90 E91 E. Ordering details — model BW-825, size 24+19\". BW-825 is checked for a consistent wipe edge. The rubber edge on BW-825 resists hardening and chatter. Listed for LELION Wholesale 24+19 Inches Car Windshield Wiper Blades for BMW 3 Series F30 F31 F34 F35 E90 E91 E. A fitment check is included with every BW-825.",
+    longDesc: "Listed as BW-825, a vehicle-specific front wiper blade for BMW 3 Series F30 F31 F34 F35 E90 E91 E. Ordering details — model BW-825, size 24+19\". BW-825 is checked for a consistent wipe edge. The rubber edge on BW-825 resists hardening and chatter. Listed for Front Wiper Blades for BMW 3 Series F30 F31 F34 F35 E90 E91. A fitment check is included with every BW-825.",
     desc: "Listed as BW-825, a vehicle-specific front wiper blade for BMW 3 Series F30 F31 F34 F35 E90 E91 E.",
     features: ["LELION model BW-825, quoted against the fitment above.", "Supplied in 24+19\"; compare with the blade removed from your vehicle.", "The rubber edge on BW-825 resists hardening and chatter."],
     specs: ["Model: BW-825", "Size: 24+19\""],
@@ -1065,7 +1065,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-706 (BMW E65 E66 740i 750i 200).",
   },
   "bw-831-244": {
-    longDesc: "This vehicle-specific front wiper blade (BW-831 Soft) is supplied for Audi A4 2008-201. Specifications: model BW-831. The rubber edge on BW-831 resists hardening and chatter. Even contact pressure comes from the profile of BW-831. Fitment — LELION Wholesale Auto Parts Car Front Windshield 24/20 Inches Soft Wiper Blades for Audi A4 2008-201. Each BW-831 is fit-checked before dispatch.",
+    longDesc: "This vehicle-specific front wiper blade (BW-831 Soft) is supplied for Audi A4 2008-201. Specifications: model BW-831. The rubber edge on BW-831 resists hardening and chatter. Even contact pressure comes from the profile of BW-831. Fitment — 24+20 Inch Front Wiper Blades for Audi A4 2008-2013. Each BW-831 is fit-checked before dispatch.",
     desc: "This vehicle-specific front wiper blade (BW-831 Soft) is supplied for Audi A4 2008-201.",
     features: ["Designed for Audi 2008 — verify the fitment row before ordering.", "LELION model BW-831, quoted against the fitment above.", "Even contact pressure comes from the profile of BW-831."],
     specs: ["Model: BW-831", "Fitment: Audi 2008"],
@@ -1076,7 +1076,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-831 (Audi A4 2008-201).",
   },
   "bw-829-243": {
-    longDesc: "This vehicle-specific front wiper blade (BW-829 Soft) is supplied for Hyundai IX20 201. Ordering details — model BW-829. BW-829 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-829 seated on the glass. Listed for LELION Wholesale Auto Parts Car Front Windshield 26/14 Inches Soft Wiper Blades for Hyundai IX20 201. A fitment check is included with every BW-829.",
+    longDesc: "This vehicle-specific front wiper blade (BW-829 Soft) is supplied for Hyundai IX20 201. Ordering details — model BW-829. BW-829 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-829 seated on the glass. Listed for 26+14 Inch Front Wiper Blades for Hyundai iX20 2010-2019. A fitment check is included with every BW-829.",
     desc: "This vehicle-specific front wiper blade (BW-829 Soft) is supplied for Hyundai IX20 201.",
     features: ["Soft design — check the fitment row before ordering.", "LELION model BW-829, quoted against the fitment above.", "A spring-curved spine keeps BW-829 seated on the glass."],
     specs: ["Model: BW-829"],
@@ -1098,7 +1098,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-844 (BENZ A-CLASS CLA GLA).",
   },
   "bw-830-191": {
-    longDesc: "Model BW-830 Soft — a vehicle-specific front wiper blade matched to AUDI A6L 2006-2011. Ordering details — model BW-830. BW-830 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-830 seated on the glass. Listed for LELION Wholesale Car External Accessories Front Windshield Soft Wipers Blades for AUDI A6L 2006-2011. A fitment check is included with every BW-830.",
+    longDesc: "Model BW-830 Soft — a vehicle-specific front wiper blade matched to AUDI A6L 2006-2011. Ordering details — model BW-830. BW-830 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-830 seated on the glass. Listed for 22+22 Inch Front Wiper Blades for Audi A6L 2006-2011. A fitment check is included with every BW-830.",
     desc: "Model BW-830 Soft — a vehicle-specific front wiper blade matched to AUDI A6L 2006-2011.",
     features: ["Designed for Audi 2006-2011 — verify the fitment row before ordering.", "LELION model BW-830, quoted against the fitment above.", "A spring-curved spine keeps BW-830 seated on the glass."],
     specs: ["Model: BW-830", "Fitment: Audi 2006-2011"],
@@ -1131,7 +1131,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-829 (SKODA FABIA 2007-2014).",
   },
   "bw0215-339": {
-    longDesc: "This rear blade-and-arm assembly (BW0215 Rear) is supplied for Toyota Rav4 2006-2012. You are ordering model BW0215. BW0215 uses an even-pressure beam profile for a clean sweep. BW0215 is built for quiet, streak-free wiping. Supplying BW0215 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: LELION Wholesale Car Rear Rubber Wiper Blade Arm Rear Windshield Wiper Set for Toyota Rav4 2006-2012. We match BW0215 to its fitment record at packing.",
+    longDesc: "This rear blade-and-arm assembly (BW0215 Rear) is supplied for Toyota Rav4 2006-2012. You are ordering model BW0215. BW0215 uses an even-pressure beam profile for a clean sweep. BW0215 is built for quiet, streak-free wiping. Supplying BW0215 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Rear Wiper Blade and Arm Set for Toyota RAV4 2006-2012. We match BW0215 to its fitment record at packing.",
     desc: "This rear blade-and-arm assembly (BW0215 Rear) is supplied for Toyota Rav4 2006-2012.",
     features: ["Designed for Toyota 2006-2012 — verify the fitment row before ordering.", "LELION model BW0215, quoted against the fitment above.", "BW0215 is built for quiet, streak-free wiping."],
     specs: ["Model: BW0215", "Fitment: Toyota 2006-2012"],
@@ -1208,7 +1208,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW2203 (Opel Zafira B 2005-2014).",
   },
   "bw0230-351": {
-    longDesc: "Listed as BW0230 Rear, a rear blade-and-arm assembly for TOYOTA PRIUS C 2012-2016. Ordering details — model BW0230. BW0230 is built for quiet, streak-free wiping. A spring-curved spine keeps BW0230 seated on the glass. Supplying BW0230 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for LELION Wholesale Rear Wiper Blades and Arm Set Car Rear Window Wipers for TOYOTA PRIUS C 2012-2016. A fitment check is included with every BW0230.",
+    longDesc: "Listed as BW0230 Rear, a rear blade-and-arm assembly for TOYOTA PRIUS C 2012-2016. Ordering details — model BW0230. BW0230 is built for quiet, streak-free wiping. A spring-curved spine keeps BW0230 seated on the glass. Supplying BW0230 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Rear Wiper Blade and Arm Set for Toyota Prius C 2012-2016. A fitment check is included with every BW0230.",
     desc: "Listed as BW0230 Rear, a rear blade-and-arm assembly for TOYOTA PRIUS C 2012-2016.",
     features: ["Designed for Toyota 2012-2016 — verify the fitment row before ordering.", "LELION model BW0230, quoted against the fitment above.", "A spring-curved spine keeps BW0230 seated on the glass."],
     specs: ["Model: BW0230", "Fitment: Toyota 2012-2016"],
@@ -1263,7 +1263,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-801 (Cars).",
   },
   "bw0703-rear-wiper-combination-bw0703": {
-    longDesc: "Listed as BW0703 Rear, a rear blade-and-arm assembly for FORD FIESTA 2009. Specifications: model BW0703. The rubber edge on BW0703 resists hardening and chatter. Even contact pressure comes from the profile of BW0703. Supplying BW0703 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Fitment — LELION Windscreen Wiper Rear Window Wiper Blades Arm Car Rear Wiper Combination for FORD FIESTA 2009. Each BW0703 is fit-checked before dispatch.",
+    longDesc: "Listed as BW0703 Rear, a rear blade-and-arm assembly for FORD FIESTA 2009. Specifications: model BW0703. The rubber edge on BW0703 resists hardening and chatter. Even contact pressure comes from the profile of BW0703. Supplying BW0703 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Fitment — Rear Wiper Blade and Arm Set for Ford Fiesta 2009. Each BW0703 is fit-checked before dispatch.",
     desc: "Listed as BW0703 Rear, a rear blade-and-arm assembly for FORD FIESTA 2009.",
     features: ["Designed for Ford 2009 — verify the fitment row before ordering.", "LELION model BW0703, quoted against the fitment above.", "Even contact pressure comes from the profile of BW0703."],
     specs: ["Model: BW0703", "Fitment: Ford 2009"],
@@ -1285,7 +1285,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW2019 (bmw X5 E53 1999-2006).",
   },
   "bw-704-wiper-blade-bmw-5-e34": {
-    longDesc: "Listed as BW-704, a vehicle-specific conventional frame blade for bmw 5 E34. Specifications: model BW-704. A spring-curved spine keeps BW-704 seated on the glass. BW-704 uses an even-pressure beam profile for a clean sweep. Fitment — LELION Wiper Blade 24+24 Inches Special Wiper Combination Car Windshield Wiper Blades for bmw 5 E34. Each BW-704 is fit-checked before dispatch.",
+    longDesc: "Listed as BW-704, a vehicle-specific conventional frame blade for bmw 5 E34. Specifications: model BW-704. A spring-curved spine keeps BW-704 seated on the glass. BW-704 uses an even-pressure beam profile for a clean sweep. Fitment — 24+24 Inch Front Frame Wiper Blades for BMW 5 E34. Each BW-704 is fit-checked before dispatch.",
     desc: "Listed as BW-704, a vehicle-specific conventional frame blade for bmw 5 E34.",
     features: ["LELION model BW-704, quoted against the fitment above.", "BW-704 uses an even-pressure beam profile for a clean sweep."],
     specs: ["Model: BW-704"],
@@ -1307,7 +1307,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-829 (VOLVO C60 XC60 C70 V40 V60).",
   },
   "bw-825-251": {
-    longDesc: "For Ford Explorer 2013, this vehicle-specific front wiper blade carries model BW-825 Soft. Ordering details — model BW-825, size 26+22\". BW-825 is checked for a consistent wipe edge. The rubber edge on BW-825 resists hardening and chatter. Listed for LELION Wiper Blades Wholesale 26+22 Inches Car Front Windshield Soft Wipers for Ford Explorer 2013. A fitment check is included with every BW-825.",
+    longDesc: "For Ford Explorer 2013, this vehicle-specific front wiper blade carries model BW-825 Soft. Ordering details — model BW-825, size 26+22\". BW-825 is checked for a consistent wipe edge. The rubber edge on BW-825 resists hardening and chatter. Listed for 26+22 Inch Front Wiper Blades for Ford Explorer 2013. A fitment check is included with every BW-825.",
     desc: "For Ford Explorer 2013, this vehicle-specific front wiper blade carries model BW-825 Soft.",
     features: ["Designed for Ford 2013 — verify the fitment row before ordering.", "LELION model BW-825, quoted against the fitment above.", "Supplied in 26+22\"; compare with the blade removed from your vehicle.", "The rubber edge on BW-825 resists hardening and chatter."],
     specs: ["Model: BW-825", "Size: 26+22\"", "Fitment: Ford 2013"],
@@ -1329,7 +1329,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW0208 (Toyota PREVIA 2006).",
   },
   "bw-827-246": {
-    longDesc: "For RENAULT SCENIC MEGANE C, this vehicle-specific front wiper blade carries model BW-827 Frameless. Specifications: model BW-827. A spring-curved spine keeps BW-827 seated on the glass. BW-827 uses an even-pressure beam profile for a clean sweep. Fitment — LELIONWindscreen Wiper Frameless Wiper Car Front Windshield Wiper Blades for RENAULT SCENIC MEGANE C. Each BW-827 is fit-checked before dispatch.",
+    longDesc: "For RENAULT SCENIC MEGANE C, this vehicle-specific front wiper blade carries model BW-827 Frameless. Specifications: model BW-827. A spring-curved spine keeps BW-827 seated on the glass. BW-827 uses an even-pressure beam profile for a clean sweep. Fitment — Front Wiper Blades for Renault Scenic Megane. Each BW-827 is fit-checked before dispatch.",
     desc: "For RENAULT SCENIC MEGANE C, this vehicle-specific front wiper blade carries model BW-827 Frameless.",
     features: ["Frameless design — check the fitment row before ordering.", "LELION model BW-827, quoted against the fitment above.", "BW-827 uses an even-pressure beam profile for a clean sweep."],
     specs: ["Model: BW-827"],
@@ -2330,7 +2330,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-026 (Toyota Wiper Arm).",
   },
   "bw-848a-171": {
-    longDesc: "Model BW-848A Frameless — a vehicle-specific front wiper blade matched to Land Rover. You are ordering model BW-848A. Even contact pressure comes from the profile of BW-848A. BW-848A is checked for a consistent wipe edge. Check fitment: Wholesale Auto External Accessories Front Window Wiper Car Frameless Wiper Blades for Land Rover. We match BW-848A to its fitment record at packing.",
+    longDesc: "Model BW-848A Frameless — a vehicle-specific front wiper blade matched to Land Rover. You are ordering model BW-848A. Even contact pressure comes from the profile of BW-848A. BW-848A is checked for a consistent wipe edge. Check fitment: Front Wiper Blades for Land Rover. We match BW-848A to its fitment record at packing.",
     desc: "Model BW-848A Frameless — a vehicle-specific front wiper blade matched to Land Rover.",
     features: ["Frameless design — check the fitment row before ordering.", "LELION model BW-848A, quoted against the fitment above.", "BW-848A is checked for a consistent wipe edge."],
     specs: ["Model: BW-848A"],
@@ -2352,7 +2352,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-831 (VW PASSAT 2010-2013).",
   },
   "bw-825-155": {
-    longDesc: "The vehicle-specific front wiper blade BW-825 is built for Land Rover Freelander. Specifications: model BW-825. The rubber edge on BW-825 resists hardening and chatter. Even contact pressure comes from the profile of BW-825. Fitment — Wholesale Auto External Accessories Front Windshield Special Wiper Blades for Land Rover Freelander. Each BW-825 is fit-checked before dispatch.",
+    longDesc: "The vehicle-specific front wiper blade BW-825 is built for Land Rover Freelander. Specifications: model BW-825. The rubber edge on BW-825 resists hardening and chatter. Even contact pressure comes from the profile of BW-825. Fitment — 22+21 Inch Front Wiper Blades for Land Rover Freelander. Each BW-825 is fit-checked before dispatch.",
     desc: "The vehicle-specific front wiper blade BW-825 is built for Land Rover Freelander.",
     features: ["LELION model BW-825, quoted against the fitment above.", "Even contact pressure comes from the profile of BW-825."],
     specs: ["Model: BW-825"],
@@ -2363,7 +2363,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-825 (Land Rover Freelander).",
   },
   "bw0250-303": {
-    longDesc: "This rear blade-and-arm assembly (BW0250 Rear) is supplied for Toyota FJ CRUISER 2007-2014. You are ordering model BW0250. Even contact pressure comes from the profile of BW0250. BW0250 is checked for a consistent wipe edge. Supplying BW0250 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Wholesale Auto External Accessories Rear Windscreen Wiper Blade Arm for Toyota FJ CRUISER 2007-2014. We match BW0250 to its fitment record at packing.",
+    longDesc: "This rear blade-and-arm assembly (BW0250 Rear) is supplied for Toyota FJ CRUISER 2007-2014. You are ordering model BW0250. Even contact pressure comes from the profile of BW0250. BW0250 is checked for a consistent wipe edge. Supplying BW0250 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Rear Wiper Blade and Arm Set for Toyota FJ Cruiser 2007-2014. We match BW0250 to its fitment record at packing.",
     desc: "This rear blade-and-arm assembly (BW0250 Rear) is supplied for Toyota FJ CRUISER 2007-2014.",
     features: ["Designed for Toyota 2007-2014 — verify the fitment row before ordering.", "LELION model BW0250, quoted against the fitment above.", "BW0250 is checked for a consistent wipe edge."],
     specs: ["Model: BW0250", "Fitment: Toyota 2007-2014"],
@@ -2374,7 +2374,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW0250 (Toyota FJ CRUISER 2007-2014).",
   },
   "bw1908-270": {
-    longDesc: "This rear blade-and-arm assembly (BW1908 Rear) is supplied for Chevrolet Matiz 2005-2010. You are ordering model BW1908. Even contact pressure comes from the profile of BW1908. BW1908 is checked for a consistent wipe edge. Supplying BW1908 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Wholesale Auto Rear Windshield Special Wiper Blade Natural Rubber Fit for Chevrolet Matiz 2005-2010. We match BW1908 to its fitment record at packing.",
+    longDesc: "This rear blade-and-arm assembly (BW1908 Rear) is supplied for Chevrolet Matiz 2005-2010. You are ordering model BW1908. Even contact pressure comes from the profile of BW1908. BW1908 is checked for a consistent wipe edge. Supplying BW1908 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Rear Wiper Blade and Arm Set for Chevrolet Matiz 2005-2010. We match BW1908 to its fitment record at packing.",
     desc: "This rear blade-and-arm assembly (BW1908 Rear) is supplied for Chevrolet Matiz 2005-2010.",
     features: ["Designed for Chevrolet 2005-2010 — verify the fitment row before ordering.", "LELION model BW1908, quoted against the fitment above.", "BW1908 is checked for a consistent wipe edge."],
     specs: ["Model: BW1908", "Fitment: Chevrolet 2005-2010"],
@@ -2396,7 +2396,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW1121 (PEUGEOT 308 2007-2016).",
   },
   "bw-825-160": {
-    longDesc: "This vehicle-specific front wiper blade (BW-825 Soft) is supplied for Chevrolet Son. You are ordering model BW-825. Even contact pressure comes from the profile of BW-825. BW-825 is checked for a consistent wipe edge. Check fitment: Wholesale Car External Accessories 26+15 Inches Front Windshield Soft Wiper Blades for Chevrolet Son. We match BW-825 to its fitment record at packing.",
+    longDesc: "This vehicle-specific front wiper blade (BW-825 Soft) is supplied for Chevrolet Son. You are ordering model BW-825. Even contact pressure comes from the profile of BW-825. BW-825 is checked for a consistent wipe edge. Check fitment: 26+15 Inch Front Wiper Blades for Chevrolet Sonic. We match BW-825 to its fitment record at packing.",
     desc: "This vehicle-specific front wiper blade (BW-825 Soft) is supplied for Chevrolet Son.",
     features: ["Soft design — check the fitment row before ordering.", "LELION model BW-825, quoted against the fitment above.", "BW-825 is checked for a consistent wipe edge."],
     specs: ["Model: BW-825"],
@@ -2407,7 +2407,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-825 (Chevrolet Son).",
   },
   "bw4602-273": {
-    longDesc: "Model BW4602 Rear — a rear blade-and-arm assembly matched to Cadillac SRX 2008 - 2016. Ordering details — model BW4602. BW4602 is built for quiet, streak-free wiping. A spring-curved spine keeps BW4602 seated on the glass. Supplying BW4602 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Wholesale Car External Accessories 20825881 Rear Windshield Wiper Blade For Cadillac SRX 2008 - 2016. A fitment check is included with every BW4602.",
+    longDesc: "Model BW4602 Rear — a rear blade-and-arm assembly matched to Cadillac SRX 2008 - 2016. Ordering details — model BW4602. BW4602 is built for quiet, streak-free wiping. A spring-curved spine keeps BW4602 seated on the glass. Supplying BW4602 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Rear Wiper Blade and Arm Set for Cadillac SRX 2008-2016. A fitment check is included with every BW4602.",
     desc: "Model BW4602 Rear — a rear blade-and-arm assembly matched to Cadillac SRX 2008 - 2016.",
     features: ["Designed for Cadillac 2008-2016 — verify the fitment row before ordering.", "LELION model BW4602, quoted against the fitment above.", "A spring-curved spine keeps BW4602 seated on the glass."],
     specs: ["Model: BW4602", "Fitment: Cadillac 2008-2016"],
@@ -2418,7 +2418,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW4602 (Cadillac SRX 2008 - 2016).",
   },
   "bw-709-226": {
-    longDesc: "Listed as BW-709, a vehicle-specific conventional frame blade for bmw. You are ordering model BW-709, size 26+22\", OE 61619070579. BW-709 uses an even-pressure beam profile for a clean sweep. BW-709 is built for quiet, streak-free wiping. Check fitment: Wholesale Car External Accessories 61619070579 Special Wiper Blades 26+22 Inches Wiper Blade for bmw. We match BW-709 to its fitment record at packing.",
+    longDesc: "Listed as BW-709, a vehicle-specific conventional frame blade for bmw. You are ordering model BW-709, size 26+22\", OE 61619070579. BW-709 uses an even-pressure beam profile for a clean sweep. BW-709 is built for quiet, streak-free wiping. Check fitment: 26+22 Inch Front Frame Wiper Blades for BMW. We match BW-709 to its fitment record at packing.",
     desc: "Listed as BW-709, a vehicle-specific conventional frame blade for bmw.",
     features: ["LELION model BW-709, quoted against the fitment above.", "Supplied in 26+22\"; compare with the blade removed from your vehicle.", "OE reference 61619070579 — cross-check against your original part.", "BW-709 is built for quiet, streak-free wiping."],
     specs: ["Model: BW-709", "Size: 26+22\"", "OE reference: 61619070579"],
@@ -2440,7 +2440,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-901 (BW-901 Bus).",
   },
   "bw-829-157": {
-    longDesc: "This vehicle-specific front wiper blade (BW-829 Soft) is supplied for PEUGEOT 2008 2012. Specifications: model BW-829, size 26+16\". The rubber edge on BW-829 resists hardening and chatter. Even contact pressure comes from the profile of BW-829. Fitment — Wholesale Car External Accessories Front Window 26+16 Inch Soft Wiper Blades for PEUGEOT 2008 2012 -. Each BW-829 is fit-checked before dispatch.",
+    longDesc: "This vehicle-specific front wiper blade (BW-829 Soft) is supplied for PEUGEOT 2008 2012. Specifications: model BW-829, size 26+16\". The rubber edge on BW-829 resists hardening and chatter. Even contact pressure comes from the profile of BW-829. Fitment — 26+16 Inch Front Wiper Blades for Peugeot 2008 2012-2016. Each BW-829 is fit-checked before dispatch.",
     desc: "This vehicle-specific front wiper blade (BW-829 Soft) is supplied for PEUGEOT 2008 2012.",
     features: ["Designed for Peugeot 2008-2012 — verify the fitment row before ordering.", "LELION model BW-829, quoted against the fitment above.", "Supplied in 26+16\"; compare with the blade removed from your vehicle.", "Even contact pressure comes from the profile of BW-829."],
     specs: ["Model: BW-829", "Size: 26+16\"", "Fitment: Peugeot 2008-2012"],
@@ -2462,7 +2462,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-848A (Land Rover Discovery 5).",
   },
   "bw-824-178": {
-    longDesc: "For BMW 3 Serie, this vehicle-specific front wiper blade carries model BW-824 Frameless. Ordering details — model BW-824, size 24+19\". BW-824 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-824 seated on the glass. Listed for Wholesale Car External Accessories Front Windscreen 24''+19'' Frameless Wiper Blades for BMW 3 Serie. A fitment check is included with every BW-824.",
+    longDesc: "For BMW 3 Serie, this vehicle-specific front wiper blade carries model BW-824 Frameless. Ordering details — model BW-824, size 24+19\". BW-824 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-824 seated on the glass. Listed for 24+19 Inch Front Wiper Blades for BMW 3 Series. A fitment check is included with every BW-824.",
     desc: "For BMW 3 Serie, this vehicle-specific front wiper blade carries model BW-824 Frameless.",
     features: ["Frameless design — check the fitment row before ordering.", "LELION model BW-824, quoted against the fitment above.", "Supplied in 24+19\"; compare with the blade removed from your vehicle.", "A spring-curved spine keeps BW-824 seated on the glass."],
     specs: ["Model: BW-824", "Size: 24+19\""],
@@ -2473,7 +2473,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-824 (BMW 3 Serie).",
   },
   "bw-829-227": {
-    longDesc: "The vehicle-specific front wiper blade BW-829 Soft is built for HYUNDAI VERACRU. Specifications: model BW-829. The rubber edge on BW-829 resists hardening and chatter. Even contact pressure comes from the profile of BW-829. Fitment — Wholesale Car External Accessories Front Windscreen 24/20 Inch Soft Wiper Blades for HYUNDAI VERACRU. Each BW-829 is fit-checked before dispatch.",
+    longDesc: "The vehicle-specific front wiper blade BW-829 Soft is built for HYUNDAI VERACRU. Specifications: model BW-829. The rubber edge on BW-829 resists hardening and chatter. Even contact pressure comes from the profile of BW-829. Fitment — 24+20 Inch Front Wiper Blades for Hyundai Veracruz. Each BW-829 is fit-checked before dispatch.",
     desc: "The vehicle-specific front wiper blade BW-829 Soft is built for HYUNDAI VERACRU.",
     features: ["Soft design — check the fitment row before ordering.", "LELION model BW-829, quoted against the fitment above.", "Even contact pressure comes from the profile of BW-829."],
     specs: ["Model: BW-829"],
@@ -2484,7 +2484,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-829 (HYUNDAI VERACRU).",
   },
   "bw-831-170": {
-    longDesc: "This vehicle-specific front wiper blade (BW-831 Soft) is supplied for Audi A1 A3 A4 A5 A6 A7 A8 Q3 Q3. Specifications: model BW-831. A spring-curved spine keeps BW-831 seated on the glass. BW-831 uses an even-pressure beam profile for a clean sweep. Fitment — Wholesale Car External Accessories Front Windscreen Soft Wiper Blades for Audi A1 A3 A4 A5 A6 A7 A8 Q3 Q3. Each BW-831 is fit-checked before dispatch.",
+    longDesc: "This vehicle-specific front wiper blade (BW-831 Soft) is supplied for Audi A1 A3 A4 A5 A6 A7 A8 Q3 Q3. Specifications: model BW-831. A spring-curved spine keeps BW-831 seated on the glass. BW-831 uses an even-pressure beam profile for a clean sweep. Fitment — 26+21 Inch Front Wiper Blades for Audi A1 A3 A4 A5 A6 A7 A8 Q3 Q3. Each BW-831 is fit-checked before dispatch.",
     desc: "This vehicle-specific front wiper blade (BW-831 Soft) is supplied for Audi A1 A3 A4 A5 A6 A7 A8 Q3 Q3.",
     features: ["Soft design — check the fitment row before ordering.", "LELION model BW-831, quoted against the fitment above.", "BW-831 uses an even-pressure beam profile for a clean sweep."],
     specs: ["Model: BW-831"],
@@ -2539,7 +2539,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-829 (HYUNDAI VERACRUZ 2012).",
   },
   "bw-827-206": {
-    longDesc: "The vehicle-specific front wiper blade BW-827 is built for MINI CLUBMAN R55 2012-2015. Ordering details — model BW-827. BW-827 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-827 seated on the glass. Listed for Wholesale Car External Accessories Front Windscreen Wiper Blades for MINI CLUBMAN R55 2012-2015. A fitment check is included with every BW-827.",
+    longDesc: "The vehicle-specific front wiper blade BW-827 is built for MINI CLUBMAN R55 2012-2015. Ordering details — model BW-827. BW-827 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-827 seated on the glass. Listed for 19+18 Inch Front Wiper Blades for MINI Clubman R55 2012-2015. A fitment check is included with every BW-827.",
     desc: "The vehicle-specific front wiper blade BW-827 is built for MINI CLUBMAN R55 2012-2015.",
     features: ["Designed for Mini 2012-2015 — verify the fitment row before ordering.", "LELION model BW-827, quoted against the fitment above.", "A spring-curved spine keeps BW-827 seated on the glass."],
     specs: ["Model: BW-827", "Fitment: Mini 2012-2015"],
@@ -2550,7 +2550,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-827 (MINI CLUBMAN R55 2012-2015).",
   },
   "bw-829-149": {
-    longDesc: "Listed as BW-829, a vehicle-specific front wiper blade for SEAT LEON LEONSC IBIZA ALHAMBRA. Specifications: model BW-829. The rubber edge on BW-829 resists hardening and chatter. Even contact pressure comes from the profile of BW-829. Fitment — Wholesale Car External Accessories Front Windscreen Wiper Blades for SEAT LEON LEONSC IBIZA ALHAMBRA. Each BW-829 is fit-checked before dispatch.",
+    longDesc: "Listed as BW-829, a vehicle-specific front wiper blade for SEAT LEON LEONSC IBIZA ALHAMBRA. Specifications: model BW-829. The rubber edge on BW-829 resists hardening and chatter. Even contact pressure comes from the profile of BW-829. Fitment — Front Wiper Blades for SEAT Leon Ibiza Alhambra. Each BW-829 is fit-checked before dispatch.",
     desc: "Listed as BW-829, a vehicle-specific front wiper blade for SEAT LEON LEONSC IBIZA ALHAMBRA.",
     features: ["LELION model BW-829, quoted against the fitment above.", "Even contact pressure comes from the profile of BW-829."],
     specs: ["Model: BW-829"],
@@ -2583,7 +2583,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-835 (VW TOUAREG 2002-2017).",
   },
   "bw-708-219": {
-    longDesc: "For Car Audi 8E0998425A, this vehicle-specific conventional frame blade carries model BW-708. You are ordering model BW-708. Even contact pressure comes from the profile of BW-708. BW-708 is checked for a consistent wipe edge. Check fitment: Wholesale Car External Accessories Front Windshield 22+22 Inch Wiper Blades for Car Audi 8E0998425A. We match BW-708 to its fitment record at packing.",
+    longDesc: "For Car Audi 8E0998425A, this vehicle-specific conventional frame blade carries model BW-708. You are ordering model BW-708. Even contact pressure comes from the profile of BW-708. BW-708 is checked for a consistent wipe edge. Check fitment: 22+22 Inch Front Frame Wiper Blades for Audi 8E0998425A. We match BW-708 to its fitment record at packing.",
     desc: "For Car Audi 8E0998425A, this vehicle-specific conventional frame blade carries model BW-708.",
     features: ["LELION model BW-708, quoted against the fitment above.", "BW-708 is checked for a consistent wipe edge."],
     specs: ["Model: BW-708"],
@@ -2594,7 +2594,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-708 (Car Audi 8E0998425A).",
   },
   "bw-829-179": {
-    longDesc: "Model BW-829 — a vehicle-specific front wiper blade matched to VW Jetta 2015. Specifications: model BW-829. The rubber edge on BW-829 resists hardening and chatter. Even contact pressure comes from the profile of BW-829. Fitment — Wholesale Car External Accessories Front Windshield 24+16 Special Wiper Blades for VW Jetta 2015. Each BW-829 is fit-checked before dispatch.",
+    longDesc: "Model BW-829 — a vehicle-specific front wiper blade matched to VW Jetta 2015. Specifications: model BW-829. The rubber edge on BW-829 resists hardening and chatter. Even contact pressure comes from the profile of BW-829. Fitment — 24+19 Inch Front Wiper Blades for VW Jetta 2015. Each BW-829 is fit-checked before dispatch.",
     desc: "Model BW-829 — a vehicle-specific front wiper blade matched to VW Jetta 2015.",
     features: ["Designed for VW 2015 — verify the fitment row before ordering.", "LELION model BW-829, quoted against the fitment above.", "Even contact pressure comes from the profile of BW-829."],
     specs: ["Model: BW-829", "Fitment: VW 2015"],
@@ -2605,7 +2605,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-829 (VW Jetta 2015).",
   },
   "bw-831-173": {
-    longDesc: "This vehicle-specific front wiper blade (BW-831) is supplied for SKODA OCTAVIA SUPE. You are ordering model BW-831. Even contact pressure comes from the profile of BW-831. BW-831 is checked for a consistent wipe edge. Check fitment: Wholesale Car External Accessories Front Windshield 24+18 Inches Wiper Blades for SKODA OCTAVIA SUPE. We match BW-831 to its fitment record at packing.",
+    longDesc: "This vehicle-specific front wiper blade (BW-831) is supplied for SKODA OCTAVIA SUPE. You are ordering model BW-831. Even contact pressure comes from the profile of BW-831. BW-831 is checked for a consistent wipe edge. Check fitment: 24+18 Inch Front Wiper Blades for Skoda Octavia. We match BW-831 to its fitment record at packing.",
     desc: "This vehicle-specific front wiper blade (BW-831) is supplied for SKODA OCTAVIA SUPE.",
     features: ["LELION model BW-831, quoted against the fitment above.", "BW-831 is checked for a consistent wipe edge."],
     specs: ["Model: BW-831"],
@@ -2638,7 +2638,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-706 (BMW E66).",
   },
   "bw-831-175": {
-    longDesc: "Model BW-831 Soft — a vehicle-specific front wiper blade matched to VW Sharan 2013. You are ordering model BW-831, size 26+16\". Even contact pressure comes from the profile of BW-831. BW-831 is checked for a consistent wipe edge. Check fitment: Wholesale Car External Accessories Front Windshield 26''+16'' Soft Wiper Blade for VW Sharan 2013. We match BW-831 to its fitment record at packing.",
+    longDesc: "Model BW-831 Soft — a vehicle-specific front wiper blade matched to VW Sharan 2013. You are ordering model BW-831, size 26+16\". Even contact pressure comes from the profile of BW-831. BW-831 is checked for a consistent wipe edge. Check fitment: 26+16 Inch Front Wiper Blades for VW Sharan 2013. We match BW-831 to its fitment record at packing.",
     desc: "Model BW-831 Soft — a vehicle-specific front wiper blade matched to VW Sharan 2013.",
     features: ["Designed for VW 2013 — verify the fitment row before ordering.", "LELION model BW-831, quoted against the fitment above.", "Supplied in 26+16\"; compare with the blade removed from your vehicle.", "BW-831 is checked for a consistent wipe edge."],
     specs: ["Model: BW-831", "Size: 26+16\"", "Fitment: VW 2013"],
@@ -2660,7 +2660,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-831 (VW SHARAN 2013).",
   },
   "bw-831-222": {
-    longDesc: "Listed as BW-831, a vehicle-specific front wiper blade for Audi A1 GB 2018-2023. Specifications: model BW-831. A spring-curved spine keeps BW-831 seated on the glass. BW-831 uses an even-pressure beam profile for a clean sweep. Fitment — Wholesale Car External Accessories Front Windshield 26+18 Inch Wiper Blades for Audi A1 GB 2018-2023. Each BW-831 is fit-checked before dispatch.",
+    longDesc: "Listed as BW-831, a vehicle-specific front wiper blade for Audi A1 GB 2018-2023. Specifications: model BW-831. A spring-curved spine keeps BW-831 seated on the glass. BW-831 uses an even-pressure beam profile for a clean sweep. Fitment — 26+18 Inch Front Wiper Blades for Audi A1 GB 2018-2023. Each BW-831 is fit-checked before dispatch.",
     desc: "Listed as BW-831, a vehicle-specific front wiper blade for Audi A1 GB 2018-2023.",
     features: ["Designed for Audi 2018-2023 — verify the fitment row before ordering.", "LELION model BW-831, quoted against the fitment above.", "BW-831 uses an even-pressure beam profile for a clean sweep."],
     specs: ["Model: BW-831", "Fitment: Audi 2018-2023"],
@@ -2671,7 +2671,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-831 (Audi A1 GB 2018-2023).",
   },
   "bw-822-182": {
-    longDesc: "The vehicle-specific front wiper blade BW-822 Soft is built for PORSCHE CAYENNE. Ordering details — model BW-822. BW-822 is checked for a consistent wipe edge. The rubber edge on BW-822 resists hardening and chatter. Listed for Wholesale Car External Accessories Front Windshield 26/26 Inch Soft Wiper Blades for PORSCHE CAYENNE. A fitment check is included with every BW-822.",
+    longDesc: "The vehicle-specific front wiper blade BW-822 Soft is built for PORSCHE CAYENNE. Ordering details — model BW-822. BW-822 is checked for a consistent wipe edge. The rubber edge on BW-822 resists hardening and chatter. Listed for 26+26 Inch Front Wiper Blades for Porsche Cayenne. A fitment check is included with every BW-822.",
     desc: "The vehicle-specific front wiper blade BW-822 Soft is built for PORSCHE CAYENNE.",
     features: ["Soft design — check the fitment row before ordering.", "LELION model BW-822, quoted against the fitment above.", "The rubber edge on BW-822 resists hardening and chatter."],
     specs: ["Model: BW-822"],
@@ -2682,7 +2682,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-822 (PORSCHE CAYENNE).",
   },
   "bw-827-220": {
-    longDesc: "This vehicle-specific front wiper blade (BW-827 Frameless) is supplied for Renault Scenic Mk2 20. Ordering details — model BW-827. BW-827 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-827 seated on the glass. Listed for Wholesale Car External Accessories Front Windshield Frameless Wiper Blades for Renault Scenic Mk2 20. A fitment check is included with every BW-827.",
+    longDesc: "This vehicle-specific front wiper blade (BW-827 Frameless) is supplied for Renault Scenic Mk2 20. Ordering details — model BW-827. BW-827 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-827 seated on the glass. Listed for Front Wiper Blades for Renault Scenic Mk2. A fitment check is included with every BW-827.",
     desc: "This vehicle-specific front wiper blade (BW-827 Frameless) is supplied for Renault Scenic Mk2 20.",
     features: ["Frameless design — check the fitment row before ordering.", "LELION model BW-827, quoted against the fitment above.", "A spring-curved spine keeps BW-827 seated on the glass."],
     specs: ["Model: BW-827"],
@@ -2693,7 +2693,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-827 (Renault Scenic Mk2 20).",
   },
   "bw-849-176": {
-    longDesc: "For BMW 5 Series 7 Series 2016, this vehicle-specific front wiper blade carries model BW-849 Frameless. Ordering details — model BW-849. BW-849 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-849 seated on the glass. Listed for Wholesale Car External Accessories Front Windshield Frameless Wipers for BMW 5 Series 7 Series 2016. A fitment check is included with every BW-849.",
+    longDesc: "For BMW 5 Series 7 Series 2016, this vehicle-specific front wiper blade carries model BW-849 Frameless. Ordering details — model BW-849. BW-849 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-849 seated on the glass. Listed for 26+18 Inch Front Wiper Blades for BMW 5 Series 7 Series 2016. A fitment check is included with every BW-849.",
     desc: "For BMW 5 Series 7 Series 2016, this vehicle-specific front wiper blade carries model BW-849 Frameless.",
     features: ["Designed for BMW 2016 — verify the fitment row before ordering.", "LELION model BW-849, quoted against the fitment above.", "A spring-curved spine keeps BW-849 seated on the glass."],
     specs: ["Model: BW-849", "Fitment: BMW 2016"],
@@ -2759,7 +2759,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-831 (Audi Q3 2011-2018).",
   },
   "bw-825-184": {
-    longDesc: "For BMW E87 E88 120i 130i, this vehicle-specific front wiper blade carries model BW-825 Soft. Ordering details — model BW-825. BW-825 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-825 seated on the glass. Listed for Wholesale Car External Accessories Front Windshield Soft Wiper Blades for BMW E87 E88 120i 130i. A fitment check is included with every BW-825.",
+    longDesc: "For BMW E87 E88 120i 130i, this vehicle-specific front wiper blade carries model BW-825 Soft. Ordering details — model BW-825. BW-825 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-825 seated on the glass. Listed for Front Wiper Blades for BMW E87 E88 120i 130i. A fitment check is included with every BW-825.",
     desc: "For BMW E87 E88 120i 130i, this vehicle-specific front wiper blade carries model BW-825 Soft.",
     features: ["Soft design — check the fitment row before ordering.", "LELION model BW-825, quoted against the fitment above.", "A spring-curved spine keeps BW-825 seated on the glass."],
     specs: ["Model: BW-825"],
@@ -2792,7 +2792,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-708 (Audi A4 1994-2000).",
   },
   "bw-822-180": {
-    longDesc: "For Car BENZ CL CLASS S CLA, this vehicle-specific front wiper blade carries model BW-822. Ordering details — model BW-822. BW-822 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-822 seated on the glass. Listed for Wholesale Car External Accessories Front Windshield Special Wiper Blades for Car BENZ CL CLASS S CLA. A fitment check is included with every BW-822.",
+    longDesc: "For Car BENZ CL CLASS S CLA, this vehicle-specific front wiper blade carries model BW-822. Ordering details — model BW-822. BW-822 is built for quiet, streak-free wiping. A spring-curved spine keeps BW-822 seated on the glass. Listed for Front Wiper Blades for Mercedes-Benz CL Class S CLA. A fitment check is included with every BW-822.",
     desc: "For Car BENZ CL CLASS S CLA, this vehicle-specific front wiper blade carries model BW-822.",
     features: ["LELION model BW-822, quoted against the fitment above.", "A spring-curved spine keeps BW-822 seated on the glass."],
     specs: ["Model: BW-822"],
@@ -2803,7 +2803,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-822 (Car BENZ CL CLASS S CLA).",
   },
   "bw-709-217": {
-    longDesc: "Model BW-709 — a vehicle-specific conventional frame blade matched to Land Rover Range Rover 2003-2012. You are ordering model BW-709. Even contact pressure comes from the profile of BW-709. BW-709 is checked for a consistent wipe edge. Check fitment: Wholesale Car External Accessories Front Windshield Wiper Blade for Land Rover Range Rover 2003-2012. We match BW-709 to its fitment record at packing.",
+    longDesc: "Model BW-709 — a vehicle-specific conventional frame blade matched to Land Rover Range Rover 2003-2012. You are ordering model BW-709. Even contact pressure comes from the profile of BW-709. BW-709 is checked for a consistent wipe edge. Check fitment: Front Frame Wiper Blades for Land Rover Range Rover. We match BW-709 to its fitment record at packing.",
     desc: "Model BW-709 — a vehicle-specific conventional frame blade matched to Land Rover Range Rover 2003-2012.",
     features: ["Designed for Land Rover 2003-2012 — verify the fitment row before ordering.", "LELION model BW-709, quoted against the fitment above.", "BW-709 is checked for a consistent wipe edge."],
     specs: ["Model: BW-709", "Fitment: Land Rover 2003-2012"],
@@ -2913,7 +2913,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-848A (Land Rover Discovery 5).",
   },
   "bw-829-210": {
-    longDesc: "Listed as BW-829, a vehicle-specific front wiper blade for Land Rover Range Rover Evoque. You are ordering model BW-829. Even contact pressure comes from the profile of BW-829. BW-829 is checked for a consistent wipe edge. Check fitment: Wholesale Car External Accessories Front Windshield Wiper Blades for Land Rover Range Rover Evoque. We match BW-829 to its fitment record at packing.",
+    longDesc: "Listed as BW-829, a vehicle-specific front wiper blade for Land Rover Range Rover Evoque. You are ordering model BW-829. Even contact pressure comes from the profile of BW-829. BW-829 is checked for a consistent wipe edge. Check fitment: Front Wiper Blades for Land Rover Range Rover Evoque. We match BW-829 to its fitment record at packing.",
     desc: "Listed as BW-829, a vehicle-specific front wiper blade for Land Rover Range Rover Evoque.",
     features: ["LELION model BW-829, quoted against the fitment above.", "BW-829 is checked for a consistent wipe edge."],
     specs: ["Model: BW-829"],
@@ -2935,7 +2935,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-829 (OPEL ASTRA 2004-2009).",
   },
   "bw-827-213": {
-    longDesc: "For Renault Grand Scenic II 2006-20, this vehicle-specific front wiper blade carries model BW-827. You are ordering model BW-827. Even contact pressure comes from the profile of BW-827. BW-827 is checked for a consistent wipe edge. Check fitment: Wholesale Car External Accessories Front Windshield Wiper Blades for Renault Grand Scenic II 2006-20. We match BW-827 to its fitment record at packing.",
+    longDesc: "For Renault Grand Scenic II 2006-20, this vehicle-specific front wiper blade carries model BW-827. You are ordering model BW-827. Even contact pressure comes from the profile of BW-827. BW-827 is checked for a consistent wipe edge. Check fitment: 24+18 Inch Front Wiper Blades for Renault Grand Scenic II. We match BW-827 to its fitment record at packing.",
     desc: "For Renault Grand Scenic II 2006-20, this vehicle-specific front wiper blade carries model BW-827.",
     features: ["Designed for Renault 2006 — verify the fitment row before ordering.", "LELION model BW-827, quoted against the fitment above.", "BW-827 is checked for a consistent wipe edge."],
     specs: ["Model: BW-827", "Fitment: Renault 2006"],
@@ -3012,7 +3012,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-825 (Smart Forfour 2007-2015).",
   },
   "bw-825-174": {
-    longDesc: "This vehicle-specific front wiper blade (BW-825) is supplied for Viano ML350 ML300 R300 R350 R50. Specifications: model BW-825. The rubber edge on BW-825 resists hardening and chatter. Even contact pressure comes from the profile of BW-825. Fitment — Wholesale Car External Accessories Front Windshield Wiper Blades for Viano ML350 ML300 R300 R350 R50. Each BW-825 is fit-checked before dispatch.",
+    longDesc: "This vehicle-specific front wiper blade (BW-825) is supplied for Viano ML350 ML300 R300 R350 R50. Specifications: model BW-825. The rubber edge on BW-825 resists hardening and chatter. Even contact pressure comes from the profile of BW-825. Fitment — Front Wiper Blades for Mercedes-Benz Viano ML350 R300 R350. Each BW-825 is fit-checked before dispatch.",
     desc: "This vehicle-specific front wiper blade (BW-825) is supplied for Viano ML350 ML300 R300 R350 R50.",
     features: ["LELION model BW-825, quoted against the fitment above.", "Even contact pressure comes from the profile of BW-825."],
     specs: ["Model: BW-825"],
@@ -3056,7 +3056,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW0302 (Fit 2004-2007).",
   },
   "bw1128-314": {
-    longDesc: "This rear blade-and-arm assembly (BW1128 Rear) is supplied for PEUGEOT 107 2005. You are ordering model BW1128. BW1128 uses an even-pressure beam profile for a clean sweep. BW1128 is built for quiet, streak-free wiping. Supplying BW1128 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Wholesale Car External Accessories Rear Windscreen Rubber Wiper Arm Blade Arm for PEUGEOT 107 2005. We match BW1128 to its fitment record at packing.",
+    longDesc: "This rear blade-and-arm assembly (BW1128 Rear) is supplied for PEUGEOT 107 2005. You are ordering model BW1128. BW1128 uses an even-pressure beam profile for a clean sweep. BW1128 is built for quiet, streak-free wiping. Supplying BW1128 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Rear Wiper Blade and Arm Set for Peugeot 107 2005. We match BW1128 to its fitment record at packing.",
     desc: "This rear blade-and-arm assembly (BW1128 Rear) is supplied for PEUGEOT 107 2005.",
     features: ["Designed for Peugeot 2005 — verify the fitment row before ordering.", "LELION model BW1128, quoted against the fitment above.", "BW1128 is built for quiet, streak-free wiping."],
     specs: ["Model: BW1128", "Fitment: Peugeot 2005"],
@@ -3067,7 +3067,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW1128 (PEUGEOT 107 2005).",
   },
   "bw6001-302": {
-    longDesc: "The rear blade-and-arm assembly BW6001 Rear is built for GMC ACADIA 2007-2012. You are ordering model BW6001. BW6001 uses an even-pressure beam profile for a clean sweep. BW6001 is built for quiet, streak-free wiping. Supplying BW6001 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Wholesale Car External Accessories Rear Windscreen Wiper Arm and Blade for GMC ACADIA 2007-2012. We match BW6001 to its fitment record at packing.",
+    longDesc: "The rear blade-and-arm assembly BW6001 Rear is built for GMC ACADIA 2007-2012. You are ordering model BW6001. BW6001 uses an even-pressure beam profile for a clean sweep. BW6001 is built for quiet, streak-free wiping. Supplying BW6001 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Rear Wiper Blade and Arm Set for GMC Acadia 2007-2012. We match BW6001 to its fitment record at packing.",
     desc: "The rear blade-and-arm assembly BW6001 Rear is built for GMC ACADIA 2007-2012.",
     features: ["Designed for GMC 2007-2012 — verify the fitment row before ordering.", "LELION model BW6001, quoted against the fitment above.", "BW6001 is built for quiet, streak-free wiping."],
     specs: ["Model: BW6001", "Fitment: GMC 2007-2012"],
@@ -3078,7 +3078,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW6001 (GMC ACADIA 2007-2012).",
   },
   "bw3304-282": {
-    longDesc: "For JEEP Grand Cherokee 201, this rear blade-and-arm assembly carries model BW3304 Rear. Ordering details — model BW3304. BW3304 is built for quiet, streak-free wiping. A spring-curved spine keeps BW3304 seated on the glass. Supplying BW3304 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Wholesale Car External Accessories Rear Windscreen Wiper Arm Combination for JEEP Grand Cherokee 201. A fitment check is included with every BW3304.",
+    longDesc: "For JEEP Grand Cherokee 201, this rear blade-and-arm assembly carries model BW3304 Rear. Ordering details — model BW3304. BW3304 is built for quiet, streak-free wiping. A spring-curved spine keeps BW3304 seated on the glass. Supplying BW3304 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Rear Wiper Arm and Blade Set for Jeep Grand Cherokee. A fitment check is included with every BW3304.",
     desc: "For JEEP Grand Cherokee 201, this rear blade-and-arm assembly carries model BW3304 Rear.",
     features: ["Rear design — check the fitment row before ordering.", "LELION model BW3304, quoted against the fitment above.", "A spring-curved spine keeps BW3304 seated on the glass."],
     specs: ["Model: BW3304"],
@@ -3100,7 +3100,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW2001 (BMW X3 E83 2003-2010).",
   },
   "bw4601-311": {
-    longDesc: "For CADILLAC ESCALADE 2007-2013, this rear blade-and-arm assembly carries model BW4601 Rear. Ordering details — model BW4601. BW4601 is built for quiet, streak-free wiping. A spring-curved spine keeps BW4601 seated on the glass. Supplying BW4601 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Wholesale Car External Accessories Rear Windscreen Wiper Blade Arm for CADILLAC ESCALADE 2007-2013. A fitment check is included with every BW4601.",
+    longDesc: "For CADILLAC ESCALADE 2007-2013, this rear blade-and-arm assembly carries model BW4601 Rear. Ordering details — model BW4601. BW4601 is built for quiet, streak-free wiping. A spring-curved spine keeps BW4601 seated on the glass. Supplying BW4601 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Rear Wiper Blade and Arm Set for Cadillac Escalade 2007-2013. A fitment check is included with every BW4601.",
     desc: "For CADILLAC ESCALADE 2007-2013, this rear blade-and-arm assembly carries model BW4601 Rear.",
     features: ["Designed for Cadillac 2007-2013 — verify the fitment row before ordering.", "LELION model BW4601, quoted against the fitment above.", "A spring-curved spine keeps BW4601 seated on the glass."],
     specs: ["Model: BW4601", "Fitment: Cadillac 2007-2013"],
@@ -3133,7 +3133,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW4502 (SAAB 9-5 2010).",
   },
   "bw3311-300": {
-    longDesc: "Listed as BW3311 Rear, a rear blade-and-arm assembly for Jeep 2017-2019. Ordering details — model BW3311. BW3311 is checked for a consistent wipe edge. The rubber edge on BW3311 resists hardening and chatter. Supplying BW3311 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Wholesale Car External Accessories Rear Windshield Wiper Arm and BladeFor JEEP COMPASS 2017-2019. A fitment check is included with every BW3311.",
+    longDesc: "Listed as BW3311 Rear, a rear blade-and-arm assembly for Jeep 2017-2019. Ordering details — model BW3311. BW3311 is checked for a consistent wipe edge. The rubber edge on BW3311 resists hardening and chatter. Supplying BW3311 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Rear Wiper Blade and Arm Set for Jeep Compass 2017-2019. A fitment check is included with every BW3311.",
     desc: "Listed as BW3311 Rear, a rear blade-and-arm assembly for Jeep 2017-2019.",
     features: ["Designed for Jeep 2017-2019 — verify the fitment row before ordering.", "LELION model BW3311, quoted against the fitment above.", "The rubber edge on BW3311 resists hardening and chatter."],
     specs: ["Model: BW3311", "Fitment: Jeep 2017-2019"],
@@ -3144,7 +3144,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW3311 (Jeep 2017-2019).",
   },
   "bw0244-275": {
-    longDesc: "Listed as BW0244 Rear, a rear blade-and-arm assembly for TOYOTA YARIS 1999. Specifications: model BW0244. The rubber edge on BW0244 resists hardening and chatter. Even contact pressure comes from the profile of BW0244. Supplying BW0244 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Fitment — Wholesale Car External Accessories Rear Windshield Wiper Arm Blade Combination for TOYOTA YARIS 1999. Each BW0244 is fit-checked before dispatch.",
+    longDesc: "Listed as BW0244 Rear, a rear blade-and-arm assembly for TOYOTA YARIS 1999. Specifications: model BW0244. The rubber edge on BW0244 resists hardening and chatter. Even contact pressure comes from the profile of BW0244. Supplying BW0244 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Fitment — Rear Wiper Blade and Arm Set for Toyota Yaris 1999. Each BW0244 is fit-checked before dispatch.",
     desc: "Listed as BW0244 Rear, a rear blade-and-arm assembly for TOYOTA YARIS 1999.",
     features: ["Designed for Toyota 1999 — verify the fitment row before ordering.", "LELION model BW0244, quoted against the fitment above.", "Even contact pressure comes from the profile of BW0244."],
     specs: ["Model: BW0244", "Fitment: Toyota 1999"],
@@ -3177,7 +3177,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW0713 (ford Kuga 2008-2011).",
   },
   "bw0233-319": {
-    longDesc: "This rear blade-and-arm assembly (BW0233 Rear) is supplied for Toyota 4Runner 2003-2009. Ordering details — model BW0233. BW0233 is checked for a consistent wipe edge. The rubber edge on BW0233 resists hardening and chatter. Supplying BW0233 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Wholesale Car External Accessories Rear Windshield Wiper Blade and Arm for Toyota 4Runner 2003-2009. A fitment check is included with every BW0233.",
+    longDesc: "This rear blade-and-arm assembly (BW0233 Rear) is supplied for Toyota 4Runner 2003-2009. Ordering details — model BW0233. BW0233 is checked for a consistent wipe edge. The rubber edge on BW0233 resists hardening and chatter. Supplying BW0233 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Rear Wiper Blade and Arm Set for Toyota 4Runner 2003-2009. A fitment check is included with every BW0233.",
     desc: "This rear blade-and-arm assembly (BW0233 Rear) is supplied for Toyota 4Runner 2003-2009.",
     features: ["Designed for Toyota 2003-2009 — verify the fitment row before ordering.", "LELION model BW0233, quoted against the fitment above.", "The rubber edge on BW0233 resists hardening and chatter."],
     specs: ["Model: BW0233", "Fitment: Toyota 2003-2009"],
@@ -3243,7 +3243,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW0822 (Hyundai HB20 2012).",
   },
   "bw0802-280": {
-    longDesc: "For Hyundai Veracruz 2007 - 2012, this rear blade-and-arm assembly carries model BW0802 Rear. Ordering details — model BW0802. BW0802 is built for quiet, streak-free wiping. A spring-curved spine keeps BW0802 seated on the glass. Supplying BW0802 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for Hyundai Veracruz 2007 - 2012. A fitment check is included with every BW0802.",
+    longDesc: "For Hyundai Veracruz 2007 - 2012, this rear blade-and-arm assembly carries model BW0802 Rear. Ordering details — model BW0802. BW0802 is built for quiet, streak-free wiping. A spring-curved spine keeps BW0802 seated on the glass. Supplying BW0802 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Rear Wiper Blade and Arm Set for Hyundai Veracruz 2007-2012. A fitment check is included with every BW0802.",
     desc: "For Hyundai Veracruz 2007 - 2012, this rear blade-and-arm assembly carries model BW0802 Rear.",
     features: ["Designed for Hyundai 2007-2012 — verify the fitment row before ordering.", "LELION model BW0802, quoted against the fitment above.", "A spring-curved spine keeps BW0802 seated on the glass."],
     specs: ["Model: BW0802", "Fitment: Hyundai 2007-2012"],
@@ -3265,7 +3265,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW3302 (Jeep Commander 2010).",
   },
   "bw3301-307": {
-    longDesc: "For JEEP GRAND CHEROKEE 2005-2010, this rear blade-and-arm assembly carries model BW3301 Rear. You are ordering model BW3301. Even contact pressure comes from the profile of BW3301. BW3301 is checked for a consistent wipe edge. Supplying BW3301 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for JEEP GRAND CHEROKEE 2005-2010. We match BW3301 to its fitment record at packing.",
+    longDesc: "For JEEP GRAND CHEROKEE 2005-2010, this rear blade-and-arm assembly carries model BW3301 Rear. You are ordering model BW3301. Even contact pressure comes from the profile of BW3301. BW3301 is checked for a consistent wipe edge. Supplying BW3301 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Rear Wiper Blade Arm Set for Jeep Grand Cherokee 2005-2010. We match BW3301 to its fitment record at packing.",
     desc: "For JEEP GRAND CHEROKEE 2005-2010, this rear blade-and-arm assembly carries model BW3301 Rear.",
     features: ["Designed for Jeep 2005-2010 — verify the fitment row before ordering.", "LELION model BW3301, quoted against the fitment above.", "BW3301 is checked for a consistent wipe edge."],
     specs: ["Model: BW3301", "Fitment: Jeep 2005-2010"],
@@ -3320,7 +3320,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW1105 (PEUGEOT 807 2002-2014).",
   },
   "bw2403-276": {
-    longDesc: "This rear blade-and-arm assembly (BW2403 Rear) is supplied for Renault Scenic RX4 2000-2005. You are ordering model BW2403. Even contact pressure comes from the profile of BW2403. BW2403 is checked for a consistent wipe edge. Supplying BW2403 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for Renault Scenic RX4 2000-2005. We match BW2403 to its fitment record at packing.",
+    longDesc: "This rear blade-and-arm assembly (BW2403 Rear) is supplied for Renault Scenic RX4 2000-2005. You are ordering model BW2403. Even contact pressure comes from the profile of BW2403. BW2403 is checked for a consistent wipe edge. Supplying BW2403 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Rear Wiper Blade and Arm Set for Renault Scenic RX4. We match BW2403 to its fitment record at packing.",
     desc: "This rear blade-and-arm assembly (BW2403 Rear) is supplied for Renault Scenic RX4 2000-2005.",
     features: ["Designed for Renault 2000-2005 — verify the fitment row before ordering.", "LELION model BW2403, quoted against the fitment above.", "BW2403 is checked for a consistent wipe edge."],
     specs: ["Model: BW2403", "Fitment: Renault 2000-2005"],
@@ -3375,7 +3375,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW2312 (VOLVO XC60 2011).",
   },
   "bw2303-331": {
-    longDesc: "This rear blade-and-arm assembly (BW2303 Rear) is supplied for VOLVO XC90 DESIGN EUROPE 2007. Ordering details — model BW2303. BW2303 is built for quiet, streak-free wiping. A spring-curved spine keeps BW2303 seated on the glass. Supplying BW2303 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for VOLVO XC90 DESIGN EUROPE 2007. A fitment check is included with every BW2303.",
+    longDesc: "This rear blade-and-arm assembly (BW2303 Rear) is supplied for VOLVO XC90 DESIGN EUROPE 2007. Ordering details — model BW2303. BW2303 is built for quiet, streak-free wiping. A spring-curved spine keeps BW2303 seated on the glass. Supplying BW2303 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Listed for Rear Wiper Blade and Arm Set for Volvo XC90 2007. A fitment check is included with every BW2303.",
     desc: "This rear blade-and-arm assembly (BW2303 Rear) is supplied for VOLVO XC90 DESIGN EUROPE 2007.",
     features: ["Designed for Volvo 2007 — verify the fitment row before ordering.", "LELION model BW2303, quoted against the fitment above.", "A spring-curved spine keeps BW2303 seated on the glass."],
     specs: ["Model: BW2303", "Fitment: Volvo 2007"],
@@ -3485,7 +3485,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW0307 (Honda Pilot 2009-2015).",
   },
   "bw-829-235": {
-    longDesc: "For Chevrolet Trax 2012-2016, this vehicle-specific front wiper blade carries model BW-829 Soft. Ordering details — model BW-829. BW-829 is checked for a consistent wipe edge. The rubber edge on BW-829 resists hardening and chatter. Listed for Wholesale Car External Accessories Soft Special 26+14 Wiper Blades for Chevrolet Trax 2012-2016. A fitment check is included with every BW-829.",
+    longDesc: "For Chevrolet Trax 2012-2016, this vehicle-specific front wiper blade carries model BW-829 Soft. Ordering details — model BW-829. BW-829 is checked for a consistent wipe edge. The rubber edge on BW-829 resists hardening and chatter. Listed for 26+13 Inch Front Wiper Blades for Chevrolet Trax 2012-2016. A fitment check is included with every BW-829.",
     desc: "For Chevrolet Trax 2012-2016, this vehicle-specific front wiper blade carries model BW-829 Soft.",
     features: ["Designed for Chevrolet 2012-2016 — verify the fitment row before ordering.", "LELION model BW-829, quoted against the fitment above.", "The rubber edge on BW-829 resists hardening and chatter."],
     specs: ["Model: BW-829", "Fitment: Chevrolet 2012-2016"],
@@ -3507,7 +3507,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-829 (VW Tiguan Touran).",
   },
   "bw-825-223": {
-    longDesc: "This vehicle-specific front wiper blade (BW-825 Soft) is supplied for Jagua. Ordering details — model BW-825. BW-825 is checked for a consistent wipe edge. The rubber edge on BW-825 resists hardening and chatter. Listed for Wholesale Car External Accessories Special Front Windshield 24+19 Inches Soft Wiper Blades for Jagua. A fitment check is included with every BW-825.",
+    longDesc: "This vehicle-specific front wiper blade (BW-825 Soft) is supplied for Jagua. Ordering details — model BW-825. BW-825 is checked for a consistent wipe edge. The rubber edge on BW-825 resists hardening and chatter. Listed for 24+19 Inch Front Wiper Blades for Jaguar. A fitment check is included with every BW-825.",
     desc: "This vehicle-specific front wiper blade (BW-825 Soft) is supplied for Jagua.",
     features: ["Soft design — check the fitment row before ordering.", "LELION model BW-825, quoted against the fitment above.", "The rubber edge on BW-825 resists hardening and chatter."],
     specs: ["Model: BW-825"],
@@ -3518,7 +3518,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-825 (Jagua).",
   },
   "bw-902-264": {
-    longDesc: "Model BW-902 Truck — a heavy-duty commercial-vehicle wiper blade matched to BW-902 Truck. You are ordering model BW-902, size 28. BW-902 uses an even-pressure beam profile for a clean sweep. BW-902 is built for quiet, streak-free wiping. BW-902 uses a reinforced spine for the long, high-speed sweeps of a bus or truck screen. Check fitment: Wholesale Car External Accessories Truck Wiper Blade Wig Piece Rubber Refill Metal LELION Car Access. We match BW-902 to its fitment record at packing.",
+    longDesc: "Model BW-902 Truck — a heavy-duty commercial-vehicle wiper blade matched to BW-902 Truck. You are ordering model BW-902, size 28. BW-902 uses an even-pressure beam profile for a clean sweep. BW-902 is built for quiet, streak-free wiping. BW-902 uses a reinforced spine for the long, high-speed sweeps of a bus or truck screen. Check fitment: Truck Wiper Blade with Rubber Refill. We match BW-902 to its fitment record at packing.",
     desc: "Model BW-902 Truck — a heavy-duty commercial-vehicle wiper blade matched to BW-902 Truck.",
     features: ["Truck design — check the fitment row before ordering.", "LELION model BW-902, quoted against the fitment above.", "Supplied in 28; compare with the blade removed from your vehicle.", "BW-902 is built for quiet, streak-free wiping."],
     specs: ["Model: BW-902", "Size: 28"],
@@ -3562,7 +3562,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-825 (VOLVO XC90 S80).",
   },
   "bw0306-rear-wiper-combination-bw0306": {
-    longDesc: "For Honda Odyssey 2005 - 2010, this rear blade-and-arm assembly carries model BW0306 Rear. You are ordering model BW0306. Even contact pressure comes from the profile of BW0306. BW0306 is checked for a consistent wipe edge. Supplying BW0306 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Wholesale Car External Accessories: Rear Windshield Wiper Blade Arm for Honda Odyssey 2005 - 2010. We match BW0306 to its fitment record at packing.",
+    longDesc: "For Honda Odyssey 2005 - 2010, this rear blade-and-arm assembly carries model BW0306 Rear. You are ordering model BW0306. Even contact pressure comes from the profile of BW0306. BW0306 is checked for a consistent wipe edge. Supplying BW0306 as a matched arm-and-blade pair avoids a loose blade on a worn arm. Check fitment: Rear Wiper Blade and Arm Set for Honda Odyssey 2005-2010. We match BW0306 to its fitment record at packing.",
     desc: "For Honda Odyssey 2005 - 2010, this rear blade-and-arm assembly carries model BW0306 Rear.",
     features: ["Designed for Honda 2005-2010 — verify the fitment row before ordering.", "LELION model BW0306, quoted against the fitment above.", "BW0306 is checked for a consistent wipe edge."],
     specs: ["Model: BW0306", "Fitment: Honda 2005-2010"],
@@ -3595,7 +3595,7 @@ export const productUniqueContent: Record<string, UniqueProductContent> = {
     reviewNote: "Fitment and build notes reviewed for BW-703 (IKCO SAMMAND 2001).",
   },
   "bw-827-front-wiper-blade-renault-meganeiv-2016-2020": {
-    longDesc: "Listed as BW-827, a vehicle-specific front wiper blade for Renault MEGANE IV 2016-2020. You are ordering model BW-827, size 24+18\". BW-827 uses an even-pressure beam profile for a clean sweep. BW-827 is built for quiet, streak-free wiping. Check fitment: Wholesale clean Car Front Windshield 24+18 Inch Wiper Blades Fit for Renault MEGANE IV 2016-2020. We match BW-827 to its fitment record at packing.",
+    longDesc: "Listed as BW-827, a vehicle-specific front wiper blade for Renault MEGANE IV 2016-2020. You are ordering model BW-827, size 24+18\". BW-827 uses an even-pressure beam profile for a clean sweep. BW-827 is built for quiet, streak-free wiping. Check fitment: Front Wiper Blades for Renault Megane IV 2016-2020. We match BW-827 to its fitment record at packing.",
     desc: "Listed as BW-827, a vehicle-specific front wiper blade for Renault MEGANE IV 2016-2020.",
     features: ["Designed for Renault 2016-2020 — verify the fitment row before ordering.", "LELION model BW-827, quoted against the fitment above.", "Supplied in 24+18\"; compare with the blade removed from your vehicle.", "BW-827 is built for quiet, streak-free wiping."],
     specs: ["Model: BW-827", "Size: 24+18\"", "Fitment: Renault 2016-2020"],

@@ -12629,11 +12629,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Limpiaparabrisas LELION Limpiaparabrisas Limpiaparabrisas trasero Limpiaparabrisas trasero para BMW X5 E70 2007-2013",
+      "name": "Juego de escobilla y brazo trasero para BMW X5 E70 2007-2013",
 
       "desc": "Limpiaparabrisas trasero BMW X5 E70",
 
-      "longDesc": "Limpiaparabrisas LELION Limpiaparabrisas Limpiaparabrisas trasero Limpiaparabrisas trasero para BMW X5 E70 2007-2013. Limpiaparabrisas trasero BMW X5 E70",
+      "longDesc": "Juego de escobilla y brazo trasero para BMW X5 E70 2007-2013. Limpiaparabrisas trasero BMW X5 E70",
 
       "specs": [
 
@@ -12673,7 +12673,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Limpiaparabrisas LELION Limpiaparabrisas Limpiaparabrisas trasero Limpiaparabrisas trasero para BMW X5 E70 2007-2013",
+        "Aplicación": "Juego de escobilla y brazo trasero para BMW X5 E70 2007-2013",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -12683,11 +12683,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION Чистка автомобиля Щетка заднего стеклоочистителя Задний дворник для BMW X5 E70 2007-2013",
+      "name": "Комплект задней щётки с рычагом для BMW X5 E70 2007-2013",
 
       "desc": "Щетка заднего стеклоочистителя BMW X5 E70.",
 
-      "longDesc": "LELION Чистка автомобиля Щетка заднего стеклоочистителя Задний дворник для BMW X5 E70 2007-2013. Щетка заднего стеклоочистителя BMW X5 E70.",
+      "longDesc": "Комплект задней щётки с рычагом для BMW X5 E70 2007-2013. Щетка заднего стеклоочистителя BMW X5 E70.",
 
       "specs": [
 
@@ -12727,7 +12727,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION Чистка автомобиля Щетка заднего стеклоочистителя Задний дворник для BMW X5 E70 2007-2013",
+        "Применяемость": "Комплект задней щётки с рычагом для BMW X5 E70 2007-2013",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -12737,11 +12737,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Nettoyage Auto Essuie-glace arrière Bras d'essuie-glace arrière pour BMW X5 E70 2007-2013",
+      "name": "Kit balai et bras arrière pour BMW X5 E70 2007-2013",
 
       "desc": "Bras d'essuie-glace arrière BMW X5 E70",
 
-      "longDesc": "LELION Nettoyage Auto Essuie-glace arrière Bras d'essuie-glace arrière pour BMW X5 E70 2007-2013. Bras d'essuie-glace arrière BMW X5 E70",
+      "longDesc": "Kit balai et bras arrière pour BMW X5 E70 2007-2013. Bras d'essuie-glace arrière BMW X5 E70",
 
       "specs": [
 
@@ -12781,7 +12781,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Nettoyage Auto Essuie-glace arrière Bras d'essuie-glace arrière pour BMW X5 E70 2007-2013",
+        "Application": "Kit balai et bras arrière pour BMW X5 E70 2007-2013",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -12791,11 +12791,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Auto-Reinigung Windschutzscheibenwischer Heckscheibenwischerarm Auto Heckwischer für BMW X5 E70 2007-2013",
+      "name": "Heckwischer-Set mit Arm für BMW X5 E70 2007-2013",
 
       "desc": "BMW X5 E70 Heckwischerarmblatt",
 
-      "longDesc": "LELION Auto-Reinigung Windschutzscheibenwischer Heckscheibenwischerarm Auto Heckwischer für BMW X5 E70 2007-2013. BMW X5 E70 Heckwischerarmblatt",
+      "longDesc": "Heckwischer-Set mit Arm für BMW X5 E70 2007-2013. BMW X5 E70 Heckwischerarmblatt",
 
       "specs": [
 
@@ -12835,7 +12835,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Auto-Reinigung Windschutzscheibenwischer Heckscheibenwischerarm Auto Heckwischer für BMW X5 E70 2007-2013",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für BMW X5 E70 2007-2013",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -12845,11 +12845,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION汽车清洁挡风玻璃雨刮后雨刮臂 宝马X5 E70 2007-2013款",
+      "name": "宝马 X5 E70 2007-2013 后雨刮片及臂套装",
 
       "desc": "宝马X5 E70后雨刷臂刀片",
 
-      "longDesc": "LELION汽车清洁挡风玻璃雨刮后雨刮臂 宝马X5 E70 2007-2013款。宝马X5 E70后雨刷臂刀片",
+      "longDesc": "宝马 X5 E70 2007-2013 后雨刮片及臂套装。宝马X5 E70后雨刷臂刀片",
 
       "specs": [
 
@@ -12889,7 +12889,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION汽车清洁挡风玻璃雨刮后雨刮臂 宝马X5 E70 2007-2013款",
+        "适用车型": "宝马 X5 E70 2007-2013 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -13451,11 +13451,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Limpiaparabrisas para coche Combinación de escobilla y brazo al por mayor de limpiaparabrisas especial para Nissan Livina 2007",
+      "name": "Juego de escobilla y brazo trasero para Nissan Livina 2007",
 
       "desc": "Brazo de la escobilla del limpiaparabrisas trasero Nissan Livina",
 
-      "longDesc": "LELION Limpiaparabrisas para coche Combinación de escobilla y brazo al por mayor de limpiaparabrisas especial para Nissan Livina 2007. Brazo de la escobilla del limpiaparabrisas trasero Nissan Livina",
+      "longDesc": "Juego de escobilla y brazo trasero para Nissan Livina 2007. Brazo de la escobilla del limpiaparabrisas trasero Nissan Livina",
 
       "specs": [
 
@@ -13495,7 +13495,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Limpiaparabrisas para coche Combinación de escobilla y brazo al por mayor de limpiaparabrisas especial para Nissan Livina 2007",
+        "Aplicación": "Juego de escobilla y brazo trasero para Nissan Livina 2007",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -13505,11 +13505,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION Щетка и рычаг стеклоочистителя Оптовая продажа специального комплекта для Nissan Livina 2007",
+      "name": "Комплект задней щётки с рычагом для Nissan Livina 2007",
 
       "desc": "Щетка заднего дворника с рычагом Nissan Livina",
 
-      "longDesc": "LELION Щетка и рычаг стеклоочистителя Оптовая продажа специального комплекта для Nissan Livina 2007. Щетка заднего дворника с рычагом Nissan Livina",
+      "longDesc": "Комплект задней щётки с рычагом для Nissan Livina 2007. Щетка заднего дворника с рычагом Nissan Livina",
 
       "specs": [
 
@@ -13549,7 +13549,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION Щетка и рычаг стеклоочистителя Оптовая продажа специального комплекта для Nissan Livina 2007",
+        "Применяемость": "Комплект задней щётки с рычагом для Nissan Livina 2007",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -13559,11 +13559,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Essuie-glace et bras pour pare-brise Vente en gros Combinaison spéciale d'essuie-glaces pour Nissan Livina 2007",
+      "name": "Kit balai et bras arrière pour Nissan Livina 2007",
 
       "desc": "Bras d'essuie-glace arrière Nissan Livina",
 
-      "longDesc": "LELION Essuie-glace et bras pour pare-brise Vente en gros Combinaison spéciale d'essuie-glaces pour Nissan Livina 2007. Bras d'essuie-glace arrière Nissan Livina",
+      "longDesc": "Kit balai et bras arrière pour Nissan Livina 2007. Bras d'essuie-glace arrière Nissan Livina",
 
       "specs": [
 
@@ -13603,7 +13603,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Essuie-glace et bras pour pare-brise Vente en gros Combinaison spéciale d'essuie-glaces pour Nissan Livina 2007",
+        "Application": "Kit balai et bras arrière pour Nissan Livina 2007",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -13613,11 +13613,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Auto Windschutzscheibenwischerblatt und Arm Großhandels-Sonderwischerkombination für Nissan Livina 2007",
+      "name": "Heckwischer-Set mit Arm für Nissan Livina 2007",
 
       "desc": "Nissan Livina Heckwischerarmblatt",
 
-      "longDesc": "LELION Auto Windschutzscheibenwischerblatt und Arm Großhandels-Sonderwischerkombination für Nissan Livina 2007. Nissan Livina Heckwischerarmblatt",
+      "longDesc": "Heckwischer-Set mit Arm für Nissan Livina 2007. Nissan Livina Heckwischerarmblatt",
 
       "specs": [
 
@@ -13657,7 +13657,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Auto Windschutzscheibenwischerblatt und Arm Großhandels-Sonderwischerkombination für Nissan Livina 2007",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Nissan Livina 2007",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -13667,11 +13667,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION汽车挡风玻璃雨刮片及臂 批发特别雨刮组合 日产Livina 2007款",
+      "name": "日产 Livina 2007 后雨刮片及臂套装",
 
       "desc": "日产利维纳后雨刷臂",
 
-      "longDesc": "LELION汽车挡风玻璃雨刮片及臂 批发特别雨刮组合 日产Livina 2007款。日产利维纳后雨刷臂",
+      "longDesc": "日产 Livina 2007 后雨刮片及臂套装。日产利维纳后雨刷臂",
 
       "specs": [
 
@@ -13711,7 +13711,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION汽车挡风玻璃雨刮片及臂 批发特别雨刮组合 日产Livina 2007款",
+        "适用车型": "日产 Livina 2007 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -13999,11 +13999,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Juego de limpiaparabrisas para coche con escobilla y brazo al por mayor Juego de limpiaparabrisas especial para Alfa Romeo MITO 2008-2017",
+      "name": "Juego de escobilla y brazo trasero para Alfa Romeo MiTo",
 
       "desc": "Kit de brazo y cuchilla del limpiaparabrisas trasero: hasta 1.000.000 de toallitas probadas en laboratorio, acero 304H + resorte inoxidable, goma natural de bajo ruido, marco PBT+30% GF, alerón aerodinámico, -40°C~+80°C, instalación rápida en 3 pasos.",
 
-      "longDesc": "LELION Juego de limpiaparabrisas para coche con escobilla y brazo al por mayor Juego de limpiaparabrisas especial para Alfa Romeo MITO 2008-2017. Kit de brazo y cuchilla del limpiaparabrisas trasero: hasta 1.000.000 de toallitas probadas en laboratorio, acero 304H + resorte inoxidable, goma natural de bajo ruido, marco PBT+30% GF, alerón aerodinámico, -40°C~+80°C, instalación rápida en 3 pasos.",
+      "longDesc": "Juego de escobilla y brazo trasero para Alfa Romeo MiTo. Kit de brazo y cuchilla del limpiaparabrisas trasero: hasta 1.000.000 de toallitas probadas en laboratorio, acero 304H + resorte inoxidable, goma natural de bajo ruido, marco PBT+30% GF, alerón aerodinámico, -40°C~+80°C, instalación rápida en 3 pasos.",
 
       "specs": [
 
@@ -14043,7 +14043,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Juego de limpiaparabrisas para coche con escobilla y brazo al por mayor Juego de limpiaparabrisas especial para Alfa Romeo MITO 2008-2017",
+        "Aplicación": "Juego de escobilla y brazo trasero para Alfa Romeo MiTo",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -14053,11 +14053,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION Щетка и рычаг стеклоочистителя Оптовая продажа специального комплекта для Alfa Romeo MITO 2008-2017",
+      "name": "Комплект задней щётки с рычагом для Alfa Romeo MiTo",
 
       "desc": "Комплект заднего дворника с рычагом и щеткой: до 1 000 000 испытанных протирок, пружина из нержавеющей стали 304H, бесшумная натуральная резина, каркас PBT с 30% стекловолокна, аэродинамический спойлер, от -40°C до 80°C, быстрая установка в 3 шага.",
 
-      "longDesc": "LELION Щетка и рычаг стеклоочистителя Оптовая продажа специального комплекта для Alfa Romeo MITO 2008-2017. Комплект заднего дворника с рычагом и щеткой: до 1 000 000 испытанных протирок, пружина из нержавеющей стали 304H, бесшумная натуральная резина, каркас PBT с 30% стекловолокна, аэродинамический спойлер, от -40°C до 80°C, быстрая установка в 3 шага.",
+      "longDesc": "Комплект задней щётки с рычагом для Alfa Romeo MiTo. Комплект заднего дворника с рычагом и щеткой: до 1 000 000 испытанных протирок, пружина из нержавеющей стали 304H, бесшумная натуральная резина, каркас PBT с 30% стекловолокна, аэродинамический спойлер, от -40°C до 80°C, быстрая установка в 3 шага.",
 
       "specs": [
 
@@ -14097,7 +14097,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION Щетка и рычаг стеклоочистителя Оптовая продажа специального комплекта для Alfa Romeo MITO 2008-2017",
+        "Применяемость": "Комплект задней щётки с рычагом для Alfa Romeo MiTo",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -14107,11 +14107,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Essuie-glace et bras pour pare-brise Vente en gros Set spécial d'essuie-glaces pour Alfa Romeo MITO 2008-2017",
+      "name": "Kit balai et bras arrière pour Alfa Romeo MiTo 2008-2017",
 
       "desc": "Kit bras et lame d'essuie-glace arrière : jusqu'à 1 000 000 de passages testés en laboratoire, ressort en acier inoxydable 304H, caoutchouc naturel à faible bruit, cadre PBT 30 % GF, aéro-spoiler, -40°C à 80°C, installation rapide en 3 étapes.",
 
-      "longDesc": "LELION Essuie-glace et bras pour pare-brise Vente en gros Set spécial d'essuie-glaces pour Alfa Romeo MITO 2008-2017. Kit bras et lame d'essuie-glace arrière : jusqu'à 1 000 000 de passages testés en laboratoire, ressort en acier inoxydable 304H, caoutchouc naturel à faible bruit, cadre PBT 30 % GF, aéro-spoiler, -40°C à 80°C, installation rapide en 3 étapes.",
+      "longDesc": "Kit balai et bras arrière pour Alfa Romeo MiTo 2008-2017. Kit bras et lame d'essuie-glace arrière : jusqu'à 1 000 000 de passages testés en laboratoire, ressort en acier inoxydable 304H, caoutchouc naturel à faible bruit, cadre PBT 30 % GF, aéro-spoiler, -40°C à 80°C, installation rapide en 3 étapes.",
 
       "specs": [
 
@@ -14151,7 +14151,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Essuie-glace et bras pour pare-brise Vente en gros Set spécial d'essuie-glaces pour Alfa Romeo MITO 2008-2017",
+        "Application": "Kit balai et bras arrière pour Alfa Romeo MiTo 2008-2017",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -14161,11 +14161,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Auto Windschutzscheibenwischerblatt und Arm Großhandels-Sonderwischerset für Alfa Romeo MITO 2008-2017",
+      "name": "Heckwischer-Set mit Arm für Alfa Romeo MiTo 2008-2017",
 
       "desc": "Heckwischerarm- & Blatt-Kit: bis zu 1.000.000 Labortests, 304H Stahlfedern aus Edelstahl, geräuscharmer Naturgummi, PBT 30% GF Rahmen, Aero-Spoiler, -40°C~80°C, schnelle 3-Schritte-Installation.",
 
-      "longDesc": "LELION Auto Windschutzscheibenwischerblatt und Arm Großhandels-Sonderwischerset für Alfa Romeo MITO 2008-2017. Heckwischerarm- & Blatt-Kit: bis zu 1.000.000 Labortests, 304H Stahlfedern aus Edelstahl, geräuscharmer Naturgummi, PBT 30% GF Rahmen, Aero-Spoiler, -40°C~80°C, schnelle 3-Schritte-Installation.",
+      "longDesc": "Heckwischer-Set mit Arm für Alfa Romeo MiTo 2008-2017. Heckwischerarm- & Blatt-Kit: bis zu 1.000.000 Labortests, 304H Stahlfedern aus Edelstahl, geräuscharmer Naturgummi, PBT 30% GF Rahmen, Aero-Spoiler, -40°C~80°C, schnelle 3-Schritte-Installation.",
 
       "specs": [
 
@@ -14205,7 +14205,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Auto Windschutzscheibenwischerblatt und Arm Großhandels-Sonderwischerset für Alfa Romeo MITO 2008-2017",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Alfa Romeo MiTo 2008-2017",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -14215,11 +14215,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION汽车挡风玻璃雨刮片及臂 批发特别雨刮套 阿尔法·罗密欧MITO 2008-2017款",
+      "name": "阿尔法·罗密欧 MiTo 2008-2017 后雨刮片及臂套装",
 
       "desc": "后雨刷臂和刮片套件：最多可使用100万次实验室测试的湿巾，304H钢不锈钢弹簧，低噪天然橡胶，PBT 30%GF框架，空气动力扰流板，-40°C~80°C，快速三步安装。",
 
-      "longDesc": "LELION汽车挡风玻璃雨刮片及臂 批发特别雨刮套 阿尔法·罗密欧MITO 2008-2017款。后雨刷臂和刮片套件：最多可使用100万次实验室测试的湿巾，304H钢不锈钢弹簧，低噪天然橡胶，PBT 30%GF框架，空气动力扰流板，-40°C~80°C，快速三步安装。",
+      "longDesc": "阿尔法·罗密欧 MiTo 2008-2017 后雨刮片及臂套装。后雨刷臂和刮片套件：最多可使用100万次实验室测试的湿巾，304H钢不锈钢弹簧，低噪天然橡胶，PBT 30%GF框架，空气动力扰流板，-40°C~80°C，快速三步安装。",
 
       "specs": [
 
@@ -14259,7 +14259,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION汽车挡风玻璃雨刮片及臂 批发特别雨刮套 阿尔法·罗密欧MITO 2008-2017款",
+        "适用车型": "阿尔法·罗密欧 MiTo 2008-2017 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -14547,11 +14547,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Limpiaparabrisas delantero de coche Limpiaparabrisas Piezas automáticas Fabricantes de escobillas de limpiaparabrisas de 24+20 pulgadas para coche BMW",
+      "name": "24+20\" Escobillas limpiaparabrisas delanteras para BMW",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "LELION Limpiaparabrisas delantero de coche Limpiaparabrisas Piezas automáticas Fabricantes de escobillas de limpiaparabrisas de 24+20 pulgadas para coche BMW. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "24+20\" Escobillas limpiaparabrisas delanteras para BMW. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -14591,7 +14591,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Limpiaparabrisas delantero de coche Limpiaparabrisas Piezas automáticas Fabricantes de escobillas de limpiaparabrisas de 24+20 pulgadas para coche BMW",
+        "Aplicación": "24+20\" Escobillas limpiaparabrisas delanteras para BMW",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -14601,11 +14601,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION Передний стеклоочиститель Автозапчасти 24 20 дюймов Производители щеток для BMW",
+      "name": "24+20\" Щётки стеклоочистителя передние для BMW",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "LELION Передний стеклоочиститель Автозапчасти 24 20 дюймов Производители щеток для BMW. Оптовая специальная щетка-дворник",
+      "longDesc": "24+20\" Щётки стеклоочистителя передние для BMW. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -14645,7 +14645,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION Передний стеклоочиститель Автозапчасти 24 20 дюймов Производители щеток для BMW",
+        "Применяемость": "24+20\" Щётки стеклоочистителя передние для BMW",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -14655,11 +14655,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Essuie-glace avant pour voiture Pièces Auto Essuie-glaces 24 20 pouces Fabricants pour BMW",
+      "name": "24+20\" Balais d'essuie-glace avant pour BMW",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "LELION Essuie-glace avant pour voiture Pièces Auto Essuie-glaces 24 20 pouces Fabricants pour BMW. Essuie-glace spécial vente en gros",
+      "longDesc": "24+20\" Balais d'essuie-glace avant pour BMW. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -14699,7 +14699,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Essuie-glace avant pour voiture Pièces Auto Essuie-glaces 24 20 pouces Fabricants pour BMW",
+        "Application": "24+20\" Balais d'essuie-glace avant pour BMW",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -14709,11 +14709,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Auto-Wischer Frontscheibenwischer Autoteile 24 20 Zoll Wischerblätter Hersteller für Auto BMW",
+      "name": "24+20\" Frontwischerblätter für BMW",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "LELION Auto-Wischer Frontscheibenwischer Autoteile 24 20 Zoll Wischerblätter Hersteller für Auto BMW. Großhandel Sonderwischerblatt",
+      "longDesc": "24+20\" Frontwischerblätter für BMW. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -14753,7 +14753,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Auto-Wischer Frontscheibenwischer Autoteile 24 20 Zoll Wischerblätter Hersteller für Auto BMW",
+        "Fahrzeuganwendung": "24+20\" Frontwischerblätter für BMW",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -14763,11 +14763,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION汽车前挡风玻璃雨刮器汽车零件 24 20英寸雨刮片 宝马",
+      "name": "24+20\" 宝马 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "LELION汽车前挡风玻璃雨刮器汽车零件 24 20英寸雨刮片 宝马。批发专用雨刷片",
+      "longDesc": "24+20\" 宝马 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -14807,7 +14807,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION汽车前挡风玻璃雨刮器汽车零件 24 20英寸雨刮片 宝马",
+        "适用车型": "24+20\" 宝马 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -16191,11 +16191,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Personalizado 18+22 Pulgadas Limpiaparabrisas Especiales Limpiaparabrisas Delantero Para Coche Limpiaparabrisas Suave Para BMW X1 X5 X",
+      "name": "18+22\" Escobillas limpiaparabrisas delanteras para BMW X1 X5",
 
       "desc": "LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
-      "longDesc": "LELION Personalizado 18+22 Pulgadas Limpiaparabrisas Especiales Limpiaparabrisas Delantero Para Coche Limpiaparabrisas Suave Para BMW X1 X5 X. LELION escobilla limpiaparabrisas sepcial AL por mayor",
+      "longDesc": "18+22\" Escobillas limpiaparabrisas delanteras para BMW X1 X5. LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
       "specs": [
 
@@ -16235,7 +16235,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Personalizado 18+22 Pulgadas Limpiaparabrisas Especiales Limpiaparabrisas Delantero Para Coche Limpiaparabrisas Suave Para BMW X1 X5 X",
+        "Aplicación": "18+22\" Escobillas limpiaparabrisas delanteras para BMW X1 X5",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -16245,11 +16245,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION Пользовательские 18 22 дюйма Специальные щетки Передний мягкий стеклоочиститель для BMW X1 X5 X",
+      "name": "18+22\" Щётки стеклоочистителя передние для BMW X1 X5",
 
       "desc": "Специальная оптовая щетка LELION",
 
-      "longDesc": "LELION Пользовательские 18 22 дюйма Специальные щетки Передний мягкий стеклоочиститель для BMW X1 X5 X. Специальная оптовая щетка LELION",
+      "longDesc": "18+22\" Щётки стеклоочистителя передние для BMW X1 X5. Специальная оптовая щетка LELION",
 
       "specs": [
 
@@ -16289,7 +16289,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION Пользовательские 18 22 дюйма Специальные щетки Передний мягкий стеклоочиститель для BMW X1 X5 X",
+        "Применяемость": "18+22\" Щётки стеклоочистителя передние для BMW X1 X5",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -16299,11 +16299,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Lames d'essuie-glace spéciales personnalisées 18-22 pouces Essuie-glaces doux pour pare-brise avant de voiture pour BMW X1 X5 X",
+      "name": "18+22\" Balais d'essuie-glace avant pour BMW X1 X5",
 
       "desc": "LELION lame d'essuie-glace spéciale en gros",
 
-      "longDesc": "LELION Lames d'essuie-glace spéciales personnalisées 18-22 pouces Essuie-glaces doux pour pare-brise avant de voiture pour BMW X1 X5 X. LELION lame d'essuie-glace spéciale en gros",
+      "longDesc": "18+22\" Balais d'essuie-glace avant pour BMW X1 X5. LELION lame d'essuie-glace spéciale en gros",
 
       "specs": [
 
@@ -16343,7 +16343,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Lames d'essuie-glace spéciales personnalisées 18-22 pouces Essuie-glaces doux pour pare-brise avant de voiture pour BMW X1 X5 X",
+        "Application": "18+22\" Balais d'essuie-glace avant pour BMW X1 X5",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -16353,11 +16353,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Angepasste 18 22 Zoll Spezielle Wischerblätter Autofenster Weiche Wischer für BMW X1 X5 X",
+      "name": "18+22\" Frontwischerblätter für BMW X1 X5",
 
       "desc": "LELION Großhandel Spezial-Wischerblatt",
 
-      "longDesc": "LELION Angepasste 18 22 Zoll Spezielle Wischerblätter Autofenster Weiche Wischer für BMW X1 X5 X. LELION Großhandel Spezial-Wischerblatt",
+      "longDesc": "18+22\" Frontwischerblätter für BMW X1 X5. LELION Großhandel Spezial-Wischerblatt",
 
       "specs": [
 
@@ -16397,7 +16397,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Angepasste 18 22 Zoll Spezielle Wischerblätter Autofenster Weiche Wischer für BMW X1 X5 X",
+        "Fahrzeuganwendung": "18+22\" Frontwischerblätter für BMW X1 X5",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -16407,11 +16407,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 定制 18 22 英寸专用雨刷片 宝马 X1 X5 X 前挡风玻璃柔性雨刷",
+      "name": "18+22\" 宝马 X1 X5 前雨刮片",
 
       "desc": "LELION批发特价雨刷",
 
-      "longDesc": "LELION 定制 18 22 英寸专用雨刷片 宝马 X1 X5 X 前挡风玻璃柔性雨刷。LELION批发特价雨刷",
+      "longDesc": "18+22\" 宝马 X1 X5 前雨刮片。LELION批发特价雨刷",
 
       "specs": [
 
@@ -16451,7 +16451,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 定制 18 22 英寸专用雨刷片 宝马 X1 X5 X 前挡风玻璃柔性雨刷",
+        "适用车型": "18+22\" 宝马 X1 X5 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -16465,11 +16465,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Factory Al por mayor Coche Limpiaparabrisas Limpiaparabrisas Autobuses Limpiaparabrisas delantero OEM Limpiaparabrisas multitamaño",
+      "name": "Escobillas delanteras para autobús y camión",
 
       "desc": "Cuchillas de limpiaparabrisas de autobús",
 
-      "longDesc": "LELION Factory Al por mayor Coche Limpiaparabrisas Limpiaparabrisas Autobuses Limpiaparabrisas delantero OEM Limpiaparabrisas multitamaño. Cuchillas de limpiaparabrisas de autobús",
+      "longDesc": "Escobillas delanteras para autobús y camión. Cuchillas de limpiaparabrisas de autobús",
 
       "specs": [
 
@@ -16509,7 +16509,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Factory Al por mayor Coche Limpiaparabrisas Limpiaparabrisas Autobuses Limpiaparabrisas delantero OEM Limpiaparabrisas multitamaño",
+        "Aplicación": "Escobillas delanteras para autobús y camión",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -16519,11 +16519,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION Заводская оптовая продажа щеток для переднего стекла автобусов Несколько размеров",
+      "name": "Передние щётки для автобусов и грузовиков",
 
       "desc": "Щетки для автобусов",
 
-      "longDesc": "LELION Заводская оптовая продажа щеток для переднего стекла автобусов Несколько размеров. Щетки для автобусов",
+      "longDesc": "Передние щётки для автобусов и грузовиков. Щетки для автобусов",
 
       "specs": [
 
@@ -16563,7 +16563,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION Заводская оптовая продажа щеток для переднего стекла автобусов Несколько размеров",
+        "Применяемость": "Передние щётки для автобусов и грузовиков",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -16573,11 +16573,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Vente en gros en usine Lames d'essuie-glace pour pare-brise de voiture Lames d'essuie-glace avant pour bus OEM Lames d'essuie-glace multi-tailles",
+      "name": "Balais avant bus et camion",
 
       "desc": "Essuie-glaces pour bus",
 
-      "longDesc": "LELION Vente en gros en usine Lames d'essuie-glace pour pare-brise de voiture Lames d'essuie-glace avant pour bus OEM Lames d'essuie-glace multi-tailles. Essuie-glaces pour bus",
+      "longDesc": "Balais avant bus et camion. Essuie-glaces pour bus",
 
       "specs": [
 
@@ -16617,7 +16617,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Vente en gros en usine Lames d'essuie-glace pour pare-brise de voiture Lames d'essuie-glace avant pour bus OEM Lames d'essuie-glace multi-tailles",
+        "Application": "Balais avant bus et camion",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -16627,11 +16627,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Fabrik Großhandel Autoscheibenwischer-Lamellen Bus Frontwischer Lamellen OEM Multi-Size Wischer",
+      "name": "Frontwischerblätter für Bus und LKW",
 
       "desc": "Bus-Wischerblätter",
 
-      "longDesc": "LELION Fabrik Großhandel Autoscheibenwischer-Lamellen Bus Frontwischer Lamellen OEM Multi-Size Wischer. Bus-Wischerblätter",
+      "longDesc": "Frontwischerblätter für Bus und LKW. Bus-Wischerblätter",
 
       "specs": [
 
@@ -16671,7 +16671,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Fabrik Großhandel Autoscheibenwischer-Lamellen Bus Frontwischer Lamellen OEM Multi-Size Wischer",
+        "Fahrzeuganwendung": "Frontwischerblätter für Bus und LKW",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -16681,11 +16681,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 工厂批发汽车挡风玻璃雨刷片 公交车前雨刷 OEM 多尺寸雨刷",
+      "name": "客车货车前雨刮片",
 
       "desc": "巴士雨刷",
 
-      "longDesc": "LELION 工厂批发汽车挡风玻璃雨刷片 公交车前雨刷 OEM 多尺寸雨刷。巴士雨刷",
+      "longDesc": "客车货车前雨刮片。巴士雨刷",
 
       "specs": [
 
@@ -16725,7 +16725,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 工厂批发汽车挡风玻璃雨刷片 公交车前雨刷 OEM 多尺寸雨刷",
+        "适用车型": "客车货车前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -16739,11 +16739,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Limpiaparabrisas de coche sin marco Limpiaparabrisas delantero Limpiaparabrisas de color universal Limpiaparabrisas para coches",
+      "name": "Escobillas delanteras de color",
 
       "desc": "Limpiaparabrisas de color para coches",
 
-      "longDesc": "LELION Limpiaparabrisas de coche sin marco Limpiaparabrisas delantero Limpiaparabrisas de color universal Limpiaparabrisas para coches. Limpiaparabrisas de color para coches",
+      "longDesc": "Escobillas delanteras de color. Limpiaparabrisas de color para coches",
 
       "specs": [
 
@@ -16783,7 +16783,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Rosa",
 
-        "Aplicación": "LELION Limpiaparabrisas de coche sin marco Limpiaparabrisas delantero Limpiaparabrisas de color universal Limpiaparabrisas para coches",
+        "Aplicación": "Escobillas delanteras de color",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -16793,11 +16793,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION Бескаркасные щетки для автомобиля Передние универсальные щетки разных цветов для авто",
+      "name": "Цветные передние щётки",
 
       "desc": "Цветные щетки-дворники для автомобилей",
 
-      "longDesc": "LELION Бескаркасные щетки для автомобиля Передние универсальные щетки разных цветов для авто. Цветные щетки-дворники для автомобилей",
+      "longDesc": "Цветные передние щётки. Цветные щетки-дворники для автомобилей",
 
       "specs": [
 
@@ -16837,7 +16837,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Розовый",
 
-        "Применяемость": "LELION Бескаркасные щетки для автомобиля Передние универсальные щетки разных цветов для авто",
+        "Применяемость": "Цветные передние щётки",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -16847,11 +16847,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Lames d'essuie-glace sans cadre pour pare-brise de voiture Lame d'essuie-glace avant Lames d'essuie-glace colorées universelles pour voitures",
+      "name": "Balais avant couleur",
 
       "desc": "Essuie-glaces colorés pour voitures",
 
-      "longDesc": "LELION Lames d'essuie-glace sans cadre pour pare-brise de voiture Lame d'essuie-glace avant Lames d'essuie-glace colorées universelles pour voitures. Essuie-glaces colorés pour voitures",
+      "longDesc": "Balais avant couleur. Essuie-glaces colorés pour voitures",
 
       "specs": [
 
@@ -16891,7 +16891,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Rose",
 
-        "Application": "LELION Lames d'essuie-glace sans cadre pour pare-brise de voiture Lame d'essuie-glace avant Lames d'essuie-glace colorées universelles pour voitures",
+        "Application": "Balais avant couleur",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -16901,11 +16901,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Rahmenlose Autoscheibenwischer-Lamellen Frontwischer Universelle Farbige Wischerblätter für Autos",
+      "name": "Farbige Frontwischerblätter",
 
       "desc": "Farben Wischerblätter für Autos",
 
-      "longDesc": "LELION Rahmenlose Autoscheibenwischer-Lamellen Frontwischer Universelle Farbige Wischerblätter für Autos. Farben Wischerblätter für Autos",
+      "longDesc": "Farbige Frontwischerblätter. Farben Wischerblätter für Autos",
 
       "specs": [
 
@@ -16945,7 +16945,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Rosa",
 
-        "Fahrzeuganwendung": "LELION Rahmenlose Autoscheibenwischer-Lamellen Frontwischer Universelle Farbige Wischerblätter für Autos",
+        "Fahrzeuganwendung": "Farbige Frontwischerblätter",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -16955,11 +16955,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 无骨汽车挡风玻璃雨刷片 前雨刷片 通用彩色雨刷片 适用于汽车",
+      "name": "彩色前雨刮片",
 
       "desc": "汽车彩色雨刷",
 
-      "longDesc": "LELION 无骨汽车挡风玻璃雨刷片 前雨刷片 通用彩色雨刷片 适用于汽车。汽车彩色雨刷",
+      "longDesc": "彩色前雨刮片。汽车彩色雨刷",
 
       "specs": [
 
@@ -16999,7 +16999,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "粉色",
 
-        "适用车型": "LELION 无骨汽车挡风玻璃雨刷片 前雨刷片 通用彩色雨刷片 适用于汽车",
+        "适用车型": "彩色前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -17013,11 +17013,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Limpiaparabrisas delantero al por mayor LELION Limpiaparabrisas de coche sin hueso Fabricantes para VW TOURAN L TIGUAN L",
+      "name": "Escobillas delanteras para VW Touran L Tiguan L",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "Limpiaparabrisas delantero al por mayor LELION Limpiaparabrisas de coche sin hueso Fabricantes para VW TOURAN L TIGUAN L. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "Escobillas delanteras para VW Touran L Tiguan L. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -17057,7 +17057,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Limpiaparabrisas delantero al por mayor LELION Limpiaparabrisas de coche sin hueso Fabricantes para VW TOURAN L TIGUAN L",
+        "Aplicación": "Escobillas delanteras para VW Touran L Tiguan L",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -17067,11 +17067,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION Оптовая продажа передних щеток Автомобильные бескаркасные щетки Производители для VW TOURAN L TIGUAN L",
+      "name": "Щётки стеклоочистителя передние для VW Touran L Tiguan L",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "LELION Оптовая продажа передних щеток Автомобильные бескаркасные щетки Производители для VW TOURAN L TIGUAN L. Оптовая специальная щетка-дворник",
+      "longDesc": "Щётки стеклоочистителя передние для VW Touran L Tiguan L. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -17111,7 +17111,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION Оптовая продажа передних щеток Автомобильные бескаркасные щетки Производители для VW TOURAN L TIGUAN L",
+        "Применяемость": "Щётки стеклоочистителя передние для VW Touran L Tiguan L",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -17121,11 +17121,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Essuie-glaces avant en gros Lames d'essuie-glace sans brin pour voiture Fabricants pour VW TOURAN L TIGUAN L",
+      "name": "Balais d'essuie-glace avant pour VW Touran L Tiguan L",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "LELION Essuie-glaces avant en gros Lames d'essuie-glace sans brin pour voiture Fabricants pour VW TOURAN L TIGUAN L. Essuie-glace spécial vente en gros",
+      "longDesc": "Balais d'essuie-glace avant pour VW Touran L Tiguan L. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -17165,7 +17165,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Essuie-glaces avant en gros Lames d'essuie-glace sans brin pour voiture Fabricants pour VW TOURAN L TIGUAN L",
+        "Application": "Balais d'essuie-glace avant pour VW Touran L Tiguan L",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -17175,11 +17175,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Front Großhandel Wischer Auto Wischer Boneless Wischerblätter Hersteller für VW TOURAN L TIGUAN L",
+      "name": "Frontwischerblätter für VW Touran L Tiguan L",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "LELION Front Großhandel Wischer Auto Wischer Boneless Wischerblätter Hersteller für VW TOURAN L TIGUAN L. Großhandel Sonderwischerblatt",
+      "longDesc": "Frontwischerblätter für VW Touran L Tiguan L. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -17219,7 +17219,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Front Großhandel Wischer Auto Wischer Boneless Wischerblätter Hersteller für VW TOURAN L TIGUAN L",
+        "Fahrzeuganwendung": "Frontwischerblätter für VW Touran L Tiguan L",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -17229,11 +17229,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 前排批发雨刷 汽车无骨雨刷片 VW 途安 L Tiguan L 适用制造商",
+      "name": "大众 Touran L Tiguan L 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "LELION 前排批发雨刷 汽车无骨雨刷片 VW 途安 L Tiguan L 适用制造商。批发专用雨刷片",
+      "longDesc": "大众 Touran L Tiguan L 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -17273,7 +17273,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 前排批发雨刷 汽车无骨雨刷片 VW 途安 L Tiguan L 适用制造商",
+        "适用车型": "大众 Touran L Tiguan L 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -18383,11 +18383,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Limpiaparabrisas delantero Limpiaparabrisas Suave 22\"+22\" pulg. Fabricantes de Limpiaparabrisas para BENZ C",
+      "name": "22+22\" Escobillas delanteras para Mercedes-Benz C-Class",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "LELION Limpiaparabrisas delantero Limpiaparabrisas Suave 22\"+22\" pulg. Fabricantes de Limpiaparabrisas para BENZ C. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "22+22\" Escobillas delanteras para Mercedes-Benz C-Class. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -18427,7 +18427,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Limpiaparabrisas delantero Limpiaparabrisas Suave 22\"+22\" pulg. Fabricantes de Limpiaparabrisas para BENZ C",
+        "Aplicación": "22+22\" Escobillas delanteras para Mercedes-Benz C-Class",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -18437,11 +18437,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION Передние стеклоочистители мягкие 22\" 22\" дюйма Производители щеток для BENZ C",
+      "name": "Щётки стеклоочистителя передние для Mercedes-Benz C-Class",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "LELION Передние стеклоочистители мягкие 22\" 22\" дюйма Производители щеток для BENZ C. Оптовая специальная щетка-дворник",
+      "longDesc": "Щётки стеклоочистителя передние для Mercedes-Benz C-Class. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -18481,7 +18481,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION Передние стеклоочистители мягкие 22\" 22\" дюйма Производители щеток для BENZ C",
+        "Применяемость": "Щётки стеклоочистителя передние для Mercedes-Benz C-Class",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -18491,11 +18491,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Lames d'essuie-glace avant pour pare-brise Lames souples pour fenêtres 22\" 22\" Fabricants pour BENZ C",
+      "name": "Balais d'essuie-glace avant pour Mercedes-Benz C-Class",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "LELION Lames d'essuie-glace avant pour pare-brise Lames souples pour fenêtres 22\" 22\" Fabricants pour BENZ C. Essuie-glace spécial vente en gros",
+      "longDesc": "Balais d'essuie-glace avant pour Mercedes-Benz C-Class. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -18535,7 +18535,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Lames d'essuie-glace avant pour pare-brise Lames souples pour fenêtres 22\" 22\" Fabricants pour BENZ C",
+        "Application": "Balais d'essuie-glace avant pour Mercedes-Benz C-Class",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -18545,11 +18545,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Frontscheibenwischer-Lamellen Fenster Weiche 22\" 22\" Zoll Wischerblätter Hersteller für BENZ C",
+      "name": "22+22\" Frontwischerblätter für Mercedes-Benz C-Class",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "LELION Frontscheibenwischer-Lamellen Fenster Weiche 22\" 22\" Zoll Wischerblätter Hersteller für BENZ C. Großhandel Sonderwischerblatt",
+      "longDesc": "22+22\" Frontwischerblätter für Mercedes-Benz C-Class. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -18589,7 +18589,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Frontscheibenwischer-Lamellen Fenster Weiche 22\" 22\" Zoll Wischerblätter Hersteller für BENZ C",
+        "Fahrzeuganwendung": "22+22\" Frontwischerblätter für Mercedes-Benz C-Class",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -18599,11 +18599,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 前挡风玻璃雨刷 窗柔性 22\" 22 英寸雨刷 适用于奔驰 C 车系制造商",
+      "name": "22+22\" 奔驰 C-Class 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "LELION 前挡风玻璃雨刷 窗柔性 22\" 22 英寸雨刷 适用于奔驰 C 车系制造商。批发专用雨刷片",
+      "longDesc": "22+22\" 奔驰 C-Class 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -18643,7 +18643,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 前挡风玻璃雨刷 窗柔性 22\" 22 英寸雨刷 适用于奔驰 C 车系制造商",
+        "适用车型": "22+22\" 奔驰 C-Class 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -18657,11 +18657,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Limpiaparabrisas delanteros LELION Fabricantes de Limpiaparabrisas sin marco de silicona para BMW Serie 3 2004-2009",
+      "name": "Escobillas delanteras para BMW 3 Series 2004-2009",
 
       "desc": "LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
-      "longDesc": "Limpiaparabrisas delanteros LELION Fabricantes de Limpiaparabrisas sin marco de silicona para BMW Serie 3 2004-2009. LELION escobilla limpiaparabrisas sepcial AL por mayor",
+      "longDesc": "Escobillas delanteras para BMW 3 Series 2004-2009. LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
       "specs": [
 
@@ -18701,7 +18701,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Limpiaparabrisas delanteros LELION Fabricantes de Limpiaparabrisas sin marco de silicona para BMW Serie 3 2004-2009",
+        "Aplicación": "Escobillas delanteras para BMW 3 Series 2004-2009",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -18711,11 +18711,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION Передние щетки стеклоочистителя силиконовые безрамочные Производители щеток для BMW 3 Series 2004-2009",
+      "name": "Передние щётки для BMW 3 Series 2004-2009",
 
       "desc": "Специальная оптовая щетка LELION",
 
-      "longDesc": "LELION Передние щетки стеклоочистителя силиконовые безрамочные Производители щеток для BMW 3 Series 2004-2009. Специальная оптовая щетка LELION",
+      "longDesc": "Передние щётки для BMW 3 Series 2004-2009. Специальная оптовая щетка LELION",
 
       "specs": [
 
@@ -18755,7 +18755,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION Передние щетки стеклоочистителя силиконовые безрамочные Производители щеток для BMW 3 Series 2004-2009",
+        "Применяемость": "Передние щётки для BMW 3 Series 2004-2009",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -18765,11 +18765,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Lames d'essuie-glace avant en silicone sans cadre Fabricants pour BMW Série 3 2004-2009",
+      "name": "Balais avant pour BMW 3 Series 2004-2009",
 
       "desc": "LELION lame d'essuie-glace spéciale en gros",
 
-      "longDesc": "LELION Lames d'essuie-glace avant en silicone sans cadre Fabricants pour BMW Série 3 2004-2009. LELION lame d'essuie-glace spéciale en gros",
+      "longDesc": "Balais avant pour BMW 3 Series 2004-2009. LELION lame d'essuie-glace spéciale en gros",
 
       "specs": [
 
@@ -18809,7 +18809,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Lames d'essuie-glace avant en silicone sans cadre Fabricants pour BMW Série 3 2004-2009",
+        "Application": "Balais avant pour BMW 3 Series 2004-2009",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -18819,11 +18819,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Frontwischer-Lamellen Silikon Rahmenlose Wischerblätter Hersteller für BMW 3er Reihe 2004-2009",
+      "name": "Frontwischerblätter für BMW 3 Series 2004-2009",
 
       "desc": "LELION Großhandel Spezial-Wischerblatt",
 
-      "longDesc": "LELION Frontwischer-Lamellen Silikon Rahmenlose Wischerblätter Hersteller für BMW 3er Reihe 2004-2009. LELION Großhandel Spezial-Wischerblatt",
+      "longDesc": "Frontwischerblätter für BMW 3 Series 2004-2009. LELION Großhandel Spezial-Wischerblatt",
 
       "specs": [
 
@@ -18863,7 +18863,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Frontwischer-Lamellen Silikon Rahmenlose Wischerblätter Hersteller für BMW 3er Reihe 2004-2009",
+        "Fahrzeuganwendung": "Frontwischerblätter für BMW 3 Series 2004-2009",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -18873,11 +18873,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 前雨刷片 硅胶无骨雨刷片 适用于宝马 3 系列 2004-2009 制造商",
+      "name": "宝马 3 系 2004-2009 前雨刮片",
 
       "desc": "LELION批发特价雨刷",
 
-      "longDesc": "LELION 前雨刷片 硅胶无骨雨刷片 适用于宝马 3 系列 2004-2009 制造商。LELION批发特价雨刷",
+      "longDesc": "宝马 3 系 2004-2009 前雨刮片。LELION批发特价雨刷",
 
       "specs": [
 
@@ -18917,7 +18917,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 前雨刷片 硅胶无骨雨刷片 适用于宝马 3 系列 2004-2009 制造商",
+        "适用车型": "宝马 3 系 2004-2009 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -19205,11 +19205,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Combinación de limpiaparabrisas al por mayor de alta calidad para limpiaparabrisas trasero de coche para INFINITI FX 2007",
+      "name": "Juego de escobilla y brazo trasero para Infiniti FX 2007",
 
       "desc": "Brazo de limpiaparabrisas trasero Infiniti FX 2007",
 
-      "longDesc": "LELION Combinación de limpiaparabrisas al por mayor de alta calidad para limpiaparabrisas trasero de coche para INFINITI FX 2007. Brazo de limpiaparabrisas trasero Infiniti FX 2007",
+      "longDesc": "Juego de escobilla y brazo trasero para Infiniti FX 2007. Brazo de limpiaparabrisas trasero Infiniti FX 2007",
 
       "specs": [
 
@@ -19249,7 +19249,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Combinación de limpiaparabrisas al por mayor de alta calidad para limpiaparabrisas trasero de coche para INFINITI FX 2007",
+        "Aplicación": "Juego de escobilla y brazo trasero para Infiniti FX 2007",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -19259,11 +19259,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION Высококачественная оптовая продажа лобовых щеток и заднего стеклоочистителя для INFINITI FX 2007",
+      "name": "Комплект задней щётки с рычагом для Infiniti FX 2007",
 
       "desc": "Задний рычаг дворника Infiniti FX 2007",
 
-      "longDesc": "LELION Высококачественная оптовая продажа лобовых щеток и заднего стеклоочистителя для INFINITI FX 2007. Задний рычаг дворника Infiniti FX 2007",
+      "longDesc": "Комплект задней щётки с рычагом для Infiniti FX 2007. Задний рычаг дворника Infiniti FX 2007",
 
       "specs": [
 
@@ -19303,7 +19303,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION Высококачественная оптовая продажа лобовых щеток и заднего стеклоочистителя для INFINITI FX 2007",
+        "Применяемость": "Комплект задней щётки с рычагом для Infiniti FX 2007",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -19313,11 +19313,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Lame d'essuie-glace de pare-brise en gros de haute qualité Essuie-glace arrière combiné pour INFINITI FX 2007",
+      "name": "Kit balai et bras arrière pour Infiniti FX 2007",
 
       "desc": "Bras d'essuie-glace arrière Infiniti FX 2007",
 
-      "longDesc": "LELION Lame d'essuie-glace de pare-brise en gros de haute qualité Essuie-glace arrière combiné pour INFINITI FX 2007. Bras d'essuie-glace arrière Infiniti FX 2007",
+      "longDesc": "Kit balai et bras arrière pour Infiniti FX 2007. Bras d'essuie-glace arrière Infiniti FX 2007",
 
       "specs": [
 
@@ -19357,7 +19357,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Lame d'essuie-glace de pare-brise en gros de haute qualité Essuie-glace arrière combiné pour INFINITI FX 2007",
+        "Application": "Kit balai et bras arrière pour Infiniti FX 2007",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -19367,11 +19367,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Hochwertiger Großhandel Scheibenwischerblätter Auto-Heckscheibenwischer-Kombination für INFINITI FX 2007",
+      "name": "Heckwischer-Set mit Arm für Infiniti FX 2007",
 
       "desc": "Infiniti FX 2007 Hinterwischerarm",
 
-      "longDesc": "LELION Hochwertiger Großhandel Scheibenwischerblätter Auto-Heckscheibenwischer-Kombination für INFINITI FX 2007. Infiniti FX 2007 Hinterwischerarm",
+      "longDesc": "Heckwischer-Set mit Arm für Infiniti FX 2007. Infiniti FX 2007 Hinterwischerarm",
 
       "specs": [
 
@@ -19411,7 +19411,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Hochwertiger Großhandel Scheibenwischerblätter Auto-Heckscheibenwischer-Kombination für INFINITI FX 2007",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Infiniti FX 2007",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -19421,11 +19421,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 高品质批发挡风玻璃雨刷片 汽车后雨刷组合 适用于英菲尼迪 FX 2007",
+      "name": "英菲尼迪 FX 2007 后雨刮片及臂套装",
 
       "desc": "英菲尼迪FX 2007后雨刷臂",
 
-      "longDesc": "LELION 高品质批发挡风玻璃雨刷片 汽车后雨刷组合 适用于英菲尼迪 FX 2007。英菲尼迪FX 2007后雨刷臂",
+      "longDesc": "英菲尼迪 FX 2007 后雨刮片及臂套装。英菲尼迪FX 2007后雨刷臂",
 
       "specs": [
 
@@ -19465,7 +19465,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 高品质批发挡风玻璃雨刷片 汽车后雨刷组合 适用于英菲尼迪 FX 2007",
+        "适用车型": "英菲尼迪 FX 2007 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -19479,11 +19479,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Venta caliente Limpiaparabrisas de coche Limpiaparabrisas trasero de coche y brazo Skoda Octavia 2004-2013",
+      "name": "Juego de escobilla y brazo trasero para Skoda Octavia",
 
       "desc": "Brazo de la escobilla del limpiaparabrisas trasero Skoda Octavia",
 
-      "longDesc": "LELION Venta caliente Limpiaparabrisas de coche Limpiaparabrisas trasero de coche y brazo Skoda Octavia 2004-2013. Brazo de la escobilla del limpiaparabrisas trasero Skoda Octavia",
+      "longDesc": "Juego de escobilla y brazo trasero para Skoda Octavia. Brazo de la escobilla del limpiaparabrisas trasero Skoda Octavia",
 
       "specs": [
 
@@ -19523,7 +19523,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Venta caliente Limpiaparabrisas de coche Limpiaparabrisas trasero de coche y brazo Skoda Octavia 2004-2013",
+        "Aplicación": "Juego de escobilla y brazo trasero para Skoda Octavia",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -19533,11 +19533,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION Горячая продажа щетки стекол и заднего стеклоочистителя Skoda Octavia 2004-2013",
+      "name": "Комплект задней щётки с рычагом для Skoda Octavia 2004-2013",
 
       "desc": "Щетка заднего дворника Skoda Octavia",
 
-      "longDesc": "LELION Горячая продажа щетки стекол и заднего стеклоочистителя Skoda Octavia 2004-2013. Щетка заднего дворника Skoda Octavia",
+      "longDesc": "Комплект задней щётки с рычагом для Skoda Octavia 2004-2013. Щетка заднего дворника Skoda Octavia",
 
       "specs": [
 
@@ -19577,7 +19577,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION Горячая продажа щетки стекол и заднего стеклоочистителя Skoda Octavia 2004-2013",
+        "Применяемость": "Комплект задней щётки с рычагом для Skoda Octavia 2004-2013",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -19587,11 +19587,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Vente Chaude Lame d'Essuie-Glace pour Voiture Essuie-Glace Arrière et Bras pour Skoda Octavia 2004-2013",
+      "name": "Kit balai et bras arrière pour Skoda Octavia 2004-2013",
 
       "desc": "Bras d'essuie-glace arrière Skoda Octavia",
 
-      "longDesc": "LELION Vente Chaude Lame d'Essuie-Glace pour Voiture Essuie-Glace Arrière et Bras pour Skoda Octavia 2004-2013. Bras d'essuie-glace arrière Skoda Octavia",
+      "longDesc": "Kit balai et bras arrière pour Skoda Octavia 2004-2013. Bras d'essuie-glace arrière Skoda Octavia",
 
       "specs": [
 
@@ -19631,7 +19631,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Vente Chaude Lame d'Essuie-Glace pour Voiture Essuie-Glace Arrière et Bras pour Skoda Octavia 2004-2013",
+        "Application": "Kit balai et bras arrière pour Skoda Octavia 2004-2013",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -19641,11 +19641,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Heißer Verkauf Auto-Scheibenwischer Blatt Auto Heckscheibenwischer und Arm Skoda Octavia 2004-2013",
+      "name": "Heckwischer-Set mit Arm für Skoda Octavia 2004-2013",
 
       "desc": "Skoda Octavia Hinterwischerarm-Blatt",
 
-      "longDesc": "LELION Heißer Verkauf Auto-Scheibenwischer Blatt Auto Heckscheibenwischer und Arm Skoda Octavia 2004-2013. Skoda Octavia Hinterwischerarm-Blatt",
+      "longDesc": "Heckwischer-Set mit Arm für Skoda Octavia 2004-2013. Skoda Octavia Hinterwischerarm-Blatt",
 
       "specs": [
 
@@ -19685,7 +19685,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Heißer Verkauf Auto-Scheibenwischer Blatt Auto Heckscheibenwischer und Arm Skoda Octavia 2004-2013",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Skoda Octavia 2004-2013",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -19695,11 +19695,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 热销汽车玻璃雨刷片 汽车后挡风玻璃雨刷及臂 适用于斯柯达明锐 2004-2013",
+      "name": "斯柯达 Octavia 2004-2013 后雨刮片及臂套装",
 
       "desc": "斯柯达明锐后雨刷臂",
 
-      "longDesc": "LELION 热销汽车玻璃雨刷片 汽车后挡风玻璃雨刷及臂 适用于斯柯达明锐 2004-2013。斯柯达明锐后雨刷臂",
+      "longDesc": "斯柯达 Octavia 2004-2013 后雨刮片及臂套装。斯柯达明锐后雨刷臂",
 
       "specs": [
 
@@ -19739,7 +19739,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 热销汽车玻璃雨刷片 汽车后挡风玻璃雨刷及臂 适用于斯柯达明锐 2004-2013",
+        "适用车型": "斯柯达 Octavia 2004-2013 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -20301,11 +20301,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Calidad Coche de goma Parabrisas delantero Fabricantes de escobillas suaves para Peugeot 307 2004-2008",
+      "name": "Escobillas limpiaparabrisas delanteras para Peugeot 307",
 
       "desc": "LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
-      "longDesc": "LELION Calidad Coche de goma Parabrisas delantero Fabricantes de escobillas suaves para Peugeot 307 2004-2008. LELION escobilla limpiaparabrisas sepcial AL por mayor",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para Peugeot 307. LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
       "specs": [
 
@@ -20345,7 +20345,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Calidad Coche de goma Parabrisas delantero Fabricantes de escobillas suaves para Peugeot 307 2004-2008",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para Peugeot 307",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -20355,11 +20355,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION Качественные резиновые передние щетки стеклоочистителя Производители для Peugeot 307 2004-2008",
+      "name": "Щётки стеклоочистителя передние для Peugeot 307 2004-2008",
 
       "desc": "Специальная оптовая щетка LELION",
 
-      "longDesc": "LELION Качественные резиновые передние щетки стеклоочистителя Производители для Peugeot 307 2004-2008. Специальная оптовая щетка LELION",
+      "longDesc": "Щётки стеклоочистителя передние для Peugeot 307 2004-2008. Специальная оптовая щетка LELION",
 
       "specs": [
 
@@ -20399,7 +20399,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION Качественные резиновые передние щетки стеклоочистителя Производители для Peugeot 307 2004-2008",
+        "Применяемость": "Щётки стеклоочистителя передние для Peugeot 307 2004-2008",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -20409,11 +20409,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Lames d'Essuie-Glace Avant en Caoutchouc de Qualité pour Peugeot 307 2004-2008",
+      "name": "Balais d'essuie-glace avant pour Peugeot 307 2004-2008",
 
       "desc": "LELION lame d'essuie-glace spéciale en gros",
 
-      "longDesc": "LELION Lames d'Essuie-Glace Avant en Caoutchouc de Qualité pour Peugeot 307 2004-2008. LELION lame d'essuie-glace spéciale en gros",
+      "longDesc": "Balais d'essuie-glace avant pour Peugeot 307 2004-2008. LELION lame d'essuie-glace spéciale en gros",
 
       "specs": [
 
@@ -20453,7 +20453,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Lames d'Essuie-Glace Avant en Caoutchouc de Qualité pour Peugeot 307 2004-2008",
+        "Application": "Balais d'essuie-glace avant pour Peugeot 307 2004-2008",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -20463,11 +20463,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Qualitätsgummi Auto Frontscheibe Weiche Wischerblätter Hersteller für Peugeot 307 2004-2008",
+      "name": "Frontwischerblätter für Peugeot 307 2004-2008",
 
       "desc": "LELION Großhandel Spezial-Wischerblatt",
 
-      "longDesc": "LELION Qualitätsgummi Auto Frontscheibe Weiche Wischerblätter Hersteller für Peugeot 307 2004-2008. LELION Großhandel Spezial-Wischerblatt",
+      "longDesc": "Frontwischerblätter für Peugeot 307 2004-2008. LELION Großhandel Spezial-Wischerblatt",
 
       "specs": [
 
@@ -20507,7 +20507,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Qualitätsgummi Auto Frontscheibe Weiche Wischerblätter Hersteller für Peugeot 307 2004-2008",
+        "Fahrzeuganwendung": "Frontwischerblätter für Peugeot 307 2004-2008",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -20517,11 +20517,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 高品质橡胶汽车前挡风玻璃软雨刷片 厂家 适用于标致 307 2004-2008",
+      "name": "标致 307 2004-2008 前雨刮片",
 
       "desc": "LELION批发特价雨刷",
 
-      "longDesc": "LELION 高品质橡胶汽车前挡风玻璃软雨刷片 厂家 适用于标致 307 2004-2008。LELION批发特价雨刷",
+      "longDesc": "标致 307 2004-2008 前雨刮片。LELION批发特价雨刷",
 
       "specs": [
 
@@ -20561,7 +20561,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 高品质橡胶汽车前挡风玻璃软雨刷片 厂家 适用于标致 307 2004-2008",
+        "适用车型": "标致 307 2004-2008 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -20849,11 +20849,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Goma Coche Silicona Limpiaparabrisas Brazo Limpiaparabrisas Coche Limpiaparabrisas trasero para Hyundai Tucson 2004-2015",
+      "name": "Juego de escobilla y brazo trasero para Hyundai Tucson",
 
-      "desc": "LELION Goma Coche Silicona Limpiaparabrisas Brazo Limpiaparabrisas Coche Limpiaparabrisas trasero para Hyundai Tucson 2004-2015",
+      "desc": "Juego de escobilla y brazo trasero para Hyundai Tucson",
 
-      "longDesc": "LELION Goma Coche Silicona Limpiaparabrisas Brazo Limpiaparabrisas Coche Limpiaparabrisas trasero para Hyundai Tucson 2004-2015. Repuesto premium de posventa de LELION, un fabricante líder chino de limpiaparabrisas OEM/ODM. Precio directo de fábrica con logística de exportación global.",
+      "longDesc": "Juego de escobilla y brazo trasero para Hyundai Tucson. Repuesto premium de posventa de LELION, un fabricante líder chino de limpiaparabrisas OEM/ODM. Precio directo de fábrica con logística de exportación global.",
 
       "specs": [
 
@@ -20893,7 +20893,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Goma Coche Silicona Limpiaparabrisas Brazo Limpiaparabrisas Coche Limpiaparabrisas trasero para Hyundai Tucson 2004-2015",
+        "Aplicación": "Juego de escobilla y brazo trasero para Hyundai Tucson",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -20903,11 +20903,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION Резиновая силиконовая щетка стеклоочистителя с рычагом Задний стеклоочиститель для Hyundai Tucson 2004-2015",
+      "name": "Комплект задней щётки с рычагом для Hyundai Tucson 2004-2015",
 
-      "desc": "LELION Резиновая силиконовая щетка стеклоочистителя с рычагом Задний стеклоочиститель для Hyundai Tucson 2004-2015",
+      "desc": "Комплект задней щётки с рычагом для Hyundai Tucson 2004-2015",
 
-      "longDesc": "LELION Резиновая силиконовая щетка стеклоочистителя с рычагом Задний стеклоочиститель для Hyundai Tucson 2004-2015. Премиальная вторичная замена от LELION, ведущего китайского производителя дворников OEM/ODM. Прямые цены от производителя с глобальной экспортной логистикой.",
+      "longDesc": "Комплект задней щётки с рычагом для Hyundai Tucson 2004-2015. Премиальная вторичная замена от LELION, ведущего китайского производителя дворников OEM/ODM. Прямые цены от производителя с глобальной экспортной логистикой.",
 
       "specs": [
 
@@ -20947,7 +20947,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION Резиновая силиконовая щетка стеклоочистителя с рычагом Задний стеклоочиститель для Hyundai Tucson 2004-2015",
+        "Применяемость": "Комплект задней щётки с рычагом для Hyundai Tucson 2004-2015",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -20957,11 +20957,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Lame d'Essuie-Glace Arrière en Silicone pour Hyundai Tucson 2004-2015",
+      "name": "Kit balai et bras arrière pour Hyundai Tucson 2004-2015",
 
-      "desc": "LELION Lame d'Essuie-Glace Arrière en Silicone pour Hyundai Tucson 2004-2015",
+      "desc": "Kit balai et bras arrière pour Hyundai Tucson 2004-2015",
 
-      "longDesc": "LELION Lame d'Essuie-Glace Arrière en Silicone pour Hyundai Tucson 2004-2015. Remplacement premium du marché secondaire par LELION, un fabricant OEM/ODM chinois leader en essuie-glaces. Prix directs d'usine avec logistique d'exportation mondiale.",
+      "longDesc": "Kit balai et bras arrière pour Hyundai Tucson 2004-2015. Remplacement premium du marché secondaire par LELION, un fabricant OEM/ODM chinois leader en essuie-glaces. Prix directs d'usine avec logistique d'exportation mondiale.",
 
       "specs": [
 
@@ -21001,7 +21001,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Lame d'Essuie-Glace Arrière en Silicone pour Hyundai Tucson 2004-2015",
+        "Application": "Kit balai et bras arrière pour Hyundai Tucson 2004-2015",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -21011,11 +21011,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Gummi Auto Silikon Scheibenwischerblatt Arm Auto Heckwischer für Hyundai Tucson 2004-2015",
+      "name": "Heckwischer-Set mit Arm für Hyundai Tucson 2004-2015",
 
-      "desc": "LELION Gummi Auto Silikon Scheibenwischerblatt Arm Auto Heckwischer für Hyundai Tucson 2004-2015",
+      "desc": "Heckwischer-Set mit Arm für Hyundai Tucson 2004-2015",
 
-      "longDesc": "LELION Gummi Auto Silikon Scheibenwischerblatt Arm Auto Heckwischer für Hyundai Tucson 2004-2015. Premium Aftermarket-Ersatz von LELION, einem führenden chinesischen OEM/ODM Hersteller von Wischerblättern. Werksdirektpreis mit globaler Exportlogistik.",
+      "longDesc": "Heckwischer-Set mit Arm für Hyundai Tucson 2004-2015. Premium Aftermarket-Ersatz von LELION, einem führenden chinesischen OEM/ODM Hersteller von Wischerblättern. Werksdirektpreis mit globaler Exportlogistik.",
 
       "specs": [
 
@@ -21055,7 +21055,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Gummi Auto Silikon Scheibenwischerblatt Arm Auto Heckwischer für Hyundai Tucson 2004-2015",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Hyundai Tucson 2004-2015",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -21065,11 +21065,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 橡胶汽车硅胶挡风玻璃雨刷片及臂 汽车后雨刷 适用于现代途胜 2004-2015",
+      "name": "现代 Tucson 2004-2015 后雨刮片及臂套装",
 
-      "desc": "LELION 橡胶汽车硅胶挡风玻璃雨刷片及臂 汽车后雨刷 适用于现代途胜 2004-2015",
+      "desc": "现代 Tucson 2004-2015 后雨刮片及臂套装",
 
-      "longDesc": "LELION 橡胶汽车硅胶挡风玻璃雨刷片及臂 汽车后雨刷 适用于现代途胜 2004-2015。LELION 提供的高端后市场替换产品，中国领先的 OEM/ODM 雨刷制造商。工厂直供价格，全球出口物流。",
+      "longDesc": "现代 Tucson 2004-2015 后雨刮片及臂套装。LELION 提供的高端后市场替换产品，中国领先的 OEM/ODM 雨刷制造商。工厂直供价格，全球出口物流。",
 
       "specs": [
 
@@ -21109,7 +21109,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 橡胶汽车硅胶挡风玻璃雨刷片及臂 汽车后雨刷 适用于现代途胜 2004-2015",
+        "适用车型": "现代 Tucson 2004-2015 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -21672,11 +21672,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Venta al por mayor 21+21 pulgadas Limpiaparabrisas delantero de coche escobillas especiales para ŠKODA FABIA 2007-2014",
+      "name": "Escobillas limpiaparabrisas delanteras para Skoda Fabia",
 
       "desc": "LELION escobilla limpiaparabrisas especial AL por mayor",
 
-      "longDesc": "LELION Venta al por mayor 21+21 pulgadas Limpiaparabrisas delantero de coche escobillas especiales para ŠKODA FABIA 2007-2014. LELION escobilla limpiaparabrisas especial AL por mayor",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para Skoda Fabia. LELION escobilla limpiaparabrisas especial AL por mayor",
 
       "specs": [
 
@@ -21716,7 +21716,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Venta al por mayor 21+21 pulgadas Limpiaparabrisas delantero de coche escobillas especiales para ŠKODA FABIA 2007-2014",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para Skoda Fabia",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -21726,11 +21726,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION оптом 21-21 дюймов Передние специальные щетки стеклоочистителя для SKODA FABIA 2007-2014",
+      "name": "Щётки стеклоочистителя передние для Skoda Fabia 2007-2014",
 
       "desc": "LELION оптовая специальная щетка дворника",
 
-      "longDesc": "LELION оптом 21-21 дюймов Передние специальные щетки стеклоочистителя для SKODA FABIA 2007-2014. LELION оптовая специальная щетка дворника",
+      "longDesc": "Щётки стеклоочистителя передние для Skoda Fabia 2007-2014. LELION оптовая специальная щетка дворника",
 
       "specs": [
 
@@ -21770,7 +21770,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION оптом 21-21 дюймов Передние специальные щетки стеклоочистителя для SKODA FABIA 2007-2014",
+        "Применяемость": "Щётки стеклоочистителя передние для Skoda Fabia 2007-2014",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -21780,11 +21780,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Vente en Gros Lames Spéciales d'Essuie-Glace Avant 21-21 Pouces pour SKODA FABIA 2007-2014",
+      "name": "Balais d'essuie-glace avant pour Skoda Fabia 2007-2014",
 
       "desc": "LELION lame d'essuie-glace spéciale en gros",
 
-      "longDesc": "LELION Vente en Gros Lames Spéciales d'Essuie-Glace Avant 21-21 Pouces pour SKODA FABIA 2007-2014. LELION lame d'essuie-glace spéciale en gros",
+      "longDesc": "Balais d'essuie-glace avant pour Skoda Fabia 2007-2014. LELION lame d'essuie-glace spéciale en gros",
 
       "specs": [
 
@@ -21824,7 +21824,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Vente en Gros Lames Spéciales d'Essuie-Glace Avant 21-21 Pouces pour SKODA FABIA 2007-2014",
+        "Application": "Balais d'essuie-glace avant pour Skoda Fabia 2007-2014",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -21834,11 +21834,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Großhandel 21 21 Zoll Auto Frontscheibe Spezialwischerblätter für SKODA FABIA 2007-2014",
+      "name": "21+21\" Frontwischerblätter für Skoda Fabia 2007-2014",
 
       "desc": "LELION Großhandel Spezial-Wischerblatt",
 
-      "longDesc": "LELION Großhandel 21 21 Zoll Auto Frontscheibe Spezialwischerblätter für SKODA FABIA 2007-2014. LELION Großhandel Spezial-Wischerblatt",
+      "longDesc": "21+21\" Frontwischerblätter für Skoda Fabia 2007-2014. LELION Großhandel Spezial-Wischerblatt",
 
       "specs": [
 
@@ -21878,7 +21878,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Großhandel 21 21 Zoll Auto Frontscheibe Spezialwischerblätter für SKODA FABIA 2007-2014",
+        "Fahrzeuganwendung": "21+21\" Frontwischerblätter für Skoda Fabia 2007-2014",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -21888,11 +21888,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 批发 21 21 英寸汽车前挡风玻璃专用雨刷片 适用于斯柯达晶锐 2007-2014",
+      "name": "21+21\" 斯柯达 Fabia 2007-2014 前雨刮片",
 
       "desc": "LELION批发特价雨刷",
 
-      "longDesc": "LELION 批发 21 21 英寸汽车前挡风玻璃专用雨刷片 适用于斯柯达晶锐 2007-2014。LELION批发特价雨刷",
+      "longDesc": "21+21\" 斯柯达 Fabia 2007-2014 前雨刮片。LELION批发特价雨刷",
 
       "specs": [
 
@@ -21932,7 +21932,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 批发 21 21 英寸汽车前挡风玻璃专用雨刷片 适用于斯柯达晶锐 2007-2014",
+        "适用车型": "21+21\" 斯柯达 Fabia 2007-2014 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -21946,11 +21946,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Venta al por mayor 24+19 pulgadas Limpiaparabrisas de coche para BMW Serie 3 F30 F31 F34 F35 E90 E91 E",
+      "name": "24+19\" Escobillas para BMW 3 Series F30 F31 F34 F35 E90 E91",
 
       "desc": "LELION Mayorista 24+19 Pulgadas Limpiaparabrisas Coche para BMW Serie 3 2012-2016",
 
-      "longDesc": "LELION Venta al por mayor 24+19 pulgadas Limpiaparabrisas de coche para BMW Serie 3 F30 F31 F34 F35 E90 E91 E. LELION Mayorista 24+19 Pulgadas Limpiaparabrisas Coche para BMW Serie 3 2012-2016",
+      "longDesc": "24+19\" Escobillas para BMW 3 Series F30 F31 F34 F35 E90 E91. LELION Mayorista 24+19 Pulgadas Limpiaparabrisas Coche para BMW Serie 3 2012-2016",
 
       "specs": [
 
@@ -21990,7 +21990,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Venta al por mayor 24+19 pulgadas Limpiaparabrisas de coche para BMW Serie 3 F30 F31 F34 F35 E90 E91 E",
+        "Aplicación": "24+19\" Escobillas para BMW 3 Series F30 F31 F34 F35 E90 E91",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -22000,11 +22000,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION оптом 24-19 дюймов Щетки стеклоочистителя для автомобилей BMW 3 серии F30 F31 F34 F35 E90 E91 E",
+      "name": "Передние щётки для BMW 3 Series F30 F31 F34 F35 E90 E91",
 
       "desc": "LELION опт 24 и 19 дюймов щетки стеклоочистителя для BMW 3 Series 2012-2016",
 
-      "longDesc": "LELION оптом 24-19 дюймов Щетки стеклоочистителя для автомобилей BMW 3 серии F30 F31 F34 F35 E90 E91 E. LELION опт 24 и 19 дюймов щетки стеклоочистителя для BMW 3 Series 2012-2016",
+      "longDesc": "Передние щётки для BMW 3 Series F30 F31 F34 F35 E90 E91. LELION опт 24 и 19 дюймов щетки стеклоочистителя для BMW 3 Series 2012-2016",
 
       "specs": [
 
@@ -22044,7 +22044,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION оптом 24-19 дюймов Щетки стеклоочистителя для автомобилей BMW 3 серии F30 F31 F34 F35 E90 E91 E",
+        "Применяемость": "Передние щётки для BMW 3 Series F30 F31 F34 F35 E90 E91",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -22054,11 +22054,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Vente en Gros Lames d'Essuie-Glace 24-19 Pouces pour BMW Série 3 F30 F31 F34 F35 E90 E91 E",
+      "name": "Balais avant pour BMW 3 Series F30 F31 F34 F35 E90 E91",
 
       "desc": "LELION essuie-glaces de pare-brise de voiture en gros 24 19 pouces pour BMW Série 3 2012-2016",
 
-      "longDesc": "LELION Vente en Gros Lames d'Essuie-Glace 24-19 Pouces pour BMW Série 3 F30 F31 F34 F35 E90 E91 E. LELION essuie-glaces de pare-brise de voiture en gros 24 19 pouces pour BMW Série 3 2012-2016",
+      "longDesc": "Balais avant pour BMW 3 Series F30 F31 F34 F35 E90 E91. LELION essuie-glaces de pare-brise de voiture en gros 24 19 pouces pour BMW Série 3 2012-2016",
 
       "specs": [
 
@@ -22098,7 +22098,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Vente en Gros Lames d'Essuie-Glace 24-19 Pouces pour BMW Série 3 F30 F31 F34 F35 E90 E91 E",
+        "Application": "Balais avant pour BMW 3 Series F30 F31 F34 F35 E90 E91",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -22108,11 +22108,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Großhandel 24 19 Zoll Auto Scheibenwischerblätter für BMW 3er Reihe F30 F31 F34 F35 E90 E91 E",
+      "name": "Frontwischerblätter für BMW 3 Series F30 F31 F34 F35 E90 E91",
 
       "desc": "LELION Großhandel 24 19 Zoll Auto-Windschutzscheibenwischerblätter für BMW 3er Serie 2012-2016",
 
-      "longDesc": "LELION Großhandel 24 19 Zoll Auto Scheibenwischerblätter für BMW 3er Reihe F30 F31 F34 F35 E90 E91 E. LELION Großhandel 24 19 Zoll Auto-Windschutzscheibenwischerblätter für BMW 3er Serie 2012-2016",
+      "longDesc": "Frontwischerblätter für BMW 3 Series F30 F31 F34 F35 E90 E91. LELION Großhandel 24 19 Zoll Auto-Windschutzscheibenwischerblätter für BMW 3er Serie 2012-2016",
 
       "specs": [
 
@@ -22152,7 +22152,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Großhandel 24 19 Zoll Auto Scheibenwischerblätter für BMW 3er Reihe F30 F31 F34 F35 E90 E91 E",
+        "Fahrzeuganwendung": "Frontwischerblätter für BMW 3 Series F30 F31 F34 F35 E90 E91",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -22162,11 +22162,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 批发 24 19 英寸汽车挡风玻璃雨刷片 适用于宝马 3 系列 F30 F31 F34 F35 E90 E91 E",
+      "name": "24+19\" 宝马 3 Series F30 F31 F34 F35 E90 E91 前雨刮片",
 
       "desc": "LELION批发24\"和19\"汽车挡风玻璃雨刷，适用于宝马3系2012-2016",
 
-      "longDesc": "LELION 批发 24 19 英寸汽车挡风玻璃雨刷片 适用于宝马 3 系列 F30 F31 F34 F35 E90 E91 E。LELION批发24\"和19\"汽车挡风玻璃雨刷，适用于宝马3系2012-2016",
+      "longDesc": "24+19\" 宝马 3 Series F30 F31 F34 F35 E90 E91 前雨刮片。LELION批发24\"和19\"汽车挡风玻璃雨刷，适用于宝马3系2012-2016",
 
       "specs": [
 
@@ -22206,7 +22206,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 批发 24 19 英寸汽车挡风玻璃雨刷片 适用于宝马 3 系列 F30 F31 F34 F35 E90 E91 E",
+        "适用车型": "24+19\" 宝马 3 Series F30 F31 F34 F35 E90 E91 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -22768,11 +22768,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Venta al por mayor de piezas de automóviles Parabrisas delantero de coche 24/20 pulgadas Hojas de limpiaparabrisas suaves para Audi A4 2008-201",
+      "name": "Escobillas limpiaparabrisas delanteras para Audi A4",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "LELION Venta al por mayor de piezas de automóviles Parabrisas delantero de coche 24/20 pulgadas Hojas de limpiaparabrisas suaves para Audi A4 2008-201. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para Audi A4. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -22812,7 +22812,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Venta al por mayor de piezas de automóviles Parabrisas delantero de coche 24/20 pulgadas Hojas de limpiaparabrisas suaves para Audi A4 2008-201",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para Audi A4",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -22822,11 +22822,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION оптом Автозапчасти Передние щетки стеклоочистителя 24/20 дюймов для Audi A4 2008-201",
+      "name": "24+20\" Щётки стеклоочистителя передние для Audi A4 2008-2013",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "LELION оптом Автозапчасти Передние щетки стеклоочистителя 24/20 дюймов для Audi A4 2008-201. Оптовая специальная щетка-дворник",
+      "longDesc": "24+20\" Щётки стеклоочистителя передние для Audi A4 2008-2013. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -22866,7 +22866,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION оптом Автозапчасти Передние щетки стеклоочистителя 24/20 дюймов для Audi A4 2008-201",
+        "Применяемость": "24+20\" Щётки стеклоочистителя передние для Audi A4 2008-2013",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -22876,11 +22876,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Vente en Gros Pièces Auto Lames d'Essuie-Glace Avant 24/20 Pouces pour Audi A4 2008-201",
+      "name": "24+20\" Balais d'essuie-glace avant pour Audi A4 2008-2013",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "LELION Vente en Gros Pièces Auto Lames d'Essuie-Glace Avant 24/20 Pouces pour Audi A4 2008-201. Essuie-glace spécial vente en gros",
+      "longDesc": "24+20\" Balais d'essuie-glace avant pour Audi A4 2008-2013. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -22920,7 +22920,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Vente en Gros Pièces Auto Lames d'Essuie-Glace Avant 24/20 Pouces pour Audi A4 2008-201",
+        "Application": "24+20\" Balais d'essuie-glace avant pour Audi A4 2008-2013",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -22930,11 +22930,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Großhandel Autoteile Auto Frontscheibe 24/20 Zoll Weiche Wischerblätter für Audi A4 2008-201",
+      "name": "24+20\" Frontwischerblätter für Audi A4 2008-2013",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "LELION Großhandel Autoteile Auto Frontscheibe 24/20 Zoll Weiche Wischerblätter für Audi A4 2008-201. Großhandel Sonderwischerblatt",
+      "longDesc": "24+20\" Frontwischerblätter für Audi A4 2008-2013. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -22974,7 +22974,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Großhandel Autoteile Auto Frontscheibe 24/20 Zoll Weiche Wischerblätter für Audi A4 2008-201",
+        "Fahrzeuganwendung": "24+20\" Frontwischerblätter für Audi A4 2008-2013",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -22984,11 +22984,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 批发汽车零件 汽车前挡风玻璃 24/20 英寸软雨刷片 适用于奥迪 A4 2008-201",
+      "name": "24+20\" 奥迪 A4 2008-2013 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "LELION 批发汽车零件 汽车前挡风玻璃 24/20 英寸软雨刷片 适用于奥迪 A4 2008-201。批发专用雨刷片",
+      "longDesc": "24+20\" 奥迪 A4 2008-2013 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -23028,7 +23028,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 批发汽车零件 汽车前挡风玻璃 24/20 英寸软雨刷片 适用于奥迪 A4 2008-201",
+        "适用车型": "24+20\" 奥迪 A4 2008-2013 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -23042,11 +23042,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Venta al por mayor de piezas de automóviles Parabrisas delantero del automóvil Hojas de limpiaparabrisas suaves de 26/14 pulgadas para Hyundai IX20 201",
+      "name": "Escobillas limpiaparabrisas delanteras para Hyundai iX20",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "LELION Venta al por mayor de piezas de automóviles Parabrisas delantero del automóvil Hojas de limpiaparabrisas suaves de 26/14 pulgadas para Hyundai IX20 201. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para Hyundai iX20. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -23086,7 +23086,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Venta al por mayor de piezas de automóviles Parabrisas delantero del automóvil Hojas de limpiaparabrisas suaves de 26/14 pulgadas para Hyundai IX20 201",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para Hyundai iX20",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -23096,11 +23096,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION оптом Автозапчасти Передние щетки стеклоочистителя 26/14 дюймов для Hyundai IX20 201",
+      "name": "Щётки стеклоочистителя передние для Hyundai iX20 2010-2019",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "LELION оптом Автозапчасти Передние щетки стеклоочистителя 26/14 дюймов для Hyundai IX20 201. Оптовая специальная щетка-дворник",
+      "longDesc": "Щётки стеклоочистителя передние для Hyundai iX20 2010-2019. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -23140,7 +23140,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION оптом Автозапчасти Передние щетки стеклоочистителя 26/14 дюймов для Hyundai IX20 201",
+        "Применяемость": "Щётки стеклоочистителя передние для Hyundai iX20 2010-2019",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -23150,11 +23150,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Pièces Auto de Gros Balais d'essuie-glace avant de voiture 26/14 pouces pour Hyundai IX20 201",
+      "name": "Balais d'essuie-glace avant pour Hyundai iX20 2010-2019",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "LELION Pièces Auto de Gros Balais d'essuie-glace avant de voiture 26/14 pouces pour Hyundai IX20 201. Essuie-glace spécial vente en gros",
+      "longDesc": "Balais d'essuie-glace avant pour Hyundai iX20 2010-2019. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -23194,7 +23194,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Pièces Auto de Gros Balais d'essuie-glace avant de voiture 26/14 pouces pour Hyundai IX20 201",
+        "Application": "Balais d'essuie-glace avant pour Hyundai iX20 2010-2019",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -23204,11 +23204,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Großhandel Autoersatzteile Auto Frontscheibe 26/14 Zoll weiche Wischerblätter für Hyundai IX20 201",
+      "name": "26+14\" Frontwischerblätter für Hyundai iX20 2010-2019",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "LELION Großhandel Autoersatzteile Auto Frontscheibe 26/14 Zoll weiche Wischerblätter für Hyundai IX20 201. Großhandel Sonderwischerblatt",
+      "longDesc": "26+14\" Frontwischerblätter für Hyundai iX20 2010-2019. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -23248,7 +23248,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Großhandel Autoersatzteile Auto Frontscheibe 26/14 Zoll weiche Wischerblätter für Hyundai IX20 201",
+        "Fahrzeuganwendung": "26+14\" Frontwischerblätter für Hyundai iX20 2010-2019",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -23258,11 +23258,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 批发汽车零件 前风挡玻璃 26/14 英寸 软雨刷片 适用于现代 IX20 201",
+      "name": "26+14\" 现代 iX20 2010-2019 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "LELION 批发汽车零件 前风挡玻璃 26/14 英寸 软雨刷片 适用于现代 IX20 201。批发专用雨刷片",
+      "longDesc": "26+14\" 现代 iX20 2010-2019 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -23302,7 +23302,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 批发汽车零件 前风挡玻璃 26/14 英寸 软雨刷片 适用于现代 IX20 201",
+        "适用车型": "26+14\" 现代 iX20 2010-2019 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -23319,11 +23319,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero Hojas suaves para AUDI A6L 2006-2011",
+      "name": "Escobillas limpiaparabrisas delanteras para Audi A6L",
 
       "desc": "LELION escobilla limpiaparabrisas especial AL por mayor",
 
-      "longDesc": "LELION Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero Hojas suaves para AUDI A6L 2006-2011. LELION escobilla limpiaparabrisas especial AL por mayor",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para Audi A6L. LELION escobilla limpiaparabrisas especial AL por mayor",
 
       "specs": [
 
@@ -23363,7 +23363,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero Hojas suaves para AUDI A6L 2006-2011",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para Audi A6L",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -23373,11 +23373,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION оптом Внешние автомобильные аксессуары Передние мягкие щетки стеклоочистителя для AUDI A6L 2006-2011",
+      "name": "Щётки стеклоочистителя передние для Audi A6L 2006-2011",
 
       "desc": "LELION оптовая специальная щетка дворника",
 
-      "longDesc": "LELION оптом Внешние автомобильные аксессуары Передние мягкие щетки стеклоочистителя для AUDI A6L 2006-2011. LELION оптовая специальная щетка дворника",
+      "longDesc": "Щётки стеклоочистителя передние для Audi A6L 2006-2011. LELION оптовая специальная щетка дворника",
 
       "specs": [
 
@@ -23417,7 +23417,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION оптом Внешние автомобильные аксессуары Передние мягкие щетки стеклоочистителя для AUDI A6L 2006-2011",
+        "Применяемость": "Щётки стеклоочистителя передние для Audi A6L 2006-2011",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -23427,11 +23427,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Accessoires Externes de Voiture de Gros Balais d'essuie-glace avant souples pour AUDI A6L 2006-2011",
+      "name": "22+22\" Balais d'essuie-glace avant pour Audi A6L 2006-2011",
 
       "desc": "LELION lame d'essuie-glace spéciale en gros",
 
-      "longDesc": "LELION Accessoires Externes de Voiture de Gros Balais d'essuie-glace avant souples pour AUDI A6L 2006-2011. LELION lame d'essuie-glace spéciale en gros",
+      "longDesc": "22+22\" Balais d'essuie-glace avant pour Audi A6L 2006-2011. LELION lame d'essuie-glace spéciale en gros",
 
       "specs": [
 
@@ -23471,7 +23471,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Accessoires Externes de Voiture de Gros Balais d'essuie-glace avant souples pour AUDI A6L 2006-2011",
+        "Application": "22+22\" Balais d'essuie-glace avant pour Audi A6L 2006-2011",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -23481,11 +23481,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Großhandel Auto externe Zubehör Frontscheibe weiche Wischerblätter für AUDI A6L 2006-2011",
+      "name": "22+22\" Frontwischerblätter für Audi A6L 2006-2011",
 
       "desc": "LELION Großhandel Spezial-Wischerblatt",
 
-      "longDesc": "LELION Großhandel Auto externe Zubehör Frontscheibe weiche Wischerblätter für AUDI A6L 2006-2011. LELION Großhandel Spezial-Wischerblatt",
+      "longDesc": "22+22\" Frontwischerblätter für Audi A6L 2006-2011. LELION Großhandel Spezial-Wischerblatt",
 
       "specs": [
 
@@ -23525,7 +23525,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Großhandel Auto externe Zubehör Frontscheibe weiche Wischerblätter für AUDI A6L 2006-2011",
+        "Fahrzeuganwendung": "22+22\" Frontwischerblätter für Audi A6L 2006-2011",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -23535,11 +23535,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 批发汽车外部配件 前风挡玻璃软雨刷片 适用于奥迪 A6L 2006-2011",
+      "name": "22+22\" 奥迪 A6L 2006-2011 前雨刮片",
 
       "desc": "LELION批发特价雨刷",
 
-      "longDesc": "LELION 批发汽车外部配件 前风挡玻璃软雨刷片 适用于奥迪 A6L 2006-2011。LELION批发特价雨刷",
+      "longDesc": "22+22\" 奥迪 A6L 2006-2011 前雨刮片。LELION批发特价雨刷",
 
       "specs": [
 
@@ -23579,7 +23579,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 批发汽车外部配件 前风挡玻璃软雨刷片 适用于奥迪 A6L 2006-2011",
+        "适用车型": "22+22\" 奥迪 A6L 2006-2011 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -23868,11 +23868,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Juego de limpiaparabrisas trasero con brazo de escobilla de goma para coche al por mayor LELION para Toyota Rav4 2006-2012",
+      "name": "Juego de escobilla y brazo trasero para Toyota RAV4",
 
       "desc": "Escobilla del brazo del limpiaparabrisas trasero Toyota Rav4",
 
-      "longDesc": "Juego de limpiaparabrisas trasero con brazo de escobilla de goma para coche al por mayor LELION para Toyota Rav4 2006-2012. Escobilla del brazo del limpiaparabrisas trasero Toyota Rav4",
+      "longDesc": "Juego de escobilla y brazo trasero para Toyota RAV4. Escobilla del brazo del limpiaparabrisas trasero Toyota Rav4",
 
       "specs": [
 
@@ -23912,7 +23912,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Juego de limpiaparabrisas trasero con brazo de escobilla de goma para coche al por mayor LELION para Toyota Rav4 2006-2012",
+        "Aplicación": "Juego de escobilla y brazo trasero para Toyota RAV4",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -23922,11 +23922,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION оптом Задняя резиновая щетка стеклоочистителя Комбинация рычагов заднего стекла для Toyota Rav4 2006-2012",
+      "name": "Комплект задней щётки с рычагом для Toyota RAV4 2006-2012",
 
       "desc": "Задний рычаг дворника Toyota Rav4",
 
-      "longDesc": "LELION оптом Задняя резиновая щетка стеклоочистителя Комбинация рычагов заднего стекла для Toyota Rav4 2006-2012. Задний рычаг дворника Toyota Rav4",
+      "longDesc": "Комплект задней щётки с рычагом для Toyota RAV4 2006-2012. Задний рычаг дворника Toyota Rav4",
 
       "specs": [
 
@@ -23966,7 +23966,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION оптом Задняя резиновая щетка стеклоочистителя Комбинация рычагов заднего стекла для Toyota Rav4 2006-2012",
+        "Применяемость": "Комплект задней щётки с рычагом для Toyota RAV4 2006-2012",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -23976,11 +23976,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Ensemble Balais et Bras d'essuie-glace arrière pour Toyota Rav4 2006-2012",
+      "name": "Kit balai et bras arrière pour Toyota RAV4 2006-2012",
 
       "desc": "Bras et balais d'essuie-glace arrière Toyota Rav4",
 
-      "longDesc": "LELION Ensemble Balais et Bras d'essuie-glace arrière pour Toyota Rav4 2006-2012. Bras et balais d'essuie-glace arrière Toyota Rav4",
+      "longDesc": "Kit balai et bras arrière pour Toyota RAV4 2006-2012. Bras et balais d'essuie-glace arrière Toyota Rav4",
 
       "specs": [
 
@@ -24020,7 +24020,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Ensemble Balais et Bras d'essuie-glace arrière pour Toyota Rav4 2006-2012",
+        "Application": "Kit balai et bras arrière pour Toyota RAV4 2006-2012",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -24030,11 +24030,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Großhandel Auto Heckgummi-Wischerblattarm Heckscheibenwischer-Set für Toyota Rav4 2006-2012",
+      "name": "Heckwischer-Set mit Arm für Toyota RAV4 2006-2012",
 
       "desc": "Heckwischerarmblatt des Toyota Rav4",
 
-      "longDesc": "LELION Großhandel Auto Heckgummi-Wischerblattarm Heckscheibenwischer-Set für Toyota Rav4 2006-2012. Heckwischerarmblatt des Toyota Rav4",
+      "longDesc": "Heckwischer-Set mit Arm für Toyota RAV4 2006-2012. Heckwischerarmblatt des Toyota Rav4",
 
       "specs": [
 
@@ -24074,7 +24074,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Großhandel Auto Heckgummi-Wischerblattarm Heckscheibenwischer-Set für Toyota Rav4 2006-2012",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Toyota RAV4 2006-2012",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -24084,11 +24084,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 批发汽车后橡胶雨刷片臂 后风挡玻璃雨刷组件 适用于丰田 RAV4 2006-2012",
+      "name": "丰田 RAV4 2006-2012 后雨刮片及臂套装",
 
       "desc": "丰田 RAV4 后雨刷臂及雨刷片",
 
-      "longDesc": "LELION 批发汽车后橡胶雨刷片臂 后风挡玻璃雨刷组件 适用于丰田 RAV4 2006-2012。丰田 RAV4 后雨刷臂及雨刷片",
+      "longDesc": "丰田 RAV4 2006-2012 后雨刮片及臂套装。丰田 RAV4 后雨刷臂及雨刷片",
 
       "specs": [
 
@@ -24128,7 +24128,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 批发汽车后橡胶雨刷片臂 后风挡玻璃雨刷组件 适用于丰田 RAV4 2006-2012",
+        "适用车型": "丰田 RAV4 2006-2012 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -25515,11 +25515,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Limpiaparabrisas trasero al por mayor y juego de brazos Limpiaparabrisas trasero de coche para TOYOTA PRIUS C 2012-2016",
+      "name": "Juego de escobilla y brazo trasero para Toyota Prius C",
 
       "desc": "Brazo del limpiaparabrisas trasero del TOYOTA PRIUS C",
 
-      "longDesc": "LELION Limpiaparabrisas trasero al por mayor y juego de brazos Limpiaparabrisas trasero de coche para TOYOTA PRIUS C 2012-2016. Brazo del limpiaparabrisas trasero del TOYOTA PRIUS C",
+      "longDesc": "Juego de escobilla y brazo trasero para Toyota Prius C. Brazo del limpiaparabrisas trasero del TOYOTA PRIUS C",
 
       "specs": [
 
@@ -25559,7 +25559,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Limpiaparabrisas trasero al por mayor y juego de brazos Limpiaparabrisas trasero de coche para TOYOTA PRIUS C 2012-2016",
+        "Aplicación": "Juego de escobilla y brazo trasero para Toyota Prius C",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -25569,11 +25569,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION оптовая продажа комплекта задних щёток и рычагов для заднего стекла автомобиля TOYOTA PRIUS C 2012-2016",
+      "name": "Комплект задней щётки с рычагом для Toyota Prius C 2012-2016",
 
       "desc": "Задний рычаг дворника TOYOTA PRIUS C",
 
-      "longDesc": "LELION оптовая продажа комплекта задних щёток и рычагов для заднего стекла автомобиля TOYOTA PRIUS C 2012-2016. Задний рычаг дворника TOYOTA PRIUS C",
+      "longDesc": "Комплект задней щётки с рычагом для Toyota Prius C 2012-2016. Задний рычаг дворника TOYOTA PRIUS C",
 
       "specs": [
 
@@ -25613,7 +25613,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION оптовая продажа комплекта задних щёток и рычагов для заднего стекла автомобиля TOYOTA PRIUS C 2012-2016",
+        "Применяемость": "Комплект задней щётки с рычагом для Toyota Prius C 2012-2016",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -25623,11 +25623,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Ensemble Balais et bras d'essuie-glace arrière pour TOYOTA PRIUS C 2012-2016",
+      "name": "Kit balai et bras arrière pour Toyota Prius C 2012-2016",
 
       "desc": "Bras d'essuie-glace arrière TOYOTA PRIUS C",
 
-      "longDesc": "LELION Ensemble Balais et bras d'essuie-glace arrière pour TOYOTA PRIUS C 2012-2016. Bras d'essuie-glace arrière TOYOTA PRIUS C",
+      "longDesc": "Kit balai et bras arrière pour Toyota Prius C 2012-2016. Bras d'essuie-glace arrière TOYOTA PRIUS C",
 
       "specs": [
 
@@ -25667,7 +25667,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Ensemble Balais et bras d'essuie-glace arrière pour TOYOTA PRIUS C 2012-2016",
+        "Application": "Kit balai et bras arrière pour Toyota Prius C 2012-2016",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -25677,11 +25677,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Großhandel Heckwischerblätter und Arm Set Auto Heckscheibenwischer für TOYOTA PRIUS C 2012-2016",
+      "name": "Heckwischer-Set mit Arm für Toyota Prius C 2012-2016",
 
       "desc": "TOYOTA PRIUS C Heckwischerarm",
 
-      "longDesc": "LELION Großhandel Heckwischerblätter und Arm Set Auto Heckscheibenwischer für TOYOTA PRIUS C 2012-2016. TOYOTA PRIUS C Heckwischerarm",
+      "longDesc": "Heckwischer-Set mit Arm für Toyota Prius C 2012-2016. TOYOTA PRIUS C Heckwischerarm",
 
       "specs": [
 
@@ -25721,7 +25721,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Großhandel Heckwischerblätter und Arm Set Auto Heckscheibenwischer für TOYOTA PRIUS C 2012-2016",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Toyota Prius C 2012-2016",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -25731,11 +25731,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 批发后雨刷片及臂组件 汽车后窗雨刷 适用于丰田 PRIUS C 2012-2016",
+      "name": "丰田 Prius C 2012-2016 后雨刮片及臂套装",
 
       "desc": "丰田普锐斯 C 后雨刷臂",
 
-      "longDesc": "LELION 批发后雨刷片及臂组件 汽车后窗雨刷 适用于丰田 PRIUS C 2012-2016。丰田普锐斯 C 后雨刷臂",
+      "longDesc": "丰田 Prius C 2012-2016 后雨刮片及臂套装。丰田普锐斯 C 后雨刷臂",
 
       "specs": [
 
@@ -25775,7 +25775,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 批发后雨刷片及臂组件 汽车后窗雨刷 适用于丰田 PRIUS C 2012-2016",
+        "适用车型": "丰田 Prius C 2012-2016 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -26885,11 +26885,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Limpiaparabrisas Limpiaparabrisas trasero Blades Brazo Limpiaparabrisas trasero coche Combinación para FORD FIESTA 2009",
+      "name": "Juego de escobilla y brazo trasero para Ford Fiesta 2009",
 
       "desc": "Brazo de la escobilla del limpiaparabrisas trasero FORD FIESTA 2009",
 
-      "longDesc": "LELION Limpiaparabrisas Limpiaparabrisas trasero Blades Brazo Limpiaparabrisas trasero coche Combinación para FORD FIESTA 2009. Brazo de la escobilla del limpiaparabrisas trasero FORD FIESTA 2009",
+      "longDesc": "Juego de escobilla y brazo trasero para Ford Fiesta 2009. Brazo de la escobilla del limpiaparabrisas trasero FORD FIESTA 2009",
 
       "specs": [
 
@@ -26929,7 +26929,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Limpiaparabrisas Limpiaparabrisas trasero Blades Brazo Limpiaparabrisas trasero coche Combinación para FORD FIESTA 2009",
+        "Aplicación": "Juego de escobilla y brazo trasero para Ford Fiesta 2009",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -26939,11 +26939,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION щётки заднего окна и рычаги стеклоочистителя для автомобиля FORD FIESTA 2009",
+      "name": "Комплект задней щётки с рычагом для Ford Fiesta 2009",
 
       "desc": "Задний рычаг дворника FORD FIESTA 2009",
 
-      "longDesc": "LELION щётки заднего окна и рычаги стеклоочистителя для автомобиля FORD FIESTA 2009. Задний рычаг дворника FORD FIESTA 2009",
+      "longDesc": "Комплект задней щётки с рычагом для Ford Fiesta 2009. Задний рычаг дворника FORD FIESTA 2009",
 
       "specs": [
 
@@ -26983,7 +26983,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION щётки заднего окна и рычаги стеклоочистителя для автомобиля FORD FIESTA 2009",
+        "Применяемость": "Комплект задней щётки с рычагом для Ford Fiesta 2009",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -26993,11 +26993,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Essuie-glace pare-brise Essuie-glace arrière bras combinaison essuie-glace arrière pour FORD FIESTA 2009",
+      "name": "Kit balai et bras arrière pour Ford Fiesta 2009",
 
       "desc": "Bras d'essuie-glace arrière FORD FIESTA 2009",
 
-      "longDesc": "LELION Essuie-glace pare-brise Essuie-glace arrière bras combinaison essuie-glace arrière pour FORD FIESTA 2009. Bras d'essuie-glace arrière FORD FIESTA 2009",
+      "longDesc": "Kit balai et bras arrière pour Ford Fiesta 2009. Bras d'essuie-glace arrière FORD FIESTA 2009",
 
       "specs": [
 
@@ -27037,7 +27037,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Essuie-glace pare-brise Essuie-glace arrière bras combinaison essuie-glace arrière pour FORD FIESTA 2009",
+        "Application": "Kit balai et bras arrière pour Ford Fiesta 2009",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -27047,11 +27047,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Scheibenwischer Heckscheibenwischerblätter Arm Auto-Heckwischer-Kombination für FORD FIESTA 2009",
+      "name": "Heckwischer-Set mit Arm für Ford Fiesta 2009",
 
       "desc": "FORD FIESTA 2009 Heckscheibenwischerarm",
 
-      "longDesc": "LELION Scheibenwischer Heckscheibenwischerblätter Arm Auto-Heckwischer-Kombination für FORD FIESTA 2009. FORD FIESTA 2009 Heckscheibenwischerarm",
+      "longDesc": "Heckwischer-Set mit Arm für Ford Fiesta 2009. FORD FIESTA 2009 Heckscheibenwischerarm",
 
       "specs": [
 
@@ -27091,7 +27091,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Scheibenwischer Heckscheibenwischerblätter Arm Auto-Heckwischer-Kombination für FORD FIESTA 2009",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Ford Fiesta 2009",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -27101,11 +27101,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 挡风玻璃雨刷 后窗雨刷片臂 适用于 FORD FIESTA 2009 后部雨刷组合",
+      "name": "福特 Fiesta 2009 后雨刮片及臂套装",
 
       "desc": "福特嘉年华 2009 后雨刷臂及雨刷片",
 
-      "longDesc": "LELION 挡风玻璃雨刷 后窗雨刷片臂 适用于 FORD FIESTA 2009 后部雨刷组合。福特嘉年华 2009 后雨刷臂及雨刷片",
+      "longDesc": "福特 Fiesta 2009 后雨刮片及臂套装。福特嘉年华 2009 后雨刷臂及雨刷片",
 
       "specs": [
 
@@ -27145,7 +27145,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 挡风玻璃雨刷 后窗雨刷片臂 适用于 FORD FIESTA 2009 后部雨刷组合",
+        "适用车型": "福特 Fiesta 2009 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -27433,11 +27433,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELION Limpiaparabrisas 24+24 Pulgadas Limpiaparabrisas Especial Combinación Coche Limpiaparabrisas para bmw 5 E34",
+      "name": "24+24\" Escobillas delanteras con marco para BMW 5 E34",
 
       "desc": "Limpiaparabrisas para bmw 5 E34",
 
-      "longDesc": "LELION Limpiaparabrisas 24+24 Pulgadas Limpiaparabrisas Especial Combinación Coche Limpiaparabrisas para bmw 5 E34. Limpiaparabrisas para bmw 5 E34",
+      "longDesc": "24+24\" Escobillas delanteras con marco para BMW 5 E34. Limpiaparabrisas para bmw 5 E34",
 
       "specs": [
 
@@ -27477,7 +27477,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELION Limpiaparabrisas 24+24 Pulgadas Limpiaparabrisas Especial Combinación Coche Limpiaparabrisas para bmw 5 E34",
+        "Aplicación": "24+24\" Escobillas delanteras con marco para BMW 5 E34",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -27487,11 +27487,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION щётка стеклоочистителя 24 дюйма специальный комплект щёток для лобового стекла BMW 5 E34",
+      "name": "24+24\" Каркасные передние щётки для BMW 5 E34",
 
       "desc": "Щетки для BMW 5 E34",
 
-      "longDesc": "LELION щётка стеклоочистителя 24 дюйма специальный комплект щёток для лобового стекла BMW 5 E34. Щетки для BMW 5 E34",
+      "longDesc": "24+24\" Каркасные передние щётки для BMW 5 E34. Щетки для BMW 5 E34",
 
       "specs": [
 
@@ -27531,7 +27531,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION щётка стеклоочистителя 24 дюйма специальный комплект щёток для лобового стекла BMW 5 E34",
+        "Применяемость": "24+24\" Каркасные передние щётки для BMW 5 E34",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -27541,11 +27541,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Lame d'essuie-glace 24 24 pouces Combinaison d'essuie-glace spéciale pour pare-brise de voiture pour bmw 5 E34",
+      "name": "24+24\" Balais avant à armature pour BMW 5 E34",
 
       "desc": "Balais d'essuie-glace pour BMW 5 E34",
 
-      "longDesc": "LELION Lame d'essuie-glace 24 24 pouces Combinaison d'essuie-glace spéciale pour pare-brise de voiture pour bmw 5 E34. Balais d'essuie-glace pour BMW 5 E34",
+      "longDesc": "24+24\" Balais avant à armature pour BMW 5 E34. Balais d'essuie-glace pour BMW 5 E34",
 
       "specs": [
 
@@ -27585,7 +27585,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Lame d'essuie-glace 24 24 pouces Combinaison d'essuie-glace spéciale pour pare-brise de voiture pour bmw 5 E34",
+        "Application": "24+24\" Balais avant à armature pour BMW 5 E34",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -27595,11 +27595,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Scheibenwischer 24 24 Zoll Spezial-Wischkombination Auto-Scheibenwischerblätter für BMW 5 E34",
+      "name": "24+24\" Rahmenwischerblätter vorn für BMW 5 E34",
 
       "desc": "Scheibenwischerblätter für BMW 5 E34",
 
-      "longDesc": "LELION Scheibenwischer 24 24 Zoll Spezial-Wischkombination Auto-Scheibenwischerblätter für BMW 5 E34. Scheibenwischerblätter für BMW 5 E34",
+      "longDesc": "24+24\" Rahmenwischerblätter vorn für BMW 5 E34. Scheibenwischerblätter für BMW 5 E34",
 
       "specs": [
 
@@ -27639,7 +27639,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Scheibenwischer 24 24 Zoll Spezial-Wischkombination Auto-Scheibenwischerblätter für BMW 5 E34",
+        "Fahrzeuganwendung": "24+24\" Rahmenwischerblätter vorn für BMW 5 E34",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -27649,11 +27649,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 雨刷片 24 英寸专用雨刷组合 汽车挡风玻璃雨刷片 适用于 BMW 5 E34",
+      "name": "24+24\" 宝马 5 E34 有骨前雨刮片",
 
       "desc": "宝马 5 系 E34 雨刷片",
 
-      "longDesc": "LELION 雨刷片 24 英寸专用雨刷组合 汽车挡风玻璃雨刷片 适用于 BMW 5 E34。宝马 5 系 E34 雨刷片",
+      "longDesc": "24+24\" 宝马 5 E34 有骨前雨刮片。宝马 5 系 E34 雨刷片",
 
       "specs": [
 
@@ -27693,7 +27693,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 雨刷片 24 英寸专用雨刷组合 汽车挡风玻璃雨刷片 适用于 BMW 5 E34",
+        "适用车型": "24+24\" 宝马 5 E34 有骨前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -27981,11 +27981,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Limpiaparabrisas LELION al por mayor 26+22 pulgadas limpiaparabrisas delantero de coche para Ford Explorer 2013",
+      "name": "Escobillas limpiaparabrisas delanteras para Ford Explorer",
 
       "desc": "Limpiaparabrisas para Ford Explorer 2013",
 
-      "longDesc": "Limpiaparabrisas LELION al por mayor 26+22 pulgadas limpiaparabrisas delantero de coche para Ford Explorer 2013. Limpiaparabrisas para Ford Explorer 2013",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para Ford Explorer. Limpiaparabrisas para Ford Explorer 2013",
 
       "specs": [
 
@@ -28025,7 +28025,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Limpiaparabrisas LELION al por mayor 26+22 pulgadas limpiaparabrisas delantero de coche para Ford Explorer 2013",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para Ford Explorer",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -28035,11 +28035,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION оптовая продажа щёток 26 и 22 дюйма для переднего стекла автомобиля Ford Explorer 2013",
+      "name": "Щётки стеклоочистителя передние для Ford Explorer 2013",
 
       "desc": "Мягкие щетки для Ford Explorer 2013",
 
-      "longDesc": "LELION оптовая продажа щёток 26 и 22 дюйма для переднего стекла автомобиля Ford Explorer 2013. Мягкие щетки для Ford Explorer 2013",
+      "longDesc": "Щётки стеклоочистителя передние для Ford Explorer 2013. Мягкие щетки для Ford Explorer 2013",
 
       "specs": [
 
@@ -28079,7 +28079,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION оптовая продажа щёток 26 и 22 дюйма для переднего стекла автомобиля Ford Explorer 2013",
+        "Применяемость": "Щётки стеклоочистителя передние для Ford Explorer 2013",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -28089,11 +28089,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Essuie-glaces en gros 26 22 pouces Essuie-glaces avant souples pour Ford Explorer 2013",
+      "name": "26+22\" Balais d'essuie-glace avant pour Ford Explorer 2013",
 
       "desc": "Essuie-glaces souples pour Ford Explorer 2013",
 
-      "longDesc": "LELION Essuie-glaces en gros 26 22 pouces Essuie-glaces avant souples pour Ford Explorer 2013. Essuie-glaces souples pour Ford Explorer 2013",
+      "longDesc": "26+22\" Balais d'essuie-glace avant pour Ford Explorer 2013. Essuie-glaces souples pour Ford Explorer 2013",
 
       "specs": [
 
@@ -28133,7 +28133,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Essuie-glaces en gros 26 22 pouces Essuie-glaces avant souples pour Ford Explorer 2013",
+        "Application": "26+22\" Balais d'essuie-glace avant pour Ford Explorer 2013",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -28143,11 +28143,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Scheibenwischer Großhandel 26 22 Zoll Auto-Frontscheibe Weiche Wischer für Ford Explorer 2013",
+      "name": "26+22\" Frontwischerblätter für Ford Explorer 2013",
 
       "desc": "Weiche Scheibenwischer für Ford Explorer 2013",
 
-      "longDesc": "LELION Scheibenwischer Großhandel 26 22 Zoll Auto-Frontscheibe Weiche Wischer für Ford Explorer 2013. Weiche Scheibenwischer für Ford Explorer 2013",
+      "longDesc": "26+22\" Frontwischerblätter für Ford Explorer 2013. Weiche Scheibenwischer für Ford Explorer 2013",
 
       "specs": [
 
@@ -28187,7 +28187,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Scheibenwischer Großhandel 26 22 Zoll Auto-Frontscheibe Weiche Wischer für Ford Explorer 2013",
+        "Fahrzeuganwendung": "26+22\" Frontwischerblätter für Ford Explorer 2013",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -28197,11 +28197,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 批发雨刷片 26/22 英寸 汽车前挡风玻璃软雨刷片 适用于 Ford Explorer 2013",
+      "name": "26+22\" 福特 Explorer 2013 前雨刮片",
 
       "desc": "福特探险者 2013 软质雨刷片",
 
-      "longDesc": "LELION 批发雨刷片 26/22 英寸 汽车前挡风玻璃软雨刷片 适用于 Ford Explorer 2013。福特探险者 2013 软质雨刷片",
+      "longDesc": "26+22\" 福特 Explorer 2013 前雨刮片。福特探险者 2013 软质雨刷片",
 
       "specs": [
 
@@ -28241,7 +28241,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 批发雨刷片 26/22 英寸 汽车前挡风玻璃软雨刷片 适用于 Ford Explorer 2013",
+        "适用车型": "26+22\" 福特 Explorer 2013 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -28529,11 +28529,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "LELIONLimpiaparabrisas Limpiaparabrisas sin marco Limpiaparabrisas delantero de coche para RENAULT SCENIC MEGANE C",
+      "name": "Escobillas delanteras para Renault Scenic Megane",
 
       "desc": "LELION escobilla limpiaparabrisas especial AL por mayor",
 
-      "longDesc": "LELIONLimpiaparabrisas Limpiaparabrisas sin marco Limpiaparabrisas delantero de coche para RENAULT SCENIC MEGANE C. LELION escobilla limpiaparabrisas especial AL por mayor",
+      "longDesc": "Escobillas delanteras para Renault Scenic Megane. LELION escobilla limpiaparabrisas especial AL por mayor",
 
       "specs": [
 
@@ -28573,7 +28573,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "LELIONLimpiaparabrisas Limpiaparabrisas sin marco Limpiaparabrisas delantero de coche para RENAULT SCENIC MEGANE C",
+        "Aplicación": "Escobillas delanteras para Renault Scenic Megane",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -28583,11 +28583,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "LELION Щетки стеклоочистителя без каркаса для переднего стекла автомобиля для RENAULT SCENIC MEGANE C",
+      "name": "Щётки стеклоочистителя передние для Renault Scenic Megane",
 
       "desc": "LELION оптовая специальная щетка дворника",
 
-      "longDesc": "LELION Щетки стеклоочистителя без каркаса для переднего стекла автомобиля для RENAULT SCENIC MEGANE C. LELION оптовая специальная щетка дворника",
+      "longDesc": "Щётки стеклоочистителя передние для Renault Scenic Megane. LELION оптовая специальная щетка дворника",
 
       "specs": [
 
@@ -28627,7 +28627,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "LELION Щетки стеклоочистителя без каркаса для переднего стекла автомобиля для RENAULT SCENIC MEGANE C",
+        "Применяемость": "Щётки стеклоочистителя передние для Renault Scenic Megane",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -28637,11 +28637,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "LELION Essuie-glaces pare-brise Essuie-glace sans cadre Essuie-glace avant de voiture pour RENAULT SCENIC MEGANE C",
+      "name": "Balais d'essuie-glace avant pour Renault Scenic Megane",
 
       "desc": "LELION lame d'essuie-glace spéciale en gros",
 
-      "longDesc": "LELION Essuie-glaces pare-brise Essuie-glace sans cadre Essuie-glace avant de voiture pour RENAULT SCENIC MEGANE C. LELION lame d'essuie-glace spéciale en gros",
+      "longDesc": "Balais d'essuie-glace avant pour Renault Scenic Megane. LELION lame d'essuie-glace spéciale en gros",
 
       "specs": [
 
@@ -28681,7 +28681,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "LELION Essuie-glaces pare-brise Essuie-glace sans cadre Essuie-glace avant de voiture pour RENAULT SCENIC MEGANE C",
+        "Application": "Balais d'essuie-glace avant pour Renault Scenic Megane",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -28691,11 +28691,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "LELION Scheibenwischer Rahenloser Wischer Auto-Frontscheibenwischer für RENAULT SCENIC MEGANE C",
+      "name": "Frontwischerblätter für Renault Scenic Megane",
 
       "desc": "LELION Großhandel Spezial-Wischerblatt",
 
-      "longDesc": "LELION Scheibenwischer Rahenloser Wischer Auto-Frontscheibenwischer für RENAULT SCENIC MEGANE C. LELION Großhandel Spezial-Wischerblatt",
+      "longDesc": "Frontwischerblätter für Renault Scenic Megane. LELION Großhandel Spezial-Wischerblatt",
 
       "specs": [
 
@@ -28735,7 +28735,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "LELION Scheibenwischer Rahenloser Wischer Auto-Frontscheibenwischer für RENAULT SCENIC MEGANE C",
+        "Fahrzeuganwendung": "Frontwischerblätter für Renault Scenic Megane",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -28745,11 +28745,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "LELION 无骨雨刷片 汽车前挡风玻璃雨刷片 适用于 RENAULT SCENIC MEGANE C",
+      "name": "雷诺 Scenic Megane 前雨刮片",
 
       "desc": "LELION批发特价雨刷",
 
-      "longDesc": "LELION 无骨雨刷片 汽车前挡风玻璃雨刷片 适用于 RENAULT SCENIC MEGANE C。LELION批发特价雨刷",
+      "longDesc": "雷诺 Scenic Megane 前雨刮片。LELION批发特价雨刷",
 
       "specs": [
 
@@ -28789,7 +28789,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "LELION 无骨雨刷片 汽车前挡风玻璃雨刷片 适用于 RENAULT SCENIC MEGANE C",
+        "适用车型": "雷诺 Scenic Megane 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -53210,11 +53210,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero Limpiaparabrisas sin marco para Land Rover",
+      "name": "Escobillas limpiaparabrisas delanteras para Land Rover",
 
       "desc": "escobilla de limpiaparabrisas",
 
-      "longDesc": "Al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero Limpiaparabrisas sin marco para Land Rover. escobilla de limpiaparabrisas",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para Land Rover. escobilla de limpiaparabrisas",
 
       "specs": [
 
@@ -53254,7 +53254,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero Limpiaparabrisas sin marco para Land Rover",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para Land Rover",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -53264,11 +53264,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров передний стеклоочиститель безрамочные щетки для Land Rover",
+      "name": "Щётки стеклоочистителя передние для Land Rover",
 
       "desc": "специальная щетка дворника",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров передний стеклоочиститель безрамочные щетки для Land Rover. специальная щетка дворника",
+      "longDesc": "Щётки стеклоочистителя передние для Land Rover. специальная щетка дворника",
 
       "specs": [
 
@@ -53308,7 +53308,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров передний стеклоочиститель безрамочные щетки для Land Rover",
+        "Применяемость": "Щётки стеклоочистителя передние для Land Rover",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -53318,11 +53318,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes automobiles en gros Essuie-glace frontal pour fenêtre avant sans cadre pour Land Rover",
+      "name": "Balais d'essuie-glace avant pour Land Rover",
 
       "desc": "Lame d'essuie-glace spéciale",
 
-      "longDesc": "Accessoires externes automobiles en gros Essuie-glace frontal pour fenêtre avant sans cadre pour Land Rover. Lame d'essuie-glace spéciale",
+      "longDesc": "Balais d'essuie-glace avant pour Land Rover. Lame d'essuie-glace spéciale",
 
       "specs": [
 
@@ -53362,7 +53362,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes automobiles en gros Essuie-glace frontal pour fenêtre avant sans cadre pour Land Rover",
+        "Application": "Balais d'essuie-glace avant pour Land Rover",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -53372,11 +53372,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Externes Zubehör Frontscheibenwischer Autos ohne Rahmen Wischerblätter für Land Rover",
+      "name": "Frontwischerblätter für Land Rover",
 
       "desc": "Spezial-Wischerblatt",
 
-      "longDesc": "Großhandel Auto Externes Zubehör Frontscheibenwischer Autos ohne Rahmen Wischerblätter für Land Rover. Spezial-Wischerblatt",
+      "longDesc": "Frontwischerblätter für Land Rover. Spezial-Wischerblatt",
 
       "specs": [
 
@@ -53416,7 +53416,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Externes Zubehör Frontscheibenwischer Autos ohne Rahmen Wischerblätter für Land Rover",
+        "Fahrzeuganwendung": "Frontwischerblätter für Land Rover",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -53426,11 +53426,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 路虎前窗无骨雨刷片",
+      "name": "路虎 前雨刮片",
 
       "desc": "特价雨刷",
 
-      "longDesc": "批发汽车外部配件 路虎前窗无骨雨刷片。特价雨刷",
+      "longDesc": "路虎 前雨刮片。特价雨刷",
 
       "specs": [
 
@@ -53470,7 +53470,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 路虎前窗无骨雨刷片",
+        "适用车型": "路虎 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -53758,11 +53758,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero Limpiaparabrisas especiales para Land Rover Freelander",
+      "name": "22+21\" Escobillas delanteras para Land Rover Freelander",
 
       "desc": "LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
-      "longDesc": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero Limpiaparabrisas especiales para Land Rover Freelander. LELION escobilla limpiaparabrisas sepcial AL por mayor",
+      "longDesc": "22+21\" Escobillas delanteras para Land Rover Freelander. LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
       "specs": [
 
@@ -53802,7 +53802,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero Limpiaparabrisas especiales para Land Rover Freelander",
+        "Aplicación": "22+21\" Escobillas delanteras para Land Rover Freelander",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -53812,11 +53812,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров: специальные дворники для переднего лобового стекла для Land Rover Freelander",
+      "name": "Щётки стеклоочистителя передние для Land Rover Freelander",
 
       "desc": "Специальная оптовая щетка LELION",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров: специальные дворники для переднего лобового стекла для Land Rover Freelander. Специальная оптовая щетка LELION",
+      "longDesc": "Щётки стеклоочистителя передние для Land Rover Freelander. Специальная оптовая щетка LELION",
 
       "specs": [
 
@@ -53856,7 +53856,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров: специальные дворники для переднего лобового стекла для Land Rover Freelander",
+        "Применяемость": "Щётки стеклоочистителя передние для Land Rover Freelander",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -53866,11 +53866,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes automobiles en gros Essuie-glace spécial pour pare-brise avant pour Land Rover Freelander",
+      "name": "Balais d'essuie-glace avant pour Land Rover Freelander",
 
       "desc": "LELION lame d'essuie-glace spéciale en gros",
 
-      "longDesc": "Accessoires externes automobiles en gros Essuie-glace spécial pour pare-brise avant pour Land Rover Freelander. LELION lame d'essuie-glace spéciale en gros",
+      "longDesc": "Balais d'essuie-glace avant pour Land Rover Freelander. LELION lame d'essuie-glace spéciale en gros",
 
       "specs": [
 
@@ -53910,7 +53910,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes automobiles en gros Essuie-glace spécial pour pare-brise avant pour Land Rover Freelander",
+        "Application": "Balais d'essuie-glace avant pour Land Rover Freelander",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -53920,11 +53920,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Externes Zubehör spezielle Frontscheibenwischerblätter für Land Rover Freelander",
+      "name": "22+21\" Frontwischerblätter für Land Rover Freelander",
 
       "desc": "LELION Großhandel Spezial-Wischerblatt",
 
-      "longDesc": "Großhandel Auto Externes Zubehör spezielle Frontscheibenwischerblätter für Land Rover Freelander. LELION Großhandel Spezial-Wischerblatt",
+      "longDesc": "22+21\" Frontwischerblätter für Land Rover Freelander. LELION Großhandel Spezial-Wischerblatt",
 
       "specs": [
 
@@ -53964,7 +53964,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Externes Zubehör spezielle Frontscheibenwischerblätter für Land Rover Freelander",
+        "Fahrzeuganwendung": "22+21\" Frontwischerblätter für Land Rover Freelander",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -53974,11 +53974,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 路虎自由人前挡风玻璃特殊雨刷片",
+      "name": "22+21\" 路虎 Freelander 前雨刮片",
 
       "desc": "LELION批发特价雨刷",
 
-      "longDesc": "批发汽车外部配件 路虎自由人前挡风玻璃特殊雨刷片。LELION批发特价雨刷",
+      "longDesc": "22+21\" 路虎 Freelander 前雨刮片。LELION批发特价雨刷",
 
       "specs": [
 
@@ -54018,7 +54018,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 路虎自由人前挡风玻璃特殊雨刷片",
+        "适用车型": "22+21\" 路虎 Freelander 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -54032,11 +54032,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para Toyota FJ CRUISER 2007-2014",
+      "name": "Juego de escobilla y brazo trasero para Toyota FJ Cruiser",
 
       "desc": "Brazo de la escobilla del limpiaparabrisas trasero Toyota FJ Cruiser",
 
-      "longDesc": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para Toyota FJ CRUISER 2007-2014. Brazo de la escobilla del limpiaparabrisas trasero Toyota FJ Cruiser",
+      "longDesc": "Juego de escobilla y brazo trasero para Toyota FJ Cruiser. Brazo de la escobilla del limpiaparabrisas trasero Toyota FJ Cruiser",
 
       "specs": [
 
@@ -54076,7 +54076,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para Toyota FJ CRUISER 2007-2014",
+        "Aplicación": "Juego de escobilla y brazo trasero para Toyota FJ Cruiser",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -54086,11 +54086,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров: рычаг заднего дворника для Toyota FJ CRUISER 2007-2014",
+      "name": "Комплект задней щётки с рычагом для Toyota FJ Cruiser",
 
       "desc": "Задний рычаг дворника Toyota FJ Cruiser",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров: рычаг заднего дворника для Toyota FJ CRUISER 2007-2014. Задний рычаг дворника Toyota FJ Cruiser",
+      "longDesc": "Комплект задней щётки с рычагом для Toyota FJ Cruiser. Задний рычаг дворника Toyota FJ Cruiser",
 
       "specs": [
 
@@ -54130,7 +54130,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров: рычаг заднего дворника для Toyota FJ CRUISER 2007-2014",
+        "Применяемость": "Комплект задней щётки с рычагом для Toyota FJ Cruiser",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -54140,11 +54140,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes automobiles en gros Bras d'essuie-glace arrière pour Toyota FJ CRUISER 2007-2014",
+      "name": "Kit balai et bras arrière pour Toyota FJ Cruiser 2007-2014",
 
       "desc": "Bras de lame d’essuie-glace arrière Toyota FJ Cruiser",
 
-      "longDesc": "Accessoires externes automobiles en gros Bras d'essuie-glace arrière pour Toyota FJ CRUISER 2007-2014. Bras de lame d’essuie-glace arrière Toyota FJ Cruiser",
+      "longDesc": "Kit balai et bras arrière pour Toyota FJ Cruiser 2007-2014. Bras de lame d’essuie-glace arrière Toyota FJ Cruiser",
 
       "specs": [
 
@@ -54184,7 +54184,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes automobiles en gros Bras d'essuie-glace arrière pour Toyota FJ CRUISER 2007-2014",
+        "Application": "Kit balai et bras arrière pour Toyota FJ Cruiser 2007-2014",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -54194,11 +54194,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Externes Zubehör Heckscheibenwischerarm für Toyota FJ CRUISER 2007-2014",
+      "name": "Heckwischer-Set mit Arm für Toyota FJ Cruiser 2007-2014",
 
       "desc": "Toyota FJ Cruiser Heckwischerarm",
 
-      "longDesc": "Großhandel Auto Externes Zubehör Heckscheibenwischerarm für Toyota FJ CRUISER 2007-2014. Toyota FJ Cruiser Heckwischerarm",
+      "longDesc": "Heckwischer-Set mit Arm für Toyota FJ Cruiser 2007-2014. Toyota FJ Cruiser Heckwischerarm",
 
       "specs": [
 
@@ -54238,7 +54238,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Externes Zubehör Heckscheibenwischerarm für Toyota FJ CRUISER 2007-2014",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Toyota FJ Cruiser 2007-2014",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -54248,11 +54248,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 丰田 FJ CRUISER 2007-2014 后挡风玻璃雨刷臂",
+      "name": "丰田 FJ Cruiser 2007-2014 后雨刮片及臂套装",
 
       "desc": "丰田 FJ 酷路泽后雨刷臂",
 
-      "longDesc": "批发汽车外部配件 丰田 FJ CRUISER 2007-2014 后挡风玻璃雨刷臂。丰田 FJ 酷路泽后雨刷臂",
+      "longDesc": "丰田 FJ Cruiser 2007-2014 后雨刮片及臂套装。丰田 FJ 酷路泽后雨刷臂",
 
       "specs": [
 
@@ -54292,7 +54292,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 丰田 FJ CRUISER 2007-2014 后挡风玻璃雨刷臂",
+        "适用车型": "丰田 FJ Cruiser 2007-2014 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -54308,11 +54308,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor de limpiaparabrisas trasero automático de goma natural para Chevrolet Matiz 2005-2010",
+      "name": "Juego de escobilla y brazo trasero para Chevrolet Matiz",
 
       "desc": "Brazo de la escobilla del limpiaparabrisas trasero Chevrolet M",
 
-      "longDesc": "Venta al por mayor de limpiaparabrisas trasero automático de goma natural para Chevrolet Matiz 2005-2010. Brazo de la escobilla del limpiaparabrisas trasero Chevrolet M",
+      "longDesc": "Juego de escobilla y brazo trasero para Chevrolet Matiz. Brazo de la escobilla del limpiaparabrisas trasero Chevrolet M",
 
       "specs": [
 
@@ -54352,7 +54352,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor de limpiaparabrisas trasero automático de goma natural para Chevrolet Matiz 2005-2010",
+        "Aplicación": "Juego de escobilla y brazo trasero para Chevrolet Matiz",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -54362,11 +54362,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных задних специальнои дворники из натуральной резины для Chevrolet Matiz 2005-2010",
+      "name": "Комплект задней щётки с рычагом для Chevrolet Matiz",
 
       "desc": "Задний рычаг дворника Chevrolet Matiz",
 
-      "longDesc": "Оптовая продажа автомобильных задних специальнои дворники из натуральной резины для Chevrolet Matiz 2005-2010. Задний рычаг дворника Chevrolet Matiz",
+      "longDesc": "Комплект задней щётки с рычагом для Chevrolet Matiz. Задний рычаг дворника Chevrolet Matiz",
 
       "specs": [
 
@@ -54406,7 +54406,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных задних специальнои дворники из натуральной резины для Chevrolet Matiz 2005-2010",
+        "Применяемость": "Комплект задней щётки с рычагом для Chevrolet Matiz",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -54416,11 +54416,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Essuie-glace arrière spécial en caoutchouc naturel en gros pour Chevrolet Matiz 2005-2010",
+      "name": "Kit balai et bras arrière pour Chevrolet Matiz 2005-2010",
 
       "desc": "Bras de lame d’essuie-glace arrière Chevrolet Matiz",
 
-      "longDesc": "Essuie-glace arrière spécial en caoutchouc naturel en gros pour Chevrolet Matiz 2005-2010. Bras de lame d’essuie-glace arrière Chevrolet Matiz",
+      "longDesc": "Kit balai et bras arrière pour Chevrolet Matiz 2005-2010. Bras de lame d’essuie-glace arrière Chevrolet Matiz",
 
       "specs": [
 
@@ -54460,7 +54460,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Essuie-glace arrière spécial en caoutchouc naturel en gros pour Chevrolet Matiz 2005-2010",
+        "Application": "Kit balai et bras arrière pour Chevrolet Matiz 2005-2010",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -54470,11 +54470,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Heckscheibenwischer spezielle Wischerblätter aus Naturkautschuk passend für Chevrolet Matiz 2005-2010",
+      "name": "Heckwischer-Set mit Arm für Chevrolet Matiz 2005-2010",
 
       "desc": "Chevrolet Matiz Heckwischerarm",
 
-      "longDesc": "Großhandel Auto Heckscheibenwischer spezielle Wischerblätter aus Naturkautschuk passend für Chevrolet Matiz 2005-2010. Chevrolet Matiz Heckwischerarm",
+      "longDesc": "Heckwischer-Set mit Arm für Chevrolet Matiz 2005-2010. Chevrolet Matiz Heckwischerarm",
 
       "specs": [
 
@@ -54514,7 +54514,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Heckscheibenwischer spezielle Wischerblätter aus Naturkautschuk passend für Chevrolet Matiz 2005-2010",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Chevrolet Matiz 2005-2010",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -54524,11 +54524,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车后挡风玻璃特殊雨刷片 天然橡胶 适用于雪佛兰 Matiz 2005-2010",
+      "name": "雪佛兰 Matiz 2005-2010 后雨刮片及臂套装",
 
       "desc": "雪佛兰Matiz后雨刷臂",
 
-      "longDesc": "批发汽车后挡风玻璃特殊雨刷片 天然橡胶 适用于雪佛兰 Matiz 2005-2010。雪佛兰Matiz后雨刷臂",
+      "longDesc": "雪佛兰 Matiz 2005-2010 后雨刮片及臂套装。雪佛兰Matiz后雨刷臂",
 
       "specs": [
 
@@ -54568,7 +54568,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车后挡风玻璃特殊雨刷片 天然橡胶 适用于雪佛兰 Matiz 2005-2010",
+        "适用车型": "雪佛兰 Matiz 2005-2010 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -54856,11 +54856,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor de accesorios externos para automóviles 26+15 pulgadas de escobillas de limpiaparabrisas delanteras suaves para Chevrolet Son",
+      "name": "Escobillas limpiaparabrisas delanteras para Chevrolet Sonic",
 
       "desc": "LELION escobilla limpiaparabrisas especial AL por mayor",
 
-      "longDesc": "Venta al por mayor de accesorios externos para automóviles 26+15 pulgadas de escobillas de limpiaparabrisas delanteras suaves para Chevrolet Son. LELION escobilla limpiaparabrisas especial AL por mayor",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para Chevrolet Sonic. LELION escobilla limpiaparabrisas especial AL por mayor",
 
       "specs": [
 
@@ -54900,7 +54900,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor de accesorios externos para automóviles 26+15 pulgadas de escobillas de limpiaparabrisas delanteras suaves para Chevrolet Son",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para Chevrolet Sonic",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -54910,11 +54910,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров: мягкие дворники 26 и 15 дюймов для переднего лобового стекла Chevrolet Son",
+      "name": "26+15\" Щётки стеклоочистителя передние для Chevrolet Sonic",
 
       "desc": "LELION оптовая специальная щетка дворника",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров: мягкие дворники 26 и 15 дюймов для переднего лобового стекла Chevrolet Son. LELION оптовая специальная щетка дворника",
+      "longDesc": "26+15\" Щётки стеклоочистителя передние для Chevrolet Sonic. LELION оптовая специальная щетка дворника",
 
       "specs": [
 
@@ -54954,7 +54954,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров: мягкие дворники 26 и 15 дюймов для переднего лобового стекла Chevrolet Son",
+        "Применяемость": "26+15\" Щётки стеклоочистителя передние для Chevrolet Sonic",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -54964,11 +54964,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes pour voiture en gros Essuie-glaces avant souples de 26-15 pouces pour pare-brise pour Chevrolet Son",
+      "name": "26+15\" Balais d'essuie-glace avant pour Chevrolet Sonic",
 
       "desc": "LELION lame d'essuie-glace spéciale en gros",
 
-      "longDesc": "Accessoires externes pour voiture en gros Essuie-glaces avant souples de 26-15 pouces pour pare-brise pour Chevrolet Son. LELION lame d'essuie-glace spéciale en gros",
+      "longDesc": "26+15\" Balais d'essuie-glace avant pour Chevrolet Sonic. LELION lame d'essuie-glace spéciale en gros",
 
       "specs": [
 
@@ -55008,7 +55008,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes pour voiture en gros Essuie-glaces avant souples de 26-15 pouces pour pare-brise pour Chevrolet Son",
+        "Application": "26+15\" Balais d'essuie-glace avant pour Chevrolet Sonic",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -55018,11 +55018,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Externes Zubehör 26 15 Zoll Frontscheibe weiche Wischerblätter für Chevrolet Son",
+      "name": "26+15\" Frontwischerblätter für Chevrolet Sonic",
 
       "desc": "LELION Großhandel Spezial-Wischerblatt",
 
-      "longDesc": "Großhandel Auto Externes Zubehör 26 15 Zoll Frontscheibe weiche Wischerblätter für Chevrolet Son. LELION Großhandel Spezial-Wischerblatt",
+      "longDesc": "26+15\" Frontwischerblätter für Chevrolet Sonic. LELION Großhandel Spezial-Wischerblatt",
 
       "specs": [
 
@@ -55062,7 +55062,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Externes Zubehör 26 15 Zoll Frontscheibe weiche Wischerblätter für Chevrolet Son",
+        "Fahrzeuganwendung": "26+15\" Frontwischerblätter für Chevrolet Sonic",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -55072,11 +55072,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 26 15 英寸前挡风玻璃柔性雨刷片 适用于雪佛兰 Son",
+      "name": "26+15\" 雪佛兰 Sonic 前雨刮片",
 
       "desc": "LELION批发特价雨刷",
 
-      "longDesc": "批发汽车外部配件 26 15 英寸前挡风玻璃柔性雨刷片 适用于雪佛兰 Son。LELION批发特价雨刷",
+      "longDesc": "26+15\" 雪佛兰 Sonic 前雨刮片。LELION批发特价雨刷",
 
       "specs": [
 
@@ -55116,7 +55116,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 26 15 英寸前挡风玻璃柔性雨刷片 适用于雪佛兰 Son",
+        "适用车型": "26+15\" 雪佛兰 Sonic 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -55130,11 +55130,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor de accesorios externos para automóviles 20825881 Limpiaparabrisas trasero para Cadillac SRX 2008 - 2016",
+      "name": "Juego de escobilla y brazo trasero para Cadillac SRX",
 
       "desc": "Brazo de la hoja del limpiaparabrisas trasero Cadillac SRX",
 
-      "longDesc": "Venta al por mayor de accesorios externos para automóviles 20825881 Limpiaparabrisas trasero para Cadillac SRX 2008 - 2016. Brazo de la hoja del limpiaparabrisas trasero Cadillac SRX",
+      "longDesc": "Juego de escobilla y brazo trasero para Cadillac SRX. Brazo de la hoja del limpiaparabrisas trasero Cadillac SRX",
 
       "specs": [
 
@@ -55174,7 +55174,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor de accesorios externos para automóviles 20825881 Limpiaparabrisas trasero para Cadillac SRX 2008 - 2016",
+        "Aplicación": "Juego de escobilla y brazo trasero para Cadillac SRX",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -55184,11 +55184,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров: задний дворник 20825881 для Cadillac SRX 2008-2016",
+      "name": "Комплект задней щётки с рычагом для Cadillac SRX 2008-2016",
 
       "desc": "Задний рычаг дворника Cadillac SRX",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров: задний дворник 20825881 для Cadillac SRX 2008-2016. Задний рычаг дворника Cadillac SRX",
+      "longDesc": "Комплект задней щётки с рычагом для Cadillac SRX 2008-2016. Задний рычаг дворника Cadillac SRX",
 
       "specs": [
 
@@ -55228,7 +55228,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров: задний дворник 20825881 для Cadillac SRX 2008-2016",
+        "Применяемость": "Комплект задней щётки с рычагом для Cadillac SRX 2008-2016",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -55238,11 +55238,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes pour voiture en gros Essuie-glace arrière 20825881 pour Cadillac SRX 2008-2016",
+      "name": "Kit balai et bras arrière pour Cadillac SRX 2008-2016",
 
       "desc": "Bras de lame d’essuie-glace arrière Cadillac SRX",
 
-      "longDesc": "Accessoires externes pour voiture en gros Essuie-glace arrière 20825881 pour Cadillac SRX 2008-2016. Bras de lame d’essuie-glace arrière Cadillac SRX",
+      "longDesc": "Kit balai et bras arrière pour Cadillac SRX 2008-2016. Bras de lame d’essuie-glace arrière Cadillac SRX",
 
       "specs": [
 
@@ -55282,7 +55282,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes pour voiture en gros Essuie-glace arrière 20825881 pour Cadillac SRX 2008-2016",
+        "Application": "Kit balai et bras arrière pour Cadillac SRX 2008-2016",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -55292,11 +55292,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Externes Zubehör 20825881 Heckscheibenwischer für Cadillac SRX 2008 - 2016",
+      "name": "Heckwischer-Set mit Arm für Cadillac SRX 2008-2016",
 
       "desc": "Cadillac SRX Heckwischerarm",
 
-      "longDesc": "Großhandel Auto Externes Zubehör 20825881 Heckscheibenwischer für Cadillac SRX 2008 - 2016. Cadillac SRX Heckwischerarm",
+      "longDesc": "Heckwischer-Set mit Arm für Cadillac SRX 2008-2016. Cadillac SRX Heckwischerarm",
 
       "specs": [
 
@@ -55336,7 +55336,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Externes Zubehör 20825881 Heckscheibenwischer für Cadillac SRX 2008 - 2016",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Cadillac SRX 2008-2016",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -55346,11 +55346,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 20825881 后挡风玻璃雨刷片 适用于凯迪拉克 SRX 2008 - 2016",
+      "name": "凯迪拉克 SRX 2008-2016 后雨刮片及臂套装",
 
       "desc": "凯迪拉克 SRX 后雨刷臂",
 
-      "longDesc": "批发汽车外部配件 20825881 后挡风玻璃雨刷片 适用于凯迪拉克 SRX 2008 - 2016。凯迪拉克 SRX 后雨刷臂",
+      "longDesc": "凯迪拉克 SRX 2008-2016 后雨刮片及臂套装。凯迪拉克 SRX 后雨刷臂",
 
       "specs": [
 
@@ -55390,7 +55390,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 20825881 后挡风玻璃雨刷片 适用于凯迪拉克 SRX 2008 - 2016",
+        "适用车型": "凯迪拉克 SRX 2008-2016 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -55404,11 +55404,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles 61619070579 Limpiaparabrisas especiales 26+22 pulgadas Limpiaparabrisas para bmw",
+      "name": "26+22\" Escobillas delanteras con marco para BMW",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles 61619070579 Limpiaparabrisas especiales 26+22 pulgadas Limpiaparabrisas para bmw. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "26+22\" Escobillas delanteras con marco para BMW. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -55448,7 +55448,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles 61619070579 Limpiaparabrisas especiales 26+22 pulgadas Limpiaparabrisas para bmw",
+        "Aplicación": "26+22\" Escobillas delanteras con marco para BMW",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -55458,11 +55458,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров: специальные дворники 26 и 22 дюйма для BMW",
+      "name": "26+22\" Каркасные передние щётки для BMW",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров: специальные дворники 26 и 22 дюйма для BMW. Оптовая специальная щетка-дворник",
+      "longDesc": "26+22\" Каркасные передние щётки для BMW. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -55502,7 +55502,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров: специальные дворники 26 и 22 дюйма для BMW",
+        "Применяемость": "26+22\" Каркасные передние щётки для BMW",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -55512,11 +55512,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros 61619070579 Balais d'essuie-glace spéciaux 26 22 pouces Balai d'essuie-glace pour BMW",
+      "name": "26+22\" Balais avant à armature pour BMW",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "Accessoires externes de voiture en gros 61619070579 Balais d'essuie-glace spéciaux 26 22 pouces Balai d'essuie-glace pour BMW. Essuie-glace spécial vente en gros",
+      "longDesc": "26+22\" Balais avant à armature pour BMW. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -55556,7 +55556,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros 61619070579 Balais d'essuie-glace spéciaux 26 22 pouces Balai d'essuie-glace pour BMW",
+        "Application": "26+22\" Balais avant à armature pour BMW",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -55566,11 +55566,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Autoteile Außen Zubehör 61619070579 Spezielle Scheibenwischer 26 22 Zoll Wischerblatt für BMW",
+      "name": "26+22\" Rahmenwischerblätter vorn für BMW",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "Großhandel Autoteile Außen Zubehör 61619070579 Spezielle Scheibenwischer 26 22 Zoll Wischerblatt für BMW. Großhandel Sonderwischerblatt",
+      "longDesc": "26+22\" Rahmenwischerblätter vorn für BMW. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -55610,7 +55610,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Autoteile Außen Zubehör 61619070579 Spezielle Scheibenwischer 26 22 Zoll Wischerblatt für BMW",
+        "Fahrzeuganwendung": "26+22\" Rahmenwischerblätter vorn für BMW",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -55620,11 +55620,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 61619070579 特殊雨刷 26 22英寸宝马用雨刷",
+      "name": "26+22\" 宝马 有骨前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "批发汽车外部配件 61619070579 特殊雨刷 26 22英寸宝马用雨刷。批发专用雨刷片",
+      "longDesc": "26+22\" 宝马 有骨前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -55664,7 +55664,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 61619070579 特殊雨刷 26 22英寸宝马用雨刷",
+        "适用车型": "26+22\" 宝马 有骨前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -55952,11 +55952,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Ventana frontal Hojas de limpiaparabrisas suaves de 26+16 pulgadas para PEUGEOT 2008 2012 -",
+      "name": "Escobillas limpiaparabrisas delanteras para Peugeot 2008",
 
       "desc": "Escobillas delanteras suaves BW-829 de 26+16 pulgadas para PEUGEOT 2008 2012. Goma resistente al endurecimiento, MOQ 500 uds.",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Ventana frontal Hojas de limpiaparabrisas suaves de 26+16 pulgadas para PEUGEOT 2008 2012 -. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para Peugeot 2008. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -55996,7 +55996,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Ventana frontal Hojas de limpiaparabrisas suaves de 26+16 pulgadas para PEUGEOT 2008 2012 -",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para Peugeot 2008",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -56006,11 +56006,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров: мягкие дворники для переднего окна 26 и 16 дюймов для PEUGEOT 2008-2012",
+      "name": "Щётки стеклоочистителя передние для Peugeot 2008 2012-2016",
 
       "desc": "Мягкие передние щётки BW-829 26+16 дюймов для PEUGEOT 2008 2012. Резина устойчива к затвердению, MOQ 500 шт.",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров: мягкие дворники для переднего окна 26 и 16 дюймов для PEUGEOT 2008-2012. Оптовая специальная щетка-дворник",
+      "longDesc": "Щётки стеклоочистителя передние для Peugeot 2008 2012-2016. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -56050,7 +56050,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров: мягкие дворники для переднего окна 26 и 16 дюймов для PEUGEOT 2008-2012",
+        "Применяемость": "Щётки стеклоочистителя передние для Peugeot 2008 2012-2016",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -56060,11 +56060,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Balais d'essuie-glace souples avant 26 16 pouces pour PEUGEOT 2008 2012 -",
+      "name": "Balais d'essuie-glace avant pour Peugeot 2008 2012-2016",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "Accessoires externes de voiture en gros Balais d'essuie-glace souples avant 26 16 pouces pour PEUGEOT 2008 2012 -. Essuie-glace spécial vente en gros",
+      "longDesc": "Balais d'essuie-glace avant pour Peugeot 2008 2012-2016. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -56104,7 +56104,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Balais d'essuie-glace souples avant 26 16 pouces pour PEUGEOT 2008 2012 -",
+        "Application": "Balais d'essuie-glace avant pour Peugeot 2008 2012-2016",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -56114,11 +56114,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Autoteile Außen Zubehör Frontscheibe 26 16 Zoll weiche Wischerblätter für PEUGEOT 2008 2012 -",
+      "name": "26+16\" Frontwischerblätter für Peugeot 2008 2012-2016",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "Großhandel Autoteile Außen Zubehör Frontscheibe 26 16 Zoll weiche Wischerblätter für PEUGEOT 2008 2012 -. Großhandel Sonderwischerblatt",
+      "longDesc": "26+16\" Frontwischerblätter für Peugeot 2008 2012-2016. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -56158,7 +56158,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Autoteile Außen Zubehör Frontscheibe 26 16 Zoll weiche Wischerblätter für PEUGEOT 2008 2012 -",
+        "Fahrzeuganwendung": "26+16\" Frontwischerblätter für Peugeot 2008 2012-2016",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -56168,11 +56168,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 前挡风玻璃 26 16英寸标致2008 2012用柔性雨刷",
+      "name": "26+16\" 标致 2008 2012-2016 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "批发汽车外部配件 前挡风玻璃 26 16英寸标致2008 2012用柔性雨刷。批发专用雨刷片",
+      "longDesc": "26+16\" 标致 2008 2012-2016 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -56212,7 +56212,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 前挡风玻璃 26 16英寸标致2008 2012用柔性雨刷",
+        "适用车型": "26+16\" 标致 2008 2012-2016 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -56500,11 +56500,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero 24'' +19 '' Limpiaparabrisas sin marco para BMW Serie 3",
+      "name": "Escobillas limpiaparabrisas delanteras para BMW 3 Series",
 
       "desc": "Escobillas delanteras sin marco BW-824 de 24+19 pulgadas para BMW Serie 3. Perfil de viga uniforme, MOQ 500 uds.",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero 24'' +19 '' Limpiaparabrisas sin marco para BMW Serie 3. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para BMW 3 Series. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -56544,7 +56544,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero 24'' +19 '' Limpiaparabrisas sin marco para BMW Serie 3",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para BMW 3 Series",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -56554,11 +56554,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров: безрамочные дворники 24'' и 19'' для переднего лобового стекла BMW 3 Series",
+      "name": "24+19\" Щётки стеклоочистителя передние для BMW 3 Series",
 
       "desc": "Бескаркасные передние щётки BW-824 24+19 дюймов для BMW 3 серии. Равномерный прижим балки, MOQ 500 шт.",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров: безрамочные дворники 24'' и 19'' для переднего лобового стекла BMW 3 Series. Оптовая специальная щетка-дворник",
+      "longDesc": "24+19\" Щётки стеклоочистителя передние для BMW 3 Series. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -56598,7 +56598,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров: безрамочные дворники 24'' и 19'' для переднего лобового стекла BMW 3 Series",
+        "Применяемость": "24+19\" Щётки стеклоочистителя передние для BMW 3 Series",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -56608,11 +56608,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Balais d'essuie-glace sans cadre pour pare-brise avant 24'' 19'' pour BMW Série 3",
+      "name": "24+19\" Balais d'essuie-glace avant pour BMW 3 Series",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "Accessoires externes de voiture en gros Balais d'essuie-glace sans cadre pour pare-brise avant 24'' 19'' pour BMW Série 3. Essuie-glace spécial vente en gros",
+      "longDesc": "24+19\" Balais d'essuie-glace avant pour BMW 3 Series. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -56652,7 +56652,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Balais d'essuie-glace sans cadre pour pare-brise avant 24'' 19'' pour BMW Série 3",
+        "Application": "24+19\" Balais d'essuie-glace avant pour BMW 3 Series",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -56662,11 +56662,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Autoteile Außen Zubehör Frontscheibe 24'' 19'' rahmenlose Wischerblätter für BMW 3 Serie",
+      "name": "24+19\" Frontwischerblätter für BMW 3 Series",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "Großhandel Autoteile Außen Zubehör Frontscheibe 24'' 19'' rahmenlose Wischerblätter für BMW 3 Serie. Großhandel Sonderwischerblatt",
+      "longDesc": "24+19\" Frontwischerblätter für BMW 3 Series. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -56706,7 +56706,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Autoteile Außen Zubehör Frontscheibe 24'' 19'' rahmenlose Wischerblätter für BMW 3 Serie",
+        "Fahrzeuganwendung": "24+19\" Frontwischerblätter für BMW 3 Series",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -56716,11 +56716,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 前挡风玻璃 24'' 19'' 无框雨刷 宝马3系列用",
+      "name": "24+19\" 宝马 3 Series 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "批发汽车外部配件 前挡风玻璃 24'' 19'' 无框雨刷 宝马3系列用。批发专用雨刷片",
+      "longDesc": "24+19\" 宝马 3 Series 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -56760,7 +56760,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 前挡风玻璃 24'' 19'' 无框雨刷 宝马3系列用",
+        "适用车型": "24+19\" 宝马 3 Series 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -56774,11 +56774,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero Hojas de limpiaparabrisas suaves de 24/20 pulgadas para HYUNDAI VERACRU",
+      "name": "Escobillas limpiaparabrisas delanteras para Hyundai Veracruz",
 
       "desc": "escobilla de limpiaparabrisas",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero Hojas de limpiaparabrisas suaves de 24/20 pulgadas para HYUNDAI VERACRU. escobilla de limpiaparabrisas",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para Hyundai Veracruz. escobilla de limpiaparabrisas",
 
       "specs": [
 
@@ -56818,7 +56818,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero Hojas de limpiaparabrisas suaves de 24/20 pulgadas para HYUNDAI VERACRU",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para Hyundai Veracruz",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -56828,11 +56828,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров: мягкие дворники 24/20 дюймов для переднего лобового стекла HYUNDAI VERACRU",
+      "name": "24+20\" Щётки стеклоочистителя передние для Hyundai Veracruz",
 
       "desc": "специальная щетка дворника",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров: мягкие дворники 24/20 дюймов для переднего лобового стекла HYUNDAI VERACRU. специальная щетка дворника",
+      "longDesc": "24+20\" Щётки стеклоочистителя передние для Hyundai Veracruz. специальная щетка дворника",
 
       "specs": [
 
@@ -56872,7 +56872,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров: мягкие дворники 24/20 дюймов для переднего лобового стекла HYUNDAI VERACRU",
+        "Применяемость": "24+20\" Щётки стеклоочистителя передние для Hyundai Veracruz",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -56882,11 +56882,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Balais d'essuie-glace souples pour pare-brise avant 24/20 pouces pour HYUNDAI VERACRUZ",
+      "name": "24+20\" Balais d'essuie-glace avant pour Hyundai Veracruz",
 
       "desc": "Lame d'essuie-glace spéciale",
 
-      "longDesc": "Accessoires externes de voiture en gros Balais d'essuie-glace souples pour pare-brise avant 24/20 pouces pour HYUNDAI VERACRUZ. Lame d'essuie-glace spéciale",
+      "longDesc": "24+20\" Balais d'essuie-glace avant pour Hyundai Veracruz. Lame d'essuie-glace spéciale",
 
       "specs": [
 
@@ -56926,7 +56926,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Balais d'essuie-glace souples pour pare-brise avant 24/20 pouces pour HYUNDAI VERACRUZ",
+        "Application": "24+20\" Balais d'essuie-glace avant pour Hyundai Veracruz",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -56936,11 +56936,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Autoteile Außen Zubehör Frontscheibe 24/20 Zoll weiche Wischerblätter für HYUNDAI VERACRUZ",
+      "name": "24+20\" Frontwischerblätter für Hyundai Veracruz",
 
       "desc": "Spezial-Wischerblatt",
 
-      "longDesc": "Großhandel Autoteile Außen Zubehör Frontscheibe 24/20 Zoll weiche Wischerblätter für HYUNDAI VERACRUZ. Spezial-Wischerblatt",
+      "longDesc": "24+20\" Frontwischerblätter für Hyundai Veracruz. Spezial-Wischerblatt",
 
       "specs": [
 
@@ -56980,7 +56980,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Autoteile Außen Zubehör Frontscheibe 24/20 Zoll weiche Wischerblätter für HYUNDAI VERACRUZ",
+        "Fahrzeuganwendung": "24+20\" Frontwischerblätter für Hyundai Veracruz",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -56990,11 +56990,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 前挡风玻璃 24/20英寸现代Veracruz用柔性雨刷",
+      "name": "24+20\" 现代 Veracruz 前雨刮片",
 
       "desc": "特价雨刷",
 
-      "longDesc": "批发汽车外部配件 前挡风玻璃 24/20英寸现代Veracruz用柔性雨刷。特价雨刷",
+      "longDesc": "24+20\" 现代 Veracruz 前雨刮片。特价雨刷",
 
       "specs": [
 
@@ -57034,7 +57034,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 前挡风玻璃 24/20英寸现代Veracruz用柔性雨刷",
+        "适用车型": "24+20\" 现代 Veracruz 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -57048,11 +57048,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero para Audi A1 A3 A4 A5 A6 A7 A8",
+      "name": "26+21\" Escobillas delanteras para Audi A1 A3 A4 A5 A6 A7 A8",
 
       "desc": "LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero para Audi A1 A3 A4 A5 A6 A7 A8. LELION escobilla limpiaparabrisas sepcial AL por mayor",
+      "longDesc": "26+21\" Escobillas delanteras para Audi A1 A3 A4 A5 A6 A7 A8. LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
       "specs": [
 
@@ -57092,7 +57092,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero para Audi A1 A3 A4 A5 A6 A7 A8",
+        "Aplicación": "26+21\" Escobillas delanteras para Audi A1 A3 A4 A5 A6 A7 A8",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -57102,11 +57102,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров: мягкие дворники для переднего лобового стекла Audi A1, A3, A4, A5, A6, A7, A8",
+      "name": "26+21\" Передние щётки для Audi A1 A3 A4 A5 A6 A7 A8",
 
       "desc": "Специальная оптовая щетка LELION",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров: мягкие дворники для переднего лобового стекла Audi A1, A3, A4, A5, A6, A7, A8. Специальная оптовая щетка LELION",
+      "longDesc": "26+21\" Передние щётки для Audi A1 A3 A4 A5 A6 A7 A8. Специальная оптовая щетка LELION",
 
       "specs": [
 
@@ -57146,7 +57146,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров: мягкие дворники для переднего лобового стекла Audi A1, A3, A4, A5, A6, A7, A8",
+        "Применяемость": "26+21\" Передние щётки для Audi A1 A3 A4 A5 A6 A7 A8",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -57156,11 +57156,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Balais d'essuie-glace souples pour pare-brise avant pour Audi A1 A3 A4 A5 A6 A7 A8",
+      "name": "Balais d'essuie-glace avant pour Audi A1 A3 A4 A5 A6 A7 A8",
 
       "desc": "LELION lame d'essuie-glace spéciale en gros",
 
-      "longDesc": "Accessoires externes de voiture en gros Balais d'essuie-glace souples pour pare-brise avant pour Audi A1 A3 A4 A5 A6 A7 A8. LELION lame d'essuie-glace spéciale en gros",
+      "longDesc": "Balais d'essuie-glace avant pour Audi A1 A3 A4 A5 A6 A7 A8. LELION lame d'essuie-glace spéciale en gros",
 
       "specs": [
 
@@ -57200,7 +57200,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Balais d'essuie-glace souples pour pare-brise avant pour Audi A1 A3 A4 A5 A6 A7 A8",
+        "Application": "Balais d'essuie-glace avant pour Audi A1 A3 A4 A5 A6 A7 A8",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -57210,11 +57210,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Autoteile Außen Zubehör Frontscheibe weiche Wischerblätter für Audi A1 A3 A4 A5 A6 A7 A8",
+      "name": "26+21\" Frontwischerblätter für Audi A1 A3 A4 A5 A6 A7 A8",
 
       "desc": "LELION Großhandel Spezial-Wischerblatt",
 
-      "longDesc": "Großhandel Autoteile Außen Zubehör Frontscheibe weiche Wischerblätter für Audi A1 A3 A4 A5 A6 A7 A8. LELION Großhandel Spezial-Wischerblatt",
+      "longDesc": "26+21\" Frontwischerblätter für Audi A1 A3 A4 A5 A6 A7 A8. LELION Großhandel Spezial-Wischerblatt",
 
       "specs": [
 
@@ -57254,7 +57254,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Autoteile Außen Zubehör Frontscheibe weiche Wischerblätter für Audi A1 A3 A4 A5 A6 A7 A8",
+        "Fahrzeuganwendung": "26+21\" Frontwischerblätter für Audi A1 A3 A4 A5 A6 A7 A8",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -57264,11 +57264,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 前挡风玻璃柔性雨刷 奥迪A1 A3 A4 A5 A6 A7 A8用",
+      "name": "26+21\" 奥迪 A1 A3 A4 A5 A6 A7 A8 前雨刮片",
 
       "desc": "LELION批发特价雨刷",
 
-      "longDesc": "批发汽车外部配件 前挡风玻璃柔性雨刷 奥迪A1 A3 A4 A5 A6 A7 A8用。LELION批发特价雨刷",
+      "longDesc": "26+21\" 奥迪 A1 A3 A4 A5 A6 A7 A8 前雨刮片。LELION批发特价雨刷",
 
       "specs": [
 
@@ -57308,7 +57308,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 前挡风玻璃柔性雨刷 奥迪A1 A3 A4 A5 A6 A7 A8用",
+        "适用车型": "26+21\" 奥迪 A1 A3 A4 A5 A6 A7 A8 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -58418,11 +58418,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero para MINI CLUBMAN R55 2012-2015",
+      "name": "Escobillas limpiaparabrisas delanteras para MINI Clubman R55",
 
       "desc": "escobilla de limpiaparabrisas",
 
-      "longDesc": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero para MINI CLUBMAN R55 2012-2015. escobilla de limpiaparabrisas",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para MINI Clubman R55. escobilla de limpiaparabrisas",
 
       "specs": [
 
@@ -58462,7 +58462,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero para MINI CLUBMAN R55 2012-2015",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para MINI Clubman R55",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -58472,11 +58472,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители для MINI CLUBMAN R55 2012-2015",
+      "name": "Щётки стеклоочистителя передние для MINI Clubman R55",
 
       "desc": "специальная щетка дворника",
 
-      "longDesc": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители для MINI CLUBMAN R55 2012-2015. специальная щетка дворника",
+      "longDesc": "Щётки стеклоочистителя передние для MINI Clubman R55. специальная щетка дворника",
 
       "specs": [
 
@@ -58516,7 +58516,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители для MINI CLUBMAN R55 2012-2015",
+        "Применяемость": "Щётки стеклоочистителя передние для MINI Clubman R55",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -58526,11 +58526,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Balais d'essuie-glace pour pare-brise avant pour MINI CLUBMAN R55 2012-2015",
+      "name": "Balais d'essuie-glace avant pour MINI Clubman R55 2012-2015",
 
       "desc": "Lame d'essuie-glace spéciale",
 
-      "longDesc": "Accessoires externes de voiture en gros Balais d'essuie-glace pour pare-brise avant pour MINI CLUBMAN R55 2012-2015. Lame d'essuie-glace spéciale",
+      "longDesc": "Balais d'essuie-glace avant pour MINI Clubman R55 2012-2015. Lame d'essuie-glace spéciale",
 
       "specs": [
 
@@ -58570,7 +58570,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Balais d'essuie-glace pour pare-brise avant pour MINI CLUBMAN R55 2012-2015",
+        "Application": "Balais d'essuie-glace avant pour MINI Clubman R55 2012-2015",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -58580,11 +58580,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Autoteile Außen Zubehör Frontscheibenwischer für MINI CLUBMAN R55 2012-2015",
+      "name": "19+18\" Frontwischerblätter für MINI Clubman R55 2012-2015",
 
       "desc": "Spezial-Wischerblatt",
 
-      "longDesc": "Großhandel Autoteile Außen Zubehör Frontscheibenwischer für MINI CLUBMAN R55 2012-2015. Spezial-Wischerblatt",
+      "longDesc": "19+18\" Frontwischerblätter für MINI Clubman R55 2012-2015. Spezial-Wischerblatt",
 
       "specs": [
 
@@ -58624,7 +58624,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Autoteile Außen Zubehör Frontscheibenwischer für MINI CLUBMAN R55 2012-2015",
+        "Fahrzeuganwendung": "19+18\" Frontwischerblätter für MINI Clubman R55 2012-2015",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -58634,11 +58634,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 前挡风玻璃雨刷 MINI CLUBMAN R55 2012-2015用",
+      "name": "19+18\" MINI Clubman R55 2012-2015 前雨刮片",
 
       "desc": "特价雨刷",
 
-      "longDesc": "批发汽车外部配件 前挡风玻璃雨刷 MINI CLUBMAN R55 2012-2015用。特价雨刷",
+      "longDesc": "19+18\" MINI Clubman R55 2012-2015 前雨刮片。特价雨刷",
 
       "specs": [
 
@@ -58678,7 +58678,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 前挡风玻璃雨刷 MINI CLUBMAN R55 2012-2015用",
+        "适用车型": "19+18\" MINI Clubman R55 2012-2015 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -58692,11 +58692,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios exteriores para coche Limpiaparabrisas delantero para SEAT LEON LEONSC IBIZA ALHAMBRA",
+      "name": "Escobillas delanteras para SEAT Leon Ibiza Alhambra",
 
       "desc": "LELION escobilla limpiaparabrisas especial AL por mayor",
 
-      "longDesc": "Venta al por mayor Accesorios exteriores para coche Limpiaparabrisas delantero para SEAT LEON LEONSC IBIZA ALHAMBRA. LELION escobilla limpiaparabrisas especial AL por mayor",
+      "longDesc": "Escobillas delanteras para SEAT Leon Ibiza Alhambra. LELION escobilla limpiaparabrisas especial AL por mayor",
 
       "specs": [
 
@@ -58736,7 +58736,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios exteriores para coche Limpiaparabrisas delantero para SEAT LEON LEONSC IBIZA ALHAMBRA",
+        "Aplicación": "Escobillas delanteras para SEAT Leon Ibiza Alhambra",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -58746,11 +58746,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители для SEAT LEON LEONSC IBIZA ALHAMBRA",
+      "name": "Щётки стеклоочистителя передние для SEAT Leon Ibiza Alhambra",
 
       "desc": "LELION оптовая специальная щетка дворника",
 
-      "longDesc": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители для SEAT LEON LEONSC IBIZA ALHAMBRA. LELION оптовая специальная щетка дворника",
+      "longDesc": "Щётки стеклоочистителя передние для SEAT Leon Ibiza Alhambra. LELION оптовая специальная щетка дворника",
 
       "specs": [
 
@@ -58790,7 +58790,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители для SEAT LEON LEONSC IBIZA ALHAMBRA",
+        "Применяемость": "Щётки стеклоочистителя передние для SEAT Leon Ibiza Alhambra",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -58800,11 +58800,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Balais d'essuie-glace pour pare-brise avant pour SEAT LEON LEONSC IBIZA ALHAMBRA",
+      "name": "Balais d'essuie-glace avant pour SEAT Leon Ibiza Alhambra",
 
       "desc": "LELION lame d'essuie-glace spéciale en gros",
 
-      "longDesc": "Accessoires externes de voiture en gros Balais d'essuie-glace pour pare-brise avant pour SEAT LEON LEONSC IBIZA ALHAMBRA. LELION lame d'essuie-glace spéciale en gros",
+      "longDesc": "Balais d'essuie-glace avant pour SEAT Leon Ibiza Alhambra. LELION lame d'essuie-glace spéciale en gros",
 
       "specs": [
 
@@ -58844,7 +58844,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Balais d'essuie-glace pour pare-brise avant pour SEAT LEON LEONSC IBIZA ALHAMBRA",
+        "Application": "Balais d'essuie-glace avant pour SEAT Leon Ibiza Alhambra",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -58854,11 +58854,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Autoteile Außen Zubehör Frontscheibenwischer für SEAT LEON LEONSC IBIZA ALHAMBRA",
+      "name": "Frontwischerblätter für SEAT Leon Ibiza Alhambra",
 
       "desc": "LELION Großhandel Spezial-Wischerblatt",
 
-      "longDesc": "Großhandel Autoteile Außen Zubehör Frontscheibenwischer für SEAT LEON LEONSC IBIZA ALHAMBRA. LELION Großhandel Spezial-Wischerblatt",
+      "longDesc": "Frontwischerblätter für SEAT Leon Ibiza Alhambra. LELION Großhandel Spezial-Wischerblatt",
 
       "specs": [
 
@@ -58898,7 +58898,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Autoteile Außen Zubehör Frontscheibenwischer für SEAT LEON LEONSC IBIZA ALHAMBRA",
+        "Fahrzeuganwendung": "Frontwischerblätter für SEAT Leon Ibiza Alhambra",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -58908,11 +58908,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 前挡风玻璃雨刷 西雅特LEON LEONSC IBIZA ALHAMBRA用",
+      "name": "西雅特 Leon Ibiza Alhambra 前雨刮片",
 
       "desc": "LELION批发特价雨刷",
 
-      "longDesc": "批发汽车外部配件 前挡风玻璃雨刷 西雅特LEON LEONSC IBIZA ALHAMBRA用。LELION批发特价雨刷",
+      "longDesc": "西雅特 Leon Ibiza Alhambra 前雨刮片。LELION批发特价雨刷",
 
       "specs": [
 
@@ -58952,7 +58952,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 前挡风玻璃雨刷 西雅特LEON LEONSC IBIZA ALHAMBRA用",
+        "适用车型": "西雅特 Leon Ibiza Alhambra 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -59514,11 +59514,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero Escobillas de limpiaparabrisas de 22+22 pulgadas para automóvil Audi 8E0998425A",
+      "name": "22+22\" Escobillas delanteras con marco para Audi 8E0998425A",
 
       "desc": "LELION escobilla limpiaparabrisas especial AL por mayor",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero Escobillas de limpiaparabrisas de 22+22 pulgadas para automóvil Audi 8E0998425A. LELION escobilla limpiaparabrisas especial AL por mayor",
+      "longDesc": "22+22\" Escobillas delanteras con marco para Audi 8E0998425A. LELION escobilla limpiaparabrisas especial AL por mayor",
 
       "specs": [
 
@@ -59558,7 +59558,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero Escobillas de limpiaparabrisas de 22+22 pulgadas para automóvil Audi 8E0998425A",
+        "Aplicación": "22+22\" Escobillas delanteras con marco para Audi 8E0998425A",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -59568,11 +59568,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители 22 22 дюйма для автомобиля Audi 8E0998425A",
+      "name": "22+22\" Каркасные передние щётки для Audi 8E0998425A",
 
       "desc": "LELION оптовая специальная щетка дворника",
 
-      "longDesc": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители 22 22 дюйма для автомобиля Audi 8E0998425A. LELION оптовая специальная щетка дворника",
+      "longDesc": "22+22\" Каркасные передние щётки для Audi 8E0998425A. LELION оптовая специальная щетка дворника",
 
       "specs": [
 
@@ -59612,7 +59612,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители 22 22 дюйма для автомобиля Audi 8E0998425A",
+        "Применяемость": "22+22\" Каркасные передние щётки для Audi 8E0998425A",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -59622,11 +59622,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Balais d'essuie-glace avant 22 22 pouces pour voiture Audi 8E0998425A",
+      "name": "22+22\" Balais avant à armature pour Audi 8E0998425A",
 
       "desc": "LELION lame d'essuie-glace spéciale en gros",
 
-      "longDesc": "Accessoires externes de voiture en gros Balais d'essuie-glace avant 22 22 pouces pour voiture Audi 8E0998425A. LELION lame d'essuie-glace spéciale en gros",
+      "longDesc": "22+22\" Balais avant à armature pour Audi 8E0998425A. LELION lame d'essuie-glace spéciale en gros",
 
       "specs": [
 
@@ -59666,7 +59666,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Balais d'essuie-glace avant 22 22 pouces pour voiture Audi 8E0998425A",
+        "Application": "22+22\" Balais avant à armature pour Audi 8E0998425A",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -59676,11 +59676,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Außenzubehör Frontscheibenwischer 22 22 Zoll für Auto Audi 8E0998425A",
+      "name": "22+22\" Rahmenwischerblätter vorn für Audi 8E0998425A",
 
       "desc": "LELION Großhandel Spezial-Wischerblatt",
 
-      "longDesc": "Großhandel Auto Außenzubehör Frontscheibenwischer 22 22 Zoll für Auto Audi 8E0998425A. LELION Großhandel Spezial-Wischerblatt",
+      "longDesc": "22+22\" Rahmenwischerblätter vorn für Audi 8E0998425A. LELION Großhandel Spezial-Wischerblatt",
 
       "specs": [
 
@@ -59720,7 +59720,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Außenzubehör Frontscheibenwischer 22 22 Zoll für Auto Audi 8E0998425A",
+        "Fahrzeuganwendung": "22+22\" Rahmenwischerblätter vorn für Audi 8E0998425A",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -59730,11 +59730,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件前挡风玻璃 22 22 英寸雨刷片适用于奥迪 8E0998425A",
+      "name": "22+22\" 奥迪 8E0998425A 有骨前雨刮片",
 
       "desc": "LELION批发特价雨刷",
 
-      "longDesc": "批发汽车外部配件前挡风玻璃 22 22 英寸雨刷片适用于奥迪 8E0998425A。LELION批发特价雨刷",
+      "longDesc": "22+22\" 奥迪 8E0998425A 有骨前雨刮片。LELION批发特价雨刷",
 
       "specs": [
 
@@ -59774,7 +59774,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件前挡风玻璃 22 22 英寸雨刷片适用于奥迪 8E0998425A",
+        "适用车型": "22+22\" 奥迪 8E0998425A 有骨前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -59788,11 +59788,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero 24+16 escobillas especiales para VW Jetta 2015",
+      "name": "Escobillas limpiaparabrisas delanteras para VW Jetta 2015",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero 24+16 escobillas especiales para VW Jetta 2015. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para VW Jetta 2015. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -59832,7 +59832,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero 24+16 escobillas especiales para VW Jetta 2015",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para VW Jetta 2015",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -59842,11 +59842,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители 24 16 специализированные для VW Jetta 2015",
+      "name": "24+19\" Щётки стеклоочистителя передние для VW Jetta 2015",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители 24 16 специализированные для VW Jetta 2015. Оптовая специальная щетка-дворник",
+      "longDesc": "24+19\" Щётки стеклоочистителя передние для VW Jetta 2015. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -59886,7 +59886,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители 24 16 специализированные для VW Jetta 2015",
+        "Применяемость": "24+19\" Щётки стеклоочистителя передние для VW Jetta 2015",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -59896,11 +59896,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Balais d'essuie-glace avant 24 16 spéciaux pour VW Jetta 2015",
+      "name": "24+19\" Balais d'essuie-glace avant pour VW Jetta 2015",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "Accessoires externes de voiture en gros Balais d'essuie-glace avant 24 16 spéciaux pour VW Jetta 2015. Essuie-glace spécial vente en gros",
+      "longDesc": "24+19\" Balais d'essuie-glace avant pour VW Jetta 2015. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -59940,7 +59940,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Balais d'essuie-glace avant 24 16 spéciaux pour VW Jetta 2015",
+        "Application": "24+19\" Balais d'essuie-glace avant pour VW Jetta 2015",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -59950,11 +59950,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Außenzubehör Frontscheibenwischer 24 16 Spezialwischer für VW Jetta 2015",
+      "name": "24+19\" Frontwischerblätter für VW Jetta 2015",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "Großhandel Auto Außenzubehör Frontscheibenwischer 24 16 Spezialwischer für VW Jetta 2015. Großhandel Sonderwischerblatt",
+      "longDesc": "24+19\" Frontwischerblätter für VW Jetta 2015. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -59994,7 +59994,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Außenzubehör Frontscheibenwischer 24 16 Spezialwischer für VW Jetta 2015",
+        "Fahrzeuganwendung": "24+19\" Frontwischerblätter für VW Jetta 2015",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -60004,11 +60004,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件前挡风玻璃 24 16 特殊雨刷片适用于大众捷达 2015",
+      "name": "24+19\" 大众 Jetta 2015 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "批发汽车外部配件前挡风玻璃 24 16 特殊雨刷片适用于大众捷达 2015。批发专用雨刷片",
+      "longDesc": "24+19\" 大众 Jetta 2015 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -60048,7 +60048,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件前挡风玻璃 24 16 特殊雨刷片适用于大众捷达 2015",
+        "适用车型": "24+19\" 大众 Jetta 2015 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -60062,11 +60062,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero 24+18 pulgadas Limpiaparabrisas para SKODA OCTAVIA SUPE",
+      "name": "Escobillas limpiaparabrisas delanteras para Skoda Octavia",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero 24+18 pulgadas Limpiaparabrisas para SKODA OCTAVIA SUPE. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para Skoda Octavia. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -60106,7 +60106,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero 24+18 pulgadas Limpiaparabrisas para SKODA OCTAVIA SUPE",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para Skoda Octavia",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -60116,11 +60116,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители 24 18 дюймов для SKODA OCTAVIA SUPE",
+      "name": "24+18\" Щётки стеклоочистителя передние для Skoda Octavia",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители 24 18 дюймов для SKODA OCTAVIA SUPE. Оптовая специальная щетка-дворник",
+      "longDesc": "24+18\" Щётки стеклоочистителя передние для Skoda Octavia. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -60160,7 +60160,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители 24 18 дюймов для SKODA OCTAVIA SUPE",
+        "Применяемость": "24+18\" Щётки стеклоочистителя передние для Skoda Octavia",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -60170,11 +60170,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Balais d'essuie-glace avant 24 18 pouces pour SKODA OCTAVIA SUPE",
+      "name": "24+18\" Balais d'essuie-glace avant pour Skoda Octavia",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "Accessoires externes de voiture en gros Balais d'essuie-glace avant 24 18 pouces pour SKODA OCTAVIA SUPE. Essuie-glace spécial vente en gros",
+      "longDesc": "24+18\" Balais d'essuie-glace avant pour Skoda Octavia. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -60214,7 +60214,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Balais d'essuie-glace avant 24 18 pouces pour SKODA OCTAVIA SUPE",
+        "Application": "24+18\" Balais d'essuie-glace avant pour Skoda Octavia",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -60224,11 +60224,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Außenzubehör Frontscheibenwischer 24 18 Zoll für SKODA OCTAVIA SUPE",
+      "name": "24+18\" Frontwischerblätter für Skoda Octavia",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "Großhandel Auto Außenzubehör Frontscheibenwischer 24 18 Zoll für SKODA OCTAVIA SUPE. Großhandel Sonderwischerblatt",
+      "longDesc": "24+18\" Frontwischerblätter für Skoda Octavia. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -60268,7 +60268,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Außenzubehör Frontscheibenwischer 24 18 Zoll für SKODA OCTAVIA SUPE",
+        "Fahrzeuganwendung": "24+18\" Frontwischerblätter für Skoda Octavia",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -60278,11 +60278,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件前挡风玻璃 24 18 英寸雨刷片适用于斯柯达明锐",
+      "name": "24+18\" 斯柯达 Octavia 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "批发汽车外部配件前挡风玻璃 24 18 英寸雨刷片适用于斯柯达明锐。批发专用雨刷片",
+      "longDesc": "24+18\" 斯柯达 Octavia 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -60322,7 +60322,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件前挡风玻璃 24 18 英寸雨刷片适用于斯柯达明锐",
+        "适用车型": "24+18\" 斯柯达 Octavia 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -60338,11 +60338,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero Hoja de limpiaparabrisas suave 26'' +16 '' para VW Sharan 2013",
+      "name": "Escobillas limpiaparabrisas delanteras para VW Sharan 2013",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero Hoja de limpiaparabrisas suave 26'' +16 '' para VW Sharan 2013. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para VW Sharan 2013. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -60382,7 +60382,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero Hoja de limpiaparabrisas suave 26'' +16 '' para VW Sharan 2013",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para VW Sharan 2013",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -60392,11 +60392,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители 26'' 16'' мягкие для VW Sharan 2013",
+      "name": "26+16\" Щётки стеклоочистителя передние для VW Sharan 2013",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители 26'' 16'' мягкие для VW Sharan 2013. Оптовая специальная щетка-дворник",
+      "longDesc": "26+16\" Щётки стеклоочистителя передние для VW Sharan 2013. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -60436,7 +60436,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовые автомобильные внешние аксессуары, передние стеклоочистители 26'' 16'' мягкие для VW Sharan 2013",
+        "Применяемость": "26+16\" Щётки стеклоочистителя передние для VW Sharan 2013",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -60446,11 +60446,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Balai d'essuie-glace avant 26'' 16'' souple pour VW Sharan 2013",
+      "name": "26+16\" Balais d'essuie-glace avant pour VW Sharan 2013",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "Accessoires externes de voiture en gros Balai d'essuie-glace avant 26'' 16'' souple pour VW Sharan 2013. Essuie-glace spécial vente en gros",
+      "longDesc": "26+16\" Balais d'essuie-glace avant pour VW Sharan 2013. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -60490,7 +60490,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Balai d'essuie-glace avant 26'' 16'' souple pour VW Sharan 2013",
+        "Application": "26+16\" Balais d'essuie-glace avant pour VW Sharan 2013",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -60500,11 +60500,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Außenzubehör Frontscheibenwischer 26'' 16'' Soft-Wischer für VW Sharan 2013",
+      "name": "26+16\" Frontwischerblätter für VW Sharan 2013",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "Großhandel Auto Außenzubehör Frontscheibenwischer 26'' 16'' Soft-Wischer für VW Sharan 2013. Großhandel Sonderwischerblatt",
+      "longDesc": "26+16\" Frontwischerblätter für VW Sharan 2013. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -60544,7 +60544,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Außenzubehör Frontscheibenwischer 26'' 16'' Soft-Wischer für VW Sharan 2013",
+        "Fahrzeuganwendung": "26+16\" Frontwischerblätter für VW Sharan 2013",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -60554,11 +60554,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件前挡风玻璃 26'' 16'' 软雨刷片适用于大众夏朗 2013",
+      "name": "26+16\" 大众 Sharan 2013 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "批发汽车外部配件前挡风玻璃 26'' 16'' 软雨刷片适用于大众夏朗 2013。批发专用雨刷片",
+      "longDesc": "26+16\" 大众 Sharan 2013 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -60598,7 +60598,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件前挡风玻璃 26'' 16'' 软雨刷片适用于大众夏朗 2013",
+        "适用车型": "26+16\" 大众 Sharan 2013 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -60613,11 +60613,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero Hojas de limpiaparabrisas de 26+18 pulgadas para Audi A1 GB 2018-2023",
+      "name": "Escobillas limpiaparabrisas delanteras para Audi A1 GB",
 
       "desc": "LELION escobilla limpiaparabrisas especial AL por mayor",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero Hojas de limpiaparabrisas de 26+18 pulgadas para Audi A1 GB 2018-2023. LELION escobilla limpiaparabrisas especial AL por mayor",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para Audi A1 GB. LELION escobilla limpiaparabrisas especial AL por mayor",
 
       "specs": [
 
@@ -60657,7 +60657,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero Hojas de limpiaparabrisas de 26+18 pulgadas para Audi A1 GB 2018-2023",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para Audi A1 GB",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -60667,11 +60667,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители 26/18 дюймов для Audi A1 GB 2018-2023",
+      "name": "Щётки стеклоочистителя передние для Audi A1 GB 2018-2023",
 
       "desc": "LELION оптовая специальная щетка дворника",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители 26/18 дюймов для Audi A1 GB 2018-2023. LELION оптовая специальная щетка дворника",
+      "longDesc": "Щётки стеклоочистителя передние для Audi A1 GB 2018-2023. LELION оптовая специальная щетка дворника",
 
       "specs": [
 
@@ -60711,7 +60711,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители 26/18 дюймов для Audi A1 GB 2018-2023",
+        "Применяемость": "Щётки стеклоочистителя передние для Audi A1 GB 2018-2023",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -60721,11 +60721,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Balais d'essuie-glace avant 26 18 pouces pour Audi A1 GB 2018-2023",
+      "name": "26+18\" Balais d'essuie-glace avant pour Audi A1 GB 2018-2023",
 
       "desc": "LELION lame d'essuie-glace spéciale en gros",
 
-      "longDesc": "Accessoires externes de voiture en gros Balais d'essuie-glace avant 26 18 pouces pour Audi A1 GB 2018-2023. LELION lame d'essuie-glace spéciale en gros",
+      "longDesc": "26+18\" Balais d'essuie-glace avant pour Audi A1 GB 2018-2023. LELION lame d'essuie-glace spéciale en gros",
 
       "specs": [
 
@@ -60765,7 +60765,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Balais d'essuie-glace avant 26 18 pouces pour Audi A1 GB 2018-2023",
+        "Application": "26+18\" Balais d'essuie-glace avant pour Audi A1 GB 2018-2023",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -60775,11 +60775,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Außenzubehör Frontscheibenwischer 26 18 Zoll Wischer für Audi A1 GB 2018-2023",
+      "name": "26+18\" Frontwischerblätter für Audi A1 GB 2018-2023",
 
       "desc": "LELION Großhandel Spezial-Wischerblatt",
 
-      "longDesc": "Großhandel Auto Außenzubehör Frontscheibenwischer 26 18 Zoll Wischer für Audi A1 GB 2018-2023. LELION Großhandel Spezial-Wischerblatt",
+      "longDesc": "26+18\" Frontwischerblätter für Audi A1 GB 2018-2023. LELION Großhandel Spezial-Wischerblatt",
 
       "specs": [
 
@@ -60819,7 +60819,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Außenzubehör Frontscheibenwischer 26 18 Zoll Wischer für Audi A1 GB 2018-2023",
+        "Fahrzeuganwendung": "26+18\" Frontwischerblätter für Audi A1 GB 2018-2023",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -60829,11 +60829,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件前挡风玻璃 26 18 英寸雨刷片适用于奥迪 A1 GB 2018-2023",
+      "name": "26+18\" 奥迪 A1 GB 2018-2023 前雨刮片",
 
       "desc": "LELION批发特价雨刷",
 
-      "longDesc": "批发汽车外部配件前挡风玻璃 26 18 英寸雨刷片适用于奥迪 A1 GB 2018-2023。LELION批发特价雨刷",
+      "longDesc": "26+18\" 奥迪 A1 GB 2018-2023 前雨刮片。LELION批发特价雨刷",
 
       "specs": [
 
@@ -60873,7 +60873,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件前挡风玻璃 26 18 英寸雨刷片适用于奥迪 A1 GB 2018-2023",
+        "适用车型": "26+18\" 奥迪 A1 GB 2018-2023 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -60887,11 +60887,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero Hojas de limpiaparabrisas suaves de 26/26 pulgadas para PORSCHE CAYENNE",
+      "name": "Escobillas limpiaparabrisas delanteras para Porsche Cayenne",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero Hojas de limpiaparabrisas suaves de 26/26 pulgadas para PORSCHE CAYENNE. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para Porsche Cayenne. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -60931,7 +60931,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero Hojas de limpiaparabrisas suaves de 26/26 pulgadas para PORSCHE CAYENNE",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para Porsche Cayenne",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -60941,11 +60941,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители 26/26 дюймов мягкие для PORSCHE CAYENNE",
+      "name": "26+26\" Щётки стеклоочистителя передние для Porsche Cayenne",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители 26/26 дюймов мягкие для PORSCHE CAYENNE. Оптовая специальная щетка-дворник",
+      "longDesc": "26+26\" Щётки стеклоочистителя передние для Porsche Cayenne. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -60985,7 +60985,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители 26/26 дюймов мягкие для PORSCHE CAYENNE",
+        "Применяемость": "26+26\" Щётки стеклоочистителя передние для Porsche Cayenne",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -60995,11 +60995,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Balais d'essuie-glace avant 26/26 pouces souples pour PORSCHE CAYENNE",
+      "name": "26+26\" Balais d'essuie-glace avant pour Porsche Cayenne",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "Accessoires externes de voiture en gros Balais d'essuie-glace avant 26/26 pouces souples pour PORSCHE CAYENNE. Essuie-glace spécial vente en gros",
+      "longDesc": "26+26\" Balais d'essuie-glace avant pour Porsche Cayenne. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -61039,7 +61039,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Balais d'essuie-glace avant 26/26 pouces souples pour PORSCHE CAYENNE",
+        "Application": "26+26\" Balais d'essuie-glace avant pour Porsche Cayenne",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -61049,11 +61049,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Außenzubehör Frontscheibenwischer 26/26 Zoll Soft-Wischer für PORSCHE CAYENNE",
+      "name": "26+26\" Frontwischerblätter für Porsche Cayenne",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "Großhandel Auto Außenzubehör Frontscheibenwischer 26/26 Zoll Soft-Wischer für PORSCHE CAYENNE. Großhandel Sonderwischerblatt",
+      "longDesc": "26+26\" Frontwischerblätter für Porsche Cayenne. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -61093,7 +61093,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Außenzubehör Frontscheibenwischer 26/26 Zoll Soft-Wischer für PORSCHE CAYENNE",
+        "Fahrzeuganwendung": "26+26\" Frontwischerblätter für Porsche Cayenne",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -61103,11 +61103,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件前挡风玻璃 26/26 英寸软雨刷片适用于保时捷卡宴",
+      "name": "26+26\" 保时捷 Cayenne 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "批发汽车外部配件前挡风玻璃 26/26 英寸软雨刷片适用于保时捷卡宴。批发专用雨刷片",
+      "longDesc": "26+26\" 保时捷 Cayenne 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -61147,7 +61147,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件前挡风玻璃 26/26 英寸软雨刷片适用于保时捷卡宴",
+        "适用车型": "26+26\" 保时捷 Cayenne 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -61161,11 +61161,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero sin marco para Renault Scenic Mk2 20",
+      "name": "Escobillas delanteras para Renault Scenic Mk2",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero sin marco para Renault Scenic Mk2 20. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "Escobillas delanteras para Renault Scenic Mk2. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -61205,7 +61205,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero sin marco para Renault Scenic Mk2 20",
+        "Aplicación": "Escobillas delanteras para Renault Scenic Mk2",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -61215,11 +61215,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители бескаркасные для Renault Scenic Mk2 20",
+      "name": "Щётки стеклоочистителя передние для Renault Scenic Mk2",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители бескаркасные для Renault Scenic Mk2 20. Оптовая специальная щетка-дворник",
+      "longDesc": "Щётки стеклоочистителя передние для Renault Scenic Mk2. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -61259,7 +61259,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители бескаркасные для Renault Scenic Mk2 20",
+        "Применяемость": "Щётки стеклоочистителя передние для Renault Scenic Mk2",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -61269,11 +61269,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Balais d'essuie-glace avant sans cadre pour Renault Scenic Mk2 20",
+      "name": "Balais d'essuie-glace avant pour Renault Scenic Mk2",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "Accessoires externes de voiture en gros Balais d'essuie-glace avant sans cadre pour Renault Scenic Mk2 20. Essuie-glace spécial vente en gros",
+      "longDesc": "Balais d'essuie-glace avant pour Renault Scenic Mk2. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -61313,7 +61313,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Balais d'essuie-glace avant sans cadre pour Renault Scenic Mk2 20",
+        "Application": "Balais d'essuie-glace avant pour Renault Scenic Mk2",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -61323,11 +61323,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Außenzubehör Frontscheibenwischer rahmenlose Wischer für Renault Scenic Mk2 20",
+      "name": "Frontwischerblätter für Renault Scenic Mk2",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "Großhandel Auto Außenzubehör Frontscheibenwischer rahmenlose Wischer für Renault Scenic Mk2 20. Großhandel Sonderwischerblatt",
+      "longDesc": "Frontwischerblätter für Renault Scenic Mk2. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -61367,7 +61367,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Außenzubehör Frontscheibenwischer rahmenlose Wischer für Renault Scenic Mk2 20",
+        "Fahrzeuganwendung": "Frontwischerblätter für Renault Scenic Mk2",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -61377,11 +61377,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件前挡风玻璃无骨雨刷片适用于雷诺风景 Mk2 20",
+      "name": "雷诺 Scenic Mk2 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "批发汽车外部配件前挡风玻璃无骨雨刷片适用于雷诺风景 Mk2 20。批发专用雨刷片",
+      "longDesc": "雷诺 Scenic Mk2 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -61421,7 +61421,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件前挡风玻璃无骨雨刷片适用于雷诺风景 Mk2 20",
+        "适用车型": "雷诺 Scenic Mk2 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -61435,11 +61435,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero sin marco para BMW Serie 5 Serie 7 2016",
+      "name": "26+18\" Escobillas delanteras para BMW 5 Series 7 Series 2016",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero sin marco para BMW Serie 5 Serie 7 2016. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "26+18\" Escobillas delanteras para BMW 5 Series 7 Series 2016. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -61479,7 +61479,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero sin marco para BMW Serie 5 Serie 7 2016",
+        "Aplicación": "26+18\" Escobillas delanteras para BMW 5 Series 7 Series 2016",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -61489,11 +61489,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители бескаркасные для BMW 5 серии 7 серии 2016",
+      "name": "Щётки стеклоочистителя передние для BMW 5 Series 7 Series",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители бескаркасные для BMW 5 серии 7 серии 2016. Оптовая специальная щетка-дворник",
+      "longDesc": "Щётки стеклоочистителя передние для BMW 5 Series 7 Series. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -61533,7 +61533,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители бескаркасные для BMW 5 серии 7 серии 2016",
+        "Применяемость": "Щётки стеклоочистителя передние для BMW 5 Series 7 Series",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -61543,11 +61543,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Essuie-glaces avant sans cadre pour BMW Série 5 Série 7 2016",
+      "name": "Balais d'essuie-glace avant pour BMW 5 Series 7 Series 2016",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "Accessoires externes de voiture en gros Essuie-glaces avant sans cadre pour BMW Série 5 Série 7 2016. Essuie-glace spécial vente en gros",
+      "longDesc": "Balais d'essuie-glace avant pour BMW 5 Series 7 Series 2016. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -61587,7 +61587,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Essuie-glaces avant sans cadre pour BMW Série 5 Série 7 2016",
+        "Application": "Balais d'essuie-glace avant pour BMW 5 Series 7 Series 2016",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -61597,11 +61597,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Außenzubehör Frontscheibenwischer rahmenlose Wischer für BMW 5er Reihe 7er Reihe 2016",
+      "name": "26+18\" Frontwischerblätter für BMW 5 Series 7 Series 2016",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "Großhandel Auto Außenzubehör Frontscheibenwischer rahmenlose Wischer für BMW 5er Reihe 7er Reihe 2016. Großhandel Sonderwischerblatt",
+      "longDesc": "26+18\" Frontwischerblätter für BMW 5 Series 7 Series 2016. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -61641,7 +61641,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Außenzubehör Frontscheibenwischer rahmenlose Wischer für BMW 5er Reihe 7er Reihe 2016",
+        "Fahrzeuganwendung": "26+18\" Frontwischerblätter für BMW 5 Series 7 Series 2016",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -61651,11 +61651,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件前挡风玻璃无骨雨刷片适用于宝马 5 系列 7 系列 2016",
+      "name": "26+18\" 宝马 5 Series 7 Series 2016 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "批发汽车外部配件前挡风玻璃无骨雨刷片适用于宝马 5 系列 7 系列 2016。批发专用雨刷片",
+      "longDesc": "26+18\" 宝马 5 Series 7 Series 2016 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -61695,7 +61695,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件前挡风玻璃无骨雨刷片适用于宝马 5 系列 7 系列 2016",
+        "适用车型": "26+18\" 宝马 5 Series 7 Series 2016 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -62533,11 +62533,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero para BMW E87 E88 120i 130i",
+      "name": "Escobillas delanteras para BMW E87 E88 120i 130i",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero para BMW E87 E88 120i 130i. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "Escobillas delanteras para BMW E87 E88 120i 130i. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -62577,7 +62577,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero para BMW E87 E88 120i 130i",
+        "Aplicación": "Escobillas delanteras para BMW E87 E88 120i 130i",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -62587,11 +62587,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители мягкие для BMW E87 E88 120i 130i",
+      "name": "Щётки стеклоочистителя передние для BMW E87 E88 120i 130i",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители мягкие для BMW E87 E88 120i 130i. Оптовая специальная щетка-дворник",
+      "longDesc": "Щётки стеклоочистителя передние для BMW E87 E88 120i 130i. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -62631,7 +62631,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители мягкие для BMW E87 E88 120i 130i",
+        "Применяемость": "Щётки стеклоочистителя передние для BMW E87 E88 120i 130i",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -62641,11 +62641,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires extérieurs de voiture en gros Balais d'essuie-glace avant souples pour BMW E87 E88 120i 130i",
+      "name": "Balais d'essuie-glace avant pour BMW E87 E88 120i 130i",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "Accessoires extérieurs de voiture en gros Balais d'essuie-glace avant souples pour BMW E87 E88 120i 130i. Essuie-glace spécial vente en gros",
+      "longDesc": "Balais d'essuie-glace avant pour BMW E87 E88 120i 130i. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -62685,7 +62685,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires extérieurs de voiture en gros Balais d'essuie-glace avant souples pour BMW E87 E88 120i 130i",
+        "Application": "Balais d'essuie-glace avant pour BMW E87 E88 120i 130i",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -62695,11 +62695,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Außen Zubehör Frontscheibe Weiche Wischerblätter für BMW E87 E88 120i 130i",
+      "name": "Frontwischerblätter für BMW E87 E88 120i 130i",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "Großhandel Auto Außen Zubehör Frontscheibe Weiche Wischerblätter für BMW E87 E88 120i 130i. Großhandel Sonderwischerblatt",
+      "longDesc": "Frontwischerblätter für BMW E87 E88 120i 130i. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -62739,7 +62739,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Außen Zubehör Frontscheibe Weiche Wischerblätter für BMW E87 E88 120i 130i",
+        "Fahrzeuganwendung": "Frontwischerblätter für BMW E87 E88 120i 130i",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -62749,11 +62749,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件前挡风玻璃软雨刷片适用于宝马E87 E88 120i 130i",
+      "name": "宝马 E87 E88 120i 130i 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "批发汽车外部配件前挡风玻璃软雨刷片适用于宝马E87 E88 120i 130i。批发专用雨刷片",
+      "longDesc": "宝马 E87 E88 120i 130i 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -62793,7 +62793,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件前挡风玻璃软雨刷片适用于宝马E87 E88 120i 130i",
+        "适用车型": "宝马 E87 E88 120i 130i 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -63082,11 +63082,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero Limpiaparabrisas especiales para automóviles BENZ CL CLASE S CLA",
+      "name": "Escobillas delanteras para Mercedes-Benz CL Class S CLA",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero Limpiaparabrisas especiales para automóviles BENZ CL CLASE S CLA. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "Escobillas delanteras para Mercedes-Benz CL Class S CLA. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -63126,7 +63126,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero Limpiaparabrisas especiales para automóviles BENZ CL CLASE S CLA",
+        "Aplicación": "Escobillas delanteras para Mercedes-Benz CL Class S CLA",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -63136,11 +63136,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители специальные для автомобиля BENZ CL CLASS S CLA",
+      "name": "27+27\" Передние щётки для Mercedes-Benz CL Class S CLA",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители специальные для автомобиля BENZ CL CLASS S CLA. Оптовая специальная щетка-дворник",
+      "longDesc": "27+27\" Передние щётки для Mercedes-Benz CL Class S CLA. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -63180,7 +63180,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители специальные для автомобиля BENZ CL CLASS S CLA",
+        "Применяемость": "27+27\" Передние щётки для Mercedes-Benz CL Class S CLA",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -63190,11 +63190,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires extérieurs de voiture en gros Balais d'essuie-glace avant spéciaux pour voiture BENZ CL CLASS S CLA",
+      "name": "27+27\" Balais avant pour Mercedes-Benz CL Class S CLA",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "Accessoires extérieurs de voiture en gros Balais d'essuie-glace avant spéciaux pour voiture BENZ CL CLASS S CLA. Essuie-glace spécial vente en gros",
+      "longDesc": "27+27\" Balais avant pour Mercedes-Benz CL Class S CLA. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -63234,7 +63234,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires extérieurs de voiture en gros Balais d'essuie-glace avant spéciaux pour voiture BENZ CL CLASS S CLA",
+        "Application": "27+27\" Balais avant pour Mercedes-Benz CL Class S CLA",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -63244,11 +63244,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Außen Zubehör Frontscheibe Spezielle Wischerblätter für Auto BENZ CL CLASS S CLA",
+      "name": "27+27\" Frontwischerblätter für Mercedes-Benz CL Class S CLA",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "Großhandel Auto Außen Zubehör Frontscheibe Spezielle Wischerblätter für Auto BENZ CL CLASS S CLA. Großhandel Sonderwischerblatt",
+      "longDesc": "27+27\" Frontwischerblätter für Mercedes-Benz CL Class S CLA. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -63288,7 +63288,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Außen Zubehör Frontscheibe Spezielle Wischerblätter für Auto BENZ CL CLASS S CLA",
+        "Fahrzeuganwendung": "27+27\" Frontwischerblätter für Mercedes-Benz CL Class S CLA",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -63298,11 +63298,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件前挡风玻璃专用雨刷片适用于奔驰CL级 S级 CLA",
+      "name": "27+27\" 奔驰 CL Class S CLA 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "批发汽车外部配件前挡风玻璃专用雨刷片适用于奔驰CL级 S级 CLA。批发专用雨刷片",
+      "longDesc": "27+27\" 奔驰 CL Class S CLA 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -63342,7 +63342,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件前挡风玻璃专用雨刷片适用于奔驰CL级 S级 CLA",
+        "适用车型": "27+27\" 奔驰 CL Class S CLA 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -63356,11 +63356,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero para Land Rover Range Rover 2003-2012",
+      "name": "Escobillas delanteras con marco para Land Rover Range Rover",
 
       "desc": "LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
-      "longDesc": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero para Land Rover Range Rover 2003-2012. LELION escobilla limpiaparabrisas sepcial AL por mayor",
+      "longDesc": "Escobillas delanteras con marco para Land Rover Range Rover. LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
       "specs": [
 
@@ -63400,7 +63400,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero para Land Rover Range Rover 2003-2012",
+        "Aplicación": "Escobillas delanteras con marco para Land Rover Range Rover",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -63410,11 +63410,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители для Land Rover Range Rover 2003-2012",
+      "name": "Каркасные передние щётки для Land Rover Range Rover",
 
       "desc": "Специальная оптовая щетка LELION",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители для Land Rover Range Rover 2003-2012. Специальная оптовая щетка LELION",
+      "longDesc": "Каркасные передние щётки для Land Rover Range Rover. Специальная оптовая щетка LELION",
 
       "specs": [
 
@@ -63454,7 +63454,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров Передние стеклоочистители для Land Rover Range Rover 2003-2012",
+        "Применяемость": "Каркасные передние щётки для Land Rover Range Rover",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -63464,11 +63464,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires extérieurs de voiture en gros Balai d'essuie-glace avant pour Land Rover Range Rover 2003-2012",
+      "name": "Balais avant à armature pour Land Rover Range Rover",
 
       "desc": "LELION lame d'essuie-glace spéciale en gros",
 
-      "longDesc": "Accessoires extérieurs de voiture en gros Balai d'essuie-glace avant pour Land Rover Range Rover 2003-2012. LELION lame d'essuie-glace spéciale en gros",
+      "longDesc": "Balais avant à armature pour Land Rover Range Rover. LELION lame d'essuie-glace spéciale en gros",
 
       "specs": [
 
@@ -63508,7 +63508,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires extérieurs de voiture en gros Balai d'essuie-glace avant pour Land Rover Range Rover 2003-2012",
+        "Application": "Balais avant à armature pour Land Rover Range Rover",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -63518,11 +63518,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Außen Zubehör Frontscheibe Wischerblatt für Land Rover Range Rover 2003-2012",
+      "name": "Rahmenwischerblätter vorn für Land Rover Range Rover",
 
       "desc": "LELION Großhandel Spezial-Wischerblatt",
 
-      "longDesc": "Großhandel Auto Außen Zubehör Frontscheibe Wischerblatt für Land Rover Range Rover 2003-2012. LELION Großhandel Spezial-Wischerblatt",
+      "longDesc": "Rahmenwischerblätter vorn für Land Rover Range Rover. LELION Großhandel Spezial-Wischerblatt",
 
       "specs": [
 
@@ -63562,7 +63562,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Außen Zubehör Frontscheibe Wischerblatt für Land Rover Range Rover 2003-2012",
+        "Fahrzeuganwendung": "Rahmenwischerblätter vorn für Land Rover Range Rover",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -63572,11 +63572,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件前挡风玻璃雨刷片适用于路虎揽胜 2003-2012",
+      "name": "26+26\" 路虎 Range Rover 2003-2012 有骨前雨刮片",
 
       "desc": "LELION批发特价雨刷",
 
-      "longDesc": "批发汽车外部配件前挡风玻璃雨刷片适用于路虎揽胜 2003-2012。LELION批发特价雨刷",
+      "longDesc": "26+26\" 路虎 Range Rover 2003-2012 有骨前雨刮片。LELION批发特价雨刷",
 
       "specs": [
 
@@ -63616,7 +63616,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件前挡风玻璃雨刷片适用于路虎揽胜 2003-2012",
+        "适用车型": "26+26\" 路虎 Range Rover 2003-2012 有骨前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -65277,11 +65277,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero para Land Rover Range Rover Evoque",
+      "name": "Escobillas delanteras para Land Rover Range Rover Evoque",
 
       "desc": "escobilla de limpiaparabrisas",
 
-      "longDesc": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero para Land Rover Range Rover Evoque. escobilla de limpiaparabrisas",
+      "longDesc": "Escobillas delanteras para Land Rover Range Rover Evoque. escobilla de limpiaparabrisas",
 
       "specs": [
 
@@ -65321,7 +65321,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero para Land Rover Range Rover Evoque",
+        "Aplicación": "Escobillas delanteras para Land Rover Range Rover Evoque",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -65331,11 +65331,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров передние щетки стеклоочистителя для Land Rover Range Rover Evoque",
+      "name": "Передние щётки для Land Rover Range Rover Evoque",
 
       "desc": "специальная щетка дворника",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров передние щетки стеклоочистителя для Land Rover Range Rover Evoque. специальная щетка дворника",
+      "longDesc": "Передние щётки для Land Rover Range Rover Evoque. специальная щетка дворника",
 
       "specs": [
 
@@ -65375,7 +65375,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров передние щетки стеклоочистителя для Land Rover Range Rover Evoque",
+        "Применяемость": "Передние щётки для Land Rover Range Rover Evoque",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -65385,11 +65385,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes pour voitures en gros Balais d'essuie-glace avant pour Land Rover Range Rover Evoque",
+      "name": "Balais avant pour Land Rover Range Rover Evoque",
 
       "desc": "Lame d'essuie-glace spéciale",
 
-      "longDesc": "Accessoires externes pour voitures en gros Balais d'essuie-glace avant pour Land Rover Range Rover Evoque. Lame d'essuie-glace spéciale",
+      "longDesc": "Balais avant pour Land Rover Range Rover Evoque. Lame d'essuie-glace spéciale",
 
       "specs": [
 
@@ -65429,7 +65429,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes pour voitures en gros Balais d'essuie-glace avant pour Land Rover Range Rover Evoque",
+        "Application": "Balais avant pour Land Rover Range Rover Evoque",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -65439,11 +65439,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Exterieur Zubehör Frontscheibenwischerblätter für Land Rover Range Rover Evoque",
+      "name": "Frontwischerblätter für Land Rover Range Rover Evoque",
 
       "desc": "Spezial-Wischerblatt",
 
-      "longDesc": "Großhandel Auto Exterieur Zubehör Frontscheibenwischerblätter für Land Rover Range Rover Evoque. Spezial-Wischerblatt",
+      "longDesc": "Frontwischerblätter für Land Rover Range Rover Evoque. Spezial-Wischerblatt",
 
       "specs": [
 
@@ -65483,7 +65483,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Exterieur Zubehör Frontscheibenwischerblätter für Land Rover Range Rover Evoque",
+        "Fahrzeuganwendung": "Frontwischerblätter für Land Rover Range Rover Evoque",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -65493,11 +65493,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件前挡风玻璃雨刷片，适用于路虎揽胜极光",
+      "name": "路虎 Range Rover Evoque 前雨刮片",
 
       "desc": "特价雨刷",
 
-      "longDesc": "批发汽车外部配件前挡风玻璃雨刷片，适用于路虎揽胜极光。特价雨刷",
+      "longDesc": "路虎 Range Rover Evoque 前雨刮片。特价雨刷",
 
       "specs": [
 
@@ -65537,7 +65537,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件前挡风玻璃雨刷片，适用于路虎揽胜极光",
+        "适用车型": "路虎 Range Rover Evoque 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -65825,11 +65825,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero para Renault Grand Scenic II 2006-20",
+      "name": "24+18\" Escobillas delanteras para Renault Grand Scenic II",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero para Renault Grand Scenic II 2006-20. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "24+18\" Escobillas delanteras para Renault Grand Scenic II. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -65869,7 +65869,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Accesorios externos para automóviles al por mayor Limpiaparabrisas delantero para Renault Grand Scenic II 2006-20",
+        "Aplicación": "24+18\" Escobillas delanteras para Renault Grand Scenic II",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -65879,11 +65879,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа автомобильных внешних аксессуаров передние щетки стеклоочистителя для Renault Grand Scenic II 2006-20",
+      "name": "Щётки стеклоочистителя передние для Renault Grand Scenic II",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "Оптовая продажа автомобильных внешних аксессуаров передние щетки стеклоочистителя для Renault Grand Scenic II 2006-20. Оптовая специальная щетка-дворник",
+      "longDesc": "Щётки стеклоочистителя передние для Renault Grand Scenic II. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -65923,7 +65923,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа автомобильных внешних аксессуаров передние щетки стеклоочистителя для Renault Grand Scenic II 2006-20",
+        "Применяемость": "Щётки стеклоочистителя передние для Renault Grand Scenic II",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -65933,11 +65933,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes pour voitures en gros Balais d'essuie-glace avant pour Renault Grand Scenic II 2006-20",
+      "name": "Balais d'essuie-glace avant pour Renault Grand Scenic II",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "Accessoires externes pour voitures en gros Balais d'essuie-glace avant pour Renault Grand Scenic II 2006-20. Essuie-glace spécial vente en gros",
+      "longDesc": "Balais d'essuie-glace avant pour Renault Grand Scenic II. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -65977,7 +65977,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes pour voitures en gros Balais d'essuie-glace avant pour Renault Grand Scenic II 2006-20",
+        "Application": "Balais d'essuie-glace avant pour Renault Grand Scenic II",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -65987,11 +65987,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Exterieur Zubehör Frontscheibenwischerblätter für Renault Grand Scenic II 2006-20",
+      "name": "24+18\" Frontwischerblätter für Renault Grand Scenic II",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "Großhandel Auto Exterieur Zubehör Frontscheibenwischerblätter für Renault Grand Scenic II 2006-20. Großhandel Sonderwischerblatt",
+      "longDesc": "24+18\" Frontwischerblätter für Renault Grand Scenic II. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -66031,7 +66031,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Exterieur Zubehör Frontscheibenwischerblätter für Renault Grand Scenic II 2006-20",
+        "Fahrzeuganwendung": "24+18\" Frontwischerblätter für Renault Grand Scenic II",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -66041,11 +66041,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件前挡风玻璃雨刷片，适用于雷诺大景 II 2006-20",
+      "name": "24+18\" 雷诺 Grand Scenic II 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "批发汽车外部配件前挡风玻璃雨刷片，适用于雷诺大景 II 2006-20。批发专用雨刷片",
+      "longDesc": "24+18\" 雷诺 Grand Scenic II 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -66085,7 +66085,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件前挡风玻璃雨刷片，适用于雷诺大景 II 2006-20",
+        "适用车型": "24+18\" 雷诺 Grand Scenic II 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -67743,11 +67743,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero para Viano ML350 ML300 R300 R350 R50",
+      "name": "28+21\" Escobillas para Mercedes-Benz Viano ML350 R300 R350",
 
       "desc": "LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero para Viano ML350 ML300 R300 R350 R50. LELION escobilla limpiaparabrisas sepcial AL por mayor",
+      "longDesc": "28+21\" Escobillas para Mercedes-Benz Viano ML350 R300 R350. LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
       "specs": [
 
@@ -67787,7 +67787,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas delantero para Viano ML350 ML300 R300 R350 R50",
+        "Aplicación": "28+21\" Escobillas para Mercedes-Benz Viano ML350 R300 R350",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -67797,11 +67797,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров: передние щетки стеклоочистителя для Viano ML350 ML300 R300 R350 R50",
+      "name": "Передние щётки для Mercedes-Benz Viano ML350 R300 R350",
 
       "desc": "Специальная оптовая щетка LELION",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров: передние щетки стеклоочистителя для Viano ML350 ML300 R300 R350 R50. Специальная оптовая щетка LELION",
+      "longDesc": "Передние щётки для Mercedes-Benz Viano ML350 R300 R350. Специальная оптовая щетка LELION",
 
       "specs": [
 
@@ -67841,7 +67841,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров: передние щетки стеклоочистителя для Viano ML350 ML300 R300 R350 R50",
+        "Применяемость": "Передние щётки для Mercedes-Benz Viano ML350 R300 R350",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -67851,11 +67851,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes pour voitures en gros Balais d'essuie-glace avant pour Viano ML350 ML300 R300 R350 R50",
+      "name": "28+21\" Balais avant pour Mercedes-Benz Viano ML350 R300 R350",
 
       "desc": "LELION lame d'essuie-glace spéciale en gros",
 
-      "longDesc": "Accessoires externes pour voitures en gros Balais d'essuie-glace avant pour Viano ML350 ML300 R300 R350 R50. LELION lame d'essuie-glace spéciale en gros",
+      "longDesc": "28+21\" Balais avant pour Mercedes-Benz Viano ML350 R300 R350. LELION lame d'essuie-glace spéciale en gros",
 
       "specs": [
 
@@ -67895,7 +67895,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes pour voitures en gros Balais d'essuie-glace avant pour Viano ML350 ML300 R300 R350 R50",
+        "Application": "28+21\" Balais avant pour Mercedes-Benz Viano ML350 R300 R350",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -67905,11 +67905,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Exterieur Zubehör Frontscheibenwischerblätter für Viano ML350 ML300 R300 R350 R50",
+      "name": "Frontwischerblätter für Mercedes-Benz Viano ML350 R300 R350",
 
       "desc": "LELION Großhandel Spezial-Wischerblatt",
 
-      "longDesc": "Großhandel Auto Exterieur Zubehör Frontscheibenwischerblätter für Viano ML350 ML300 R300 R350 R50. LELION Großhandel Spezial-Wischerblatt",
+      "longDesc": "Frontwischerblätter für Mercedes-Benz Viano ML350 R300 R350. LELION Großhandel Spezial-Wischerblatt",
 
       "specs": [
 
@@ -67949,7 +67949,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Exterieur Zubehör Frontscheibenwischerblätter für Viano ML350 ML300 R300 R350 R50",
+        "Fahrzeuganwendung": "Frontwischerblätter für Mercedes-Benz Viano ML350 R300 R350",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -67959,11 +67959,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件前挡风玻璃雨刷片，适用于Viano ML350 ML300 R300 R350 R50",
+      "name": "28+21\" 奔驰 Viano ML350 R300 R350 前雨刮片",
 
       "desc": "LELION批发特价雨刷",
 
-      "longDesc": "批发汽车外部配件前挡风玻璃雨刷片，适用于Viano ML350 ML300 R300 R350 R50。LELION批发特价雨刷",
+      "longDesc": "28+21\" 奔驰 Viano ML350 R300 R350 前雨刮片。LELION批发特价雨刷",
 
       "specs": [
 
@@ -68003,7 +68003,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件前挡风玻璃雨刷片，适用于Viano ML350 ML300 R300 R350 R50",
+        "适用车型": "28+21\" 奔驰 Viano ML350 R300 R350 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -68841,11 +68841,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Brazo de goma del limpiaparabrisas trasero Brazo de la hoja para PEUGEOT 107 2005",
+      "name": "Juego de escobilla y brazo trasero para Peugeot 107 2005",
 
       "desc": "Brazo de la escobilla del limpiaparabrisas trasero PEUGEOT 107",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Brazo de goma del limpiaparabrisas trasero Brazo de la hoja para PEUGEOT 107 2005. Brazo de la escobilla del limpiaparabrisas trasero PEUGEOT 107",
+      "longDesc": "Juego de escobilla y brazo trasero para Peugeot 107 2005. Brazo de la escobilla del limpiaparabrisas trasero PEUGEOT 107",
 
       "specs": [
 
@@ -68885,7 +68885,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Brazo de goma del limpiaparabrisas trasero Brazo de la hoja para PEUGEOT 107 2005",
+        "Aplicación": "Juego de escobilla y brazo trasero para Peugeot 107 2005",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -68895,11 +68895,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров: задний резиновый щеточный рычаг стеклоочистителя для PEUGEOT 107 2005",
+      "name": "Комплект задней щётки с рычагом для Peugeot 107 2005",
 
       "desc": "Задний рычаг дворника PEUGEOT 107",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров: задний резиновый щеточный рычаг стеклоочистителя для PEUGEOT 107 2005. Задний рычаг дворника PEUGEOT 107",
+      "longDesc": "Комплект задней щётки с рычагом для Peugeot 107 2005. Задний рычаг дворника PEUGEOT 107",
 
       "specs": [
 
@@ -68939,7 +68939,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров: задний резиновый щеточный рычаг стеклоочистителя для PEUGEOT 107 2005",
+        "Применяемость": "Комплект задней щётки с рычагом для Peugeot 107 2005",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -68949,11 +68949,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Bras et lame d'essuie-glace en caoutchouc pour lunette arrière pour PEUGEOT 107 2005",
+      "name": "Kit balai et bras arrière pour Peugeot 107 2005",
 
       "desc": "Bras d'essuie-glace arrière PEUGEOT 107",
 
-      "longDesc": "Accessoires externes de voiture en gros Bras et lame d'essuie-glace en caoutchouc pour lunette arrière pour PEUGEOT 107 2005. Bras d'essuie-glace arrière PEUGEOT 107",
+      "longDesc": "Kit balai et bras arrière pour Peugeot 107 2005. Bras d'essuie-glace arrière PEUGEOT 107",
 
       "specs": [
 
@@ -68993,7 +68993,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Bras et lame d'essuie-glace en caoutchouc pour lunette arrière pour PEUGEOT 107 2005",
+        "Application": "Kit balai et bras arrière pour Peugeot 107 2005",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -69003,11 +69003,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Externes Zubehör Heckscheiben Gummiwischerarm Blattarm für PEUGEOT 107 2005",
+      "name": "Heckwischer-Set mit Arm für Peugeot 107 2005",
 
       "desc": "PEUGEOT 107 Heckwischerarm",
 
-      "longDesc": "Großhandel Auto Externes Zubehör Heckscheiben Gummiwischerarm Blattarm für PEUGEOT 107 2005. PEUGEOT 107 Heckwischerarm",
+      "longDesc": "Heckwischer-Set mit Arm für Peugeot 107 2005. PEUGEOT 107 Heckwischerarm",
 
       "specs": [
 
@@ -69047,7 +69047,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Externes Zubehör Heckscheiben Gummiwischerarm Blattarm für PEUGEOT 107 2005",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Peugeot 107 2005",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -69057,11 +69057,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 后挡风玻璃橡胶雨刷臂 刮水器臂 适用于标致 107 2005",
+      "name": "标致 107 2005 后雨刮片及臂套装",
 
       "desc": "标致107后雨刷臂",
 
-      "longDesc": "批发汽车外部配件 后挡风玻璃橡胶雨刷臂 刮水器臂 适用于标致 107 2005。标致107后雨刷臂",
+      "longDesc": "标致 107 2005 后雨刮片及臂套装。标致107后雨刷臂",
 
       "specs": [
 
@@ -69101,7 +69101,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 后挡风玻璃橡胶雨刷臂 刮水器臂 适用于标致 107 2005",
+        "适用车型": "标致 107 2005 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -69115,11 +69115,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Accesorios externos para automóviles al por mayor Brazo y hoja del limpiaparabrisas trasero para GMC ACADIA 2007-2012",
+      "name": "Juego de escobilla y brazo trasero para GMC Acadia 2007-2012",
 
       "desc": "Brazo de la escobilla del limpiaparabrisas trasero GMC Acadia",
 
-      "longDesc": "Accesorios externos para automóviles al por mayor Brazo y hoja del limpiaparabrisas trasero para GMC ACADIA 2007-2012. Brazo de la escobilla del limpiaparabrisas trasero GMC Acadia",
+      "longDesc": "Juego de escobilla y brazo trasero para GMC Acadia 2007-2012. Brazo de la escobilla del limpiaparabrisas trasero GMC Acadia",
 
       "specs": [
 
@@ -69159,7 +69159,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Accesorios externos para automóviles al por mayor Brazo y hoja del limpiaparabrisas trasero para GMC ACADIA 2007-2012",
+        "Aplicación": "Juego de escobilla y brazo trasero para GMC Acadia 2007-2012",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -69169,11 +69169,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров: задний рычаг и щетка стеклоочистителя для GMC ACADIA 2007-2012",
+      "name": "Комплект задней щётки с рычагом для GMC Acadia 2007-2012",
 
       "desc": "Задний рычаг дворника GMC Acadia",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров: задний рычаг и щетка стеклоочистителя для GMC ACADIA 2007-2012. Задний рычаг дворника GMC Acadia",
+      "longDesc": "Комплект задней щётки с рычагом для GMC Acadia 2007-2012. Задний рычаг дворника GMC Acadia",
 
       "specs": [
 
@@ -69213,7 +69213,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров: задний рычаг и щетка стеклоочистителя для GMC ACADIA 2007-2012",
+        "Применяемость": "Комплект задней щётки с рычагом для GMC Acadia 2007-2012",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -69223,11 +69223,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Bras et lame d'essuie-glace pour lunette arrière pour GMC ACADIA 2007-2012",
+      "name": "Kit balai et bras arrière pour GMC Acadia 2007-2012",
 
       "desc": "Bras d'essuie-glace arrière GMC Acadia",
 
-      "longDesc": "Accessoires externes de voiture en gros Bras et lame d'essuie-glace pour lunette arrière pour GMC ACADIA 2007-2012. Bras d'essuie-glace arrière GMC Acadia",
+      "longDesc": "Kit balai et bras arrière pour GMC Acadia 2007-2012. Bras d'essuie-glace arrière GMC Acadia",
 
       "specs": [
 
@@ -69267,7 +69267,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Bras et lame d'essuie-glace pour lunette arrière pour GMC ACADIA 2007-2012",
+        "Application": "Kit balai et bras arrière pour GMC Acadia 2007-2012",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -69277,11 +69277,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Externes Zubehör Heckscheiben Wischerarm und Blatt für GMC ACADIA 2007-2012",
+      "name": "Heckwischer-Set mit Arm für GMC Acadia 2007-2012",
 
       "desc": "GMC Acadia Heckwischerarm",
 
-      "longDesc": "Großhandel Auto Externes Zubehör Heckscheiben Wischerarm und Blatt für GMC ACADIA 2007-2012. GMC Acadia Heckwischerarm",
+      "longDesc": "Heckwischer-Set mit Arm für GMC Acadia 2007-2012. GMC Acadia Heckwischerarm",
 
       "specs": [
 
@@ -69321,7 +69321,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Externes Zubehör Heckscheiben Wischerarm und Blatt für GMC ACADIA 2007-2012",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für GMC Acadia 2007-2012",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -69331,11 +69331,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 后挡风玻璃雨刷臂和刮水器臂 适用于GMC ACADIA 2007-2012",
+      "name": "GMC Acadia 2007-2012 后雨刮片及臂套装",
 
       "desc": "GMC Acadia后雨刷臂",
 
-      "longDesc": "批发汽车外部配件 后挡风玻璃雨刷臂和刮水器臂 适用于GMC ACADIA 2007-2012。GMC Acadia后雨刷臂",
+      "longDesc": "GMC Acadia 2007-2012 后雨刮片及臂套装。GMC Acadia后雨刷臂",
 
       "specs": [
 
@@ -69375,7 +69375,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 后挡风玻璃雨刷臂和刮水器臂 适用于GMC ACADIA 2007-2012",
+        "适用车型": "GMC Acadia 2007-2012 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -69389,11 +69389,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Combinación de brazo de limpiaparabrisas trasero para JEEP Grand Cherokee 201",
+      "name": "Juego de brazo y escobilla trasero Jeep Grand Cherokee",
 
       "desc": "Brazo de la hoja del limpiaparabrisas trasero JEEP Grand Cherokee",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Combinación de brazo de limpiaparabrisas trasero para JEEP Grand Cherokee 201. Brazo de la hoja del limpiaparabrisas trasero JEEP Grand Cherokee",
+      "longDesc": "Juego de brazo y escobilla trasero Jeep Grand Cherokee. Brazo de la hoja del limpiaparabrisas trasero JEEP Grand Cherokee",
 
       "specs": [
 
@@ -69433,7 +69433,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Combinación de brazo de limpiaparabrisas trasero para JEEP Grand Cherokee 201",
+        "Aplicación": "Juego de brazo y escobilla trasero Jeep Grand Cherokee",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -69443,11 +69443,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров: комбинация заднего рычага стеклоочистителя для JEEP Grand Cherokee 201",
+      "name": "Комплект заднего рычага и щётки Jeep Grand Cherokee",
 
       "desc": "Задний рычаг дворника JEEP Grand Cherokee",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров: комбинация заднего рычага стеклоочистителя для JEEP Grand Cherokee 201. Задний рычаг дворника JEEP Grand Cherokee",
+      "longDesc": "Комплект заднего рычага и щётки Jeep Grand Cherokee. Задний рычаг дворника JEEP Grand Cherokee",
 
       "specs": [
 
@@ -69487,7 +69487,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров: комбинация заднего рычага стеклоочистителя для JEEP Grand Cherokee 201",
+        "Применяемость": "Комплект заднего рычага и щётки Jeep Grand Cherokee",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -69497,11 +69497,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Combinaison bras d'essuie-glace pour lunette arrière pour JEEP Grand Cherokee 201",
+      "name": "Kit bras et balai arrière Jeep Grand Cherokee",
 
       "desc": "Bras d'essuie-glace arrière JEEP Grand Cherokee",
 
-      "longDesc": "Accessoires externes de voiture en gros Combinaison bras d'essuie-glace pour lunette arrière pour JEEP Grand Cherokee 201. Bras d'essuie-glace arrière JEEP Grand Cherokee",
+      "longDesc": "Kit bras et balai arrière Jeep Grand Cherokee. Bras d'essuie-glace arrière JEEP Grand Cherokee",
 
       "specs": [
 
@@ -69541,7 +69541,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Combinaison bras d'essuie-glace pour lunette arrière pour JEEP Grand Cherokee 201",
+        "Application": "Kit bras et balai arrière Jeep Grand Cherokee",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -69551,11 +69551,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Externes Zubehör Heckscheiben Wischerarm-Kombination für JEEP Grand Cherokee 201",
+      "name": "Heckwischer-Arm-Set Jeep Grand Cherokee",
 
       "desc": "JEEP Grand Cherokee Heckwischerarm",
 
-      "longDesc": "Großhandel Auto Externes Zubehör Heckscheiben Wischerarm-Kombination für JEEP Grand Cherokee 201. JEEP Grand Cherokee Heckwischerarm",
+      "longDesc": "Heckwischer-Arm-Set Jeep Grand Cherokee. JEEP Grand Cherokee Heckwischerarm",
 
       "specs": [
 
@@ -69595,7 +69595,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Externes Zubehör Heckscheiben Wischerarm-Kombination für JEEP Grand Cherokee 201",
+        "Fahrzeuganwendung": "Heckwischer-Arm-Set Jeep Grand Cherokee",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -69605,11 +69605,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 后挡风玻璃雨刷臂组合 适用于JEEP 大切诺基 201",
+      "name": "吉普大切诺基 后雨刮臂及刮片套装",
 
       "desc": "JEEP大切诺基后雨刷臂",
 
-      "longDesc": "批发汽车外部配件 后挡风玻璃雨刷臂组合 适用于JEEP 大切诺基 201。JEEP大切诺基后雨刷臂",
+      "longDesc": "吉普大切诺基 后雨刮臂及刮片套装。JEEP大切诺基后雨刷臂",
 
       "specs": [
 
@@ -69649,7 +69649,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 后挡风玻璃雨刷臂组合 适用于JEEP 大切诺基 201",
+        "适用车型": "吉普大切诺基 后雨刮臂及刮片套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -69937,11 +69937,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para CADILLAC ESCALADE 2007-2013",
+      "name": "Juego de escobilla y brazo trasero para Cadillac Escalade",
 
       "desc": "Brazo de la escobilla del limpiaparabrisas trasero CADILLAC ESCALADE",
 
-      "longDesc": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para CADILLAC ESCALADE 2007-2013. Brazo de la escobilla del limpiaparabrisas trasero CADILLAC ESCALADE",
+      "longDesc": "Juego de escobilla y brazo trasero para Cadillac Escalade. Brazo de la escobilla del limpiaparabrisas trasero CADILLAC ESCALADE",
 
       "specs": [
 
@@ -69981,7 +69981,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para CADILLAC ESCALADE 2007-2013",
+        "Aplicación": "Juego de escobilla y brazo trasero para Cadillac Escalade",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -69991,11 +69991,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров: задний рычаг и щетка стеклоочистителя для CADILLAC ESCALADE 2007-2013",
+      "name": "Комплект задней щётки с рычагом для Cadillac Escalade",
 
       "desc": "Задний рычаг дворника CADILLAC ESCALADE",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров: задний рычаг и щетка стеклоочистителя для CADILLAC ESCALADE 2007-2013. Задний рычаг дворника CADILLAC ESCALADE",
+      "longDesc": "Комплект задней щётки с рычагом для Cadillac Escalade. Задний рычаг дворника CADILLAC ESCALADE",
 
       "specs": [
 
@@ -70035,7 +70035,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров: задний рычаг и щетка стеклоочистителя для CADILLAC ESCALADE 2007-2013",
+        "Применяемость": "Комплект задней щётки с рычагом для Cadillac Escalade",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -70045,11 +70045,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Bras et lame d'essuie-glace pour lunette arrière pour CADILLAC ESCALADE 2007-2013",
+      "name": "Kit balai et bras arrière pour Cadillac Escalade 2007-2013",
 
       "desc": "Bras d'essuie-glace arrière CADILLAC ESCALADE",
 
-      "longDesc": "Accessoires externes de voiture en gros Bras et lame d'essuie-glace pour lunette arrière pour CADILLAC ESCALADE 2007-2013. Bras d'essuie-glace arrière CADILLAC ESCALADE",
+      "longDesc": "Kit balai et bras arrière pour Cadillac Escalade 2007-2013. Bras d'essuie-glace arrière CADILLAC ESCALADE",
 
       "specs": [
 
@@ -70089,7 +70089,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Bras et lame d'essuie-glace pour lunette arrière pour CADILLAC ESCALADE 2007-2013",
+        "Application": "Kit balai et bras arrière pour Cadillac Escalade 2007-2013",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -70099,11 +70099,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Externes Zubehör Heckscheiben Wischerblattarm für CADILLAC ESCALADE 2007-2013",
+      "name": "Heckwischer-Set mit Arm für Cadillac Escalade 2007-2013",
 
       "desc": "CADILLAC ESCALADE Heckwischerarm",
 
-      "longDesc": "Großhandel Auto Externes Zubehör Heckscheiben Wischerblattarm für CADILLAC ESCALADE 2007-2013. CADILLAC ESCALADE Heckwischerarm",
+      "longDesc": "Heckwischer-Set mit Arm für Cadillac Escalade 2007-2013. CADILLAC ESCALADE Heckwischerarm",
 
       "specs": [
 
@@ -70143,7 +70143,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Externes Zubehör Heckscheiben Wischerblattarm für CADILLAC ESCALADE 2007-2013",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Cadillac Escalade 2007-2013",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -70153,11 +70153,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 后挡风玻璃雨刷臂 适用于凯迪拉克 ESCALADE 2007-2013",
+      "name": "凯迪拉克 Escalade 2007-2013 后雨刮片及臂套装",
 
       "desc": "凯迪拉克凯雷德后雨刷臂",
 
-      "longDesc": "批发汽车外部配件 后挡风玻璃雨刷臂 适用于凯迪拉克 ESCALADE 2007-2013。凯迪拉克凯雷德后雨刷臂",
+      "longDesc": "凯迪拉克 Escalade 2007-2013 后雨刮片及臂套装。凯迪拉克凯雷德后雨刷臂",
 
       "specs": [
 
@@ -70197,7 +70197,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 后挡风玻璃雨刷臂 适用于凯迪拉克 ESCALADE 2007-2013",
+        "适用车型": "凯迪拉克 Escalade 2007-2013 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -70759,11 +70759,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Brazo de limpiaparabrisas trasero y hoja Para BRÚJULA JEEP 2017-2019",
+      "name": "Juego de escobilla y brazo trasero para Jeep Compass",
 
       "desc": "Brazo de la escobilla del limpiaparabrisas trasero del Jeep Compass",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Brazo de limpiaparabrisas trasero y hoja Para BRÚJULA JEEP 2017-2019. Brazo de la escobilla del limpiaparabrisas trasero del Jeep Compass",
+      "longDesc": "Juego de escobilla y brazo trasero para Jeep Compass. Brazo de la escobilla del limpiaparabrisas trasero del Jeep Compass",
 
       "specs": [
 
@@ -70803,7 +70803,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Brazo de limpiaparabrisas trasero y hoja Para BRÚJULA JEEP 2017-2019",
+        "Aplicación": "Juego de escobilla y brazo trasero para Jeep Compass",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -70813,11 +70813,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров: задний рычаг и щетка стеклоочистителя для JEEP COMPASS 2017-2019",
+      "name": "Комплект задней щётки с рычагом для Jeep Compass 2017-2019",
 
       "desc": "Задний рычаг дворника Jeep Compass",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров: задний рычаг и щетка стеклоочистителя для JEEP COMPASS 2017-2019. Задний рычаг дворника Jeep Compass",
+      "longDesc": "Комплект задней щётки с рычагом для Jeep Compass 2017-2019. Задний рычаг дворника Jeep Compass",
 
       "specs": [
 
@@ -70857,7 +70857,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров: задний рычаг и щетка стеклоочистителя для JEEP COMPASS 2017-2019",
+        "Применяемость": "Комплект задней щётки с рычагом для Jeep Compass 2017-2019",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -70867,11 +70867,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Bras et lame d'essuie-glace pour lunette arrière pour JEEP COMPASS 2017-2019",
+      "name": "Kit balai et bras arrière pour Jeep Compass 2017-2019",
 
       "desc": "Bras d'essuie-glace arrière Jeep Compass",
 
-      "longDesc": "Accessoires externes de voiture en gros Bras et lame d'essuie-glace pour lunette arrière pour JEEP COMPASS 2017-2019. Bras d'essuie-glace arrière Jeep Compass",
+      "longDesc": "Kit balai et bras arrière pour Jeep Compass 2017-2019. Bras d'essuie-glace arrière Jeep Compass",
 
       "specs": [
 
@@ -70911,7 +70911,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Bras et lame d'essuie-glace pour lunette arrière pour JEEP COMPASS 2017-2019",
+        "Application": "Kit balai et bras arrière pour Jeep Compass 2017-2019",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -70921,11 +70921,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Externes Zubehör Heckscheiben Wischerarm und Blatt für JEEP COMPASS 2017-2019",
+      "name": "Heckwischer-Set mit Arm für Jeep Compass 2017-2019",
 
       "desc": "Jeep Compass Heckwischerarm",
 
-      "longDesc": "Großhandel Auto Externes Zubehör Heckscheiben Wischerarm und Blatt für JEEP COMPASS 2017-2019. Jeep Compass Heckwischerarm",
+      "longDesc": "Heckwischer-Set mit Arm für Jeep Compass 2017-2019. Jeep Compass Heckwischerarm",
 
       "specs": [
 
@@ -70965,7 +70965,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Externes Zubehör Heckscheiben Wischerarm und Blatt für JEEP COMPASS 2017-2019",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Jeep Compass 2017-2019",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -70975,11 +70975,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 后挡风玻璃雨刷臂和刮水器臂 适用于JEEP COMPASS 2017-2019",
+      "name": "吉普 Compass 2017-2019 后雨刮片及臂套装",
 
       "desc": "Jeep指南针后雨刷臂",
 
-      "longDesc": "批发汽车外部配件 后挡风玻璃雨刷臂和刮水器臂 适用于JEEP COMPASS 2017-2019。Jeep指南针后雨刷臂",
+      "longDesc": "吉普 Compass 2017-2019 后雨刮片及臂套装。Jeep指南针后雨刷臂",
 
       "specs": [
 
@@ -71019,7 +71019,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 后挡风玻璃雨刷臂和刮水器臂 适用于JEEP COMPASS 2017-2019",
+        "适用车型": "吉普 Compass 2017-2019 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -71033,11 +71033,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Combinación de aspas del brazo del limpiaparabrisas trasero para TOYOTA YARIS 1999",
+      "name": "Juego de escobilla y brazo trasero para Toyota Yaris 1999",
 
       "desc": "Brazo de la escobilla del limpiaparabrisas trasero TOYOTA YARIS",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Combinación de aspas del brazo del limpiaparabrisas trasero para TOYOTA YARIS 1999. Brazo de la escobilla del limpiaparabrisas trasero TOYOTA YARIS",
+      "longDesc": "Juego de escobilla y brazo trasero para Toyota Yaris 1999. Brazo de la escobilla del limpiaparabrisas trasero TOYOTA YARIS",
 
       "specs": [
 
@@ -71077,7 +71077,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Combinación de aspas del brazo del limpiaparabrisas trasero para TOYOTA YARIS 1999",
+        "Aplicación": "Juego de escobilla y brazo trasero para Toyota Yaris 1999",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -71087,11 +71087,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров: комбинация заднего рычага и щетки стеклоочистителя для TOYOTA YARIS 1999",
+      "name": "Комплект задней щётки с рычагом для Toyota Yaris 1999",
 
       "desc": "Задний рычаг дворника TOYOTA YARIS",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров: комбинация заднего рычага и щетки стеклоочистителя для TOYOTA YARIS 1999. Задний рычаг дворника TOYOTA YARIS",
+      "longDesc": "Комплект задней щётки с рычагом для Toyota Yaris 1999. Задний рычаг дворника TOYOTA YARIS",
 
       "specs": [
 
@@ -71131,7 +71131,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров: комбинация заднего рычага и щетки стеклоочистителя для TOYOTA YARIS 1999",
+        "Применяемость": "Комплект задней щётки с рычагом для Toyota Yaris 1999",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -71141,11 +71141,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Combinaison bras et lame d'essuie-glace pour lunette arrière pour TOYOTA YARIS 1999",
+      "name": "Kit balai et bras arrière pour Toyota Yaris 1999",
 
       "desc": "Bras d'essuie-glace arrière TOYOTA YARIS",
 
-      "longDesc": "Accessoires externes de voiture en gros Combinaison bras et lame d'essuie-glace pour lunette arrière pour TOYOTA YARIS 1999. Bras d'essuie-glace arrière TOYOTA YARIS",
+      "longDesc": "Kit balai et bras arrière pour Toyota Yaris 1999. Bras d'essuie-glace arrière TOYOTA YARIS",
 
       "specs": [
 
@@ -71185,7 +71185,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Combinaison bras et lame d'essuie-glace pour lunette arrière pour TOYOTA YARIS 1999",
+        "Application": "Kit balai et bras arrière pour Toyota Yaris 1999",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -71195,11 +71195,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Externes Zubehör Heckscheiben Wischerarm-Blatt-Kombination für TOYOTA YARIS 1999",
+      "name": "Heckwischer-Set mit Arm für Toyota Yaris 1999",
 
       "desc": "TOYOTA YARIS Heckwischerarm",
 
-      "longDesc": "Großhandel Auto Externes Zubehör Heckscheiben Wischerarm-Blatt-Kombination für TOYOTA YARIS 1999. TOYOTA YARIS Heckwischerarm",
+      "longDesc": "Heckwischer-Set mit Arm für Toyota Yaris 1999. TOYOTA YARIS Heckwischerarm",
 
       "specs": [
 
@@ -71239,7 +71239,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Externes Zubehör Heckscheiben Wischerarm-Blatt-Kombination für TOYOTA YARIS 1999",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Toyota Yaris 1999",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -71249,11 +71249,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 后挡风玻璃雨刷臂组合 适用于丰田 YARIS 1999",
+      "name": "丰田 Yaris 1999 后雨刮片及臂套装",
 
       "desc": "丰田YARIS后雨刷臂",
 
-      "longDesc": "批发汽车外部配件 后挡风玻璃雨刷臂组合 适用于丰田 YARIS 1999。丰田YARIS后雨刷臂",
+      "longDesc": "丰田 Yaris 1999 后雨刮片及臂套装。丰田YARIS后雨刷臂",
 
       "specs": [
 
@@ -71293,7 +71293,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 后挡风玻璃雨刷臂组合 适用于丰田 YARIS 1999",
+        "适用车型": "丰田 Yaris 1999 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -71855,11 +71855,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor de accesorios externos para automóviles, limpiaparabrisas trasero y brazo para Toyota 4Runner 2003-2009",
+      "name": "Juego de escobilla y brazo trasero para Toyota 4Runner",
 
       "desc": "Brazo de la escobilla del limpiaparabrisas trasero Toyota 4Runner",
 
-      "longDesc": "Venta al por mayor de accesorios externos para automóviles, limpiaparabrisas trasero y brazo para Toyota 4Runner 2003-2009. Brazo de la escobilla del limpiaparabrisas trasero Toyota 4Runner",
+      "longDesc": "Juego de escobilla y brazo trasero para Toyota 4Runner. Brazo de la escobilla del limpiaparabrisas trasero Toyota 4Runner",
 
       "specs": [
 
@@ -71899,7 +71899,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor de accesorios externos para automóviles, limpiaparabrisas trasero y brazo para Toyota 4Runner 2003-2009",
+        "Aplicación": "Juego de escobilla y brazo trasero para Toyota 4Runner",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -71909,11 +71909,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров, задний щеточный механизм стеклоочистителя и рычаг для Toyota 4Runner 2003-2009",
+      "name": "Комплект задней щётки с рычагом для Toyota 4Runner 2003-2009",
 
       "desc": "Рычаг заднего стеклоочистителя Toyota 4Runner",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров, задний щеточный механизм стеклоочистителя и рычаг для Toyota 4Runner 2003-2009. Рычаг заднего стеклоочистителя Toyota 4Runner",
+      "longDesc": "Комплект задней щётки с рычагом для Toyota 4Runner 2003-2009. Рычаг заднего стеклоочистителя Toyota 4Runner",
 
       "specs": [
 
@@ -71953,7 +71953,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров, задний щеточный механизм стеклоочистителя и рычаг для Toyota 4Runner 2003-2009",
+        "Применяемость": "Комплект задней щётки с рычагом для Toyota 4Runner 2003-2009",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -71963,11 +71963,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Bras et lame d'essuie-glace pour lunette arrière pour Toyota 4Runner 2003-2009",
+      "name": "Kit balai et bras arrière pour Toyota 4Runner 2003-2009",
 
       "desc": "Bras d'essuie-glace arrière Toyota 4Runner",
 
-      "longDesc": "Accessoires externes de voiture en gros Bras et lame d'essuie-glace pour lunette arrière pour Toyota 4Runner 2003-2009. Bras d'essuie-glace arrière Toyota 4Runner",
+      "longDesc": "Kit balai et bras arrière pour Toyota 4Runner 2003-2009. Bras d'essuie-glace arrière Toyota 4Runner",
 
       "specs": [
 
@@ -72007,7 +72007,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Bras et lame d'essuie-glace pour lunette arrière pour Toyota 4Runner 2003-2009",
+        "Application": "Kit balai et bras arrière pour Toyota 4Runner 2003-2009",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -72017,11 +72017,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Externes Zubehör Heckscheiben Wischerblatt und Arm für Toyota 4Runner 2003-2009",
+      "name": "Heckwischer-Set mit Arm für Toyota 4Runner 2003-2009",
 
       "desc": "Toyota 4Runner Heckwischerarm",
 
-      "longDesc": "Großhandel Auto Externes Zubehör Heckscheiben Wischerblatt und Arm für Toyota 4Runner 2003-2009. Toyota 4Runner Heckwischerarm",
+      "longDesc": "Heckwischer-Set mit Arm für Toyota 4Runner 2003-2009. Toyota 4Runner Heckwischerarm",
 
       "specs": [
 
@@ -72061,7 +72061,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Externes Zubehör Heckscheiben Wischerblatt und Arm für Toyota 4Runner 2003-2009",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Toyota 4Runner 2003-2009",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -72071,11 +72071,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 后挡风玻璃雨刷臂和刮水器臂 适用于丰田 4Runner 2003-2009",
+      "name": "丰田 4Runner 2003-2009 后雨刮片及臂套装",
 
       "desc": "丰田4Runner后雨刷臂",
 
-      "longDesc": "批发汽车外部配件 后挡风玻璃雨刷臂和刮水器臂 适用于丰田 4Runner 2003-2009。丰田4Runner后雨刷臂",
+      "longDesc": "丰田 4Runner 2003-2009 后雨刮片及臂套装。丰田4Runner后雨刷臂",
 
       "specs": [
 
@@ -72115,7 +72115,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 后挡风玻璃雨刷臂和刮水器臂 适用于丰田 4Runner 2003-2009",
+        "适用车型": "丰田 4Runner 2003-2009 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -73499,11 +73499,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para Hyundai Veracruz 2007 - 2012",
+      "name": "Juego de escobilla y brazo trasero para Hyundai Veracruz",
 
       "desc": "Brazo de la escobilla del limpiaparabrisas trasero Hyundai Veracruz",
 
-      "longDesc": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para Hyundai Veracruz 2007 - 2012. Brazo de la escobilla del limpiaparabrisas trasero Hyundai Veracruz",
+      "longDesc": "Juego de escobilla y brazo trasero para Hyundai Veracruz. Brazo de la escobilla del limpiaparabrisas trasero Hyundai Veracruz",
 
       "specs": [
 
@@ -73543,7 +73543,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para Hyundai Veracruz 2007 - 2012",
+        "Aplicación": "Juego de escobilla y brazo trasero para Hyundai Veracruz",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -73553,11 +73553,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров, задний щеточный механизм стеклоочистителя и рычаг для Hyundai Veracruz 2007-2012",
+      "name": "Комплект задней щётки с рычагом для Hyundai Veracruz",
 
       "desc": "Задний рычаг стеклоочистителя Hyundai Veracruz",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров, задний щеточный механизм стеклоочистителя и рычаг для Hyundai Veracruz 2007-2012. Задний рычаг стеклоочистителя Hyundai Veracruz",
+      "longDesc": "Комплект задней щётки с рычагом для Hyundai Veracruz. Задний рычаг стеклоочистителя Hyundai Veracruz",
 
       "specs": [
 
@@ -73597,7 +73597,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров, задний щеточный механизм стеклоочистителя и рычаг для Hyundai Veracruz 2007-2012",
+        "Применяемость": "Комплект задней щётки с рычагом для Hyundai Veracruz",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -73607,11 +73607,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Bras d'essuie-glace arrière pour Hyundai Veracruz 2007-2012",
+      "name": "Kit balai et bras arrière pour Hyundai Veracruz 2007-2012",
 
       "desc": "Bras d'essuie-glace arrière Hyundai Veracruz",
 
-      "longDesc": "Accessoires externes de voiture en gros Bras d'essuie-glace arrière pour Hyundai Veracruz 2007-2012. Bras d'essuie-glace arrière Hyundai Veracruz",
+      "longDesc": "Kit balai et bras arrière pour Hyundai Veracruz 2007-2012. Bras d'essuie-glace arrière Hyundai Veracruz",
 
       "specs": [
 
@@ -73651,7 +73651,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Bras d'essuie-glace arrière pour Hyundai Veracruz 2007-2012",
+        "Application": "Kit balai et bras arrière pour Hyundai Veracruz 2007-2012",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -73661,11 +73661,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandels-Autoaußenzubehör Scheibenwischerarm für die hintere Windschutzscheibe für Hyundai Veracruz 2007-2012",
+      "name": "Heckwischer-Set mit Arm für Hyundai Veracruz 2007-2012",
 
       "desc": "Hyundai Veracruz Heckwischerarm",
 
-      "longDesc": "Großhandels-Autoaußenzubehör Scheibenwischerarm für die hintere Windschutzscheibe für Hyundai Veracruz 2007-2012. Hyundai Veracruz Heckwischerarm",
+      "longDesc": "Heckwischer-Set mit Arm für Hyundai Veracruz 2007-2012. Hyundai Veracruz Heckwischerarm",
 
       "specs": [
 
@@ -73705,7 +73705,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandels-Autoaußenzubehör Scheibenwischerarm für die hintere Windschutzscheibe für Hyundai Veracruz 2007-2012",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Hyundai Veracruz 2007-2012",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -73715,11 +73715,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件现代Veracruz 2007-2012后挡风玻璃雨刷臂",
+      "name": "现代 Veracruz 2007-2012 后雨刮片及臂套装",
 
       "desc": "现代Veracruz后雨刷臂",
 
-      "longDesc": "批发汽车外部配件现代Veracruz 2007-2012后挡风玻璃雨刷臂。现代Veracruz后雨刷臂",
+      "longDesc": "现代 Veracruz 2007-2012 后雨刮片及臂套装。现代Veracruz后雨刷臂",
 
       "specs": [
 
@@ -73759,7 +73759,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件现代Veracruz 2007-2012后挡风玻璃雨刷臂",
+        "适用车型": "现代 Veracruz 2007-2012 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -74047,11 +74047,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para JEEP GRAND CHEROKEE 2005-2010",
+      "name": "Escobilla y brazo trasero Jeep Grand Cherokee 2005-2010",
 
       "desc": "Brazo de la hoja del limpiaparabrisas trasero Jeep Grand Cherokee",
 
-      "longDesc": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para JEEP GRAND CHEROKEE 2005-2010. Brazo de la hoja del limpiaparabrisas trasero Jeep Grand Cherokee",
+      "longDesc": "Escobilla y brazo trasero Jeep Grand Cherokee 2005-2010. Brazo de la hoja del limpiaparabrisas trasero Jeep Grand Cherokee",
 
       "specs": [
 
@@ -74091,7 +74091,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para JEEP GRAND CHEROKEE 2005-2010",
+        "Aplicación": "Escobilla y brazo trasero Jeep Grand Cherokee 2005-2010",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -74101,11 +74101,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров, задний щеточный механизм стеклоочистителя и рычаг для JEEP GRAND CHEROKEE 2005-2010",
+      "name": "Задняя щётка с рычагом Jeep Grand Cherokee 2005-2010",
 
       "desc": "Рычаг заднего стеклоочистителя Jeep Grand Cherokee",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров, задний щеточный механизм стеклоочистителя и рычаг для JEEP GRAND CHEROKEE 2005-2010. Рычаг заднего стеклоочистителя Jeep Grand Cherokee",
+      "longDesc": "Задняя щётка с рычагом Jeep Grand Cherokee 2005-2010. Рычаг заднего стеклоочистителя Jeep Grand Cherokee",
 
       "specs": [
 
@@ -74145,7 +74145,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров, задний щеточный механизм стеклоочистителя и рычаг для JEEP GRAND CHEROKEE 2005-2010",
+        "Применяемость": "Задняя щётка с рычагом Jeep Grand Cherokee 2005-2010",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -74155,11 +74155,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Bras d'essuie-glace arrière pour JEEP GRAND CHEROKEE 2005-2010",
+      "name": "Kit balai et bras arrière Jeep Grand Cherokee 2005-2010",
 
       "desc": "Bras d'essuie-glace arrière Jeep Grand Cherokee",
 
-      "longDesc": "Accessoires externes de voiture en gros Bras d'essuie-glace arrière pour JEEP GRAND CHEROKEE 2005-2010. Bras d'essuie-glace arrière Jeep Grand Cherokee",
+      "longDesc": "Kit balai et bras arrière Jeep Grand Cherokee 2005-2010. Bras d'essuie-glace arrière Jeep Grand Cherokee",
 
       "specs": [
 
@@ -74199,7 +74199,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Bras d'essuie-glace arrière pour JEEP GRAND CHEROKEE 2005-2010",
+        "Application": "Kit balai et bras arrière Jeep Grand Cherokee 2005-2010",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -74209,11 +74209,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandels-Autoaußenzubehör Scheibenwischerarm für die hintere Windschutzscheibe für JEEP GRAND CHEROKEE 2005-2010",
+      "name": "Heckwischer-Set Jeep Grand Cherokee 2005-2010",
 
       "desc": "Jeep Grand Cherokee Heckwischerarm",
 
-      "longDesc": "Großhandels-Autoaußenzubehör Scheibenwischerarm für die hintere Windschutzscheibe für JEEP GRAND CHEROKEE 2005-2010. Jeep Grand Cherokee Heckwischerarm",
+      "longDesc": "Heckwischer-Set Jeep Grand Cherokee 2005-2010. Jeep Grand Cherokee Heckwischerarm",
 
       "specs": [
 
@@ -74253,7 +74253,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandels-Autoaußenzubehör Scheibenwischerarm für die hintere Windschutzscheibe für JEEP GRAND CHEROKEE 2005-2010",
+        "Fahrzeuganwendung": "Heckwischer-Set Jeep Grand Cherokee 2005-2010",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -74263,11 +74263,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件吉普大切诺基 2005-2010后挡风玻璃雨刷臂",
+      "name": "吉普大切诺基 2005-2010 后雨刮片及臂套装",
 
       "desc": "Jeep大切诺基后雨刷臂",
 
-      "longDesc": "批发汽车外部配件吉普大切诺基 2005-2010后挡风玻璃雨刷臂。Jeep大切诺基后雨刷臂",
+      "longDesc": "吉普大切诺基 2005-2010 后雨刮片及臂套装。Jeep大切诺基后雨刷臂",
 
       "specs": [
 
@@ -74307,7 +74307,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件吉普大切诺基 2005-2010后挡风玻璃雨刷臂",
+        "适用车型": "吉普大切诺基 2005-2010 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -75417,11 +75417,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para Renault Scenic RX4 2000-2005",
+      "name": "Juego de escobilla y brazo trasero para Renault Scenic RX4",
 
       "desc": "Brazo de la escobilla del limpiaparabrisas trasero Renault Scenic RX4",
 
-      "longDesc": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para Renault Scenic RX4 2000-2005. Brazo de la escobilla del limpiaparabrisas trasero Renault Scenic RX4",
+      "longDesc": "Juego de escobilla y brazo trasero para Renault Scenic RX4. Brazo de la escobilla del limpiaparabrisas trasero Renault Scenic RX4",
 
       "specs": [
 
@@ -75461,7 +75461,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para Renault Scenic RX4 2000-2005",
+        "Aplicación": "Juego de escobilla y brazo trasero para Renault Scenic RX4",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -75471,11 +75471,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров Задний дворниковый рычаг для Renault Scenic RX4 2000-2005",
+      "name": "Комплект задней щётки с рычагом для Renault Scenic RX4",
 
       "desc": "Задний рычаг стеклоочистителя Renault Scenic RX4",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров Задний дворниковый рычаг для Renault Scenic RX4 2000-2005. Задний рычаг стеклоочистителя Renault Scenic RX4",
+      "longDesc": "Комплект задней щётки с рычагом для Renault Scenic RX4. Задний рычаг стеклоочистителя Renault Scenic RX4",
 
       "specs": [
 
@@ -75515,7 +75515,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров Задний дворниковый рычаг для Renault Scenic RX4 2000-2005",
+        "Применяемость": "Комплект задней щётки с рычагом для Renault Scenic RX4",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -75525,11 +75525,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Bras d'essuie-glace arrière pour Renault Scenic RX4 2000-2005",
+      "name": "Kit balai et bras arrière pour Renault Scenic RX4 2000-2005",
 
       "desc": "Bras d'essuie-glace arrière Renault Scenic RX4",
 
-      "longDesc": "Accessoires externes de voiture en gros Bras d'essuie-glace arrière pour Renault Scenic RX4 2000-2005. Bras d'essuie-glace arrière Renault Scenic RX4",
+      "longDesc": "Kit balai et bras arrière pour Renault Scenic RX4 2000-2005. Bras d'essuie-glace arrière Renault Scenic RX4",
 
       "specs": [
 
@@ -75569,7 +75569,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Bras d'essuie-glace arrière pour Renault Scenic RX4 2000-2005",
+        "Application": "Kit balai et bras arrière pour Renault Scenic RX4 2000-2005",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -75579,11 +75579,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandels-Autoaußenzubehör Scheibenwischerarm für die hintere Windschutzscheibe für Renault Scenic RX4 2000-2005",
+      "name": "Heckwischer-Set mit Arm für Renault Scenic RX4 2000-2005",
 
       "desc": "Renault Scenic RX4 Heckwischerarm",
 
-      "longDesc": "Großhandels-Autoaußenzubehör Scheibenwischerarm für die hintere Windschutzscheibe für Renault Scenic RX4 2000-2005. Renault Scenic RX4 Heckwischerarm",
+      "longDesc": "Heckwischer-Set mit Arm für Renault Scenic RX4 2000-2005. Renault Scenic RX4 Heckwischerarm",
 
       "specs": [
 
@@ -75623,7 +75623,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandels-Autoaußenzubehör Scheibenwischerarm für die hintere Windschutzscheibe für Renault Scenic RX4 2000-2005",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Renault Scenic RX4 2000-2005",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -75633,11 +75633,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件雷诺Scenic RX4 2000-2005后挡风玻璃雨刷臂",
+      "name": "雷诺 Scenic RX4 2000-2005 后雨刮片及臂套装",
 
       "desc": "雷诺Scenic RX4后雨刷臂",
 
-      "longDesc": "批发汽车外部配件雷诺Scenic RX4 2000-2005后挡风玻璃雨刷臂。雷诺Scenic RX4后雨刷臂",
+      "longDesc": "雷诺 Scenic RX4 2000-2005 后雨刮片及臂套装。雷诺Scenic RX4后雨刷臂",
 
       "specs": [
 
@@ -75677,7 +75677,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件雷诺Scenic RX4 2000-2005后挡风玻璃雨刷臂",
+        "适用车型": "雷诺 Scenic RX4 2000-2005 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -76787,11 +76787,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para VOLVO XC90 DESIGN EUROPE 2007",
+      "name": "Juego de escobilla y brazo trasero para Volvo XC90 2007",
 
       "desc": "Brazo de limpiaparabrisas trasero VOLVO XC90 DESIGN EUROPE 2007",
 
-      "longDesc": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para VOLVO XC90 DESIGN EUROPE 2007. Brazo de limpiaparabrisas trasero VOLVO XC90 DESIGN EUROPE 2007",
+      "longDesc": "Juego de escobilla y brazo trasero para Volvo XC90 2007. Brazo de limpiaparabrisas trasero VOLVO XC90 DESIGN EUROPE 2007",
 
       "specs": [
 
@@ -76831,7 +76831,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Accesorios externos para automóviles al por mayor Brazo de la hoja del limpiaparabrisas trasero para VOLVO XC90 DESIGN EUROPE 2007",
+        "Aplicación": "Juego de escobilla y brazo trasero para Volvo XC90 2007",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -76841,11 +76841,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров Задний дворниковый рычаг для VOLVO XC90 DESIGN EUROPE 2007",
+      "name": "Комплект задней щётки с рычагом для Volvo XC90 2007",
 
       "desc": "Задний рычаг стеклоочистителя VOLVO XC90 DESIGN EUROPE 2007 года",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров Задний дворниковый рычаг для VOLVO XC90 DESIGN EUROPE 2007. Задний рычаг стеклоочистителя VOLVO XC90 DESIGN EUROPE 2007 года",
+      "longDesc": "Комплект задней щётки с рычагом для Volvo XC90 2007. Задний рычаг стеклоочистителя VOLVO XC90 DESIGN EUROPE 2007 года",
 
       "specs": [
 
@@ -76885,7 +76885,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров Задний дворниковый рычаг для VOLVO XC90 DESIGN EUROPE 2007",
+        "Применяемость": "Комплект задней щётки с рычагом для Volvo XC90 2007",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -76895,11 +76895,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Bras d'essuie-glace arrière pour VOLVO XC90 DESIGN EUROPE 2007",
+      "name": "Kit balai et bras arrière pour Volvo XC90 2007",
 
       "desc": "Bras d'essuie-glace arrière VOLVO XC90 DESIGN EUROPE 2007",
 
-      "longDesc": "Accessoires externes de voiture en gros Bras d'essuie-glace arrière pour VOLVO XC90 DESIGN EUROPE 2007. Bras d'essuie-glace arrière VOLVO XC90 DESIGN EUROPE 2007",
+      "longDesc": "Kit balai et bras arrière pour Volvo XC90 2007. Bras d'essuie-glace arrière VOLVO XC90 DESIGN EUROPE 2007",
 
       "specs": [
 
@@ -76939,7 +76939,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Bras d'essuie-glace arrière pour VOLVO XC90 DESIGN EUROPE 2007",
+        "Application": "Kit balai et bras arrière pour Volvo XC90 2007",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -76949,11 +76949,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandels-Autoaußenzubehör Scheibenwischerarm für die hintere Windschutzscheibe für VOLVO XC90 DESIGN EUROPE 2007",
+      "name": "Heckwischer-Set mit Arm für Volvo XC90 2007",
 
       "desc": "VOLVO XC90 DESIGN EUROPA 2007 Heckwischerarm",
 
-      "longDesc": "Großhandels-Autoaußenzubehör Scheibenwischerarm für die hintere Windschutzscheibe für VOLVO XC90 DESIGN EUROPE 2007. VOLVO XC90 DESIGN EUROPA 2007 Heckwischerarm",
+      "longDesc": "Heckwischer-Set mit Arm für Volvo XC90 2007. VOLVO XC90 DESIGN EUROPA 2007 Heckwischerarm",
 
       "specs": [
 
@@ -76993,7 +76993,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandels-Autoaußenzubehör Scheibenwischerarm für die hintere Windschutzscheibe für VOLVO XC90 DESIGN EUROPE 2007",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Volvo XC90 2007",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -77003,11 +77003,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件沃尔沃XC90 DESIGN EUROPE 2007后挡风玻璃雨刷臂",
+      "name": "沃尔沃 XC90 2007 后雨刮片及臂套装",
 
       "desc": "沃尔沃 XC90 DESIGN EUROPE 2007 后雨刷臂",
 
-      "longDesc": "批发汽车外部配件沃尔沃XC90 DESIGN EUROPE 2007后挡风玻璃雨刷臂。沃尔沃 XC90 DESIGN EUROPE 2007 后雨刷臂",
+      "longDesc": "沃尔沃 XC90 2007 后雨刮片及臂套装。沃尔沃 XC90 DESIGN EUROPE 2007 后雨刷臂",
 
       "specs": [
 
@@ -77047,7 +77047,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件沃尔沃XC90 DESIGN EUROPE 2007后挡风玻璃雨刷臂",
+        "适用车型": "沃尔沃 XC90 2007 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -79529,11 +79529,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas Soft Special 26+14 para Chevrolet Trax 2012-2016",
+      "name": "Escobillas limpiaparabrisas delanteras para Chevrolet Trax",
 
       "desc": "escobilla limpiaparabrisas especial al por mayor",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas Soft Special 26+14 para Chevrolet Trax 2012-2016. escobilla limpiaparabrisas especial al por mayor",
+      "longDesc": "Escobillas limpiaparabrisas delanteras para Chevrolet Trax. escobilla limpiaparabrisas especial al por mayor",
 
       "specs": [
 
@@ -79573,7 +79573,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Limpiaparabrisas Soft Special 26+14 para Chevrolet Trax 2012-2016",
+        "Aplicación": "Escobillas limpiaparabrisas delanteras para Chevrolet Trax",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -79583,11 +79583,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров Мягкие специальные дворники 26 14 дюймов для Chevrolet Trax 2012-2016",
+      "name": "Щётки стеклоочистителя передние для Chevrolet Trax 2012-2016",
 
       "desc": "Оптовая специальная щетка-дворник",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров Мягкие специальные дворники 26 14 дюймов для Chevrolet Trax 2012-2016. Оптовая специальная щетка-дворник",
+      "longDesc": "Щётки стеклоочистителя передние для Chevrolet Trax 2012-2016. Оптовая специальная щетка-дворник",
 
       "specs": [
 
@@ -79627,7 +79627,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров Мягкие специальные дворники 26 14 дюймов для Chevrolet Trax 2012-2016",
+        "Применяемость": "Щётки стеклоочистителя передние для Chevrolet Trax 2012-2016",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -79637,11 +79637,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Lames d'essuie-glace spéciales souples 26 14 pour Chevrolet Trax 2012-2016",
+      "name": "Balais d'essuie-glace avant pour Chevrolet Trax 2012-2016",
 
       "desc": "Essuie-glace spécial vente en gros",
 
-      "longDesc": "Accessoires externes de voiture en gros Lames d'essuie-glace spéciales souples 26 14 pour Chevrolet Trax 2012-2016. Essuie-glace spécial vente en gros",
+      "longDesc": "Balais d'essuie-glace avant pour Chevrolet Trax 2012-2016. Essuie-glace spécial vente en gros",
 
       "specs": [
 
@@ -79681,7 +79681,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Lames d'essuie-glace spéciales souples 26 14 pour Chevrolet Trax 2012-2016",
+        "Application": "Balais d'essuie-glace avant pour Chevrolet Trax 2012-2016",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -79691,11 +79691,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Autoexterne Zubehörteile Soft-Spezial 26 14 Wischerblätter für Chevrolet Trax 2012-2016",
+      "name": "26+13\" Frontwischerblätter für Chevrolet Trax 2012-2016",
 
       "desc": "Großhandel Sonderwischerblatt",
 
-      "longDesc": "Großhandel Autoexterne Zubehörteile Soft-Spezial 26 14 Wischerblätter für Chevrolet Trax 2012-2016. Großhandel Sonderwischerblatt",
+      "longDesc": "26+13\" Frontwischerblätter für Chevrolet Trax 2012-2016. Großhandel Sonderwischerblatt",
 
       "specs": [
 
@@ -79735,7 +79735,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Autoexterne Zubehörteile Soft-Spezial 26 14 Wischerblätter für Chevrolet Trax 2012-2016",
+        "Fahrzeuganwendung": "26+13\" Frontwischerblätter für Chevrolet Trax 2012-2016",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -79745,11 +79745,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 雪佛兰Trax 2012-2016 软式特殊26/14雨刷片",
+      "name": "26+13\" 雪佛兰 Trax 2012-2016 前雨刮片",
 
       "desc": "批发专用雨刷片",
 
-      "longDesc": "批发汽车外部配件 雪佛兰Trax 2012-2016 软式特殊26/14雨刷片。批发专用雨刷片",
+      "longDesc": "26+13\" 雪佛兰 Trax 2012-2016 前雨刮片。批发专用雨刷片",
 
       "specs": [
 
@@ -79789,7 +79789,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 雪佛兰Trax 2012-2016 软式特殊26/14雨刷片",
+        "适用车型": "26+13\" 雪佛兰 Trax 2012-2016 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -80077,11 +80077,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero especial 24+ 19 pulgadas Limpiaparabrisas suave para Jagua",
+      "name": "24+19\" Escobillas limpiaparabrisas delanteras para Jaguar",
 
       "desc": "LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero especial 24+ 19 pulgadas Limpiaparabrisas suave para Jagua. LELION escobilla limpiaparabrisas sepcial AL por mayor",
+      "longDesc": "24+19\" Escobillas limpiaparabrisas delanteras para Jaguar. LELION escobilla limpiaparabrisas sepcial AL por mayor",
 
       "specs": [
 
@@ -80121,7 +80121,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Parabrisas delantero especial 24+ 19 pulgadas Limpiaparabrisas suave para Jagua",
+        "Aplicación": "24+19\" Escobillas limpiaparabrisas delanteras para Jaguar",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -80131,11 +80131,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров Специальные передние стеклоочистители 24 19 дюймов Мягкие дворники для Jaguar",
+      "name": "24+19\" Щётки стеклоочистителя передние для Jaguar",
 
       "desc": "Специальная оптовая щетка LELION",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров Специальные передние стеклоочистители 24 19 дюймов Мягкие дворники для Jaguar. Специальная оптовая щетка LELION",
+      "longDesc": "24+19\" Щётки стеклоочистителя передние для Jaguar. Специальная оптовая щетка LELION",
 
       "specs": [
 
@@ -80175,7 +80175,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров Специальные передние стеклоочистители 24 19 дюймов Мягкие дворники для Jaguar",
+        "Применяемость": "24+19\" Щётки стеклоочистителя передние для Jaguar",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -80185,11 +80185,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Lames d'essuie-glace spéciales avant 24 19 pouces souples pour Jagua",
+      "name": "24+19\" Balais d'essuie-glace avant pour Jaguar",
 
       "desc": "LELION lame d'essuie-glace spéciale en gros",
 
-      "longDesc": "Accessoires externes de voiture en gros Lames d'essuie-glace spéciales avant 24 19 pouces souples pour Jagua. LELION lame d'essuie-glace spéciale en gros",
+      "longDesc": "24+19\" Balais d'essuie-glace avant pour Jaguar. LELION lame d'essuie-glace spéciale en gros",
 
       "specs": [
 
@@ -80229,7 +80229,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Lames d'essuie-glace spéciales avant 24 19 pouces souples pour Jagua",
+        "Application": "24+19\" Balais d'essuie-glace avant pour Jaguar",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -80239,11 +80239,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Autoexterne Zubehörteile Spezial-Frontscheibe 24 19 Zoll Soft-Wischerblätter für Jagua",
+      "name": "24+19\" Frontwischerblätter für Jaguar",
 
       "desc": "LELION Großhandel Spezial-Wischerblatt",
 
-      "longDesc": "Großhandel Autoexterne Zubehörteile Spezial-Frontscheibe 24 19 Zoll Soft-Wischerblätter für Jagua. LELION Großhandel Spezial-Wischerblatt",
+      "longDesc": "24+19\" Frontwischerblätter für Jaguar. LELION Großhandel Spezial-Wischerblatt",
 
       "specs": [
 
@@ -80283,7 +80283,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Autoexterne Zubehörteile Spezial-Frontscheibe 24 19 Zoll Soft-Wischerblätter für Jagua",
+        "Fahrzeuganwendung": "24+19\" Frontwischerblätter für Jaguar",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -80293,11 +80293,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 捷豹前挡风玻璃 24/19英寸 软式雨刷片",
+      "name": "24+19\" 捷豹 前雨刮片",
 
       "desc": "LELION批发特价雨刷",
 
-      "longDesc": "批发汽车外部配件 捷豹前挡风玻璃 24/19英寸 软式雨刷片。LELION批发特价雨刷",
+      "longDesc": "24+19\" 捷豹 前雨刮片。LELION批发特价雨刷",
 
       "specs": [
 
@@ -80337,7 +80337,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 捷豹前挡风玻璃 24/19英寸 软式雨刷片",
+        "适用车型": "24+19\" 捷豹 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -80351,11 +80351,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor Accesorios externos para automóviles Camión Limpiaparabrisas Peluca Pieza de goma Recambio Lelión de metal Acceso para automóviles",
+      "name": "Escobilla de camión con recambio de goma",
 
       "desc": "Cuchilla de limpiaparabrisas para camión",
 
-      "longDesc": "Venta al por mayor Accesorios externos para automóviles Camión Limpiaparabrisas Peluca Pieza de goma Recambio Lelión de metal Acceso para automóviles. Cuchilla de limpiaparabrisas para camión",
+      "longDesc": "Escobilla de camión con recambio de goma. Cuchilla de limpiaparabrisas para camión",
 
       "specs": [
 
@@ -80395,7 +80395,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor Accesorios externos para automóviles Camión Limpiaparabrisas Peluca Pieza de goma Recambio Lelión de metal Acceso para automóviles",
+        "Aplicación": "Escobilla de camión con recambio de goma",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -80405,11 +80405,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров Дворники для грузовиков, резиновый наполнитель, металлический LELION Автомобильные аксессуары",
+      "name": "Щётка для грузовика со сменной резинкой",
 
       "desc": "Лезвие дворника грузовика",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров Дворники для грузовиков, резиновый наполнитель, металлический LELION Автомобильные аксессуары. Лезвие дворника грузовика",
+      "longDesc": "Щётка для грузовика со сменной резинкой. Лезвие дворника грузовика",
 
       "specs": [
 
@@ -80449,7 +80449,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров Дворники для грузовиков, резиновый наполнитель, металлический LELION Автомобильные аксессуары",
+        "Применяемость": "Щётка для грузовика со сменной резинкой",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -80459,11 +80459,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros Lame d'essuie-glace de camion pièce supplémentaire caoutchouc recharge Metal LELION Car Access",
+      "name": "Balai camion avec recharge caoutchouc",
 
       "desc": "Lame d'essuie-glace pour camion",
 
-      "longDesc": "Accessoires externes de voiture en gros Lame d'essuie-glace de camion pièce supplémentaire caoutchouc recharge Metal LELION Car Access. Lame d'essuie-glace pour camion",
+      "longDesc": "Balai camion avec recharge caoutchouc. Lame d'essuie-glace pour camion",
 
       "specs": [
 
@@ -80503,7 +80503,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros Lame d'essuie-glace de camion pièce supplémentaire caoutchouc recharge Metal LELION Car Access",
+        "Application": "Balai camion avec recharge caoutchouc",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -80513,11 +80513,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Autoexterne Zubehörteile LKW-Wischerblatt Wig-Stück Gummi-Nachfüllung Metall LELION Autozubehör",
+      "name": "LKW-Wischerblatt mit Gummi-Nachfüllung",
 
       "desc": "LKW Wischerblatt",
 
-      "longDesc": "Großhandel Autoexterne Zubehörteile LKW-Wischerblatt Wig-Stück Gummi-Nachfüllung Metall LELION Autozubehör. LKW Wischerblatt",
+      "longDesc": "LKW-Wischerblatt mit Gummi-Nachfüllung. LKW Wischerblatt",
 
       "specs": [
 
@@ -80557,7 +80557,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Autoexterne Zubehörteile LKW-Wischerblatt Wig-Stück Gummi-Nachfüllung Metall LELION Autozubehör",
+        "Fahrzeuganwendung": "LKW-Wischerblatt mit Gummi-Nachfüllung",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -80567,11 +80567,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件 卡车雨刷片插片橡胶补充件 金属LELION汽车配件",
+      "name": "卡车雨刮片（含橡胶替换条）",
 
       "desc": "卡车雨刷片",
 
-      "longDesc": "批发汽车外部配件 卡车雨刷片插片橡胶补充件 金属LELION汽车配件。卡车雨刷片",
+      "longDesc": "卡车雨刮片（含橡胶替换条）。卡车雨刷片",
 
       "specs": [
 
@@ -80611,7 +80611,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件 卡车雨刷片插片橡胶补充件 金属LELION汽车配件",
+        "适用车型": "卡车雨刮片（含橡胶替换条）",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -81447,11 +81447,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor de accesorios externos para automóviles: brazo de la hoja del limpiaparabrisas trasero para Honda Odyssey 2005 - 2010",
+      "name": "Juego de escobilla y brazo trasero para Honda Odyssey",
 
       "desc": "Brazo trasero del limpiaparabrisas BW0306 para Honda Odyssey 2005-2010. Reemplazo directo de fábrica, acabado negro, MOQ 500 uds.",
 
-      "longDesc": "Venta al por mayor de accesorios externos para automóviles: brazo de la hoja del limpiaparabrisas trasero para Honda Odyssey 2005 - 2010. Brazo de la escobilla del limpiaparabrisas trasero Honda Odyssey",
+      "longDesc": "Juego de escobilla y brazo trasero para Honda Odyssey. Brazo de la escobilla del limpiaparabrisas trasero Honda Odyssey",
 
       "specs": [
 
@@ -81491,7 +81491,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor de accesorios externos para automóviles: brazo de la hoja del limpiaparabrisas trasero para Honda Odyssey 2005 - 2010",
+        "Aplicación": "Juego de escobilla y brazo trasero para Honda Odyssey",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -81501,11 +81501,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая продажа внешних автомобильных аксессуаров: задний стеклоочиститель и рычаг для Honda Odyssey 2005 - 2010",
+      "name": "Комплект задней щётки с рычагом для Honda Odyssey 2005-2010",
 
       "desc": "Задний рычаг стеклоочистителя BW0306 для Honda Odyssey 2005-2010. Прямая заводская замена, чёрное покрытие, MOQ 500 шт.",
 
-      "longDesc": "Оптовая продажа внешних автомобильных аксессуаров: задний стеклоочиститель и рычаг для Honda Odyssey 2005 - 2010. Задний рычаг стеклоочистителя Honda Odyssey",
+      "longDesc": "Комплект задней щётки с рычагом для Honda Odyssey 2005-2010. Задний рычаг стеклоочистителя Honda Odyssey",
 
       "specs": [
 
@@ -81545,7 +81545,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая продажа внешних автомобильных аксессуаров: задний стеклоочиститель и рычаг для Honda Odyssey 2005 - 2010",
+        "Применяемость": "Комплект задней щётки с рычагом для Honda Odyssey 2005-2010",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -81555,11 +81555,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Accessoires externes de voiture en gros : Bras d'essuie-glace arrière pour Honda Odyssey 2005 - 2010",
+      "name": "Kit balai et bras arrière pour Honda Odyssey 2005-2010",
 
       "desc": "Bras de lame d'essuie-glace arrière Honda Odyssey",
 
-      "longDesc": "Accessoires externes de voiture en gros : Bras d'essuie-glace arrière pour Honda Odyssey 2005 - 2010. Bras de lame d'essuie-glace arrière Honda Odyssey",
+      "longDesc": "Kit balai et bras arrière pour Honda Odyssey 2005-2010. Bras de lame d'essuie-glace arrière Honda Odyssey",
 
       "specs": [
 
@@ -81599,7 +81599,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Accessoires externes de voiture en gros : Bras d'essuie-glace arrière pour Honda Odyssey 2005 - 2010",
+        "Application": "Kit balai et bras arrière pour Honda Odyssey 2005-2010",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -81609,11 +81609,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel Auto Externes Zubehör: Heckscheibenwischerarm für Honda Odyssey 2005 - 2010",
+      "name": "Heckwischer-Set mit Arm für Honda Odyssey 2005-2010",
 
       "desc": "Honda Odyssey Heckwischerblatt Arm",
 
-      "longDesc": "Großhandel Auto Externes Zubehör: Heckscheibenwischerarm für Honda Odyssey 2005 - 2010. Honda Odyssey Heckwischerblatt Arm",
+      "longDesc": "Heckwischer-Set mit Arm für Honda Odyssey 2005-2010. Honda Odyssey Heckwischerblatt Arm",
 
       "specs": [
 
@@ -81653,7 +81653,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel Auto Externes Zubehör: Heckscheibenwischerarm für Honda Odyssey 2005 - 2010",
+        "Fahrzeuganwendung": "Heckwischer-Set mit Arm für Honda Odyssey 2005-2010",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -81663,11 +81663,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发汽车外部配件：本田奥德赛（2005-2010）后挡风玻璃雨刷片臂",
+      "name": "本田 Odyssey 2005-2010 后雨刮片及臂套装",
 
       "desc": "本田 奥德赛 后雨刷臂",
 
-      "longDesc": "批发汽车外部配件：本田奥德赛（2005-2010）后挡风玻璃雨刷片臂。本田 奥德赛 后雨刷臂",
+      "longDesc": "本田 Odyssey 2005-2010 后雨刮片及臂套装。本田 奥德赛 后雨刷臂",
 
       "specs": [
 
@@ -81707,7 +81707,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发汽车外部配件：本田奥德赛（2005-2010）后挡风玻璃雨刷片臂",
+        "适用车型": "本田 Odyssey 2005-2010 后雨刮片及臂套装",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 
@@ -82269,11 +82269,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "es": {
 
-      "name": "Venta al por mayor limpia Parabrisas delantero de coche 24+18 pulgadas Limpiaparabrisas Ajuste para Renault MEGANE IV 2016-2020",
+      "name": "Escobillas delanteras para Renault Megane IV 2016-2020",
 
-      "desc": "Venta al por mayor limpia Parabrisas delantero de coche 24+18 pulgadas Limpiaparabrisas Ajuste para Renault MEGANE IV 2016-2020",
+      "desc": "Escobillas delanteras para Renault Megane IV 2016-2020",
 
-      "longDesc": "Venta al por mayor limpia Parabrisas delantero de coche 24+18 pulgadas Limpiaparabrisas Ajuste para Renault MEGANE IV 2016-2020. Repuesto premium de posventa de LELION, un fabricante líder chino de limpiaparabrisas OEM/ODM. Precio directo de fábrica con logística de exportación global.",
+      "longDesc": "Escobillas delanteras para Renault Megane IV 2016-2020. Repuesto premium de posventa de LELION, un fabricante líder chino de limpiaparabrisas OEM/ODM. Precio directo de fábrica con logística de exportación global.",
 
       "specs": [
 
@@ -82313,7 +82313,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Color": "Negro",
 
-        "Aplicación": "Venta al por mayor limpia Parabrisas delantero de coche 24+18 pulgadas Limpiaparabrisas Ajuste para Renault MEGANE IV 2016-2020",
+        "Aplicación": "Escobillas delanteras para Renault Megane IV 2016-2020",
 
         "Marca y embalaje personalizados OEM/ODM disponibles": "Marca y embalaje personalizados OEM/ODM disponibles"
 
@@ -82323,11 +82323,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "ru": {
 
-      "name": "Оптовая чистка переднего стекла автомобиля 24 18 дюймов дворники для Renault MEGANE IV 2016-2020",
+      "name": "Щётки стеклоочистителя передние для Renault Megane IV",
 
-      "desc": "Оптовая чистка переднего стекла автомобиля 24 18 дюймов дворники для Renault MEGANE IV 2016-2020",
+      "desc": "Щётки стеклоочистителя передние для Renault Megane IV",
 
-      "longDesc": "Оптовая чистка переднего стекла автомобиля 24 18 дюймов дворники для Renault MEGANE IV 2016-2020. Премиальная вторичная замена от LELION, ведущего китайского производителя дворников OEM/ODM. Прямые цены от производителя с глобальной экспортной логистикой.",
+      "longDesc": "Щётки стеклоочистителя передние для Renault Megane IV. Премиальная вторичная замена от LELION, ведущего китайского производителя дворников OEM/ODM. Прямые цены от производителя с глобальной экспортной логистикой.",
 
       "specs": [
 
@@ -82367,7 +82367,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Цвет": "Черный",
 
-        "Применяемость": "Оптовая чистка переднего стекла автомобиля 24 18 дюймов дворники для Renault MEGANE IV 2016-2020",
+        "Применяемость": "Щётки стеклоочистителя передние для Renault Megane IV",
 
         "Индивидуальная маркировка и упаковка OEM/ODM": "Доступны индивидуальная маркировка и упаковка OEM/ODM"
 
@@ -82377,11 +82377,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "fr": {
 
-      "name": "Essuie-glaces avant de pare-brise propre de voiture 24 18 pouces adaptés pour Renault MEGANE IV 2016-2020",
+      "name": "Balais d'essuie-glace avant pour Renault Megane IV 2016-2020",
 
-      "desc": "Essuie-glaces avant de pare-brise propre de voiture 24 18 pouces adaptés pour Renault MEGANE IV 2016-2020",
+      "desc": "Balais d'essuie-glace avant pour Renault Megane IV 2016-2020",
 
-      "longDesc": "Essuie-glaces avant de pare-brise propre de voiture 24 18 pouces adaptés pour Renault MEGANE IV 2016-2020. Remplacement premium du marché secondaire par LELION, un fabricant OEM/ODM chinois leader en essuie-glaces. Prix directs d'usine avec logistique d'exportation mondiale.",
+      "longDesc": "Balais d'essuie-glace avant pour Renault Megane IV 2016-2020. Remplacement premium du marché secondaire par LELION, un fabricant OEM/ODM chinois leader en essuie-glaces. Prix directs d'usine avec logistique d'exportation mondiale.",
 
       "specs": [
 
@@ -82421,7 +82421,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Couleur": "Noir",
 
-        "Application": "Essuie-glaces avant de pare-brise propre de voiture 24 18 pouces adaptés pour Renault MEGANE IV 2016-2020",
+        "Application": "Balais d'essuie-glace avant pour Renault Megane IV 2016-2020",
 
         "Marque et emballage personnalisés OEM/ODM disponibles": "Marque et emballage personnalisés OEM/ODM disponibles"
 
@@ -82431,11 +82431,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "de": {
 
-      "name": "Großhandel saubere Auto Frontscheiben 24 18 Zoll Wischerblätter passend für Renault MEGANE IV 2016-2020",
+      "name": "24+18\" Frontwischerblätter für Renault Megane IV 2016-2020",
 
-      "desc": "Großhandel saubere Auto Frontscheiben 24 18 Zoll Wischerblätter passend für Renault MEGANE IV 2016-2020",
+      "desc": "24+18\" Frontwischerblätter für Renault Megane IV 2016-2020",
 
-      "longDesc": "Großhandel saubere Auto Frontscheiben 24 18 Zoll Wischerblätter passend für Renault MEGANE IV 2016-2020. Premium Aftermarket-Ersatz von LELION, einem führenden chinesischen OEM/ODM Hersteller von Wischerblättern. Werksdirektpreis mit globaler Exportlogistik.",
+      "longDesc": "24+18\" Frontwischerblätter für Renault Megane IV 2016-2020. Premium Aftermarket-Ersatz von LELION, einem führenden chinesischen OEM/ODM Hersteller von Wischerblättern. Werksdirektpreis mit globaler Exportlogistik.",
 
       "specs": [
 
@@ -82475,7 +82475,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "Farbe": "Schwarz",
 
-        "Fahrzeuganwendung": "Großhandel saubere Auto Frontscheiben 24 18 Zoll Wischerblätter passend für Renault MEGANE IV 2016-2020",
+        "Fahrzeuganwendung": "24+18\" Frontwischerblätter für Renault Megane IV 2016-2020",
 
         "OEM/ODM individuelles Branding & Verpackung verfügbar": "OEM/ODM individuelles Branding & Verpackung verfügbar"
 
@@ -82485,11 +82485,11 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
     "zh": {
 
-      "name": "批发雷诺梅甘娜IV（2016-2020）前挡风玻璃24/18英寸雨刷片",
+      "name": "24+18\" 雷诺 Megane IV 2016-2020 前雨刮片",
 
-      "desc": "批发雷诺梅甘娜IV（2016-2020）前挡风玻璃24/18英寸雨刷片",
+      "desc": "24+18\" 雷诺 Megane IV 2016-2020 前雨刮片",
 
-      "longDesc": "批发雷诺梅甘娜IV（2016-2020）前挡风玻璃24/18英寸雨刷片。LELION 提供的高端后市场替换产品，中国领先的 OEM/ODM 雨刷制造商。工厂直供价格，全球出口物流。",
+      "longDesc": "24+18\" 雷诺 Megane IV 2016-2020 前雨刮片。LELION 提供的高端后市场替换产品，中国领先的 OEM/ODM 雨刷制造商。工厂直供价格，全球出口物流。",
 
       "specs": [
 
@@ -82529,7 +82529,7 @@ export const migratedProductTranslations: Record<string, Record<string, ProductT
 
         "颜色": "黑色",
 
-        "适用车型": "批发雷诺梅甘娜IV（2016-2020）前挡风玻璃24/18英寸雨刷片",
+        "适用车型": "24+18\" 雷诺 Megane IV 2016-2020 前雨刮片",
 
         "支持 OEM/ODM 定制品牌与包装": "支持 OEM/ODM 定制品牌与包装"
 

@@ -1498,13 +1498,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "LELION Car Cleaning Windshield Wiper Rear Wiper Blade Arm Car Rear Wiper for BMW X5 E70 2007-2013",
+    name: "Rear Wiper Blade and Arm Set for BMW X5 E70 2007-2013",
 
     moq: "500 PCS",
 
     desc: "BMW X5 E70 rear wiper arm blade",
 
-    longDesc: "LELION Car Cleaning Windshield Wiper Rear Wiper Blade Arm Car Rear Wiper for BMW X5 E70 2007-2013. BMW X5 E70 rear wiper arm blade",
+    longDesc: "Rear Wiper Blade and Arm Set for BMW X5 E70 2007-2013. BMW X5 E70 rear wiper arm blade",
 
     specs: ["Product Model: BW2002", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -1514,7 +1514,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgjaKFvgYo7quFRjC4Fzi4Fw.jpg", "/products/ABUIABACGAAgjaKFvgYokNSo4wQwuBc4uBc.jpg", "/products/ABUIABACGAAgjaKFvgYow43Z1AcwuBc4uBc.jpg", "/products/ABUIABACGAAgjaKFvgYokMavtgMwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW2002","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Car Cleaning Windshield Wiper Rear Wiper Blade Arm Car Rear Wiper for BMW X5 E70 2007-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW2002","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for BMW X5 E70 2007-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -1594,13 +1594,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "LELION Car Windshield Wiper Blade and Arm Wholesale Special Wiper Combination for Nissan Livina 2007",
+    name: "Rear Wiper Blade and Arm Set for Nissan Livina 2007",
 
     moq: "500 PCS",
 
     desc: "Nissan Livina Rear Wiper Blade Arm",
 
-    longDesc: "LELION Car Windshield Wiper Blade and Arm Wholesale Special Wiper Combination for Nissan Livina 2007. Nissan Livina Rear Wiper Blade Arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Nissan Livina 2007. Nissan Livina Rear Wiper Blade Arm",
 
     specs: ["Product Model: BW0506", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -1610,7 +1610,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg-JWfvgYo8NHi6gcwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW0506","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Car Windshield Wiper Blade and Arm Wholesale Special Wiper Combination for Nissan Livina 2007","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW0506","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Nissan Livina 2007","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -1658,13 +1658,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "LELION Car Windshield Wiper Blade and Arm Wholesale Special Wiper Set for Alfa Romeo MITO 2008-2017",
+    name: "Rear Wiper Blade and Arm Set for Alfa Romeo MiTo 2008-2017",
 
     moq: "500 PCS",
 
     desc: "Rear wiper arm & blade kit: up to 1,000,000 lab-tested wipes, 304H steel + stainless spring, low-noise natural rubber, PBT+30% GF frame, aero spoiler, -40°C~+80°C, quick 3-step install.",
 
-    longDesc: "LELION Car Windshield Wiper Blade and Arm Wholesale Special Wiper Set for Alfa Romeo MITO 2008-2017. Rear wiper arm & blade kit: up to 1,000,000 lab-tested wipes, 304H steel + stainless spring, low-noise natural rubber, PBT+30% GF frame, aero spoiler, -40°C~+80°C, quick 3-step install.",
+    longDesc: "Rear Wiper Blade and Arm Set for Alfa Romeo MiTo 2008-2017. Rear wiper arm & blade kit: up to 1,000,000 lab-tested wipes, 304H steel + stainless spring, low-noise natural rubber, PBT+30% GF frame, aero spoiler, -40°C~+80°C, quick 3-step install.",
 
     specs: ["Product Model: BW1742", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -1674,7 +1674,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAggtCEvgYotZTk-wIwuBc4uBc.jpg", "/products/ABUIABACGAAggtCEvgYosbPmqAUwuBc4uBc.jpg", "/products/ABUIABACGAAggtCEvgYosK3JpgcwuBc4uBc.jpg", "/products/ABUIABACGAAggtCEvgYo8MGE_AcwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW1742","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Car Windshield Wiper Blade and Arm Wholesale Special Wiper Set for Alfa Romeo MITO 2008-2017","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW1742","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Alfa Romeo MiTo 2008-2017","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -1722,13 +1722,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "LELION Car Wiper Front Windshield Wiper Auto Parts 24+20 Inch Wiper Blades Manufacturers for Car BMW",
+    name: "24+20 Inch Front Wiper Blades for BMW",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "LELION Car Wiper Front Windshield Wiper Auto Parts 24+20 Inch Wiper Blades Manufacturers for Car BMW. wholesale special wiper blade",
+    longDesc: "24+20 Inch Front Wiper Blades for BMW. wholesale special wiper blade",
 
     specs: ["Product Model: BW-829", "Size: 24+20\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -1738,7 +1738,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"24+20\"","Color":"Black","Fitment":"LELION Car Wiper Front Windshield Wiper Auto Parts 24+20 Inch Wiper Blades Manufacturers for Car BMW","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"24+20\"","Color":"Black","Fitment":"24+20 Inch Front Wiper Blades for BMW","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["wiper blade", "special wiper blade", "soft wiper", "wholesale wiper", "windshield wiper"],
 
@@ -1914,13 +1914,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "LELION Customized 18+22 Inches Special Wiper Blades Car Front Windshield Soft Wipers for BMW X1 X5 X",
+    name: "18+22 Inch Front Wiper Blades for BMW X1 X5",
 
     moq: "500 PCS",
 
     desc: "LELION wholesale sepcial wiper blade",
 
-    longDesc: "LELION Customized 18+22 Inches Special Wiper Blades Car Front Windshield Soft Wipers for BMW X1 X5 X. LELION wholesale sepcial wiper blade",
+    longDesc: "18+22 Inch Front Wiper Blades for BMW X1 X5. LELION wholesale sepcial wiper blade",
 
     specs: ["Product Model: BW-849", "Size: 18+22\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -1930,7 +1930,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg5brvvQYo_Y7dywIwuBc4uBc.jpg", "/products/ABUIABACGAAg5brvvQYo4LGOyAMwuBc4uBc.jpg", "/products/ABUIABACGAAg5LrvvQYo2N-PzgIwuBc4uBc.jpg", "/products/ABUIABACGAAg5LrvvQYopryxmAYwuBc4uBc.jpg", "/products/ABUIABACGAAg5LrvvQYowIDS7AQwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-849","Category":"Specific Fit","Size":"18+22\"","Color":"Black","Fitment":"LELION Customized 18+22 Inches Special Wiper Blades Car Front Windshield Soft Wipers for BMW X1 X5 X","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-849","Category":"Specific Fit","Size":"18+22\"","Color":"Black","Fitment":"18+22 Inch Front Wiper Blades for BMW X1 X5","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["sepcial wiper blade wholesale", "wiper blade", "frameless wiper blade", "wholesale wiper blade"],
 
@@ -1946,13 +1946,13 @@ export const migratedProducts: Product[] = [
 
     category: "Bus Truck Wiper",
 
-    name: "LELION Factory Wholesale Car Windshield Wiper Blade Bus Front Wiper Blades Oem Multi Size Wiper",
+    name: "Bus Truck Front Wiper Blades",
 
     moq: "500 PCS",
 
     desc: "Bus Wiper Blades",
 
-    longDesc: "LELION Factory Wholesale Car Windshield Wiper Blade Bus Front Wiper Blades Oem Multi Size Wiper. Bus Wiper Blades",
+    longDesc: "Bus Truck Front Wiper Blades. Bus Wiper Blades",
 
     specs: ["Product Model: BW-904", "Size: 28\"30\"31\"32\"40\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -1962,7 +1962,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgvL2EvgYoqsar5gQwuBc4uBc.jpg", "/products/ABUIABACGAAgvb2EvgYo6LGb7wMwuBc4uBc.jpg", "/products/ABUIABACGAAgvb2EvgYoiPj2QDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgvb2EvgYogd7CxQQwuBc4uBc.jpg", "/products/ABUIABACGAAgvb2EvgYo7PbY0wEwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-904","Category":"Bus Truck Wiper","Size":"28\"30\"31\"32\"40\"","Color":"Black","Fitment":"LELION Factory Wholesale Car Windshield Wiper Blade Bus Front Wiper Blades Oem Multi Size Wiper","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-904","Category":"Bus Truck Wiper","Size":"28\"30\"31\"32\"40\"","Color":"Black","Fitment":"Bus Truck Front Wiper Blades","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["Bus Wiper Blades", "car wiper blade", "windscreen wiper", "wiper blade", "car wiper", "windshield wiper"],
 
@@ -1978,13 +1978,13 @@ export const migratedProducts: Product[] = [
 
     category: "Colored Wiper Blade",
 
-    name: "LELION Frameless Car Windshield Wiper Blades Front Wiper Blade Universal Color Wiper Blades for Cars",
+    name: "Colored Front Wiper Blades",
 
     moq: "500 PCS",
 
     desc: "Color Wiper Blades for Cars",
 
-    longDesc: "LELION Frameless Car Windshield Wiper Blades Front Wiper Blade Universal Color Wiper Blades for Cars. Color Wiper Blades for Cars",
+    longDesc: "Colored Front Wiper Blades. Color Wiper Blades for Cars",
 
     specs: ["Product Model: BW-861", "Size: 14-28\"", "Color: Pink", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -1994,7 +1994,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg59nBwAYo_tyi_wEwuBc4uBc.jpg", "/products/ABUIABACGAAg6NnBwAYoztiV5QQwuBc4uBc.jpg", "/products/ABUIABACGAAg6dnBwAYo_JWC2QUwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-861","Category":"Colored Wiper Blade","Size":"14-28\"","Color":"Pink","Fitment":"LELION Frameless Car Windshield Wiper Blades Front Wiper Blade Universal Color Wiper Blades for Cars","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-861","Category":"Colored Wiper Blade","Size":"14-28\"","Color":"Pink","Fitment":"Colored Front Wiper Blades","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["Color Wiper Blades for Cars", "Wiper Blades for Cars", "windshield wiper blade", "Color Wiper"],
 
@@ -2010,13 +2010,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "LELION Front Wholesale Wipers Car Wiper Boneless Wiper Blades Manufacturers for VW TOURAN L TIGUAN L",
+    name: "Front Wiper Blades for VW Touran L Tiguan L",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "LELION Front Wholesale Wipers Car Wiper Boneless Wiper Blades Manufacturers for VW TOURAN L TIGUAN L. wholesale special wiper blade",
+    longDesc: "Front Wiper Blades for VW Touran L Tiguan L. wholesale special wiper blade",
 
     specs: ["Product Model: BW-831", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -2026,7 +2026,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"LELION Front Wholesale Wipers Car Wiper Boneless Wiper Blades Manufacturers for VW TOURAN L TIGUAN L","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for VW Touran L Tiguan L","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wiper blade", "frameless wiper blade"],
 
@@ -2170,13 +2170,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "LELION Front Windshield Wiper Blades Window Soft 22\"+22\" Inch Wiper Blades Manufacturers for BENZ C",
+    name: "22+22 Inch Front Wiper Blades for Mercedes-Benz C-Class",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "LELION Front Windshield Wiper Blades Window Soft 22\"+22\" Inch Wiper Blades Manufacturers for BENZ C. wholesale special wiper blade",
+    longDesc: "22+22 Inch Front Wiper Blades for Mercedes-Benz C-Class. wholesale special wiper blade",
 
     specs: ["Product Model: BW-844", "Size: 22+22\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -2186,7 +2186,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAggLrvvQYoz_L44AcwuBc4uBc.jpg", "/products/ABUIABACGAAggLrvvQYopvWa5AUwuBc4uBc.jpg", "/products/ABUIABACGAAggLrvvQYomov2ggMwuBc4uBc.jpg", "/products/ABUIABACGAAggLrvvQYolPfc-AIwuBc4uBc.jpg", "/products/ABUIABACGAAggLrvvQYorsOkbTC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-844","Category":"Specific Fit","Size":"22+22\"","Color":"Black","Fitment":"LELION Front Windshield Wiper Blades Window Soft 22\"+22\" Inch Wiper Blades Manufacturers for BENZ C","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-844","Category":"Specific Fit","Size":"22+22\"","Color":"Black","Fitment":"22+22 Inch Front Wiper Blades for Mercedes-Benz C-Class","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wiper blade", "frameless wiper blade"],
 
@@ -2202,13 +2202,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "LELION Front Wiper Blades Silicone Frameless Wiper Blades Manufacturers for BMW 3 Series 2004-2009",
+    name: "Front Wiper Blades for BMW 3 Series 2004-2009",
 
     moq: "500 PCS",
 
     desc: "LELION wholesale sepcial wiper blade",
 
-    longDesc: "LELION Front Wiper Blades Silicone Frameless Wiper Blades Manufacturers for BMW 3 Series 2004-2009. LELION wholesale sepcial wiper blade",
+    longDesc: "Front Wiper Blades for BMW 3 Series 2004-2009. LELION wholesale sepcial wiper blade",
 
     specs: ["Product Model: BW-824", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -2218,7 +2218,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg-63vvQYog5eVgQcwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYo4-2iwwYwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYosc-y6QcwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYosq6PvwQwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYowJ_szQIwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-824","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"LELION Front Wiper Blades Silicone Frameless Wiper Blades Manufacturers for BMW 3 Series 2004-2009","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-824","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for BMW 3 Series 2004-2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["sepcial wiper blade wholesale", "wiper blade", "frameless wiper blade", "wholesale wiper blade"],
 
@@ -2266,13 +2266,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "LELION High Quality Wholesale Windshield Wiper Blade Car Rear Wiper Combination for INFINITI FX 2007",
+    name: "Rear Wiper Blade and Arm Set for Infiniti FX 2007",
 
     moq: "500 PCS",
 
     desc: "Infiniti FX 2007 Rear Wiper Arm",
 
-    longDesc: "LELION High Quality Wholesale Windshield Wiper Blade Car Rear Wiper Combination for INFINITI FX 2007. Infiniti FX 2007 Rear Wiper Arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Infiniti FX 2007. Infiniti FX 2007 Rear Wiper Arm",
 
     specs: ["Product Model: BW0508", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -2282,7 +2282,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg76OFvgYomo-blQIwuBc4uBc.jpg", "/products/ABUIABACGAAg8KOFvgYouPypxAUwuBc4uBc.jpg", "/products/ABUIABACGAAg8KOFvgYom8yczwUwuBc4uBc.jpg", "/products/ABUIABACGAAg8KOFvgYonLmZCzC4Fzi4Fw.jpg", "/products/ABUIABACGAAg8KOFvgYo4o7IxQUwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW0508","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION High Quality Wholesale Windshield Wiper Blade Car Rear Wiper Combination for INFINITI FX 2007","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW0508","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Infiniti FX 2007","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -2298,13 +2298,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "LELION Hot Sale Car Glass Wiper Blade Car Rear Windshield Wiper and Arm Skoda Octavia 2004-2013",
+    name: "Rear Wiper Blade and Arm Set for Skoda Octavia 2004-2013",
 
     moq: "500 PCS",
 
     desc: "Skoda Octavia Rear Wiper Blade Arm",
 
-    longDesc: "LELION Hot Sale Car Glass Wiper Blade Car Rear Windshield Wiper and Arm Skoda Octavia 2004-2013. Skoda Octavia Rear Wiper Blade Arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Skoda Octavia 2004-2013. Skoda Octavia Rear Wiper Blade Arm",
 
     specs: ["Product Model: BW4204", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -2314,7 +2314,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg-emevgYon52nngIwuBc4uBc.jpg", "/products/ABUIABACGAAg-emevgYorIuQ_wEwuBc4uBc.jpg", "/products/ABUIABACGAAg-emevgYozo232gIwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW4204","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Hot Sale Car Glass Wiper Blade Car Rear Windshield Wiper and Arm Skoda Octavia 2004-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW4204","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Skoda Octavia 2004-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -2394,13 +2394,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "LELION Quality Rubber Car Front Windshield Soft Wiper Blades Manufacturers for Peugeot 307 2004-2008",
+    name: "Front Wiper Blades for Peugeot 307 2004-2008",
 
     moq: "500 PCS",
 
     desc: "LELION wholesale sepcial wiper blade",
 
-    longDesc: "LELION Quality Rubber Car Front Windshield Soft Wiper Blades Manufacturers for Peugeot 307 2004-2008. LELION wholesale sepcial wiper blade",
+    longDesc: "Front Wiper Blades for Peugeot 307 2004-2008. LELION wholesale sepcial wiper blade",
 
     specs: ["Product Model: BW-829", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -2410,7 +2410,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"LELION Quality Rubber Car Front Windshield Soft Wiper Blades Manufacturers for Peugeot 307 2004-2008","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for Peugeot 307 2004-2008","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["sepcial wiper blade wholesale", "wiper blade", "frameless wiper blade", "wholesale wiper blade"],
 
@@ -2458,13 +2458,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "LELION Rubber Car Silicone Windshield Wiper Blade Arm Car Rear Wiper for Hyundai Tucson 2004-2015",
+    name: "Rear Wiper Blade and Arm Set for Hyundai Tucson 2004-2015",
 
     moq: "500 PCS",
 
-    desc: "LELION Rubber Car Silicone Windshield Wiper Blade Arm Car Rear Wiper for Hyundai Tucson 2004-2015",
+    desc: "Rear Wiper Blade and Arm Set for Hyundai Tucson 2004-2015",
 
-    longDesc: "LELION Rubber Car Silicone Windshield Wiper Blade Arm Car Rear Wiper for Hyundai Tucson 2004-2015. Premium aftermarket replacement from LELION, a leading Chinese OEM/ODM wiper blade manufacturer. Factory-direct pricing with global export logistics.",
+    longDesc: "Rear Wiper Blade and Arm Set for Hyundai Tucson 2004-2015. Premium aftermarket replacement from LELION, a leading Chinese OEM/ODM wiper blade manufacturer. Factory-direct pricing with global export logistics.",
 
     specs: ["Product Model: BW0801", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -2474,7 +2474,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgiPOFvgYoxqGuwQEwuBc4uBc.jpg", "/products/ABUIABACGAAgiPOFvgYo7sCr5wMwuBc4uBc.jpg", "/products/ABUIABACGAAgiPOFvgYoxJ_siAUwuBc4uBc.jpg", "/products/ABUIABACGAAgifOFvgYoiP6x_QQwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW0801","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Rubber Car Silicone Windshield Wiper Blade Arm Car Rear Wiper for Hyundai Tucson 2004-2015","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW0801","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Hyundai Tucson 2004-2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -2556,13 +2556,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "LELION Wholesale 21+21 Inches Car Front Windshield Special Wiper Blades for SKODA FABIA 2007-2014",
+    name: "21+21 Inch Front Wiper Blades for Skoda Fabia 2007-2014",
 
     moq: "500 PCS",
 
     desc: "LELION wholesale special wiper blade",
 
-    longDesc: "LELION Wholesale 21+21 Inches Car Front Windshield Special Wiper Blades for SKODA FABIA 2007-2014. LELION wholesale special wiper blade",
+    longDesc: "21+21 Inch Front Wiper Blades for Skoda Fabia 2007-2014. LELION wholesale special wiper blade",
 
     specs: ["Product Model: BW-829", "Size: 21+21\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -2572,7 +2572,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"21+21\"","Color":"Black","Fitment":"LELION Wholesale 21+21 Inches Car Front Windshield Special Wiper Blades for SKODA FABIA 2007-2014","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"21+21\"","Color":"Black","Fitment":"21+21 Inch Front Wiper Blades for Skoda Fabia 2007-2014","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["LELION wiper blade", "wiper blade", "wholesale wiper", "special wiper"],
 
@@ -2588,13 +2588,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "LELION Wholesale 24+19 Inches Car Windshield Wiper Blades for BMW 3 Series F30 F31 F34 F35 E90 E91 E",
+    name: "Front Wiper Blades for BMW 3 Series F30 F31 F34 F35 E90 E91",
 
     moq: "500 PCS",
 
     desc: "LELION Wholesale 24+19 Inches Car Windshield Wiper Blades for bmw 3 Series 2012-2016",
 
-    longDesc: "LELION Wholesale 24+19 Inches Car Windshield Wiper Blades for BMW 3 Series F30 F31 F34 F35 E90 E91 E. LELION Wholesale 24+19 Inches Car Windshield Wiper Blades for bmw 3 Series 2012-2016",
+    longDesc: "Front Wiper Blades for BMW 3 Series F30 F31 F34 F35 E90 E91. LELION Wholesale 24+19 Inches Car Windshield Wiper Blades for bmw 3 Series 2012-2016",
 
     specs: ["Product Model: BW-825", "Size: 24+19\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -2604,7 +2604,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"LELION Wholesale 24+19 Inches Car Windshield Wiper Blades for BMW 3 Series F30 F31 F34 F35 E90 E91 E","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"Front Wiper Blades for BMW 3 Series F30 F31 F34 F35 E90 E91","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car wiper blade", "windscreen wiper", "wiper blade", "car wiper", "windshield wiper", "LELION Wholesale 24+19 Inches Car Windshield Wiper Blades for bmw 3 Series 2012-2016"],
 
@@ -2684,13 +2684,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "LELION Wholesale Auto Parts Car Front Windshield 24/20 Inches Soft Wiper Blades for Audi A4 2008-201",
+    name: "24+20 Inch Front Wiper Blades for Audi A4 2008-2013",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "LELION Wholesale Auto Parts Car Front Windshield 24/20 Inches Soft Wiper Blades for Audi A4 2008-201. wholesale special wiper blade",
+    longDesc: "24+20 Inch Front Wiper Blades for Audi A4 2008-2013. wholesale special wiper blade",
 
     specs: ["Product Model: BW-831", "Size: 24+20\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -2700,7 +2700,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"24+20\"","Color":"Black","Fitment":"LELION Wholesale Auto Parts Car Front Windshield 24/20 Inches Soft Wiper Blades for Audi A4 2008-201","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"24+20\"","Color":"Black","Fitment":"24+20 Inch Front Wiper Blades for Audi A4 2008-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["wiper blade", "special wiper blade", "soft wiper", "wholesale wiper", "windshield wiper"],
 
@@ -2716,13 +2716,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "LELION Wholesale Auto Parts Car Front Windshield 26/14 Inches Soft Wiper Blades for Hyundai IX20 201",
+    name: "26+14 Inch Front Wiper Blades for Hyundai iX20 2010-2019",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "LELION Wholesale Auto Parts Car Front Windshield 26/14 Inches Soft Wiper Blades for Hyundai IX20 201. wholesale special wiper blade",
+    longDesc: "26+14 Inch Front Wiper Blades for Hyundai iX20 2010-2019. wholesale special wiper blade",
 
     specs: ["Product Model: BW-829", "Size: 26+14\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -2732,7 +2732,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"26+14\"","Color":"Black","Fitment":"LELION Wholesale Auto Parts Car Front Windshield 26/14 Inches Soft Wiper Blades for Hyundai IX20 201","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"26+14\"","Color":"Black","Fitment":"26+14 Inch Front Wiper Blades for Hyundai iX20 2010-2019","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wiper blade", "frameless wiper blade"],
 
@@ -2752,13 +2752,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "LELION Wholesale Car External Accessories Front Windshield Soft Wipers Blades for AUDI A6L 2006-2011",
+    name: "22+22 Inch Front Wiper Blades for Audi A6L 2006-2011",
 
     moq: "500 PCS",
 
     desc: "LELION wholesale special wiper blade",
 
-    longDesc: "LELION Wholesale Car External Accessories Front Windshield Soft Wipers Blades for AUDI A6L 2006-2011. LELION wholesale special wiper blade",
+    longDesc: "22+22 Inch Front Wiper Blades for Audi A6L 2006-2011. LELION wholesale special wiper blade",
 
     specs: ["Product Model: BW-830", "Size: 22+22\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -2768,7 +2768,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgg7TvvQYolI67nQQwuBc4uBc.jpg", "/products/ABUIABACGAAgg7TvvQYomJTagQUwuBc4uBc.jpg", "/products/ABUIABACGAAggrTvvQYokKW32AEwuBc4uBc.jpg", "/products/ABUIABACGAAggrTvvQYomIeFzQYwuBc4uBc.jpg", "/products/ABUIABACGAAggrTvvQYou_Oj7gIwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-830","Category":"Specific Fit","Size":"22+22\"","Color":"Black","Fitment":"LELION Wholesale Car External Accessories Front Windshield Soft Wipers Blades for AUDI A6L 2006-2011","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-830","Category":"Specific Fit","Size":"22+22\"","Color":"Black","Fitment":"22+22 Inch Front Wiper Blades for Audi A6L 2006-2011","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["LELION wiper blade", "wiper blade", "wholesale wiper", "special wiper"],
 
@@ -2818,13 +2818,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "LELION Wholesale Car Rear Rubber Wiper Blade Arm Rear Windshield Wiper Set for Toyota Rav4 2006-2012",
+    name: "Rear Wiper Blade and Arm Set for Toyota RAV4 2006-2012",
 
     moq: "500 PCS",
 
     desc: "Toyota Rav4 rear wiper arm blade",
 
-    longDesc: "LELION Wholesale Car Rear Rubber Wiper Blade Arm Rear Windshield Wiper Set for Toyota Rav4 2006-2012. Toyota Rav4 rear wiper arm blade",
+    longDesc: "Rear Wiper Blade and Arm Set for Toyota RAV4 2006-2012. Toyota Rav4 rear wiper arm blade",
 
     specs: ["Product Model: BW0215", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -2834,7 +2834,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg0JmUvgYoka61pAQwuBc4uBc.jpg", "/products/ABUIABACGAAgz5mUvgYo4oyGsgMwuBc4uBc.jpg", "/products/ABUIABACGAAg0JmUvgYo5oaNigUwuBc4uBc.jpg", "/products/ABUIABACGAAg0JmUvgYomtmatwYwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW0215","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Wholesale Car Rear Rubber Wiper Blade Arm Rear Windshield Wiper Set for Toyota Rav4 2006-2012","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW0215","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Toyota RAV4 2006-2012","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -3014,13 +3014,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "LELION Wholesale Rear Wiper Blades and Arm Set Car Rear Window Wipers for TOYOTA PRIUS C 2012-2016",
+    name: "Rear Wiper Blade and Arm Set for Toyota Prius C 2012-2016",
 
     moq: "500 PCS",
 
     desc: "TOYOTA PRIUS C Rear Wiper Arm",
 
-    longDesc: "LELION Wholesale Rear Wiper Blades and Arm Set Car Rear Window Wipers for TOYOTA PRIUS C 2012-2016. TOYOTA PRIUS C Rear Wiper Arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Toyota Prius C 2012-2016. TOYOTA PRIUS C Rear Wiper Arm",
 
     specs: ["Product Model: BW0230", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -3030,7 +3030,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgm5WFvgYoqISoWTC4Fzi4Fw.jpg", "/products/ABUIABACGAAgm5WFvgYo9b3S6QQwuBc4uBc.jpg", "/products/ABUIABACGAAgm5WFvgYo1-f-pQEwzAg45wY.jpg"],
 
-    technicalDetails: {"Product Model":"BW0230","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Wholesale Rear Wiper Blades and Arm Set Car Rear Window Wipers for TOYOTA PRIUS C 2012-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW0230","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Toyota Prius C 2012-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -3174,13 +3174,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "LELION Windscreen Wiper Rear Window Wiper Blades Arm Car Rear Wiper Combination for FORD FIESTA 2009",
+    name: "Rear Wiper Blade and Arm Set for Ford Fiesta 2009",
 
     moq: "500 PCS",
 
     desc: "FORD FIESTA 2009 Rear wiper blade arm",
 
-    longDesc: "LELION Windscreen Wiper Rear Window Wiper Blades Arm Car Rear Wiper Combination for FORD FIESTA 2009. FORD FIESTA 2009 Rear wiper blade arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Ford Fiesta 2009. FORD FIESTA 2009 Rear wiper blade arm",
 
     specs: ["Product Model: BW0703", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -3190,7 +3190,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgqMyEvgYop-Or4wMwuBc4uBc.jpg", "/products/ABUIABACGAAgqMyEvgYo0sCHrgEwuBc4uBc.jpg", "/products/ABUIABACGAAgqMyEvgYo7IyqrQEwuBc4uBc.jpg", "/products/ABUIABACGAAgqMyEvgYo8qyc7AUwuBc4uBc.jpg", "/products/ABUIABACGAAgqcyEvgYo3YvASjC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW0703","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Windscreen Wiper Rear Window Wiper Blades Arm Car Rear Wiper Combination for FORD FIESTA 2009","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW0703","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Ford Fiesta 2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -3238,13 +3238,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit Frame Wiper",
 
-    name: "LELION Wiper Blade 24+24 Inches Special Wiper Combination Car Windshield Wiper Blades for bmw 5 E34",
+    name: "24+24 Inch Front Frame Wiper Blades for BMW 5 E34",
 
     moq: "500 PCS",
 
     desc: "Wiper Blades for bmw 5 E34",
 
-    longDesc: "LELION Wiper Blade 24+24 Inches Special Wiper Combination Car Windshield Wiper Blades for bmw 5 E34. Wiper Blades for bmw 5 E34",
+    longDesc: "24+24 Inch Front Frame Wiper Blades for BMW 5 E34. Wiper Blades for bmw 5 E34",
 
     specs: ["Product Model: BW-704", "Size: 24+24\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -3254,7 +3254,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgrtTvvQYospOt7wEwuBc4uBc.jpg", "/products/ABUIABACGAAgrtTvvQYogrSe-AMwuBc4uBc.jpg", "/products/ABUIABACGAAgrtTvvQYo3szJswEwuBc4uBc.jpg", "/products/ABUIABACGAAgrtTvvQYo85TgQzC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-704","Category":"Specific Fit Frame Wiper","Size":"24+24\"","Color":"Black","Fitment":"LELION Wiper Blade 24+24 Inches Special Wiper Combination Car Windshield Wiper Blades for bmw 5 E34","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-704","Category":"Specific Fit Frame Wiper","Size":"24+24\"","Color":"Black","Fitment":"24+24 Inch Front Frame Wiper Blades for BMW 5 E34","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car wiper blade", "windscreen wiper", "wiper blade", "car wiper", "windshield wiper"],
 
@@ -3302,13 +3302,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "LELION Wiper Blades Wholesale 26+22 Inches Car Front Windshield Soft Wipers for Ford Explorer 2013",
+    name: "26+22 Inch Front Wiper Blades for Ford Explorer 2013",
 
     moq: "500 PCS",
 
     desc: "Soft Wipers for Ford Explorer 2013",
 
-    longDesc: "LELION Wiper Blades Wholesale 26+22 Inches Car Front Windshield Soft Wipers for Ford Explorer 2013. Soft Wipers for Ford Explorer 2013",
+    longDesc: "26+22 Inch Front Wiper Blades for Ford Explorer 2013. Soft Wipers for Ford Explorer 2013",
 
     specs: ["Product Model: BW-825", "Size: 26+22\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -3318,7 +3318,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"26+22\"","Color":"Black","Fitment":"LELION Wiper Blades Wholesale 26+22 Inches Car Front Windshield Soft Wipers for Ford Explorer 2013","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"26+22\"","Color":"Black","Fitment":"26+22 Inch Front Wiper Blades for Ford Explorer 2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car wiper blade", "windscreen wiper", "wiper blade", "car wiper", "windshield wiper"],
 
@@ -3366,13 +3366,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "LELIONWindscreen Wiper Frameless Wiper Car Front Windshield Wiper Blades for RENAULT SCENIC MEGANE C",
+    name: "Front Wiper Blades for Renault Scenic Megane",
 
     moq: "500 PCS",
 
     desc: "LELION wholesale special wiper blade",
 
-    longDesc: "LELIONWindscreen Wiper Frameless Wiper Car Front Windshield Wiper Blades for RENAULT SCENIC MEGANE C. LELION wholesale special wiper blade",
+    longDesc: "Front Wiper Blades for Renault Scenic Megane. LELION wholesale special wiper blade",
 
     specs: ["Product Model: BW-827", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -3382,7 +3382,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"LELIONWindscreen Wiper Frameless Wiper Car Front Windshield Wiper Blades for RENAULT SCENIC MEGANE C","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for Renault Scenic Megane","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["LELION wiper blade", "wiper blade", "wholesale wiper", "special wiper"],
 
@@ -6268,13 +6268,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Auto External Accessories Front Window Wiper Car Frameless Wiper Blades for Land Rover",
+    name: "Front Wiper Blades for Land Rover",
 
     moq: "500 PCS",
 
     desc: "special wiper blade",
 
-    longDesc: "Wholesale Auto External Accessories Front Window Wiper Car Frameless Wiper Blades for Land Rover. special wiper blade",
+    longDesc: "Front Wiper Blades for Land Rover. special wiper blade",
 
     specs: ["Product Model: BW-848A", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -6284,7 +6284,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgqtfvvQYonLyBxAYwuBc4uBc.jpg", "/products/ABUIABACGAAgqtfvvQYors3q_gUwuBc4uBc.jpg", "/products/ABUIABACGAAgqtfvvQYorMfp1QUwuBc4uBc.jpg", "/products/ABUIABACGAAgqtfvvQYou9-b9QYwuBc4uBc.jpg", "/products/ABUIABACGAAgqtfvvQYoiOj6vgIwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-848A","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Wholesale Auto External Accessories Front Window Wiper Car Frameless Wiper Blades for Land Rover","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-848A","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for Land Rover","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wholesale wiper blade，car wiper"],
 
@@ -6332,13 +6332,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Auto External Accessories Front Windshield Special Wiper Blades for Land Rover Freelander",
+    name: "22+21 Inch Front Wiper Blades for Land Rover Freelander",
 
     moq: "500 PCS",
 
     desc: "LELION wholesale sepcial wiper blade",
 
-    longDesc: "Wholesale Auto External Accessories Front Windshield Special Wiper Blades for Land Rover Freelander. LELION wholesale sepcial wiper blade",
+    longDesc: "22+21 Inch Front Wiper Blades for Land Rover Freelander. LELION wholesale sepcial wiper blade",
 
     specs: ["Product Model: BW-825", "Size: 22+21\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -6348,7 +6348,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"22+21\"","Color":"Black","Fitment":"Wholesale Auto External Accessories Front Windshield Special Wiper Blades for Land Rover Freelander","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"22+21\"","Color":"Black","Fitment":"22+21 Inch Front Wiper Blades for Land Rover Freelander","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["sepcial wiper blade wholesale", "wiper blade", "frameless wiper blade", "wholesale wiper blade"],
 
@@ -6364,13 +6364,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "Wholesale Auto External Accessories Rear Windscreen Wiper Blade Arm for Toyota FJ CRUISER 2007-2014",
+    name: "Rear Wiper Blade and Arm Set for Toyota FJ Cruiser 2007-2014",
 
     moq: "500 PCS",
 
     desc: "Toyota FJ Cruiser Rear Wiper Blade Arm",
 
-    longDesc: "Wholesale Auto External Accessories Rear Windscreen Wiper Blade Arm for Toyota FJ CRUISER 2007-2014. Toyota FJ Cruiser Rear Wiper Blade Arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Toyota FJ Cruiser 2007-2014. Toyota FJ Cruiser Rear Wiper Blade Arm",
 
     specs: ["Product Model: BW0250", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -6380,7 +6380,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgiOKevgYotZ-Y2gIwuBc4uBc.jpg", "/products/ABUIABACGAAgiOKevgYo4LvmtwUwuBc4uBc.jpg", "/products/ABUIABACGAAgiOKevgYoqo7AZDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgiOKevgYooJvI2AEwuBc4uBc.jpg", "/products/ABUIABACGAAgiOKevgYozLL34wIwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW0250","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Auto External Accessories Rear Windscreen Wiper Blade Arm for Toyota FJ CRUISER 2007-2014","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW0250","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Toyota FJ Cruiser 2007-2014","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -6398,13 +6398,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "Wholesale Auto Rear Windshield Special Wiper Blade Natural Rubber Fit for Chevrolet Matiz 2005-2010",
+    name: "Rear Wiper Blade and Arm Set for Chevrolet Matiz 2005-2010",
 
     moq: "500 PCS",
 
     desc: "Chevrolet Matiz rear wiper blade arm",
 
-    longDesc: "Wholesale Auto Rear Windshield Special Wiper Blade Natural Rubber Fit for Chevrolet Matiz 2005-2010. Chevrolet Matiz rear wiper blade arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Chevrolet Matiz 2005-2010. Chevrolet Matiz rear wiper blade arm",
 
     specs: ["Product Model: BW1908", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -6414,7 +6414,7 @@ export const migratedProducts: Product[] = [
 
     gallery: [],
 
-    technicalDetails: {"Product Model":"BW1908","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Auto Rear Windshield Special Wiper Blade Natural Rubber Fit for Chevrolet Matiz 2005-2010","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW1908","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Chevrolet Matiz 2005-2010","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -6462,13 +6462,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories 26+15 Inches Front Windshield Soft Wiper Blades for Chevrolet Son",
+    name: "26+15 Inch Front Wiper Blades for Chevrolet Sonic",
 
     moq: "500 PCS",
 
     desc: "LELION wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories 26+15 Inches Front Windshield Soft Wiper Blades for Chevrolet Son. LELION wholesale special wiper blade",
+    longDesc: "26+15 Inch Front Wiper Blades for Chevrolet Sonic. LELION wholesale special wiper blade",
 
     specs: ["Product Model: BW-825", "Size: 26+15\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -6478,7 +6478,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"26+15\"","Color":"Black","Fitment":"Wholesale Car External Accessories 26+15 Inches Front Windshield Soft Wiper Blades for Chevrolet Son","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"26+15\"","Color":"Black","Fitment":"26+15 Inch Front Wiper Blades for Chevrolet Sonic","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["LELION wiper blade", "wiper blade", "wholesale wiper", "special wiper"],
 
@@ -6494,13 +6494,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "Wholesale Car External Accessories 20825881 Rear Windshield Wiper Blade For Cadillac SRX 2008 - 2016",
+    name: "Rear Wiper Blade and Arm Set for Cadillac SRX 2008-2016",
 
     moq: "500 PCS",
 
     desc: "Cadillac SRX Rear Wiper Blade Arm",
 
-    longDesc: "Wholesale Car External Accessories 20825881 Rear Windshield Wiper Blade For Cadillac SRX 2008 - 2016. Cadillac SRX Rear Wiper Blade Arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Cadillac SRX 2008-2016. Cadillac SRX Rear Wiper Blade Arm",
 
     specs: ["Product Model: BW4602", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -6510,7 +6510,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg8pefvgYolau0vgEwuBc4uBc.jpg", "/products/ABUIABACGAAg8pefvgYo1qS33AIwuBc4uBc.jpg", "/products/ABUIABACGAAg8pefvgYoyv7XoQIwuBc4uBc.jpg", "/products/ABUIABACGAAg8pefvgYome-xygUwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW4602","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories 20825881 Rear Windshield Wiper Blade For Cadillac SRX 2008 - 2016","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW4602","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Cadillac SRX 2008-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -6526,13 +6526,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit Frame Wiper",
 
-    name: "Wholesale Car External Accessories 61619070579 Special Wiper Blades 26+22 Inches Wiper Blade for bmw",
+    name: "26+22 Inch Front Frame Wiper Blades for BMW",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories 61619070579 Special Wiper Blades 26+22 Inches Wiper Blade for bmw. wholesale special wiper blade",
+    longDesc: "26+22 Inch Front Frame Wiper Blades for BMW. wholesale special wiper blade",
 
     specs: ["Product Model: BW-709", "Size: 26+22\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -6542,7 +6542,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgs5zwvQYo8JX3twQw6Ac46Ac.jpg", "/products/ABUIABACGAAgs5zwvQYo4L78MjDoBzjoBw.jpg", "/products/ABUIABACGAAgs5zwvQYo84mW8gEw6Ac46Ac.jpg", "/products/ABUIABACGAAgs5zwvQYokNj1qAcw6Ac46Ac.jpg", "/products/ABUIABACGAAgspzwvQYouNnCqwIw6Ac46Ac.jpg"],
 
-    technicalDetails: {"Product Model":"BW-709","Category":"Specific Fit Frame Wiper","Size":"26+22\"","Color":"Black","Fitment":"Wholesale Car External Accessories 61619070579 Special Wiper Blades 26+22 Inches Wiper Blade for bmw","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-709","Category":"Specific Fit Frame Wiper","Size":"26+22\"","Color":"Black","Fitment":"26+22 Inch Front Frame Wiper Blades for BMW","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wiper blade", "frameless wiper blade"],
 
@@ -6590,13 +6590,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Window 26+16 Inch Soft Wiper Blades for PEUGEOT 2008 2012 -",
+    name: "26+16 Inch Front Wiper Blades for Peugeot 2008 2012-2016",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Window 26+16 Inch Soft Wiper Blades for PEUGEOT 2008 2012 -. wholesale special wiper blade",
+    longDesc: "26+16 Inch Front Wiper Blades for Peugeot 2008 2012-2016. wholesale special wiper blade",
 
     specs: ["Product Model: BW-829", "Size: 26+16\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -6606,7 +6606,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"26+16\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Window 26+16 Inch Soft Wiper Blades for PEUGEOT 2008 2012 -","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"26+16\"","Color":"Black","Fitment":"26+16 Inch Front Wiper Blades for Peugeot 2008 2012-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wiper blade", "wholesale"],
 
@@ -6654,13 +6654,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windscreen 24''+19'' Frameless Wiper Blades for BMW 3 Serie",
+    name: "24+19 Inch Front Wiper Blades for BMW 3 Series",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windscreen 24''+19'' Frameless Wiper Blades for BMW 3 Serie. wholesale special wiper blade",
+    longDesc: "24+19 Inch Front Wiper Blades for BMW 3 Series. wholesale special wiper blade",
 
     specs: ["Product Model: BW-824", "Size: 24+19\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -6670,7 +6670,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg-63vvQYog5eVgQcwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYo4-2iwwYwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYosc-y6QcwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYosq6PvwQwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYowJ_szQIwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-824","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windscreen 24''+19'' Frameless Wiper Blades for BMW 3 Serie","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-824","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"24+19 Inch Front Wiper Blades for BMW 3 Series","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["wiper blade", "special wiper blade", "soft wiper", "wholesale wiper", "windshield wiper"],
 
@@ -6686,13 +6686,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windscreen 24/20 Inch Soft Wiper Blades for HYUNDAI VERACRU",
+    name: "24+20 Inch Front Wiper Blades for Hyundai Veracruz",
 
     moq: "500 PCS",
 
     desc: "special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windscreen 24/20 Inch Soft Wiper Blades for HYUNDAI VERACRU. special wiper blade",
+    longDesc: "24+20 Inch Front Wiper Blades for Hyundai Veracruz. special wiper blade",
 
     specs: ["Product Model: BW-829", "Size: 24+20\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -6702,7 +6702,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"24+20\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windscreen 24/20 Inch Soft Wiper Blades for HYUNDAI VERACRU","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"24+20\"","Color":"Black","Fitment":"24+20 Inch Front Wiper Blades for Hyundai Veracruz","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wholesale wiper blade，car wiper"],
 
@@ -6718,13 +6718,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windscreen Soft Wiper Blades for Audi A1 A3 A4 A5 A6 A7 A8",
+    name: "26+21 Inch Front Wiper Blades for Audi A1 A3 A4 A5 A6 A7 A8",
 
     moq: "500 PCS",
 
     desc: "LELION wholesale sepcial wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windscreen Soft Wiper Blades for Audi A1 A3 A4 A5 A6 A7 A8. LELION wholesale sepcial wiper blade",
+    longDesc: "26+21 Inch Front Wiper Blades for Audi A1 A3 A4 A5 A6 A7 A8. LELION wholesale sepcial wiper blade",
 
     specs: ["Product Model: BW-831", "Size: 26+21\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -6734,7 +6734,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"26+21\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windscreen Soft Wiper Blades for Audi A1 A3 A4 A5 A6 A7 A8","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"26+21\"","Color":"Black","Fitment":"26+21 Inch Front Wiper Blades for Audi A1 A3 A4 A5 A6 A7 A8","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["sepcial wiper blade wholesale", "wiper blade", "frameless wiper blade", "wholesale wiper blade"],
 
@@ -6878,13 +6878,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windscreen Wiper Blades for MINI CLUBMAN R55 2012-2015",
+    name: "19+18 Inch Front Wiper Blades for MINI Clubman R55 2012-2015",
 
     moq: "500 PCS",
 
     desc: "special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windscreen Wiper Blades for MINI CLUBMAN R55 2012-2015. special wiper blade",
+    longDesc: "19+18 Inch Front Wiper Blades for MINI Clubman R55 2012-2015. special wiper blade",
 
     specs: ["Product Model: BW-827", "Size: 19+18\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -6894,7 +6894,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.jpg", "/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"19+18\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windscreen Wiper Blades for MINI CLUBMAN R55 2012-2015","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"19+18\"","Color":"Black","Fitment":"19+18 Inch Front Wiper Blades for MINI Clubman R55 2012-2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wholesale wiper blade，car wiper"],
 
@@ -6910,13 +6910,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windscreen Wiper Blades for SEAT LEON LEONSC IBIZA ALHAMBRA",
+    name: "Front Wiper Blades for SEAT Leon Ibiza Alhambra",
 
     moq: "500 PCS",
 
     desc: "LELION wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windscreen Wiper Blades for SEAT LEON LEONSC IBIZA ALHAMBRA. LELION wholesale special wiper blade",
+    longDesc: "Front Wiper Blades for SEAT Leon Ibiza Alhambra. LELION wholesale special wiper blade",
 
     specs: ["Product Model: BW-829", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -6926,7 +6926,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windscreen Wiper Blades for SEAT LEON LEONSC IBIZA ALHAMBRA","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for SEAT Leon Ibiza Alhambra","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["LELION wiper blade", "wiper blade", "wholesale wiper", "special wiper"],
 
@@ -7006,13 +7006,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit Frame Wiper",
 
-    name: "Wholesale Car External Accessories Front Windshield 22+22 Inch Wiper Blades for Car Audi 8E0998425A",
+    name: "22+22 Inch Front Frame Wiper Blades for Audi 8E0998425A",
 
     moq: "500 PCS",
 
     desc: "LELION wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windshield 22+22 Inch Wiper Blades for Car Audi 8E0998425A. LELION wholesale special wiper blade",
+    longDesc: "22+22 Inch Front Frame Wiper Blades for Audi 8E0998425A. LELION wholesale special wiper blade",
 
     specs: ["Product Model: BW-708", "Size: 22+22\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -7022,7 +7022,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg7ZPwvQYojPnmeDC4Fzi4Fw.jpg", "/products/ABUIABACGAAg7ZPwvQYo2KHcugUwuBc4uBc.jpg", "/products/ABUIABACGAAg7ZPwvQYo2pe7iQYwuBc4uBc.jpg", "/products/ABUIABACGAAg7ZPwvQYosKKNnwcwuBc4uBc.jpg", "/products/ABUIABACGAAg7ZPwvQYozoWVlwIwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-708","Category":"Specific Fit Frame Wiper","Size":"22+22\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield 22+22 Inch Wiper Blades for Car Audi 8E0998425A","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-708","Category":"Specific Fit Frame Wiper","Size":"22+22\"","Color":"Black","Fitment":"22+22 Inch Front Frame Wiper Blades for Audi 8E0998425A","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["LELION wiper blade", "wiper blade", "wholesale wiper", "special wiper"],
 
@@ -7038,13 +7038,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windshield 24+16 Special Wiper Blades for VW Jetta 2015",
+    name: "24+19 Inch Front Wiper Blades for VW Jetta 2015",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windshield 24+16 Special Wiper Blades for VW Jetta 2015. wholesale special wiper blade",
+    longDesc: "24+19 Inch Front Wiper Blades for VW Jetta 2015. wholesale special wiper blade",
 
     specs: ["Product Model: BW-829", "Size: 24+19\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -7054,7 +7054,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield 24+16 Special Wiper Blades for VW Jetta 2015","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"24+19 Inch Front Wiper Blades for VW Jetta 2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wiper blade", "frameless wiper blade"],
 
@@ -7070,13 +7070,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windshield 24+18 Inches Wiper Blades for SKODA OCTAVIA SUPE",
+    name: "24+18 Inch Front Wiper Blades for Skoda Octavia",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windshield 24+18 Inches Wiper Blades for SKODA OCTAVIA SUPE. wholesale special wiper blade",
+    longDesc: "24+18 Inch Front Wiper Blades for Skoda Octavia. wholesale special wiper blade",
 
     specs: ["Product Model: BW-831", "Size: 24+18\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -7086,7 +7086,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"24+18\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield 24+18 Inches Wiper Blades for SKODA OCTAVIA SUPE","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"24+18\"","Color":"Black","Fitment":"24+18 Inch Front Wiper Blades for Skoda Octavia","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wiper blade", "wholesale"],
 
@@ -7106,13 +7106,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windshield 26''+16'' Soft Wiper Blade for VW Sharan 2013",
+    name: "26+16 Inch Front Wiper Blades for VW Sharan 2013",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windshield 26''+16'' Soft Wiper Blade for VW Sharan 2013. wholesale special wiper blade",
+    longDesc: "26+16 Inch Front Wiper Blades for VW Sharan 2013. wholesale special wiper blade",
 
     specs: ["Product Model: BW-831", "Size: 26+16\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -7122,7 +7122,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"26+16\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield 26''+16'' Soft Wiper Blade for VW Sharan 2013","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"26+16\"","Color":"Black","Fitment":"26+16 Inch Front Wiper Blades for VW Sharan 2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wiper blade", "wholesale"],
 
@@ -7140,13 +7140,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windshield 26+18 Inch Wiper Blades for Audi A1 GB 2018-2023",
+    name: "26+18 Inch Front Wiper Blades for Audi A1 GB 2018-2023",
 
     moq: "500 PCS",
 
     desc: "LELION wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windshield 26+18 Inch Wiper Blades for Audi A1 GB 2018-2023. LELION wholesale special wiper blade",
+    longDesc: "26+18 Inch Front Wiper Blades for Audi A1 GB 2018-2023. LELION wholesale special wiper blade",
 
     specs: ["Product Model: BW-831", "Size: 26+18\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -7156,7 +7156,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"26+18\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield 26+18 Inch Wiper Blades for Audi A1 GB 2018-2023","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"26+18\"","Color":"Black","Fitment":"26+18 Inch Front Wiper Blades for Audi A1 GB 2018-2023","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["LELION wiper blade", "wiper blade", "wholesale wiper", "special wiper"],
 
@@ -7172,13 +7172,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windshield 26/26 Inch Soft Wiper Blades for PORSCHE CAYENNE",
+    name: "26+26 Inch Front Wiper Blades for Porsche Cayenne",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windshield 26/26 Inch Soft Wiper Blades for PORSCHE CAYENNE. wholesale special wiper blade",
+    longDesc: "26+26 Inch Front Wiper Blades for Porsche Cayenne. wholesale special wiper blade",
 
     specs: ["Product Model: BW-822", "Size: 26+26\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -7188,7 +7188,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgwK3vvQYokOTPxwUwuBc4uBc.jpg", "/products/ABUIABACGAAgwK3vvQYo6fjN9gYwuBc4uBc.jpg", "/products/ABUIABACGAAgwK3vvQYooPry9gQwuBc4uBc.jpg", "/products/ABUIABACGAAgwK3vvQYopLGT9gUwuBc4uBc.jpg", "/products/ABUIABACGAAgv63vvQYoh9r1VTC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-822","Category":"Specific Fit","Size":"26+26\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield 26/26 Inch Soft Wiper Blades for PORSCHE CAYENNE","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-822","Category":"Specific Fit","Size":"26+26\"","Color":"Black","Fitment":"26+26 Inch Front Wiper Blades for Porsche Cayenne","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wiper blade", "wholesale"],
 
@@ -7204,13 +7204,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windshield Frameless Wiper Blades for Renault Scenic Mk2 20",
+    name: "Front Wiper Blades for Renault Scenic Mk2",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windshield Frameless Wiper Blades for Renault Scenic Mk2 20. wholesale special wiper blade",
+    longDesc: "Front Wiper Blades for Renault Scenic Mk2. wholesale special wiper blade",
 
     specs: ["Product Model: BW-827", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -7220,7 +7220,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Frameless Wiper Blades for Renault Scenic Mk2 20","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for Renault Scenic Mk2","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["wiper blade", "special wiper blade", "soft wiper", "wholesale wiper", "windshield wiper"],
 
@@ -7236,13 +7236,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windshield Frameless Wipers for BMW 5 Series 7 Series 2016",
+    name: "26+18 Inch Front Wiper Blades for BMW 5 Series 7 Series 2016",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windshield Frameless Wipers for BMW 5 Series 7 Series 2016. wholesale special wiper blade",
+    longDesc: "26+18 Inch Front Wiper Blades for BMW 5 Series 7 Series 2016. wholesale special wiper blade",
 
     specs: ["Product Model: BW-849", "Size: 26+18\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -7252,7 +7252,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg5brvvQYo_Y7dywIwuBc4uBc.jpg", "/products/ABUIABACGAAg5brvvQYo4LGOyAMwuBc4uBc.jpg", "/products/ABUIABACGAAg5LrvvQYo2N-PzgIwuBc4uBc.jpg", "/products/ABUIABACGAAg5LrvvQYopryxmAYwuBc4uBc.jpg", "/products/ABUIABACGAAg5LrvvQYowIDS7AQwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-849","Category":"Specific Fit","Size":"26+18\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Frameless Wipers for BMW 5 Series 7 Series 2016","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-849","Category":"Specific Fit","Size":"26+18\"","Color":"Black","Fitment":"26+18 Inch Front Wiper Blades for BMW 5 Series 7 Series 2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wiper blade", "wholesale"],
 
@@ -7368,13 +7368,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windshield Soft Wiper Blades for BMW E87 E88 120i 130i",
+    name: "Front Wiper Blades for BMW E87 E88 120i 130i",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windshield Soft Wiper Blades for BMW E87 E88 120i 130i. wholesale special wiper blade",
+    longDesc: "Front Wiper Blades for BMW E87 E88 120i 130i. wholesale special wiper blade",
 
     specs: ["Product Model: BW-825", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -7384,7 +7384,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Soft Wiper Blades for BMW E87 E88 120i 130i","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for BMW E87 E88 120i 130i","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wiper blade", "wholesale"],
 
@@ -7434,13 +7434,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windshield Special Wiper Blades for Car BENZ CL CLASS S CLA",
+    name: "Front Wiper Blades for Mercedes-Benz CL Class S CLA",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windshield Special Wiper Blades for Car BENZ CL CLASS S CLA. wholesale special wiper blade",
+    longDesc: "Front Wiper Blades for Mercedes-Benz CL Class S CLA. wholesale special wiper blade",
 
     specs: ["Product Model: BW-822", "Size: 27+27\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -7450,7 +7450,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgwK3vvQYokOTPxwUwuBc4uBc.jpg", "/products/ABUIABACGAAgwK3vvQYo6fjN9gYwuBc4uBc.jpg", "/products/ABUIABACGAAgwK3vvQYooPry9gQwuBc4uBc.jpg", "/products/ABUIABACGAAgwK3vvQYopLGT9gUwuBc4uBc.jpg", "/products/ABUIABACGAAgv63vvQYoh9r1VTC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-822","Category":"Specific Fit","Size":"27+27\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Special Wiper Blades for Car BENZ CL CLASS S CLA","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-822","Category":"Specific Fit","Size":"27+27\"","Color":"Black","Fitment":"Front Wiper Blades for Mercedes-Benz CL Class S CLA","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wiper blade", "wholesale"],
 
@@ -7466,13 +7466,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit Frame Wiper",
 
-    name: "Wholesale Car External Accessories Front Windshield Wiper Blade for Land Rover Range Rover 2003-2012",
+    name: "Front Frame Wiper Blades for Land Rover Range Rover",
 
     moq: "500 PCS",
 
     desc: "LELION wholesale sepcial wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windshield Wiper Blade for Land Rover Range Rover 2003-2012. LELION wholesale sepcial wiper blade",
+    longDesc: "Front Frame Wiper Blades for Land Rover Range Rover. LELION wholesale sepcial wiper blade",
 
     specs: ["Product Model: BW-709", "Size: 26+26\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -7482,7 +7482,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgs5zwvQYokNj1qAcw6Ac46Ac.jpg", "/products/ABUIABACGAAgs5zwvQYo84mW8gEw6Ac46Ac.jpg", "/products/ABUIABACGAAgs5zwvQYo4L78MjDoBzjoBw.jpg", "/products/ABUIABACGAAgs5zwvQYo8JX3twQw6Ac46Ac.jpg", "/products/ABUIABACGAAgspzwvQYouNnCqwIw6Ac46Ac.jpg"],
 
-    technicalDetails: {"Product Model":"BW-709","Category":"Specific Fit Frame Wiper","Size":"26+26\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blade for Land Rover Range Rover 2003-2012","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-709","Category":"Specific Fit Frame Wiper","Size":"26+26\"","Color":"Black","Fitment":"Front Frame Wiper Blades for Land Rover Range Rover","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["sepcial wiper blade wholesale", "wiper blade", "frameless wiper blade", "wholesale wiper blade"],
 
@@ -7696,13 +7696,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windshield Wiper Blades for Land Rover Range Rover Evoque",
+    name: "Front Wiper Blades for Land Rover Range Rover Evoque",
 
     moq: "500 PCS",
 
     desc: "special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windshield Wiper Blades for Land Rover Range Rover Evoque. special wiper blade",
+    longDesc: "Front Wiper Blades for Land Rover Range Rover Evoque. special wiper blade",
 
     specs: ["Product Model: BW-829", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -7712,7 +7712,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for Land Rover Range Rover Evoque","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for Land Rover Range Rover Evoque","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wholesale wiper blade，car wiper"],
 
@@ -7760,13 +7760,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windshield Wiper Blades for Renault Grand Scenic II 2006-20",
+    name: "24+18 Inch Front Wiper Blades for Renault Grand Scenic II",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windshield Wiper Blades for Renault Grand Scenic II 2006-20. wholesale special wiper blade",
+    longDesc: "24+18 Inch Front Wiper Blades for Renault Grand Scenic II. wholesale special wiper blade",
 
     specs: ["Product Model: BW-827", "Size: 24+18\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -7776,7 +7776,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"24+18\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for Renault Grand Scenic II 2006-20","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"24+18\"","Color":"Black","Fitment":"24+18 Inch Front Wiper Blades for Renault Grand Scenic II","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wiper blade", "frameless wiper blade"],
 
@@ -7984,13 +7984,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Front Windshield Wiper Blades for Viano ML350 ML300 R300 R350 R50",
+    name: "Front Wiper Blades for Mercedes-Benz Viano ML350 R300 R350",
 
     moq: "500 PCS",
 
     desc: "LELION wholesale sepcial wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Front Windshield Wiper Blades for Viano ML350 ML300 R300 R350 R50. LELION wholesale sepcial wiper blade",
+    longDesc: "Front Wiper Blades for Mercedes-Benz Viano ML350 R300 R350. LELION wholesale sepcial wiper blade",
 
     specs: ["Product Model: BW-825", "Size: 28+21\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -8000,7 +8000,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"28+21\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for Viano ML350 ML300 R300 R350 R50","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"28+21\"","Color":"Black","Fitment":"Front Wiper Blades for Mercedes-Benz Viano ML350 R300 R350","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["sepcial wiper blade wholesale", "wiper blade", "frameless wiper blade", "wholesale wiper blade"],
 
@@ -8114,13 +8114,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "Wholesale Car External Accessories Rear Windscreen Rubber Wiper Arm Blade Arm for PEUGEOT 107 2005",
+    name: "Rear Wiper Blade and Arm Set for Peugeot 107 2005",
 
     moq: "500 PCS",
 
     desc: "PEUGEOT 107 Rear Wiper Blade Arm",
 
-    longDesc: "Wholesale Car External Accessories Rear Windscreen Rubber Wiper Arm Blade Arm for PEUGEOT 107 2005. PEUGEOT 107 Rear Wiper Blade Arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Peugeot 107 2005. PEUGEOT 107 Rear Wiper Blade Arm",
 
     specs: ["Product Model: BW1128", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -8130,7 +8130,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg3tCVvgYomOS2yQEwuBc4uBc.jpg", "/products/ABUIABACGAAg3tCVvgYo8IrCoQIwuBc4uBc.jpg", "/products/ABUIABACGAAg3tCVvgYokI6ixgQwuBc4uBc.jpg", "/products/ABUIABACGAAg3tCVvgYo3aHI6gMwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW1128","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windscreen Rubber Wiper Arm Blade Arm for PEUGEOT 107 2005","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW1128","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Peugeot 107 2005","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -8146,13 +8146,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "Wholesale Car External Accessories Rear Windscreen Wiper Arm and Blade for GMC ACADIA 2007-2012",
+    name: "Rear Wiper Blade and Arm Set for GMC Acadia 2007-2012",
 
     moq: "500 PCS",
 
     desc: "GMC Acadia Rear Wiper Blade Arm",
 
-    longDesc: "Wholesale Car External Accessories Rear Windscreen Wiper Arm and Blade for GMC ACADIA 2007-2012. GMC Acadia Rear Wiper Blade Arm",
+    longDesc: "Rear Wiper Blade and Arm Set for GMC Acadia 2007-2012. GMC Acadia Rear Wiper Blade Arm",
 
     specs: ["Product Model: BW6001", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -8162,7 +8162,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg-eOevgYokLT9wgIwuBc4uBc.jpg", "/products/ABUIABACGAAg-eOevgYotvCllwIwuBc4uBc.jpg", "/products/ABUIABACGAAg-eOevgYo_62PvwcwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW6001","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windscreen Wiper Arm and Blade for GMC ACADIA 2007-2012","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW6001","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for GMC Acadia 2007-2012","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -8178,13 +8178,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "Wholesale Car External Accessories Rear Windscreen Wiper Arm Combination for JEEP Grand Cherokee 201",
+    name: "Rear Wiper Arm and Blade Set for Jeep Grand Cherokee",
 
     moq: "500 PCS",
 
     desc: "JEEP Grand Cherokee Rear Wiper Blade Arm",
 
-    longDesc: "Wholesale Car External Accessories Rear Windscreen Wiper Arm Combination for JEEP Grand Cherokee 201. JEEP Grand Cherokee Rear Wiper Blade Arm",
+    longDesc: "Rear Wiper Arm and Blade Set for Jeep Grand Cherokee. JEEP Grand Cherokee Rear Wiper Blade Arm",
 
     specs: ["Product Model: BW3304", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -8194,7 +8194,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAggomfvgYo9KWY4AUwuBc4uBc.jpg", "/products/ABUIABACGAAggomfvgYoju39pwQwuBc4uBc.jpg", "/products/ABUIABACGAAggomfvgYoiJKa7AcwuBc4uBc.jpg", "/products/ABUIABACGAAggomfvgYoksaWtwYwuBc4uBc.jpg", "/products/ABUIABACGAAggomfvgYo8N6J2QcwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW3304","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windscreen Wiper Arm Combination for JEEP Grand Cherokee 201","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW3304","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Arm and Blade Set for Jeep Grand Cherokee","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -8242,13 +8242,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "Wholesale Car External Accessories Rear Windscreen Wiper Blade Arm for CADILLAC ESCALADE 2007-2013",
+    name: "Rear Wiper Blade and Arm Set for Cadillac Escalade 2007-2013",
 
     moq: "500 PCS",
 
     desc: "CADILLAC ESCALADE Rear Wiper Blade Arm",
 
-    longDesc: "Wholesale Car External Accessories Rear Windscreen Wiper Blade Arm for CADILLAC ESCALADE 2007-2013. CADILLAC ESCALADE Rear Wiper Blade Arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Cadillac Escalade 2007-2013. CADILLAC ESCALADE Rear Wiper Blade Arm",
 
     specs: ["Product Model: BW4601", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -8258,7 +8258,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg_diVvgYo6ImRiwEwuBc4uBc.jpg", "/products/ABUIABACGAAg_diVvgYokKzb3QMwuBc4uBc.jpg", "/products/ABUIABACGAAg_tiVvgYo0vewJDC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW4601","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windscreen Wiper Blade Arm for CADILLAC ESCALADE 2007-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW4601","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Cadillac Escalade 2007-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -8338,13 +8338,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "Wholesale Car External Accessories Rear Windshield Wiper Arm and BladeFor JEEP COMPASS 2017-2019",
+    name: "Rear Wiper Blade and Arm Set for Jeep Compass 2017-2019",
 
     moq: "500 PCS",
 
     desc: "Jeep Compass Rear Wiper Blade Arm",
 
-    longDesc: "Wholesale Car External Accessories Rear Windshield Wiper Arm and BladeFor JEEP COMPASS 2017-2019. Jeep Compass Rear Wiper Blade Arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Jeep Compass 2017-2019. Jeep Compass Rear Wiper Blade Arm",
 
     specs: ["Product Model: BW3311", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -8354,7 +8354,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg3uWevgYowOWfgAcw6Ac46Ac.jpg", "/products/ABUIABACGAAg3uWevgYokMTAlgMw6Ac46Ac.jpg"],
 
-    technicalDetails: {"Product Model":"BW3311","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Arm and BladeFor JEEP COMPASS 2017-2019","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW3311","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Jeep Compass 2017-2019","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -8370,13 +8370,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "Wholesale Car External Accessories Rear Windshield Wiper Arm Blade Combination for TOYOTA YARIS 1999",
+    name: "Rear Wiper Blade and Arm Set for Toyota Yaris 1999",
 
     moq: "500 PCS",
 
     desc: "TOYOTA YARIS Rear Wiper Blade Arm",
 
-    longDesc: "Wholesale Car External Accessories Rear Windshield Wiper Arm Blade Combination for TOYOTA YARIS 1999. TOYOTA YARIS Rear Wiper Blade Arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Toyota Yaris 1999. TOYOTA YARIS Rear Wiper Blade Arm",
 
     specs: ["Product Model: BW0244", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -8386,7 +8386,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg95afvgYomOebkgUwuBc4uBc.jpg", "/products/ABUIABACGAAg95afvgYorLvFhwMwuBc4uBc.jpg", "/products/ABUIABACGAAg95afvgYo0veUvAQwuBc4uBc.jpg", "/products/ABUIABACGAAg95afvgYo6Li3zQEwuBc4uBc.jpg", "/products/ABUIABACGAAg95afvgYo8MfB3AQwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW0244","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Arm Blade Combination for TOYOTA YARIS 1999","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW0244","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Toyota Yaris 1999","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -8466,13 +8466,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "Wholesale Car External Accessories Rear Windshield Wiper Blade and Arm for Toyota 4Runner 2003-2009",
+    name: "Rear Wiper Blade and Arm Set for Toyota 4Runner 2003-2009",
 
     moq: "500 PCS",
 
     desc: "Toyota 4Runner Rear Wiper Blade Arm",
 
-    longDesc: "Wholesale Car External Accessories Rear Windshield Wiper Blade and Arm for Toyota 4Runner 2003-2009. Toyota 4Runner Rear Wiper Blade Arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Toyota 4Runner 2003-2009. Toyota 4Runner Rear Wiper Blade Arm",
 
     specs: ["Product Model: BW0233", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -8482,7 +8482,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg6rOVvgYokOnvpgIwuBc4uBc.jpg", "/products/ABUIABACGAAg6rOVvgYolueizgcwuBc4uBc.jpg", "/products/ABUIABACGAAg6rOVvgYou6Sf2wYwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW0233","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade and Arm for Toyota 4Runner 2003-2009","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW0233","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Toyota 4Runner 2003-2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -8658,13 +8658,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for Hyundai Veracruz 2007 - 2012",
+    name: "Rear Wiper Blade and Arm Set for Hyundai Veracruz 2007-2012",
 
     moq: "500 PCS",
 
     desc: "Hyundai Veracruz Rear Wiper Blade Arm",
 
-    longDesc: "Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for Hyundai Veracruz 2007 - 2012. Hyundai Veracruz Rear Wiper Blade Arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Hyundai Veracruz 2007-2012. Hyundai Veracruz Rear Wiper Blade Arm",
 
     specs: ["Product Model: BW0802", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -8674,7 +8674,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg1o6fvgYo1NDcMjC4Fzi4Fw.jpg", "/products/ABUIABACGAAg1o6fvgYoxtKU4QQwuBc4uBc.jpg", "/products/ABUIABACGAAg1o6fvgYotZfYZjC4Fzi4Fw.jpg", "/products/ABUIABACGAAg1o6fvgYo6tObvwUwuBc4uBc.jpg", "/products/ABUIABACGAAg1o6fvgYoqLr8kAQwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW0802","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for Hyundai Veracruz 2007 - 2012","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW0802","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Hyundai Veracruz 2007-2012","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -8722,13 +8722,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for JEEP GRAND CHEROKEE 2005-2010",
+    name: "Rear Wiper Blade Arm Set for Jeep Grand Cherokee 2005-2010",
 
     moq: "500 PCS",
 
     desc: "Jeep Grand Cherokee Rear Wiper Blade Arm",
 
-    longDesc: "Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for JEEP GRAND CHEROKEE 2005-2010. Jeep Grand Cherokee Rear Wiper Blade Arm",
+    longDesc: "Rear Wiper Blade Arm Set for Jeep Grand Cherokee 2005-2010. Jeep Grand Cherokee Rear Wiper Blade Arm",
 
     specs: ["Product Model: BW3301", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -8738,7 +8738,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAghduevgYosY--0wcwuBc4uBc.jpg", "/products/ABUIABACGAAghduevgYo64Le0wMwuBc4uBc.jpg", "/products/ABUIABACGAAghduevgYo_vmxggUwuBc4uBc.jpg", "/products/ABUIABACGAAghduevgYo-O6IsAQwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW3301","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for JEEP GRAND CHEROKEE 2005-2010","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW3301","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade Arm Set for Jeep Grand Cherokee 2005-2010","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -8882,13 +8882,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for Renault Scenic RX4 2000-2005",
+    name: "Rear Wiper Blade and Arm Set for Renault Scenic RX4",
 
     moq: "500 PCS",
 
     desc: "Renault Scenic RX4 Rear Wiper Blade Arm",
 
-    longDesc: "Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for Renault Scenic RX4 2000-2005. Renault Scenic RX4 Rear Wiper Blade Arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Renault Scenic RX4. Renault Scenic RX4 Rear Wiper Blade Arm",
 
     specs: ["Product Model: BW2403", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -8898,7 +8898,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAggZWfvgYoiMbL_wUwuBc4uBc.jpg", "/products/ABUIABACGAAggZWfvgYooratjAUwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW2403","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for Renault Scenic RX4 2000-2005","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW2403","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Renault Scenic RX4","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -9042,13 +9042,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for VOLVO XC90 DESIGN EUROPE 2007",
+    name: "Rear Wiper Blade and Arm Set for Volvo XC90 2007",
 
     moq: "500 PCS",
 
     desc: "VOLVO XC90 DESIGN EUROPE 2007 rear wiper arm",
 
-    longDesc: "Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for VOLVO XC90 DESIGN EUROPE 2007. VOLVO XC90 DESIGN EUROPE 2007 rear wiper arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Volvo XC90 2007. VOLVO XC90 DESIGN EUROPE 2007 rear wiper arm",
 
     specs: ["Product Model: BW2303", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -9058,7 +9058,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAguYKVvgYosZag3QEwuBc4uBc.jpg", "/products/ABUIABACGAAguYKVvgYosOeJYTC4Fzi4Fw.jpg", "/products/ABUIABACGAAguYKVvgYopLCd4gIwuBc4uBc.jpg", "/products/ABUIABACGAAguYKVvgYo1aD-wwMwuBc4uBc.jpg", "/products/ABUIABACGAAguYKVvgYottLDvQUwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW2303","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for VOLVO XC90 DESIGN EUROPE 2007","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW2303","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Volvo XC90 2007","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -9364,13 +9364,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Soft Special 26+14 Wiper Blades for Chevrolet Trax 2012-2016",
+    name: "26+13 Inch Front Wiper Blades for Chevrolet Trax 2012-2016",
 
     moq: "500 PCS",
 
     desc: "wholesale special wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Soft Special 26+14 Wiper Blades for Chevrolet Trax 2012-2016. wholesale special wiper blade",
+    longDesc: "26+13 Inch Front Wiper Blades for Chevrolet Trax 2012-2016. wholesale special wiper blade",
 
     specs: ["Product Model: BW-829", "Size: 26+13\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -9380,7 +9380,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"26+13\"","Color":"Black","Fitment":"Wholesale Car External Accessories Soft Special 26+14 Wiper Blades for Chevrolet Trax 2012-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"26+13\"","Color":"Black","Fitment":"26+13 Inch Front Wiper Blades for Chevrolet Trax 2012-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["special wiper blade", "wiper blade", "frameless wiper blade"],
 
@@ -9428,13 +9428,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale Car External Accessories Special Front Windshield 24+19 Inches Soft Wiper Blades for Jagua",
+    name: "24+19 Inch Front Wiper Blades for Jaguar",
 
     moq: "500 PCS",
 
     desc: "LELION wholesale sepcial wiper blade",
 
-    longDesc: "Wholesale Car External Accessories Special Front Windshield 24+19 Inches Soft Wiper Blades for Jagua. LELION wholesale sepcial wiper blade",
+    longDesc: "24+19 Inch Front Wiper Blades for Jaguar. LELION wholesale sepcial wiper blade",
 
     specs: ["Product Model: BW-825", "Size: 24+19\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -9444,7 +9444,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"Wholesale Car External Accessories Special Front Windshield 24+19 Inches Soft Wiper Blades for Jagua","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"24+19 Inch Front Wiper Blades for Jaguar","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["sepcial wiper blade wholesale", "wiper blade", "frameless wiper blade", "wholesale wiper blade"],
 
@@ -9460,13 +9460,13 @@ export const migratedProducts: Product[] = [
 
     category: "Bus Truck Wiper",
 
-    name: "Wholesale Car External Accessories Truck Wiper Blade Wig Piece Rubber Refill Metal LELION Car Access",
+    name: "Truck Wiper Blade with Rubber Refill",
 
     moq: "500 PCS",
 
     desc: "Truck Wiper Blade",
 
-    longDesc: "Wholesale Car External Accessories Truck Wiper Blade Wig Piece Rubber Refill Metal LELION Car Access. Truck Wiper Blade",
+    longDesc: "Truck Wiper Blade with Rubber Refill. Truck Wiper Blade",
 
     specs: ["Product Model: BW-902", "Size: 20-28\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -9476,7 +9476,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgxrCEvgYogP3jkgEwuBc4uBc.jpg", "/products/ABUIABACGAAgxrCEvgYo7LLaoAYwuBc4uBc.jpg", "/products/ABUIABACGAAgxrCEvgYo0JbSxQcwuBc4uBc.jpg", "/products/ABUIABACGAAgxrCEvgYooPrSGTC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxrCEvgYouJPXuQYwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW-902","Category":"Bus Truck Wiper","Size":"20-28\"","Color":"Black","Fitment":"Wholesale Car External Accessories Truck Wiper Blade Wig Piece Rubber Refill Metal LELION Car Access","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-902","Category":"Bus Truck Wiper","Size":"20-28\"","Color":"Black","Fitment":"Truck Wiper Blade with Rubber Refill","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["Truck Wiper Blade", "car wiper blade", "windscreen wiper", "wiper blade", "car wiper", "windshield wiper"],
 
@@ -9588,13 +9588,13 @@ export const migratedProducts: Product[] = [
 
     category: "Rear Wiper Combo",
 
-    name: "Wholesale Car External Accessories: Rear Windshield Wiper Blade Arm for Honda Odyssey 2005 - 2010",
+    name: "Rear Wiper Blade and Arm Set for Honda Odyssey 2005-2010",
 
     moq: "500 PCS",
 
     desc: "Honda Odyssey Rear Wiper Blade Arm",
 
-    longDesc: "Wholesale Car External Accessories: Rear Windshield Wiper Blade Arm for Honda Odyssey 2005 - 2010. Honda Odyssey Rear Wiper Blade Arm",
+    longDesc: "Rear Wiper Blade and Arm Set for Honda Odyssey 2005-2010. Honda Odyssey Rear Wiper Blade Arm",
 
     specs: ["Product Model: BW0306", "Size: Standard", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -9604,7 +9604,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAgv5CfvgYokc2-6gcwuBc4uBc.jpg", "/products/ABUIABACGAAgv5CfvgYo9NuRmwQwuBc4uBc.jpg", "/products/ABUIABACGAAgv5CfvgYokbnViwUwuBc4uBc.jpg"],
 
-    technicalDetails: {"Product Model":"BW0306","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories: Rear Windshield Wiper Blade Arm for Honda Odyssey 2005 - 2010","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW0306","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Honda Odyssey 2005-2010","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["car rear wiper blade", "rear windscreen wiper", "rear wiper blade", "car wiper", "windshield wiper"],
 
@@ -9684,13 +9684,13 @@ export const migratedProducts: Product[] = [
 
     category: "Specific Fit",
 
-    name: "Wholesale clean Car Front Windshield 24+18 Inch Wiper Blades Fit for Renault MEGANE IV 2016-2020",
+    name: "Front Wiper Blades for Renault Megane IV 2016-2020",
 
     moq: "500 PCS",
 
-    desc: "Wholesale clean Car Front Windshield 24+18 Inch Wiper Blades Fit for Renault MEGANE IV 2016-2020",
+    desc: "Front Wiper Blades for Renault Megane IV 2016-2020",
 
-    longDesc: "Wholesale clean Car Front Windshield 24+18 Inch Wiper Blades Fit for Renault MEGANE IV 2016-2020. Premium aftermarket replacement from LELION, a leading Chinese OEM/ODM wiper blade manufacturer. Factory-direct pricing with global export logistics.",
+    longDesc: "Front Wiper Blades for Renault Megane IV 2016-2020. Premium aftermarket replacement from LELION, a leading Chinese OEM/ODM wiper blade manufacturer. Factory-direct pricing with global export logistics.",
 
     specs: ["Product Model: BW-827", "Size: 24+18\"", "Color: Black", "OEM/ODM custom branding & packaging available", "Factory-direct wholesale pricing", "ISO 9001 manufacturing quality"],
 
@@ -9700,7 +9700,7 @@ export const migratedProducts: Product[] = [
 
     gallery: ["/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.jpg"],
 
-    technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"24+18\"","Color":"Black","Fitment":"Wholesale clean Car Front Windshield 24+18 Inch Wiper Blades Fit for Renault MEGANE IV 2016-2020","OEM Service":"Custom Logo / Custom Packaging Available"},
+    technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"24+18\"","Color":"Black","Fitment":"Front Wiper Blades for Renault Megane IV 2016-2020","OEM Service":"Custom Logo / Custom Packaging Available"},
 
     keywords: ["Renault MEGANE IV，car wiper blade", "windscreen wiper", "wiper blade", "car wiper", "windshield wiper"],
 
