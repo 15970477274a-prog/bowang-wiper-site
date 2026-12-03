@@ -54,6 +54,122 @@ export default function CategoryAllClient({ locale, slug, products }: Props) {
 
   return (
     <main>
+<style>{`
+        .lc-card {
+          display: flex;
+          flex-direction: column;
+          background: #ffffff;
+          border: 1px solid #e8eef6;
+          border-radius: 16px;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+          transition: transform .24s ease, box-shadow .24s ease, border-color .24s ease;
+        }
+        .lc-card:hover {
+          transform: translateY(-5px);
+          border-color: #cfe3f5;
+          box-shadow: 0 20px 38px -18px rgba(15, 23, 42, 0.28);
+        }
+        .lc-shot {
+          aspect-ratio: 1 / 1;
+          background: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          position: relative;
+          overflow: hidden;
+        }
+        .lc-tag {
+          position: absolute;
+          top: 14px;
+          left: 14px;
+          background: #ecfdf5;
+          color: #047857;
+          font-size: 11px;
+          font-weight: 700;
+          padding: 5px 12px;
+          border-radius: 6px;
+          z-index: 10;
+        }
+        .lc-body {
+          display: flex;
+          flex-direction: column;
+          flex: 1;
+          padding: 20px 22px 22px;
+          border-top: 1px solid #f2f6fb;
+        }
+        .lc-name {
+          font-size: 16.5px;
+          font-weight: 700;
+          line-height: 1.45;
+          color: #0f172a;
+          margin: 0 0 12px;
+          min-height: 2.9em;
+          display: -webkit-box;
+          -webkit-line-clamp: 2;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+        }
+        .lc-pills {
+          display: flex;
+          gap: 7px;
+          flex-wrap: wrap;
+          margin: 0 0 16px;
+        }
+        .lc-pill {
+          font-size: 11.5px;
+          font-weight: 600;
+          color: #0f172a;
+          background: #f1f5f9;
+          border-radius: 999px;
+          padding: 5px 11px;
+          white-space: nowrap;
+        }
+        .lc-pill-lead { color: #0369a1; background: #e0f2fe; }
+        .lc-specs {
+          list-style: none;
+          padding: 0;
+          margin: 0 0 18px;
+        }
+        .lc-specs li {
+          font-size: 13px;
+          color: #475569;
+          margin-bottom: 8px;
+          display: flex;
+          align-items: center;
+        }
+        .lc-btns {
+          display: flex;
+          gap: 10px;
+          margin-top: auto;
+        }
+        .lc-btn-primary {
+          flex: 1;
+          text-align: center;
+          background: #0284c7;
+          color: #ffffff;
+          padding: 11px;
+          border-radius: 8px;
+          font-size: 14px;
+          font-weight: 700;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+        .lc-btn-primary:hover { background: #0369a1; }
+        .lc-btn-ghost {
+          flex: 1;
+          text-align: center;
+          border: 1.5px solid #cbd9e8;
+          color: #0369a1;
+          padding: 11px;
+          border-radius: 8px;
+          font-size: 14px;
+          font-weight: 700;
+          text-decoration: none;
+          transition: background .2s ease, color .2s ease, border-color .2s ease;
+        }
+        .lc-btn-ghost:hover { background: #0284c7; border-color: #0284c7; color: #ffffff; }
+      `}</style>
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(breadcrumbSchema)}} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(collectionSchema)}} />
 
@@ -92,33 +208,22 @@ export default function CategoryAllClient({ locale, slug, products }: Props) {
               ) : (
                 <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fill, minmax(min(260px, 100%), 1fr))",gap:"28px"}}>
                   {items.map(product => (
-                    <div key={product.id} style={{
-                      backgroundColor:"white",borderRadius:"16px",overflow:"hidden",border:"1px solid #f1f5f9",
-                      display:"flex",flexDirection:"column",transition:"transform 0.3s ease"
-                    }}>
-                      <Link href={l("/products/" + product.id)} style={{
-                        height:"240px",backgroundColor:"#f8fafc",display:"flex",alignItems:"center",
-                        justifyContent:"center",position:"relative",padding:"20px"
-                      }}>
-                        <span style={{position:"absolute",top:"20px",left:"20px",backgroundColor:"#ecfdf5",
-                          color:"#047857",fontSize:"11px",fontWeight:"bold",padding:"5px 12px",borderRadius:"6px",zIndex:10
-                        }}>{product.tag}</span>
+                    <div key={product.id} className="lc-card">
+                      <Link href={l("/products/" + product.id)} className="lc-shot">
+                        <span className="lc-tag">{product.tag}</span>
                         <Image src={product.image} alt={product.name} fill sizes="(max-width: 768px) 100vw, 33vw" style={{ objectFit: "contain" }} loading="lazy" />
                       </Link>
-                      <div style={{padding:"20px",flexGrow:1,display:"flex",flexDirection:"column"}}>
-                        <h3 style={{fontSize:"17px",fontWeight:800,marginBottom:"10px"}}>
+                      <div className="lc-body">
+                        <h3 className="lc-name">
                           <Link href={l("/products/" + product.id)} style={{color:"#0f172a",textDecoration:"none"}}>{product.name}</Link>
                         </h3>
-                        <div style={{marginBottom:"16px"}}>
-                          <span style={{fontSize:"13px",color:"#64748b",fontWeight:600}}>MOQ: {product.moq}</span><span style={{fontSize:"13px",color:"#64748b",fontWeight:600}}>{t.leadTimeLabel}: {t.leadTimeValue}</span>
+                        <div className="lc-pills">
+                          <span className="lc-pill">MOQ {product.moq}</span>
+                          <span className="lc-pill lc-pill-lead">{t.leadTimeLabel} {t.leadTimeValue}</span>
                         </div>
-                        <div style={{display:"flex",gap:"12px",marginTop:"auto"}}>
-                          <Link href={l("/contact")} style={{flex:1,textAlign:"center",backgroundColor:"var(--accent-strong)",color:"white",
-                            padding:"12px",borderRadius:"8px",fontSize:"14px",fontWeight:"bold",textDecoration:"none"
-                          }}>{t.inquiry}</Link>
-                          <Link href={l("/products/" + product.id)} style={{flex:1,textAlign:"center",border:"1.5px solid #0f172a",
-                            color:"#0f172a",padding:"12px",borderRadius:"8px",fontSize:"14px",fontWeight:"bold",textDecoration:"none"
-                          }}>{t.details}</Link>
+                        <div className="lc-btns">
+                          <Link href={l("/contact")} className="lc-btn-primary">{t.inquiry}</Link>
+                          <Link href={l("/products/" + product.id)} className="lc-btn-ghost">{t.details}</Link>
                         </div>
                       </div>
                     </div>
