@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { translations, Locale } from "../app/translations";
 import { CATEGORY_MAP, CATEGORY_LABEL_KEYS } from "../app/data/categories";
-import { categoryMeta } from "../app/data/categoryMeta";
+import { categoryIntros } from "../app/data/categoryIntros";
 import Pager from "./Pager";
 import type { ProductListItem } from "../app/data/productList";
 
@@ -190,7 +190,7 @@ export default function ProductCategoryClient({ locale, slug, products }: Props)
       </section>
 
       <section className="category-intro">
-        <p>{categoryMeta[slug]?.[urlLang] || categoryMeta[slug]?.en || ""}</p>
+        <p>{categoryIntros[slug]?.[urlLang] || categoryIntros[slug]?.en || ""}</p>
       </section>
 
       <section className="section">
