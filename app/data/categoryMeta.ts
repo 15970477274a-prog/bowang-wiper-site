@@ -1,122 +1,118 @@
-import { buildTitle, clampDescription, DESC_MAX } from "../../lib/seo";
+// 14 category descriptions (6 languages) rendered as an SEO block on each
+// category page. Keyed by CATEGORY_MAP slug. Imported by ProductCategoryClient.
+export type CategoryLang = "en" | "es" | "ru" | "fr" | "de" | "zh";
 
-/**
- * Per-category SEO metadata.
- *
- * Before this file existed, every product category page shared one generic
- * meta description (`categoryBannerSub`) and appended the same
- * "<category> Wiper Blades" suffix to its title, so all 16 category pages
- * shipped near-identical titles and byte-identical descriptions.
- *
- * English is written out per category (primary B2B market). The remaining
- * locales use a per-locale template that interpolates the localized category
- * name, which keeps every page's description unique in every language.
- */
-
-export const CATEGORY_SEO_TITLES_EN: Record<string, string> = {
-  universal: "Universal Wiper Blades | Lelion Autoparts",
-  "specific-fit": "Specific Fit Wiper Blades | Lelion Autoparts",
-  multifunction: "Multifunction Wiper Blades | Lelion Autoparts",
-  "wiper-arm": "Wiper Arms | Lelion Autoparts",
-  hybrid: "Hybrid Wiper Blades | Lelion Autoparts",
-  "rear-wiper": "Rear Wiper Blades | Lelion Autoparts",
-  "rear-wiper-combo": "Rear Wiper Blade and Arm Combos | Lelion Autoparts",
-  "frame-wiper": "Frame Wiper Blades | Lelion Autoparts",
-  "frameless-wiper": "Frameless Wiper Blades | Lelion Autoparts",
-  "colored-wiper-blade": "Colored Wiper Blades | Lelion Autoparts",
-  "electric-spray-wiper": "Electric Spray Wiper Blades | Lelion Autoparts",
-  "bus-truck-wiper": "Bus and Truck Wiper Blades | Lelion Autoparts",
-  "snow-wiper": "Snow Wiper Blades | Lelion Autoparts",
-  "special-wiper": "Special Wiper Blades | Lelion Autoparts",
-  "wiper-parts": "Wiper Parts | Lelion Autoparts",
-  "rear-wiper-arm": "Rear Wiper Arms | Lelion Autoparts",
+export const categoryMeta: Record<string, Record<CategoryLang, string>> = {
+  "universal": {
+    en: "Universal wiper blades are engineered to fit the widest range of vehicles through a multi-adapter system, covering hook, side-pin, push-button and pinch-tab arms. Our flat and conventional universal blades are built from natural rubber and high-carbon steel for a quiet, streak-free wipe in all weather. Choose from 12\" to 32\" lengths and order factory-direct with OEM/ODM branding available.",
+    es: "Las escobillas universales están diseñadas para adaptarse a la mayor variedad de vehículos mediante un sistema multiadaptador que cubre brazos de gancho, pasador lateral, pulsador y pinza. Nuestras escobillas planas y convencionales están fabricadas con caucho natural y acero de alto carbono para un barrido silencioso y sin rayas en cualquier clima. Elija entre 12\" y 32\" y compre directo de fábrica con marca OEM/ODM disponible.",
+    ru: "Универсальные щетки стеклоочистителя рассчитаны на максимально широкий спектр автомобилей благодаря системе мультиадаптеров, совместимой с креплениями крючок, боковой штифт, кнопка и зажим. Наши бескаркасные и каркасные щетки изготовлены из натурального каучука и высокоуглеродистой стали для тихой и чистой очистки в любую погоду. Выбирайте длину от 12\" до 32\" и заказывайте напрямую с завода с возможностью OEM/ODM брендирования.",
+    fr: "Les balais universels sont conçus pour s'adapter au plus grand nombre de véhicules grâce à un système multi-adaptateurs couvrant les bras à crochet, à goupille latérale, à bouton-poussoir et à pince. Nos balais plats et classiques sont fabriqués en caoutchouc naturel et en acier à haute teneur en carbone pour un essuyage silencieux et sans traces par tous les temps. Choisissez de 12\" à 32\" et commandez directement à l'usine avec marquage OEM/ODM disponible.",
+    de: "Universal-Wischerblätter sind so konstruiert, dass sie durch ein Multi-Adapter-System mit Haken-, Seitenstift-, Druckknopf- und Klemmarmen die breiteste Fahrzeugpalette abdecken. Unsere Flach- und Bügelwischerblätter bestehen aus Naturkautschuk und kohlenstoffreichem Stahl für ein leises, streifenfreies Wischen bei jedem Wetter. Wählen Sie Längen von 12\" bis 32\" und bestellen Sie direkt ab Werk mit verfügbarer OEM/ODM-Kennzeichnung.",
+    zh: "通用雨刮片通过多适配器系统适配绝大多数车型，覆盖挂钩、侧销、按钮和卡扣四种接口。我们的无骨与有骨雨刮采用天然橡胶与高碳钢制造，全天候刮拭安静、无痕。可选 12\" 至 32\" 长度，工厂直供，支持 OEM/ODM 贴牌定制。"
+  },
+  "specific-fit": {
+    en: "Specific-fit wiper blades are matched to exact vehicle models and model years, giving distributors a reliable, bolt-on replacement for OE part numbers. Each listing states the target make, model, year range and OE cross-reference so you can order with confidence. Supplied factory-direct with verified fitment data and OEM/ODM packaging options.",
+    es: "Las escobillas de ajuste específico se adaptan a modelos y años exactos, ofreciendo a los distribuidores un recambio fiable para números de pieza originales. Cada ficha indica marca, modelo, rango de años y referencia cruzada OE para pedir con confianza. Se suministran directo de fábrica con datos de compatibilidad verificados y opciones de embalaje OEM/ODM.",
+    ru: "Щетки точной подгонки подобраны под конкретные модели и годы выпуска, предлагая дистрибьюторам надежную замену оригинальных номеров деталей. В каждой карточке указаны марка, модель, диапазон лет и кросс-ссылка OE, чтобы заказывать уверенно. Поставляются напрямую с завода с проверенными данными совместимости и вариантами упаковки OEM/ODM.",
+    fr: "Les balais à montage spécifique sont adaptés à des modèles et années précis, offrant aux distributeurs un remplacement fiable des références d'origine. Chaque fiche indique la marque, le modèle, la plage d'années et la référence croisée OE pour commander en toute confiance. Fournis directement à l'usine avec des données de compatibilité vérifiées et des options d'emballage OEM/ODM.",
+    de: "Wischerblätter mit fahrzeugspezifischer Passform sind exakt auf bestimmte Modelle und Baujahre abgestimmt und bieten Händlern einen zuverlässigen Ersatz für OE-Teilenummern. Jeder Eintrag nennt Marke, Modell, Baujahrspanne und OE-Querverweis, damit Sie sicher bestellen können. Direkt ab Werk geliefert mit verifizierten Passformdaten und OEM/ODM-Verpackungsoptionen.",
+    zh: "专车专用雨刮片精确匹配具体车型与年份，为分销商提供对应 OE 原厂件号的高可靠替换。每条产品都标注目标品牌、车型、年份区间与 OE 交叉参考，下单更放心。工厂直供，附经核实的适配数据与 OEM/ODM 包装方案。"
+  },
+  "multifunction": {
+    en: "Multifunction wiper blades combine a multi-adapter base with a flat, frameless blade body, so one SKU can serve many vehicle types. With up to 23 adapters included, they cover roughly 95% of vehicles including U-hook, push-button, side-pin and pinch-tab arms. Ideal for importers and wholesalers who want fewer SKUs and broader coverage.",
+    es: "Las escobillas multifunción combinan una base multiadaptador con un cuerpo de escobilla plano y sin marco, de modo que una sola referencia sirve para muchos tipos de vehículo. Con hasta 23 adaptadores incluidos, cubren aproximadamente el 95% de los vehículos, incluyendo brazos de gancho, pulsador, pasador lateral y pinza. Ideales para importadores y mayoristas que buscan menos referencias y mayor cobertura.",
+    ru: "Многофункциональные щетки сочетают основание с мультиадаптером и плоский бескаркасный корпус, поэтому одна позиция подходит для многих типов автомобилей. До 23 адаптеров в комплекте покрывают около 95% автомобилей, включая крепления крючок, кнопка, боковой штифт и зажим. Идеально для импортеров и оптовиков, которым нужно меньше позиций и шире охват.",
+    fr: "Les balais multifonctions associent une base multi-adaptateurs à un corps plat sans armature, de sorte qu'une seule référence sert de nombreux types de véhicules. Avec jusqu'à 23 adaptateurs inclus, ils couvrent environ 95% des véhicules, y compris les bras à crochet, à bouton, à goupille latérale et à pince. Idéal pour les importateurs et grossistes souhaitant moins de références et une couverture plus large.",
+    de: "Multifunktions-Wischerblätter vereinen eine Multi-Adapter-Basis mit einem flachen, rahmenlosen Blattkörper, sodass eine einzige SKU viele Fahrzeugtypen bedient. Mit bis zu 23 enthaltenen Adaptern decken sie rund 95% der Fahrzeuge ab, einschließlich Haken-, Druckknopf-, Seitenstift- und Klemmarmen. Ideal für Importeure und Großhändler, die weniger SKUs und breitere Abdeckung wünschen.",
+    zh: "多功能雨刮片将多适配器底座与扁平无骨刮片结合，一款 SKU 即可适配多种车型。最多含 23 个适配器，覆盖约 95% 车型，兼容挂钩、按钮、侧销与卡扣接口。适合希望精简 SKU、扩大覆盖的进口商与批发商。"
+  },
+  "wiper-arm": {
+    en: "Wiper arms are the load-bearing link between the motor linkage and the wiper blade. We supply front and rear arms in steel and aluminum for LHD and RHD vehicles, matched to OE part numbers and pre-tensioned for consistent blade pressure. Powder-coated and anti-corrosion treated, they are packed individually for safe transit.",
+    es: "Los brazos limpiaparabrisas son el nexo de carga entre el mecanismo del motor y la escobilla. Suministramos brazos delanteros y traseros en acero y aluminio para vehículos LHD y RHD, adaptados a números de pieza originales y pretensados para una presión uniforme de la escobilla. Con recubrimiento en polvo y tratamiento anticorrosión, se embalan individualmente para un transporte seguro.",
+    ru: "Рычаги стеклоочистителя — это несущее звено между приводом мотора и щеткой. Мы поставляем передние и задние рычаги из стали и алюминия для автомобилей с левым и правым рулем, подобранные под номера оригинальных деталей и предварительно натянутые для равномерного прижима щетки. С порошковым покрытием и антикоррозийной обработкой, упакованы поштучно для безопасной перевозки.",
+    fr: "Les bras d'essuie-glace sont le lien porteur entre la tringlerie du moteur et le balai. Nous fournissons des bras avant et arrière en acier et en aluminium pour véhicules LHD et RHD, adaptés aux références d'origine et pré-tensionnés pour une pression de balai constante. Thermolaqués et traités anticorrosion, ils sont emballés individuellement pour un transport sûr.",
+    de: "Wischerarme sind das tragende Bindeglied zwischen Motorantrieb und Wischerblatt. Wir liefern vordere und hintere Arme aus Stahl und Aluminium für LHD- und RHD-Fahrzeuge, abgestimmt auf OE-Teilenummern und vorgespannt für gleichmäßigen Anpressdruck. Pulverbeschichtet und korrosionsgeschützt, einzeln verpackt für sicheren Transport.",
+    zh: "雨刮臂是连接电机连杆与刮片之间的承力部件。我们供应钢制与铝制前后雨刮臂，覆盖左舵与右舵车型，匹配 OE 原厂件号并预张紧以保证刮片压力均匀。表面粉末喷涂、防锈处理，独立包装运输安全。"
+  },
+  "hybrid": {
+    en: "Hybrid wiper blades combine the aerodynamic flat-blade profile with a rigid frame, giving both the even pressure of a conventional blade and the wind resistance of a beam blade. The enclosed frame sheds snow and ice, making them a strong winter choice. Supplied in 12\" to 28\" sizes with natural rubber edges and OEM/ODM options.",
+    es: "Las escobillas híbridas combinan el perfil aerodinámico de la escobilla plana con un armazón rígido, logrando la presión uniforme de una escobilla convencional y la resistencia al viento de una escobilla tipo beam. El armazón cerrado evacua nieve y hielo, lo que las convierte en una gran opción para invierno. Suministradas en tallas de 12\" a 28\" con bordes de caucho natural y opciones OEM/ODM.",
+    ru: "Гибридные щетки сочетают аэродинамический профиль плоской щетки с жестким каркасом, обеспечивая и равномерный прижим обычной щетки, и ветровую устойчивость бескаркасной. Закрытый каркас сбрасывает снег и лед, что делает их отличным зимним выбором. Поставляются в размерах от 12\" до 28\" с кромками из натурального каучука и опциями OEM/ODM.",
+    fr: "Les balais hybrides associent le profil aérodynamique du balai plat à une armature rigide, offrant à la fois la pression uniforme d'un balai classique et la résistance au vent d'un balai type beam. L'armature fermée évacue neige et glace, ce qui en fait un excellent choix hivernal. Fournis en tailles de 12\" à 28\" avec bords en caoutchouc naturel et options OEM/ODM.",
+    de: "Hybrid-Wischerblätter verbinden das aerodynamische Flachblatt-Profil mit einem starren Rahmen und bieten sowohl den gleichmäßigen Anpressdruck eines Bügelwischers als auch die Windbeständigkeit eines Flachbalkens. Der geschlossene Rahmen leitet Schnee und Eis ab und macht sie zur starken Winterwahl. Geliefert in Größen von 12\" bis 28\" mit Naturkautschuk-Kanten und OEM/ODM-Optionen.",
+    zh: "复合雨刮片结合扁平无骨刮片的空气动力学外形与刚性骨架，兼具有骨刮片的均匀压力与无骨刮片的抗风性能。封闭式骨架不易积雪结冰，是冬季优选。可选 12\" 至 28\" 尺寸，天然橡胶刃口，支持 OEM/ODM。"
+  },
+  "rear-wiper": {
+    en: "Rear wiper blades are sized for the smaller rear glass of hatchbacks, SUVs and wagons. We stock 8\" to 16\" rear blades with the common arm fittings, including the push-button and hook types used across Asian and European models. Compact, durable and individually packed, they complete your wiper range for full-vehicle coverage.",
+    es: "Las escobillas traseras están dimensionadas para el cristal trasero más pequeño de hatchbacks, SUV y familiares. Disponemos de escobillas traseras de 8\" a 16\" con los acoplamientos de brazo más comunes, incluidos los tipos pulsador y gancho usados en modelos asiáticos y europeos. Compactas, duraderas y embaladas individualmente, completan su gama para cubrir todo el vehículo.",
+    ru: "Задние щетки стеклоочистителя рассчитаны на меньшее заднее стекло хэтчбеков, внедорожников и универсалов. В наличии задние щетки от 8\" до 16\" с распространенными креплениями, включая кнопочные и крючковые, используемые на азиатских и европейских моделях. Компактные, долговечные и упакованные поштучно, они дополняют ассортимент для полного покрытия автомобиля.",
+    fr: "Les balais d'essuie-glace arrière sont dimensionnés pour la lunette arrière plus petite des berlines compactes, SUV et breaks. Nous stockons des balais arrière de 8\" à 16\" avec les fixations de bras courantes, y compris les types à bouton et à crochet utilisés sur les modèles asiatiques et européens. Compacts, durables et emballés individuellement, ils complètent votre gamme pour couvrir tout le véhicule.",
+    de: "Heckwischerblätter sind auf die kleinere Heckscheibe von Schräghecklimousinen, SUVs und Kombis abgestimmt. Wir führen Heckwischer von 8\" bis 16\" mit den gängigen Armbefestigungen, einschließlich Druckknopf- und Hakentypen asiatischer und europäischer Modelle. Kompakt, langlebig und einzeln verpackt vervollständigen sie Ihr Sortiment für die gesamte Fahrzeugabdeckung.",
+    zh: "后雨刮片专为两厢车、SUV 与旅行车的较小后挡风玻璃设计。我们常备 8\" 至 16\" 后刮片，兼容主流臂接口，包括亚欧车型常用的按钮与挂钩式。体积紧凑、耐用、独立包装，补齐整车雨刮产品线。"
+  },
+  "rear-wiper-combo": {
+    en: "Rear wiper combo listings bundle a rear blade with its matching arm, so service shops and distributors get the complete rear-wipe assembly in one part number. Built for hatchback and SUV rear screens, the combos include the pre-tensioned arm and the correct blade length for a straight drop-in fit. Order factory-direct with your own branding.",
+    es: "Las referencias de combo trasero incluyen la escobilla trasera con su brazo correspondiente, de modo que talleres y distribuidores obtienen el conjunto trasero completo en una sola pieza. Diseñados para lunetas traseras de hatchbacks y SUV, los combos incluyen el brazo pretensado y la longitud de escobilla correcta para un montaje directo. Pida directo de fábrica con su propia marca.",
+    ru: "Комплекты заднего стеклоочистителя объединяют заднюю щетку с соответствующим рычагом, поэтому сервисы и дистрибьюторы получают полный задний узел под одним номером. Рассчитанные на задние стекла хэтчбеков и внедорожников, комплекты включают предварительно натянутый рычаг и правильную длину щетки для прямой установки. Заказывайте напрямую с завода со своим брендом.",
+    fr: "Les lots d'essuie-glace arrière regroupent un balai arrière avec son bras correspondant, de sorte que les ateliers et distributeurs obtiennent l'ensemble arrière complet sous une seule référence. Conçus pour les lunettes arrière des compactes et SUV, ces lots incluent le bras pré-tensionné et la bonne longueur de balai pour un montage direct. Commandez directement à l'usine avec votre propre marque.",
+    de: "Heckwischer-Sets bündeln ein Heckwischerblatt mit dem passenden Arm, sodass Werkstätten und Händler die komplette Heckwischer-Einheit unter einer Teilenummer erhalten. Für Heckfenster von Schrägheck und SUV ausgelegt, enthalten die Sets den vorgespannten Arm und die korrekte Blattlänge für direkten Einbau. Direkt ab Werk mit eigener Marke bestellen.",
+    zh: "后雨刮套装将后刮片与其配套雨刮臂打包，维修厂与分销商可用一个件号拿到整套后刮总成。针对两厢车与 SUV 后挡风设计，套装含预张紧雨刮臂与正确长度的刮片，可直接替换安装。支持工厂直供与自有品牌定制。"
+  },
+  "frame-wiper": {
+    en: "Frame (conventional) wiper blades use a jointed metal frame to distribute pressure across the rubber edge, a proven design that remains popular for its low cost and dependable performance. Our frame blades use galvanized steel frames and natural rubber refills in 14\" to 28\" lengths. A cost-effective core for any wholesale wiper program.",
+    es: "Las escobillas de armazón (convencionales) usan un marco metálico articulado para distribuir la presión sobre el borde de caucho, un diseño probado que sigue siendo popular por su bajo coste y rendimiento fiable. Nuestras escobillas de armazón emplean marcos de acero galvanizado y recambios de caucho natural en longitudes de 14\" a 28\". Un núcleo rentable para cualquier programa mayorista de limpiaparabrisas.",
+    ru: "Каркасные (обычные) щетки используют шарнирный металлический каркас для распределения давления по резиновой кромке — проверенная конструкция, популярная благодаря низкой цене и надежной работе. Наши каркасные щетки имеют оцинкованный стальной каркас и вставки из натурального каучука длиной от 14\" до 28\". Экономичное ядро для любой оптовой программы стеклоочистителей.",
+    fr: "Les balais à armature (classiques) utilisent une structure métallique articulée pour répartir la pression sur le bord en caoutchouc, un design éprouvé toujours apprécié pour son faible coût et sa fiabilité. Nos balais à armature utilisent des structures en acier galvanisé et des recharges en caoutchouc naturel de 14\" à 28\". Un socle rentable pour tout programme de gros d'essuie-glaces.",
+    de: "Bügelwischer (konventionell) verteilen den Druck über einen gelenkigen Metallrahmen auf die Gummikante — ein bewährtes Design, das wegen seiner niedrigen Kosten und zuverlässigen Leistung beliebt bleibt. Unsere Bügelwischer nutzen verzinkte Stahlrahmen und Naturkautschuk-Refills in Längen von 14\" bis 28\". Ein kosteneffizienter Kern für jedes Wischer-Großhandelsprogramm.",
+    zh: "有骨（传统）雨刮片通过铰接金属骨架把压力均匀分布到橡胶刃口，这一成熟设计因成本低、性能稳定而长盛不衰。我们的有骨刮片采用镀锌钢骨架与天然橡胶条，长度 14\" 至 28\"。是任何雨刮批发业务中高性价比的基础款。"
+  },
+  "colored-wiper-blade": {
+    en: "Colored wiper blades add brand personality with blue, green, yellow, pink and other coated finishes while keeping the same natural-rubber wiping edge. A popular upsell for retail and private-label programs targeting younger drivers and styling markets. Available in flat universal and specific-fit designs with OEM color and packaging customization.",
+    es: "Las escobillas de colores aportan personalidad de marca con acabados en azul, verde, amarillo, rosa y otros colores, manteniendo el mismo borde de caucho natural. Son una venta adicional popular para programas minoristas y de marca propia dirigidos a conductores jóvenes y mercados de estética. Disponibles en diseños planos universales y de ajuste específico con personalización de color y embalaje OEM.",
+    ru: "Цветные щетки стеклоочистителя придают бренду индивидуальность синими, зелеными, желтыми, розовыми и другими покрытиями, сохраняя ту же кромку из натурального каучука. Популярная дополнительная продажа для розничных и приват-лейбл программ, ориентированных на молодых водителей и стайлинг-рынок. Доступны в плоском универсальном и точном исполнении с OEM-настройкой цвета и упаковки.",
+    fr: "Les balais colorés ajoutent de la personnalité à la marque avec des finitions bleues, vertes, jaunes, roses et autres tout en conservant le même bord en caoutchouc naturel. Une vente additionnelle populaire pour les programmes de détail et de marque propre visant les jeunes conducteurs et les marchés du style. Disponibles en modèles plats universels et à montage spécifique avec personnalisation OEM de la couleur et de l'emballage.",
+    de: "Farbige Wischerblätter verleihen der Marke Persönlichkeit mit blauen, grünen, gelben, pinken und anderen Beschichtungen bei gleicher Naturkautschuk-Wischkante. Ein beliebter Zusatzverkauf für Einzelhandels- und Handelsmarkenprogramme für jüngere Fahrer und Styling-Märkte. Erhältlich als flache Universal- und fahrzeugspezifische Designs mit OEM-Farb- und Verpackungsanpassung.",
+    zh: "彩色雨刮片以蓝、绿、黄、粉等多种涂装为品牌增添个性，同时保持天然橡胶刃口的刮拭性能。是面向年轻车主与改装市场的零售、贴牌项目中的热门增值款。提供无骨通用与专车专用设计，支持 OEM 颜色与包装定制。"
+  },
+  "electric-spray-wiper": {
+    en: "Electric spray wiper blades integrate a washer-jet channel and, on motorized versions, a built-in pump that sprays fluid directly onto the glass for better visibility. The integrated jets reduce washer-fluid use and clean more evenly than hood nozzles. Ideal for premium and aftermarket upgrade programs where wiping and washing must work together.",
+    es: "Las escobillas con pulverización eléctrica integran un canal de chorro y, en versiones motorizadas, una bomba que rocía el líquido directamente sobre el cristal para mejorar la visibilidad. Los chorros integrados reducen el consumo de líquido y limpian de forma más uniforme que las boquillas del capó. Ideales para programas premium y de mejora aftermarket donde limpiar y lavar deben funcionar juntos.",
+    ru: "Щетки с электрическим омывателем объединяют канал форсунки и, в моторизованных версиях, встроенный насос, распыляющий жидкость прямо на стекло для лучшей видимости. Встроенные форсунки снижают расход омывающей жидкости и очищают равномернее, чем капотные форсунки. Идеально для премиальных и тюнинговых программ, где очистка и омыв должны работать вместе.",
+    fr: "Les balais avec lave-glace électrique intègrent un canal de jet et, sur les versions motorisées, une pompe intégrée qui pulvérise le liquide directement sur le verre pour une meilleure visibilité. Les jets intégrés réduisent la consommation de liquide et nettoient plus uniformément que les gicleurs de capot. Idéal pour les programmes premium et d'amélioration aftermarket où essuyage et lavage doivent fonctionner ensemble.",
+    de: "Elektrische Spritz-Wischerblätter integrieren einen Waschdüsenkanal und bei motorisierten Versionen eine eingebaute Pumpe, die Flüssigkeit direkt aufs Glas sprüht für bessere Sicht. Die integrierten Düsen senken den Waschflüssigkeitsverbrauch und reinigen gleichmäßiger als Haubendüsen. Ideal für Premium- und Aftermarket-Upgrade-Programme, bei denen Wischen und Waschen zusammenwirken müssen.",
+    zh: "电动喷水雨刮片集成喷水通道，电动版还内置水泵，把清洗液直接喷到玻璃上，提升视野。集成喷嘴比引擎盖喷嘴更省液、清洁更均匀。适合需要「刮拭+喷洗」一体化的高端与原厂升级项目。"
+  },
+  "bus-truck-wiper": {
+    en: "Bus and truck wiper blades are built in heavy-duty 26\" to 40\" lengths for large windshields, with reinforced frames or beam bodies that withstand long duty cycles and road debris. They serve buses, coaches, semi-trucks and specialty vehicles. We supply large-format blades with heavy-duty rubber and OEM/ODM options for fleet programs.",
+    es: "Las escobillas para autobús y camión se fabrican en longitudes de servicio pesado de 26\" a 40\" para parabrisas grandes, con armazones reforzados o cuerpos tipo beam que soportan largos ciclos de trabajo y los residuos de la carretera. Sirven para autobuses, autocares, semirremolques y vehículos especiales. Suministramos escobillas de gran formato con caucho de servicio pesado y opciones OEM/ODM para programas de flotas.",
+    ru: "Щетки для автобусов и грузовиков выпускаются в усиленном исполнении длиной от 26\" до 40\" для больших лобовых стекол, с усиленными каркасами или бескаркасными корпусами, выдерживающими длительные циклы работы и дорожный мусор. Они подходят для автобусов, туристических машин, грузовиков и спецтехники. Поставляем крупноформатные щетки с усиленной резиной и опциями OEM/ODM для автопарков.",
+    fr: "Les balais pour bus et camions sont fabriqués en longueurs renforcées de 26\" à 40\" pour les grands pare-brise, avec des armatures renforcées ou des corps type beam qui résistent aux longs cycles et aux débris de la route. Ils servent aux bus, autocars, semi-remorques et véhicules spéciaux. Nous fournissons des balais grand format avec caoutchouc renforcé et options OEM/ODM pour les programmes de flotte.",
+    de: "Bus- und Lkw-Wischerblätter werden in robusten Längen von 26\" bis 40\" für große Windschutzscheiben gefertigt, mit verstärkten Rahmen oder Flachbalken-Körpern, die langen Betriebszyklen und Straßenschmutz standhalten. Sie dienen Bussen, Reisebussen, Sattelzügen und Sonderfahrzeugen. Wir liefern Großformat-Wischer mit robustem Gummi und OEM/ODM-Optionen für Flottenprogramme.",
+    zh: "客车与卡车雨刮片采用 26\" 至 40\" 的重载长度，适配大尺寸挡风玻璃，加固骨架或无骨结构可承受长时间作业与路面杂物。适用于公交、旅游大巴、半挂牵引车与特种车辆。我们供应大尺寸刮片，配备重载橡胶，支持车队项目的 OEM/ODM。"
+  },
+  "snow-wiper": {
+    en: "Snow wiper blades are winter-specific, with a sealed rubber boot that keeps ice and snow out of the frame joints so the blade keeps flexing in freezing conditions. The enclosed design prevents freeze-up and maintains even pressure in extreme cold. A reliable seasonal line for markets with harsh winters and for aftermarket winterization programs.",
+    es: "Las escobillas de nieve son específicas para invierno, con una funda de goma sellada que evita que el hielo y la nieve entren en las articulaciones del armazón para que la escobilla siga flexionando en condiciones de congelación. El diseño cerrado evita la congelación y mantiene una presión uniforme en frío extremo. Una línea estacional fiable para mercados con inviernos duros y programas de preparación invernal.",
+    ru: "Зимние щетки стеклоочистителя имеют герметичный резиновый чехол, который не пропускает лед и снег в шарниры каркаса, поэтому щетка продолжает изгибаться при морозе. Закрытая конструкция предотвращает обмерзание и сохраняет равномерный прижим в сильный холод. Надежная сезонная линейка для рынков с суровой зимой и программ подготовки к зиме.",
+    fr: "Les balais neige sont spécifiques à l'hiver, avec un soufflet en caoutchouc étanche qui empêche la glace et la neige de pénétrer dans les articulations de l'armature pour que le balai continue de fléchir par temps de gel. La conception fermée évite le givrage et maintient une pression uniforme par grand froid. Une ligne saisonnière fiable pour les marchés aux hivers rigoureux et les programmes d'hivernisation.",
+    de: "Schnee-Wischerblätter sind winterspezifisch, mit einer abgedichteten Gummimanschette, die Eis und Schnee von den Rahmengelenken fernhält, damit das Blatt bei Frost beweglich bleibt. Die geschlossene Bauweise verhindert Vereisung und hält den Anpressdruck bei extremer Kälte gleichmäßig. Eine zuverlässige Saisonlinie für Märkte mit strengen Wintern und Winterrüst-Programme.",
+    zh: "雪地雨刮片为冬季专用，密封橡胶护套防止冰雪进入骨架铰接处，让刮片在严寒中依然保持弹性。封闭式设计避免冻结，在极端低温下维持均匀压力。是严冬市场与冬季换装项目的可靠季节性产品线。"
+  },
+  "wiper-parts": {
+    en: "Wiper parts cover the small components that keep a wiper system working: rubber refills, spoilers, adapter clips, end caps and connectors. These consumables let distributors service and upgrade existing blades instead of replacing whole assemblies. Supplied in bulk with consistent tolerances for a clean, repeatable fit across our wiper range.",
+    es: "Los componentes de limpiaparabrisas cubren las piezas pequeñas que mantienen el sistema funcionando: recambios de goma, spoilers, clips adaptadores, tapas y conectores. Estos consumibles permiten a los distribuidores reparar y mejorar escobillas existentes en lugar de sustituir conjuntos completos. Se suministran a granel con tolerancias constantes para un ajuste limpio y repetible en toda nuestra gama.",
+    ru: "Комплектующие стеклоочистителя охватывают мелкие детали, поддерживающие работу системы: резиновые вставки, спойлеры, адаптерные клипсы, заглушки и соединители. Эти расходники позволяют дистрибьюторам обслуживать и улучшать существующие щетки вместо замены целых узлов. Поставляются оптом с постоянными допусками для чистого и повторяемого прилегания во всей линейке.",
+    fr: "Les pièces d'essuie-glace couvrent les petits composants qui maintiennent le système en marche : recharges en caoutchouc, spoilers, clips adaptateurs, embouts et connecteurs. Ces consommables permettent aux distributeurs de réparer et d'améliorer les balais existants au lieu de remplacer des ensembles complets. Fournis en vrac avec des tolérances constantes pour un ajustage propre et reproductible sur toute notre gamme.",
+    de: "Wischerteile decken die kleinen Komponenten ab, die ein Wischersystem in Betrieb halten: Gummirefills, Spoiler, Adapterclips, Endkappen und Verbinder. Diese Verbrauchsteile erlauben Händlern, vorhandene Wischer zu warten und aufzuwerten, statt ganze Baugruppen zu ersetzen. Geliefert in Bulk mit konstanten Toleranzen für sauberen, wiederholbaren Sitz über unser gesamtes Sortiment.",
+    zh: "雨刮配件涵盖维持雨刮系统运转的小部件：橡胶条、扰流片、适配器卡扣、端盖与连接件。这些耗材让分销商无需更换整支刮片即可维修与升级。批量供应，公差一致，与全系产品匹配稳定、可重复安装。"
+  },
+  "specific-fit-frame-wiper": {
+    en: "Specific-fit frame wipers pair the classic galvanized frame design with exact vehicle and year matching, giving fleets and garages an economical OE-style replacement. Each entry lists the target model, year range and OE cross-reference for confident ordering. Ideal for cost-sensitive markets that still want a guaranteed per-vehicle fit.",
+    es: "Las escobillas de armazón de ajuste específico combinan el clásico armazón galvanizado con la correspondencia exacta de vehículo y año, ofreciendo a flotas y talleres un recambio económico estilo OE. Cada ficha indica el modelo objetivo, el rango de años y la referencia cruzada OE para pedir con confianza. Ideales para mercados sensibles al precio que aún desean un ajuste garantizado por vehículo.",
+    ru: "Каркасные щетки точной подгонки сочетают классический оцинкованный каркас с точным соответствием автомобилю и году, предлагая автопаркам и сервисам экономичную замену в стиле OE. Каждая запись указывает целевую модель, диапазон лет и кросс-ссылку OE для уверенного заказа. Идеально для чувствительных к цене рынков, которым нужен гарантированный подбор под автомобиль.",
+    fr: "Les balais à armature à montage spécifique associent la classique structure galvanisée à une correspondance exacte véhicule-année, offrant aux flottes et ateliers un remplacement économique façon OE. Chaque fiche indique le modèle cible, la plage d'années et la référence croisée OE pour commander en confiance. Idéal pour les marchés sensibles aux coûts qui veulent malgré tout un ajustage garanti par véhicule.",
+    de: "Fahrzeugspezifische Bügelwischer verbinden den klassischen verzinkten Rahmen mit exakter Fahrzeug- und Baujahrabstimmung und bieten Flotten und Werkstätten einen wirtschaftlichen OE-ähnlichen Ersatz. Jeder Eintrag nennt Zielmodell, Baujahrspanne und OE-Querverweis für sicheres Bestellen. Ideal für kostenbewusste Märkte, die dennoch garantierte fahrzeuggenaue Passform wünschen.",
+    zh: "专车专用有骨雨刮片将经典镀锌骨架与精确的车型年份匹配结合，为车队与维修厂提供经济型的 OE 风格替换。每条产品标注目标车型、年份区间与 OE 交叉参考，下单更稳妥。适合追求性价比、又要求逐车精确适配的市场。"
+  },
 };
-
-export const CATEGORY_META_DESCRIPTIONS_EN: Record<string, string> = {
-  universal:
-    "Universal wiper blades with pre-installed U-hook adapters, 12-28 inch. Factory-direct wholesale from an ISO 9001 certified Chinese manufacturer. MOQ 500 pcs per order (100 pcs per size).",
-  "specific-fit":
-    "Vehicle-specific wiper blades for Tesla, Mercedes, Audi, Toyota and more. ISO 9001 certified Chinese factory, OEM/ODM, MOQ 500 pcs per order (100 pcs per size), free samples.",
-  multifunction:
-    "Multifunction wiper blades with 23 interchangeable adapters, fitting 98% of vehicles. Factory-direct wholesale, ISO 9001 certified, OEM/ODM, MOQ 500 pcs per order (100 pcs per size).",
-  "wiper-arm":
-    "OEM wiper arms for Audi Q7, Mercedes-Benz, Toyota Corolla and other models. Factory-direct wholesale from an ISO 9001 certified manufacturer, MOQ from 10 pcs per order.",
-  hybrid:
-    "Three-section hybrid wiper blades combining frame stability with beam aerodynamics. Wholesale pricing from an ISO 9001 certified Chinese factory, MOQ 500 pcs per order (100 pcs per size).",
-  "rear-wiper":
-    "Rear windshield wiper blades for global distributors. Factory-direct wholesale, ISO 9001 certified manufacturing, OEM/ODM branding, 7-day stock lead time.",
-  "rear-wiper-combo":
-    "Rear wiper blade and arm combo sets, factory-direct for distributors and importers. ISO 9001 certified, OEM/ODM packaging, MOQ 500 pcs per order (100 pcs per size), free samples.",
-  "frame-wiper":
-    "Classic frame (bone) wiper blades in 12-28 inch, galvanized steel with anti-oxidation coating. Wholesale from an ISO 9001 certified factory, MOQ 500 pcs per order (100 pcs per size).",
-  "frameless-wiper":
-    "Frameless beam wiper blades with aerodynamic spoilers and uniform pressure. Factory-direct wholesale, ISO 9001 certified, OEM/ODM, MOQ 500 pcs per order (100 pcs per size).",
-  "colored-wiper-blade":
-    "Colored wiper blades in multiple finishes for retail brands. Factory-direct wholesale from an ISO 9001 certified manufacturer, OEM packaging, MOQ 500 pcs per order (100 pcs per size).",
-  "electric-spray-wiper":
-    "Electric spray wiper blades with integrated washer nozzles for modern and EV models. ISO 9001 certified Chinese factory, OEM/ODM, MOQ 500 pcs per order (100 pcs per size).",
-  "bus-truck-wiper":
-    "Heavy-duty bus and truck wiper blades built for large windshields and long service life. Factory-direct wholesale, ISO 9001 certified, MOQ 500 pcs per order (100 pcs per size).",
-  "snow-wiper":
-    "Snow and winter wiper blades with freeze-resistant frames and rubber covers. Factory-direct wholesale from an ISO 9001 certified manufacturer, MOQ 500 pcs per order (100 pcs per size).",
-  "special-wiper":
-    "Special and custom wiper blades for niche vehicles and non-standard fitments. OEM/ODM from an ISO 9001 certified Chinese factory, MOQ 500 pcs per order (100 pcs per size), free samples.",
-  "wiper-parts":
-    "Wiper blade spare parts, refills and adapters for aftermarket supply. Factory-direct wholesale from an ISO 9001 certified manufacturer, MOQ 500 pcs per order (100 pcs per size).",
-  "rear-wiper-arm":
-    "Rear wiper arms for SUV, hatchback and wagon models. Factory-direct wholesale from an ISO 9001 certified Chinese manufacturer, OEM/ODM, MOQ 500 pcs per order (100 pcs per size).",
-};
-
-/** `{cat}` is replaced with the localized category name. */
-const CATEGORY_DESCRIPTION_TEMPLATES: Record<string, string> = {
-  en: "{cat} — factory-direct wholesale from an ISO 9001 certified Chinese wiper blade manufacturer. MOQ 500 pcs per order (100 pcs per size), 7-day stock / 15-35 day custom lead time, OEM/ODM and free samples.",
-  es: "{cat} — venta al por mayor directa de fábrica de un fabricante chino de escobillas certificado ISO 9001. MOQ 500 unidades por pedido (100 por medida), plazo de 7 días en stock / 15-35 días personalizado, OEM/ODM y muestras gratuitas.",
-  ru: "{cat} — оптовые поставки напрямую с завода китайского производителя стеклоочистителей с сертификатом ISO 9001. MOQ 500 шт. на заказ (100 шт. на размер), срок 7 дней со склада / 15-35 дней на заказ, OEM/ODM и бесплатные образцы.",
-  fr: "{cat} — vente en gros directe d'usine par un fabricant chinois de balais d'essuie-glace certifié ISO 9001. MOQ 500 pièces par commande (100 par taille), délai de 7 jours en stock / 15-35 jours sur mesure, OEM/ODM et échantillons gratuits.",
-  de: "{cat} — direkt ab Werk vom ISO 9001-zertifizierten chinesischen Hersteller. MOQ 500 Stk. pro Bestellung (100 Stk. pro Größe), Lieferzeit 7 Tage ab Lager / 15-35 Tage für Sonderanfertigungen, OEM/ODM und kostenlose Muster.",
-  zh: "{cat} — 中国 ISO 9001 认证雨刮片工厂直供批发。每单起订量 500 支（每尺寸 100 支），现货交期 7 天 / 定制 15-35 天，支持 OEM/ODM 与免费打样。",
-};
-
-const KNOWN_LOCALES = ["en", "es", "ru", "fr", "de", "zh"];
-
-/**
- * Keep the local "wiper blades" keyword unless the category name already carries
- * its head noun. Without this, locales whose category name is just the product
- * family lose their head keyword (de "Heck-Kombi" = 29 chars), while locales that
- * already contain it would repeat a word (es "Escobillas Universales Escobillas
- * Limpiaparabrisas" = 69 chars).
- */
-function withBladeWord(categoryName: string, bladeWord?: string): string {
-  if (!bladeWord) return categoryName;
-  const head = bladeWord.toLowerCase().split(/[\s-]+/).filter((w) => w.length > 2)[0];
-  if (head && categoryName.toLowerCase().includes(head)) return categoryName;
-  return categoryName + " " + bladeWord;
-}
-
-export function getCategoryMetaTitle(
-  slug: string,
-  categoryName: string,
-  lang: string,
-  bladeWord?: string
-): string {
-  if (lang === "en" && CATEGORY_SEO_TITLES_EN[slug]) {
-    return CATEGORY_SEO_TITLES_EN[slug];
-  }
-  return buildTitle(withBladeWord(categoryName, bladeWord));
-}
-
-export function getCategoryMetaDescription(slug: string, categoryName: string, lang: string): string {
-  if (lang === "en" && CATEGORY_META_DESCRIPTIONS_EN[slug]) {
-    return clampDescription(CATEGORY_META_DESCRIPTIONS_EN[slug], DESC_MAX);
-  }
-  const template = CATEGORY_DESCRIPTION_TEMPLATES[lang] || CATEGORY_DESCRIPTION_TEMPLATES.en;
-  const localizedName =
-    lang === "en" && CATEGORY_SEO_TITLES_EN[slug]
-      ? CATEGORY_SEO_TITLES_EN[slug].replace(" | Lelion Autoparts", "")
-      : categoryName;
-  // The template is ~200 chars once the category name is substituted; use a
-  // sentence-aware clamp so the SERP snippet never ends mid-clause.
-  return clampDescription(template.replace("{cat}", localizedName), DESC_MAX);
-}
-
-export { KNOWN_LOCALES as CATEGORY_META_LOCALES };

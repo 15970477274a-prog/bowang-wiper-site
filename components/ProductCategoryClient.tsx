@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { translations, Locale } from "../app/translations";
 import { CATEGORY_MAP, CATEGORY_LABEL_KEYS } from "../app/data/categories";
+import { categoryMeta } from "../app/data/categoryMeta";
 import Pager from "./Pager";
 import type { ProductListItem } from "../app/data/productList";
 
@@ -176,6 +177,8 @@ export default function ProductCategoryClient({ locale, slug, products }: Props)
           transition: background .2s ease, color .2s ease, border-color .2s ease;
         }
         .lc-btn-ghost:hover { background: #0284c7; border-color: #0284c7; color: #ffffff; }
+        .category-intro { max-width: 980px; margin: 0 auto 8px; padding: 0 20px; }
+        .category-intro p { font-size: 16px; line-height: 1.75; color: #334155; }
       `}</style>
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(breadcrumbSchema)}} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(collectionSchema)}} />
@@ -184,6 +187,10 @@ export default function ProductCategoryClient({ locale, slug, products }: Props)
       <section className="banner-dark">
         <h1 className="banner-title">{getCategoryName()}</h1>
         <p className="banner-subtitle">{t.categoryBannerSub}</p>
+      </section>
+
+      <section className="category-intro">
+        <p>{categoryMeta[slug]?.[urlLang] || categoryMeta[slug]?.en || ""}</p>
       </section>
 
       <section className="section">
