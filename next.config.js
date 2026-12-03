@@ -199,4 +199,29 @@ module.exports = { ...nextConfig, async redirects() { return [
   // "A6 C7 2012-2018" in its URL while the page fitted the whole A-series, so it was
   // both a duplicate and a conflicting scope claim.
   { source: "/:lang/products/bw-831-audi-a6-c7-wiper-blades-2012-2018-4g1998002a", destination: "/:lang/products/bw-831-170", statusCode: 301 },
+  // --- Duplicate product pages merged, 2026-12-03 (same model + same vehicle) ---
+  // Each losing record shares the same MPN and vehicle fitment as its kept page.
+  // The losing record is also removed from the product data (so it leaves sitemap.xml
+  // and static generation) together with its translation entry. statusCode 301 keeps
+  // the code exact (:lang covers all six locales).
+  { source: "/:lang/products/bw-704-front-wiper-blade-bmw-e34-1991-1995", destination: "/:lang/products/bw-704-166", statusCode: 301 },
+  { source: "/:lang/products/bw-710-bw-710", destination: "/:lang/products/bw-710-218", statusCode: 301 },
+  { source: "/:lang/products/bw-712-front-wiper-blade-honda-odyssey-2005-2008", destination: "/:lang/products/bw-712-161", statusCode: 301 },
+  { source: "/:lang/products/bw-820-front-wiper-blade-vw-golfv-2003-2005", destination: "/:lang/products/bw-820-214", statusCode: 301 },
+  { source: "/:lang/products/bw-821-front-wiper-blade-benz-cls-2006-2016", destination: "/:lang/products/bw-821-151", statusCode: 301 },
+  { source: "/:lang/products/bw-829-188", destination: "/:lang/products/bw-829-183", statusCode: 301 },
+  { source: "/:lang/products/bw-830-194", destination: "/:lang/products/bw-830-191", statusCode: 301 },
+  { source: "/:lang/products/bw-831-192", destination: "/:lang/products/bw-831-175", statusCode: 301 },
+  { source: "/:lang/products/bw-844-187", destination: "/:lang/products/bw-844-152", statusCode: 301 },
+  { source: "/:lang/products/bw-848a-209", destination: "/:lang/products/bw-848a-208", statusCode: 301 },
+  { source: "/:lang/products/bw-706-215", destination: "/:lang/products/bw-706-167", statusCode: 301 },
+  { source: "/:lang/products/bw-706-221", destination: "/:lang/products/bw-706-167", statusCode: 301 },
+  { source: "/:lang/products/bw-828-150", destination: "/:lang/products/bw-828-168", statusCode: 301 },
+  { source: "/:lang/products/bw-828-211", destination: "/:lang/products/bw-828-168", statusCode: 301 },
+  { source: "/:lang/products/bw-829-front-wiper-blade-bmw-e70-2012-2013", destination: "/:lang/products/bw-829-229", statusCode: 301 },
+  { source: "/:lang/products/bw-840-216", destination: "/:lang/products/bw-840-148", statusCode: 301 },
+  { source: "/:lang/products/bw-848a-207", destination: "/:lang/products/bw-848a-171", statusCode: 301 },
+  // BW-841: the losing slug carried the "bade" typo (Bades -> Blades) plus a truncated
+  // name ("...VW GOLF VIIC"); the kept slug is typo-free and its name is complete.
+  { source: "/:lang/products/bw-841-front-wiper-bade-vw-golfvii-2012-2020", destination: "/:lang/products/bw-841-vw-golf7-5g1-mk7-variant-wiper-2012-2020", statusCode: 301 },
 ]; } };
