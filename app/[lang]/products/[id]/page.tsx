@@ -488,6 +488,33 @@ const relatedBlog = blogPosts
         </div>
       </section>
 
+      {/* Crawl path back to the catalogue hub.
+          Each product page used to link to only 4 sibling products and never to
+          /products/all, so 345 deep pages formed a closed cluster with no route
+          back to the hub. /products/all carries all 326 product hrefs as real
+          server-rendered anchors, so this single link connects every product
+          page to the whole catalogue. */}
+      <section className="section section-white" style={{ paddingBottom: 0 }}>
+        <div className="container" style={{ textAlign: "center" }}>
+          <Link
+            href={l("/products/all")}
+            style={{
+              display: "inline-block",
+              padding: "13px 30px",
+              border: "1px solid #0284c7",
+              borderRadius: 8,
+              color: "var(--accent-strong)",
+              backgroundColor: "#ffffff",
+              fontWeight: 600,
+              fontSize: 15,
+              textDecoration: "none",
+            }}
+          >
+            {t.viewFullCatalog} →
+          </Link>
+        </div>
+      </section>
+
       {/* Quality & compliance evidence links */}
       <section className="section section-white" id="quality">
         <div className="container">

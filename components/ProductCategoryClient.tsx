@@ -263,7 +263,7 @@ export default function ProductCategoryClient({ locale, slug, products }: Props)
                   {/* Crawlable path to every product in this series. The pager above is
                       client-side (buttons, no href), so without this link the products on
                       later pages are unreachable by crawlers, not just hard to find. */}
-                  {filtered.length > ITEMS_PER_PAGE && (
+                  {filtered.length > 0 && (
                     <p style={{textAlign:"center",marginTop:"30px"}}>
                       <Link href={l("/products/category/" + slug + "/all")}
                         style={{display:"inline-block",padding:"12px 26px",border:"1px solid #0284c7",
