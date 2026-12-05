@@ -192,13 +192,59 @@ const organizationSchema = {
 
   "name": "Ningbo Zhenhai Bowang Autoparts Co., Ltd.",
 
-  "alternateName": "Lelion Autoparts",
+  "legalName": "宁波镇海博王汽车配件有限公司",
+
+  "alternateName": ["Lelion Autoparts", "LELION", "博王汽配"],
 
   "description": "Leading OEM/ODM wiper blade manufacturer in Ningbo, China. ISO 9001 certified factory producing universal, specific fit, and multifunction wiper blades since 2007.",
 
   "url": "https://www.lelionautopart.com",
 
   "logo": "https://www.lelionautopart.com/logo.jpg",
+
+  "brand": { "@type": "Brand", "name": "LELION" },
+
+  // Machine-readable certification records. AI answer engines cite a supplier
+
+  // far more readily when the standard, the certificate number and the
+
+  // issuing body are all present as structured data, not just as prose.
+
+  "hasCredential": [
+
+    {
+
+      "@type": "EducationalOccupationalCredential",
+
+      "credentialCategory": "certification",
+
+      "name": "ISO 9001:2015 Quality Management System",
+
+      "identifier": "No.134956",
+
+      "recognizedBy": { "@type": "Organization", "name": "NQA" },
+
+      "url": "https://www.lelionautopart.com/en/certifications"
+
+    },
+
+    {
+
+      "@type": "EducationalOccupationalCredential",
+
+      "credentialCategory": "certification",
+
+      "name": "CE Marking (EU Declaration of Conformity)",
+
+      "identifier": "No.M.2022.206.C79712",
+
+      "recognizedBy": { "@type": "Organization", "name": "UDEM" },
+
+      "url": "https://www.lelionautopart.com/en/certifications"
+
+    }
+
+  ],
 
   "foundingDate": "2007",
 
