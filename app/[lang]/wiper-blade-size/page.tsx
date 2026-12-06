@@ -10,6 +10,7 @@ const locales = ["en", "es", "ru", "fr", "de", "zh"] as const;
 const T: Record<string, Record<string, string>> = {
   en: {
     title: "Wiper Blade Size Chart",
+    home: "Home",
     sub: "Driver and passenger wiper blade lengths by vehicle make, model and year. Find the size, then match it to a blade.",
     h1: "Wiper Blade Size Chart by Vehicle",
     searchCue: "Choose your make, then find the model and year.",
@@ -42,6 +43,7 @@ const T: Record<string, Record<string, string>> = {
   },
   es: {
     title: "Tabla de medidas de escobillas",
+    home: "Inicio",
     sub: "Longitudes de escobilla del conductor y del acompañante por marca, modelo y año. Encuentre la medida y elija la escobilla.",
     h1: "Tabla de medidas de escobillas por vehículo",
     searchCue: "Elija la marca y busque el modelo y el año.",
@@ -74,6 +76,7 @@ const T: Record<string, Record<string, string>> = {
   },
   ru: {
     title: "Таблица размеров щёток стеклоочистителя",
+    home: "Главная",
     sub: "Длины щёток со стороны водителя и пассажира по марке, модели и году. Найдите размер и подберите щётку.",
     h1: "Таблица размеров щёток по автомобилю",
     searchCue: "Выберите марку, затем найдите модель и год.",
@@ -106,6 +109,7 @@ const T: Record<string, Record<string, string>> = {
   },
   fr: {
     title: "Tableau des tailles de balais d'essuie-glace",
+    home: "Accueil",
     sub: "Longueurs côté conducteur et côté passager par marque, modèle et année. Trouvez la taille, puis choisissez le balai.",
     h1: "Tableau des tailles de balais par véhicule",
     searchCue: "Choisissez la marque, puis le modèle et l'année.",
@@ -138,6 +142,7 @@ const T: Record<string, Record<string, string>> = {
   },
   de: {
     title: "Wischerblatt-Größentabelle",
+    home: "Start",
     sub: "Längen für Fahrer- und Beifahrerseite nach Marke, Modell und Baujahr. Größe finden, dann Wischerblatt wählen.",
     h1: "Wischerblatt-Größentabelle nach Fahrzeug",
     searchCue: "Marke wählen, dann Modell und Baujahr finden.",
@@ -170,6 +175,7 @@ const T: Record<string, Record<string, string>> = {
   },
   zh: {
     title: "雨刮片尺寸对照表",
+    home: "首页",
     sub: "按品牌、车型、年份查询主驾与副驾雨刮片长度。查到尺寸后即可对应选片。",
     h1: "按车型查询雨刮片尺寸",
     searchCue: "先选品牌，再找到车型与年份。",
@@ -251,6 +257,14 @@ export default async function Page({ params }: Props) {
 
       <section className="section-dark" style={{ padding: "70px 20px" }}>
         <div className="container">
+          {/* Visible breadcrumb. The BreadcrumbList JSON-LD already described this
+              trail but nothing on the page showed it, which is exactly the markup /
+              visible-content mismatch Google warns about. */}
+          <nav aria-label="Breadcrumb" style={{ fontSize: 13, color: "#94a3b8", marginBottom: 16 }}>
+            <Link href={l("/")} style={{ color: "#7dd3fc", textDecoration: "underline" }}>{t.home}</Link>
+            {" / "}
+            <span aria-current="page" style={{ color: "#e2e8f0" }}>{t.title}</span>
+          </nav>
           <h1 className="hero-title" style={{ fontSize: "clamp(28px, 4vw, 42px)", marginBottom: 14 }}>{t.h1}</h1>
           <p className="hero-subtitle" style={{ marginBottom: 0, maxWidth: 760 }}>{t.sub}</p>
         </div>
