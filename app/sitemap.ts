@@ -2,12 +2,15 @@ import { MetadataRoute } from "next";
 import { allProducts } from "./data/products";
 import { CATEGORY_SLUGS, CATEGORY_MAP } from "./data/categories";
 import { blogPosts } from "./data/blog";
+import { WIPER_MODELS } from "./data/wiperSizeData";
 
 const locales = ["en", "es", "ru", "fr", "de", "zh"];
 const baseUrl = "https://www.lelionautopart.com";
 // Real last-commit dates of the content data files (from git history).
 // Products: 2026-07-27 (image migration commit); blog posts use their publish date.
 const PRODUCT_LASTMOD = new Date("2026-09-10");
+// Wiper-size data was generated on this date from the WiperIndex catalogue.
+const WIPER_SIZE_LASTMOD = new Date("2026-12-06");
 const categorySlugs = CATEGORY_SLUGS;
 
 // How many products each series holds, keyed by slug. Only series with more
@@ -105,6 +108,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
         changeFrequency: "weekly" as const,
         priority: 0.8,
         alternates: { languages: hreflangFor("/products/" + product.id) },
+      });
+    }
+
+    // Wiper-size reference pages. These target "<model> wiper blade size"
+    // queries, which make up ~17% of the wiper keyword demand we measured.
+    entries.push({
+      url: baseUrl + prefix + "/wiper-blade-size",
+      lastModified: WIPER_SIZE_LASTMOD,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+      alternates: { languages: hreflangFor("/wiper-blade-size") },
+    });
+    for (const model of WIPER_MODELS) {
+      entries.push({
+        url: baseUrl + prefix + "/wiper-blade-size/" + model.slug,
+        lastModified: WIPER_SIZE_LASTMOD,
+        changeFrequency: "monthly" as const,
+        priority: 0.6,
+        alternates: { languages: hreflangFor("/wiper-blade-size/" + model.slug) },
       });
     }
 
