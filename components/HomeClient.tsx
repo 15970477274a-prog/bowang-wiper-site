@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { translations, Locale } from "../app/translations";
 import PackagingSection from "./PackagingSection";
+import { WIPER_SIZE_LABELS } from "../app/data/wiperSizeLabels";
 import { trackInquiry } from "../lib/analytics";
 
 export type FeaturedProduct = {
@@ -95,6 +96,7 @@ export default function HomeClient({ locale, featured, posts }: Props) {
 
   const t = translations[urlLang];
   const l = (p: string) => "/" + urlLang + p;
+  const wiperLabels = WIPER_SIZE_LABELS[urlLang] || WIPER_SIZE_LABELS.en;
   const reviews = [
     { text: "Great product and service, will work with Ken once again.", name: "W****l", meta: "United States · 25 Aug 2026" },
     { text: "Great products, great prices—their staff are very professional.", name: "T****a", meta: "United States · 02 Aug 2026" },
@@ -391,6 +393,30 @@ export default function HomeClient({ locale, featured, posts }: Props) {
       </section>
 
       
+      {/* Wiper-size chart band.
+          The size pages shipped with sitemap entries but no inbound links, so all
+          279 of them were orphans: reachable from Google, not from the site. This
+          band puts the section one click from the homepage, which also feeds it
+          the strongest internal-link equity the site has. */}
+      <section style={{ padding: "clamp(46px, 6vw, 78px) 20px", backgroundColor: "#0f172a" }}>
+        <div style={{ maxWidth: "1440px", margin: "0 auto", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "26px" }}>
+          <div style={{ flex: "1 1 420px", minWidth: 0 }}>
+            <h2 style={{ fontSize: "clamp(22px, 2.6vw, 30px)", fontWeight: 800, color: "#ffffff", margin: "0 0 10px", lineHeight: 1.25 }}>
+              {wiperLabels.homeTitle}
+            </h2>
+            <p style={{ color: "#94a3b8", fontSize: "15px", lineHeight: 1.65, margin: 0, maxWidth: "640px" }}>
+              {wiperLabels.homeSub}
+            </p>
+          </div>
+          <Link
+            href={l("/wiper-blade-size")}
+            style={{ flex: "0 0 auto", display: "inline-block", padding: "14px 32px", backgroundColor: "#ffffff", color: "#0f172a", borderRadius: "8px", textDecoration: "none", fontWeight: 700, fontSize: "15px" }}
+          >
+            {wiperLabels.homeCta} →
+          </Link>
+        </div>
+      </section>
+
       <PackagingSection title={t.packagingTitle} desc={t.packagingDesc} locale={urlLang} />
 
       {/* Carton reference entry point: one line, so it does not add a block. */}

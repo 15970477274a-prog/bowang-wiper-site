@@ -5,6 +5,7 @@ import { useLanguage } from "./LanguageContext";
 import Image from "next/image";
 import { translations } from "../app/translations";
 import { COOKIE_SETTINGS_EVENT } from "./CookieConsent";
+import { WIPER_SIZE_LABELS } from "../app/data/wiperSizeLabels";
 
 export default function Footer() {
   const { lang } = useLanguage();
@@ -116,6 +117,10 @@ export default function Footer() {
           <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "10px" }}>
             <li><Link href={l("/")} style={{ color: "#cbd5e1", textDecoration: "none", fontSize: "14px", transition: "color 0.3s" }}>{t.navHome}</Link></li>
             <li><Link href={l("/products")} style={{ color: "#cbd5e1", textDecoration: "none", fontSize: "14px", transition: "color 0.3s" }}>{t.navProducts}</Link></li>
+            {/* Wiper-size chart. The size pages launched with sitemap entries only, so
+                all 279 of them were orphans: no page on the site linked to any of them.
+                The footer link makes the index reachable from every page. */}
+            <li><Link href={l("/wiper-blade-size")} style={{ color: "#cbd5e1", textDecoration: "none", fontSize: "14px", transition: "color 0.3s" }}>{(WIPER_SIZE_LABELS[lang] || WIPER_SIZE_LABELS.en).nav}</Link></li>
             <li><Link href={l("/about")} style={{ color: "#cbd5e1", textDecoration: "none", fontSize: "14px", transition: "color 0.3s" }}>{t.navAboutUs}</Link></li>
             <li><Link href={l("/blog")} style={{ color: "#cbd5e1", textDecoration: "none", fontSize: "14px", transition: "color 0.3s" }}>{t.navBlog}</Link></li>
             <li><Link href={l("/contact")} style={{ color: "#cbd5e1", textDecoration: "none", fontSize: "14px", transition: "color 0.3s" }}>{t.navGetQuote}</Link></li>

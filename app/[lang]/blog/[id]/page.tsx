@@ -9,6 +9,7 @@ import { translations } from "../../../translations";
 import { blogPosts } from "../../../data/blog";
 import { getBlogTranslation } from "../../../data/blogTranslations";
 import { allProducts } from "../../../data/products";
+import { WIPER_SIZE_LABELS } from "../../../data/wiperSizeLabels";
 
 export default function BlogDetail() {
   const params = useParams();
@@ -17,6 +18,7 @@ export default function BlogDetail() {
   const l = (p: string) => "/" + lang + p;
   const post = blogPosts.find(p => p.id === id);
   const t = translations[lang];
+  const wiperLabels = WIPER_SIZE_LABELS[lang] || WIPER_SIZE_LABELS.en;
 
   if (!post) return (<main><div style={{padding:"100px 20px",textAlign:"center"}}><h1>{t.notFoundGeneric}</h1><Link href={l("/blog")} style={{color:"var(--accent-strong)"}}>{t.back}</Link></div></main>);
 
@@ -178,6 +180,27 @@ export default function BlogDetail() {
           ))}
         </div>
       </section>
+
+        {/* Contextual link into the size chart. Every article gets it rather than
+            hand-editing 13 posts; the size pages need inbound links from content
+            that already ranks, and this is the block that does it. */}
+        <div style={{ maxWidth: "820px", margin: "44px auto 0", padding: "0 20px" }}>
+          <div style={{ border: "1px solid #e2e8f0", borderLeft: "3px solid #0284c7", borderRadius: "10px", padding: "22px 24px", backgroundColor: "#f8fafc" }}>
+            <h2 style={{ fontSize: "17px", fontWeight: 800, margin: "0 0 8px", color: "#0f172a" }}>
+              {wiperLabels.blogTitle}
+            </h2>
+            <p style={{ color: "#475569", fontSize: "14.5px", lineHeight: 1.65, margin: "0 0 13px" }}>
+              {wiperLabels.blogSub}
+            </p>
+            <Link
+              href={l("/wiper-blade-size")}
+              style={{ display: "inline-block", padding: "10px 22px", backgroundColor: "var(--accent-strong)", color: "#fff", borderRadius: "8px", textDecoration: "none", fontWeight: 600, fontSize: "14px" }}
+            >
+              {wiperLabels.nav} →
+            </Link>
+          </div>
+        </div>
+
 
       {/* Related Posts */}
       {related.length > 0 && (

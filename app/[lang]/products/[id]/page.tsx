@@ -7,6 +7,7 @@ import { useParams } from "next/navigation";
 import { useLanguage } from "../../../../components/LanguageContext";
 import { translations } from "../../../translations";
 import { allProducts } from "../../../data/products";
+import { WIPER_SIZE_LABELS } from "../../../data/wiperSizeLabels";
 import { blogPosts } from "../../../data/blog";
 import { getBlogTranslation } from "../../../data/blogTranslations";
 import { getProductTranslation } from "../../../data/productTranslations";
@@ -37,6 +38,7 @@ export default function ProductDetail() {
   const showWholesaleStatus = WHOLESALE_STATUS_PRODUCT_IDS.has(id);
   const t = translations[lang];
   const l = (p: string) => "/" + lang + p;
+  const wiperLabels = WIPER_SIZE_LABELS[lang] || WIPER_SIZE_LABELS.en;
   const productTrans = getProductTranslation(id, lang);
   // Per-SEO 2026-11 every product renders unique, data-derived copy from this map.
   // CAVEAT: that map is written in English only. Rendering it on a /zh, /es, /ru,
@@ -512,6 +514,29 @@ const relatedBlog = blogPosts
           >
             {t.viewFullCatalog} →
           </Link>
+        </div>
+      </section>
+
+      {/* Reverse link into the size chart.
+          A buyer who has landed on a blade usually has a fitment question, and the
+          size pages had no inbound link from anywhere — this is both a useful exit
+          and the link that stops 278 size pages being orphans. */}
+      <section className="section section-white" style={{ paddingBottom: 0 }}>
+        <div className="container" style={{ maxWidth: 900, margin: "0 auto" }}>
+          <div className="card" style={{ padding: "24px 26px" }}>
+            <h2 style={{ fontSize: 18, fontWeight: 800, margin: "0 0 8px", color: "#0f172a" }}>
+              {wiperLabels.productTitle}
+            </h2>
+            <p style={{ color: "#475569", fontSize: 14.5, lineHeight: 1.65, margin: "0 0 14px" }}>
+              {wiperLabels.productSub}
+            </p>
+            <Link
+              href={l("/wiper-blade-size")}
+              style={{ display: "inline-block", padding: "11px 24px", border: "1px solid #0284c7", color: "var(--accent-strong)", borderRadius: 8, textDecoration: "none", fontWeight: 600, fontSize: 14, background: "#fff" }}
+            >
+              {wiperLabels.nav} →
+            </Link>
+          </div>
         </div>
       </section>
 
