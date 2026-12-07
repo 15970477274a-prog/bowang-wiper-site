@@ -96,7 +96,7 @@ export const de: TranslationDict = {
     contactSubmitBtn: "Anfrage Absenden",
     contactSubmittingBtn: "Wird gesendet...",
     contactPageTitle: "Kontaktieren Sie Lelion",
-    contactPageDesc: "Partner werden eines führenden chinesischen Scheibenwischer-Herstellers.",
+    contactPageDesc: "Senden Sie Modelle, Größen und Menge an das Lelion-Exportteam — Antwort binnen eines Werktags mit Preisen, Mustern, Verpackung und Lieferzeiten.",
     contactInfoTitle: "Kontaktinformationen",
     contactAddressTitle: "Fabrikadresse",
     contactPhoneTitle: "WhatsApp / Telefon",

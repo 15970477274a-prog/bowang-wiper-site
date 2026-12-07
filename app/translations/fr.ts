@@ -95,7 +95,7 @@ export const fr: TranslationDict = {
     contactSubmitBtn: "Envoyer la Demande",
     contactSubmittingBtn: "Envoi en cours...",
     contactPageTitle: "Contactez Lelion",
-    contactPageDesc: "Devenez partenaire d'un fabricant leader d'essuie-glaces en Chine.",
+    contactPageDesc: "Envoyez vos modèles, tailles et volumes à l'équipe export Lelion : réponse sous un jour ouvré avec prix, échantillons, emballage et délais.",
     contactInfoTitle: "Coordonnées",
     contactAddressTitle: "Adresse de l'Usine",
     contactPhoneTitle: "WhatsApp / Téléphone",

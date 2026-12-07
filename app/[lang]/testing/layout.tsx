@@ -18,7 +18,7 @@ const descriptions: Record<string, string> = {
   ru: "Проверенные лабораторные данные резины стеклоочистителей Lelion: 500 000 циклов, 18,9 МПа прочность на разрыв, 482,5% удлинение и озоностойкость.",
   fr: "Données de laboratoire vérifiées du caoutchouc des balais Lelion : 500 000 cycles, 18,9 MPa de résistance à la traction, 482,5% d'allongement et résistance à l'ozone.",
   de: "Verifizierte Labordaten des Lelion-Wischergummis: 500.000 Zyklen, 18,9 MPa Zugfestigkeit, 482,5% Dehnung und Ozonbeständigkeit.",
-  zh: "Lelion雨刮胶条经实验室验证的数据：500,000次循环、18.9 MPa拉伸强度、482.5%断裂伸长率及耐臭氧性能。",
+  zh: "Lelion 雨刮胶条经第三方实验室验证：500,000 次刮刷循环、18.9 MPa 拉伸强度、482.5% 断裂伸长率，并通过臭氧老化与低温屈挠测试，原始报告可索取。",
 };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

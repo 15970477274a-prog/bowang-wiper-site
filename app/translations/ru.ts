@@ -95,7 +95,7 @@ export const ru: TranslationDict = {
     contactSubmitBtn: "Отправить запрос",
     contactSubmittingBtn: "Отправка...",
     contactPageTitle: "Свяжитесь с Lelion",
-    contactPageDesc: "Станьте партнером ведущего китайского производителя щеток стеклоочистителя.",
+    contactPageDesc: "Отправьте модели, размеры и объём в экспортный отдел Lelion — ответим в течение рабочего дня с ценами, образцами, упаковкой и сроками.",
     contactInfoTitle: "Контактная информация",
     contactAddressTitle: "Адрес завода",
     contactPhoneTitle: "WhatsApp / Телефон",

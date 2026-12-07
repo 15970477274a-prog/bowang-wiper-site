@@ -96,7 +96,7 @@ export const en: TranslationDict = {
     contactSubmitBtn: "Submit Inquiry",
     contactSubmittingBtn: "Sending Inquiry...",
     contactPageTitle: "Get in Touch with Lelion",
-    contactPageDesc: "Partner with a leading China wiper blade manufacturer. We welcome wholesalers, distributors, and OEM brand owners worldwide.",
+    contactPageDesc: "Send your target models, sizes and quantity to the Lelion export team; we reply within one working day with prices, samples, packaging and lead times.",
     contactInfoTitle: "Contact Information",
     contactAddressTitle: "Factory Address",
     contactPhoneTitle: "WhatsApp / Phone",

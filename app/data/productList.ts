@@ -1,5 +1,6 @@
 import { allProducts } from "./products";
 import { getProductTranslation } from "./productTranslations";
+import { PRODUCT_TAG_LABELS } from "./productTagLabels";
 
 /**
  * Minimal product shape used by the listing grids.
@@ -41,7 +42,7 @@ export function productListItems(locale: string, category?: string): ProductList
       name: translation?.name || product.name,
       image: product.image,
       category: product.category,
-      tag: product.tag,
+      tag: PRODUCT_TAG_LABELS[product.tag]?.[locale] || product.tag,
       moq: product.moq,
       specs: specs.slice(0, 3),
     };

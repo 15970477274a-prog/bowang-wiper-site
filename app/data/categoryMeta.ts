@@ -52,7 +52,7 @@ export const CATEGORY_META_DESCRIPTIONS_EN: Record<string, string> = {
   "frameless-wiper":
     "Frameless beam wiper blades with aerodynamic spoilers and uniform pressure. Factory-direct wholesale, ISO 9001 certified, OEM/ODM, MOQ 500 pcs per order (100 pcs per size).",
   "colored-wiper-blade":
-    "Colored wiper blades in multiple finishes for retail brands. Factory-direct wholesale from an ISO 9001 certified manufacturer, OEM packaging, MOQ 500 pcs per order (100 pcs per size).",
+    "Colored wiper blades in black, silver, red, blue, yellow and pink finishes for branded and private-label ranges, run on the same beam tooling as our standard series. Factory-direct wholesale from an ISO 9001 certified manufacturer, OEM packaging, MOQ 500 pcs per order (100 pcs per size).",
   "electric-spray-wiper":
     "Electric spray wiper blades with integrated washer nozzles for modern and EV models. ISO 9001 certified Chinese factory, OEM/ODM, MOQ 500 pcs per order (100 pcs per size).",
   "bus-truck-wiper":
@@ -62,7 +62,7 @@ export const CATEGORY_META_DESCRIPTIONS_EN: Record<string, string> = {
   "special-wiper":
     "Special and custom wiper blades for niche vehicles and non-standard fitments. OEM/ODM from an ISO 9001 certified Chinese factory, MOQ 500 pcs per order (100 pcs per size), free samples.",
   "wiper-parts":
-    "Wiper blade spare parts, refills and adapters for aftermarket supply. Factory-direct wholesale from an ISO 9001 certified manufacturer, MOQ 500 pcs per order (100 pcs per size).",
+    "Wiper blade spare parts, refills, adapters and connector clips for aftermarket supply programmes, covering U-hook, pinch tab, bayonet and side-pin fitments. Factory-direct wholesale from an ISO 9001 certified manufacturer, MOQ 500 pcs per order (100 pcs per size).",
   "rear-wiper-arm":
     "Rear wiper arms for SUV, hatchback and wagon models. Factory-direct wholesale from an ISO 9001 certified Chinese manufacturer, OEM/ODM, MOQ 500 pcs per order (100 pcs per size).",
 };

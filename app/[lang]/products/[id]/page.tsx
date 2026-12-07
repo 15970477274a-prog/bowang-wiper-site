@@ -16,6 +16,7 @@ import { handLocalized } from "../../../data/handLocalized";
 import { applicationLabels } from "../../../data/applicationLabels";
 import { CATEGORY_LABEL_KEYS } from "../../../data/categories";
 import { buildDescription } from "../../../../lib/seo";
+import { PRODUCT_TAG_LABELS } from "../../../data/productTagLabels";
 import { productPageCopy, hsCodeForCategory, drivingSteerFor, FITMENT_BRANDS, SIZE_OPTIONS, COMPANY_METRICS } from "../../../data/productPageCopy";
 
 // Wholesale-status claim ("Factory Direct / In Stock / Ready to Ship") is only
@@ -642,7 +643,7 @@ const relatedBlog = blogPosts
                       <Image src={rp.image} alt={(getProductTranslation(rp.id, lang)?.name || rp.name)} width={400} height={300} style={{ maxWidth: "100%", maxHeight: "100%", width: "auto", height: "auto", objectFit: "contain" }} loading="lazy" />
                     </div>
                     <div className="product-card-body">
-                      <span className="card-tag">{rp.tag}</span>
+                      <span className="card-tag">{PRODUCT_TAG_LABELS[rp.tag]?.[lang] || rp.tag}</span>
                       <h3 style={{fontSize:"16px",fontWeight:700,margin:"12px 0 8px",color:"#0f172a",lineHeight:1.4}}>{(getProductTranslation(rp.id, lang)?.name || rp.name)}</h3>
                       <p className="card-text">{(getProductTranslation(rp.id, lang)?.desc || rp.desc)}</p>
                       <div className="product-card-footer">

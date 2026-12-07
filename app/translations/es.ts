@@ -95,7 +95,7 @@ export const es: TranslationDict = {
     contactSubmitBtn: "Enviar Consulta",
     contactSubmittingBtn: "Enviando...",
     contactPageTitle: "Póngase en contacto con Lelion",
-    contactPageDesc: "Asóciese con un fabricante líder de escobillas limpiaparabrisas en China.",
+    contactPageDesc: "Envíe modelos, medidas y cantidad al equipo de exportación de Lelion: respondemos en un día hábil con precios, muestras, embalaje y plazos.",
     contactInfoTitle: "Información de Contacto",
     contactAddressTitle: "Dirección de Fábrica",
     contactPhoneTitle: "WhatsApp / Teléfono",

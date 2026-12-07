@@ -10,7 +10,7 @@ const SEO: Record<string, { title: string; desc: string }> = {
   "ru": { title: "Качество | щётки с ресурсом 1,5 млн циклов | Lelion", desc: "Щётки Lelion проходят испытания на 1 500 000 циклов очистки, а также тесты на солевой туман, озон и гибкость при низкой температуре." },
   "fr": { title: "Qualité | essuie-glaces testés 1,5 M cycles | Lelion", desc: "Les essuie-glaces Lelion sont testés sur 1 500 000 cycles d'essuyage, ainsi qu'aux embruns salins, à l'ozone et à la souplesse basse température." },
   "de": { title: "Qualität | 1,5 Mio. Wischzyklen getestet | Lelion", desc: "Lelion-Wischblätter werden auf 1.500.000 Wischzyklen geprüft sowie auf Salznebel, Ozon und Tieftemperatur-Flexibilität getestet." },
-  "zh": { title: "品质管控 | 150 万次刮刷测试 | Lelion", desc: "Lelion 雨刮片通过 1,500,000 次刮刷测试，并经盐雾、臭氧与低温柔韧性测试，实验室数据与批检证据可查。" },
+  "zh": { title: "品质管控 | 150 万次刮刷测试 | Lelion", desc: "Lelion 雨刮片通过 1,500,000 次刮刷耐久测试，并完成盐雾、臭氧与 -30℃ 低温柔韧性测试；本页公开实验室原始数据、AQL 抽检标准与逐批检验记录，可随货提供。" },
 };
 
 const LOCALES = ["en", "es", "ru", "fr", "de", "zh"];
