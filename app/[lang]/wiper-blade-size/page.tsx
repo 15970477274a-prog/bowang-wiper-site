@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { WIPER_MODELS, WIPER_MAKES } from "../../data/wiperSizeData";
+import SizeChartGrid from "../../../components/SizeChartGrid";
 import { alternatesWithHreflang, defaultOgImages, DEFAULT_OG_IMAGE } from "../../../lib/hreflang";
 
 type Props = { params: Promise<{ lang: string }> };
@@ -14,6 +15,10 @@ const T: Record<string, Record<string, string>> = {
     sub: "Driver and passenger wiper blade lengths by vehicle make, model and year. Find the size, then match it to a blade.",
     h1: "Wiper Blade Size Chart by Vehicle",
     searchCue: "Choose your make, then find the model and year.",
+    searchPlaceholder: "Search make or model, e.g. Toyota, Camry, X5",
+    shownCount: "{n} of {total} models",
+    noResults: "No model matches that search. Try the make name only, or browse the full list.",
+    clear: "Clear search",
     driver: "Driver side",
     passenger: "Passenger side",
     rear: "Rear",
@@ -47,6 +52,10 @@ const T: Record<string, Record<string, string>> = {
     sub: "Longitudes de escobilla del conductor y del acompañante por marca, modelo y año. Encuentre la medida y elija la escobilla.",
     h1: "Tabla de medidas de escobillas por vehículo",
     searchCue: "Elija la marca y busque el modelo y el año.",
+    searchPlaceholder: "Buscar marca o modelo, p. ej. Toyota, Camry, X5",
+    shownCount: "{n} de {total} modelos",
+    noResults: "Ningún modelo coincide. Pruebe solo con la marca o revise la lista completa.",
+    clear: "Borrar búsqueda",
     driver: "Lado del conductor",
     passenger: "Lado del acompañante",
     rear: "Trasera",
@@ -80,6 +89,10 @@ const T: Record<string, Record<string, string>> = {
     sub: "Длины щёток со стороны водителя и пассажира по марке, модели и году. Найдите размер и подберите щётку.",
     h1: "Таблица размеров щёток по автомобилю",
     searchCue: "Выберите марку, затем найдите модель и год.",
+    searchPlaceholder: "Поиск по марке или модели, напр. Toyota, Camry, X5",
+    shownCount: "{n} из {total} моделей",
+    noResults: "Ни одна модель не подходит. Попробуйте только марку или просмотрите весь список.",
+    clear: "Очистить поиск",
     driver: "Сторона водителя",
     passenger: "Сторона пассажира",
     rear: "Задняя",
@@ -113,6 +126,10 @@ const T: Record<string, Record<string, string>> = {
     sub: "Longueurs côté conducteur et côté passager par marque, modèle et année. Trouvez la taille, puis choisissez le balai.",
     h1: "Tableau des tailles de balais par véhicule",
     searchCue: "Choisissez la marque, puis le modèle et l'année.",
+    searchPlaceholder: "Rechercher une marque ou un modèle, ex. Toyota, Camry, X5",
+    shownCount: "{n} sur {total} modèles",
+    noResults: "Aucun modèle ne correspond. Essayez la marque seule ou parcourez la liste complète.",
+    clear: "Effacer la recherche",
     driver: "Côté conducteur",
     passenger: "Côté passager",
     rear: "Arrière",
@@ -146,6 +163,10 @@ const T: Record<string, Record<string, string>> = {
     sub: "Längen für Fahrer- und Beifahrerseite nach Marke, Modell und Baujahr. Größe finden, dann Wischerblatt wählen.",
     h1: "Wischerblatt-Größentabelle nach Fahrzeug",
     searchCue: "Marke wählen, dann Modell und Baujahr finden.",
+    searchPlaceholder: "Marke oder Modell suchen, z. B. Toyota, Camry, X5",
+    shownCount: "{n} von {total} Modellen",
+    noResults: "Kein Modell passt. Versuchen Sie nur die Marke oder sehen Sie die ganze Liste.",
+    clear: "Suche löschen",
     driver: "Fahrerseite",
     passenger: "Beifahrerseite",
     rear: "Heckwischer",
@@ -179,6 +200,10 @@ const T: Record<string, Record<string, string>> = {
     sub: "按品牌、车型、年份查询主驾与副驾雨刮片长度。查到尺寸后即可对应选片。",
     h1: "按车型查询雨刮片尺寸",
     searchCue: "先选品牌，再找到车型与年份。",
+    searchPlaceholder: "搜索品牌或车型，如丰田、凯美瑞、X5",
+    shownCount: "已显示 {n} / {total} 个车型",
+    noResults: "没有匹配的车型。可只输入品牌名，或浏览完整列表。",
+    clear: "清除搜索",
     driver: "主驾侧",
     passenger: "副驾侧",
     rear: "后窗",
@@ -234,13 +259,17 @@ export default async function Page({ params }: Props) {
   const t = T[lang] || T.en;
   const l = (p: string) => "/" + lang + p;
 
-  const byMake = new Map<string, typeof WIPER_MODELS>();
-  for (const m of WIPER_MODELS) {
-    const arr = byMake.get(m.make) || [];
-    arr.push(m);
-    byMake.set(m.make, arr);
-  }
   const makes = WIPER_MAKES;
+
+  // Flat list handed to the client filter. Rows keep their original order.
+  const chartModels = WIPER_MODELS.map((m) => ({
+    make: m.make,
+    model: m.model,
+    slug: m.slug,
+    yearFrom: m.yearFrom,
+    yearTo: m.yearTo,
+    count: m.count,
+  }));
 
   const breadcrumb = {
     "@context": "https://schema.org",
@@ -274,31 +303,18 @@ export default async function Page({ params }: Props) {
         <div className="container">
           <p style={{ color: "#64748b", marginBottom: 30 }}>{t.searchCue}</p>
 
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(240px, 1fr))", gap: 28 }}>
-            {makes.map((make) => {
-              const list = byMake.get(make) || [];
-              return (
-                <div key={make}>
-                  <h2 style={{ fontSize: 17, fontWeight: 800, color: "#0f172a", margin: "0 0 12px", paddingBottom: 8, borderBottom: "2px solid #e2e8f0" }}>
-                    {make}
-                    <span style={{ fontSize: 12, fontWeight: 600, color: "#94a3b8", marginLeft: 8 }}>{list.length}</span>
-                  </h2>
-                  <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
-                    {list.map((m) => (
-                      <li key={m.slug} style={{ marginBottom: 7 }}>
-                        <Link href={l("/wiper-blade-size/" + m.slug)} style={{ color: "#0369a1", textDecoration: "none", fontSize: 14 }}>
-                          {m.model}
-                          <span style={{ color: "#94a3b8", fontSize: 12 }}>
-                            {" "}({m.yearFrom}{m.yearTo !== m.yearFrom ? "–" + m.yearTo : ""})
-                          </span>
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              );
-            })}
-          </div>
+          <SizeChartGrid
+            models={chartModels}
+            makes={makes}
+            lang={lang}
+            labels={{
+              searchPlaceholder: t.searchPlaceholder,
+              shownCount: t.shownCount,
+              noResults: t.noResults,
+              clear: t.clear,
+              allMakes: t.allMakes,
+            }}
+          />
 
           <p style={{ marginTop: 44, fontSize: 13, color: "#94a3b8" }}>
             {t.attr}{" "}
