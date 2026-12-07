@@ -134,8 +134,6 @@ export default function SizeChartGrid({ models, makes, lang, labels }: Props) {
       .map((mk) => ({ make: mk, list: byMake.get(mk) as SizeChartModel[] }));
   }, [filtered, makes]);
 
-  const active = tokens.length > 0;
-
   return (
     <>
       {/* The sticky bar is only sticky on wide screens: the site header wraps to
@@ -143,6 +141,7 @@ export default function SizeChartGrid({ models, makes, lang, labels }: Props) {
       <style>{`
         .size-search-bar { position: sticky; top: 72px; z-index: 20; }
         @media (max-width: 900px) { .size-search-bar { position: static; } }
+        @media (max-width: 640px) { .size-search-count { flex: 1 0 100%; } }
       `}</style>
       <div
         className="size-search-bar"
@@ -160,20 +159,26 @@ export default function SizeChartGrid({ models, makes, lang, labels }: Props) {
         }}
       >
         <div style={{ position: "relative", flex: "1 1 260px", minWidth: 220 }}>
-          <span
+          <svg
             aria-hidden="true"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#94a3b8"
+            strokeWidth="2"
+            strokeLinecap="round"
             style={{
               position: "absolute",
-              left: 12,
+              left: 11,
               top: "50%",
               transform: "translateY(-50%)",
-              color: "#94a3b8",
-              fontSize: 15,
-              lineHeight: 1,
+              pointerEvents: "none",
             }}
           >
-            ⌕
-          </span>
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
           <input
             type="search"
             value={query}
@@ -218,7 +223,11 @@ export default function SizeChartGrid({ models, makes, lang, labels }: Props) {
             </button>
           )}
         </div>
-        <span aria-live="polite" style={{ fontSize: 13, color: "#64748b", fontWeight: 600 }}>
+        <span
+          className="size-search-count"
+          aria-live="polite"
+          style={{ fontSize: 13, color: "#64748b", fontWeight: 600 }}
+        >
           {labels.shownCount
             .replace("{n}", String(filtered.length))
             .replace("{total}", String(models.length))}
@@ -283,12 +292,6 @@ export default function SizeChartGrid({ models, makes, lang, labels }: Props) {
             </div>
           ))}
         </div>
-      )}
-
-      {active && (
-        <p style={{ marginTop: 18, fontSize: 12, color: "#94a3b8" }}>
-          {labels.allMakes}: {groups.length}
-        </p>
       )}
     </>
   );
