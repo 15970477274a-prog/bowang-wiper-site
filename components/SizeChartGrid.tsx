@@ -268,6 +268,14 @@ export default function SizeChartGrid({ models, makes, lang, labels }: Props) {
           two rows on mobile, so a sticky offset would tuck this bar behind it. */}
       <style>{`
         .size-search-bar { position: sticky; top: 72px; z-index: 20; }
+        /* Chrome/Safari draw their own clear button inside type=search; we ship
+           our own, so hide the native one or two X's overlap. */
+        .size-search-input::-webkit-search-cancel-button,
+        .size-search-input::-webkit-search-decoration {
+          -webkit-appearance: none;
+          appearance: none;
+          display: none;
+        }
         @media (max-width: 900px) { .size-search-bar { position: static; } }
         @media (max-width: 640px) { .size-search-count { flex: 1 0 100%; } }
       `}</style>
@@ -309,6 +317,7 @@ export default function SizeChartGrid({ models, makes, lang, labels }: Props) {
           </svg>
           <input
             type="search"
+            className="size-search-input"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={labels.searchPlaceholder}
