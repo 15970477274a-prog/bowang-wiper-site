@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { translations, Locale } from "../app/translations";
 import type { BlogListItem } from "../app/data/blogList";
+import { BLOG_CATEGORY_LABELS } from "../app/data/blogCategoryLabels";
 
 type Props = { locale: Locale; posts: BlogListItem[] };
 
@@ -113,7 +114,7 @@ export default function BlogClient({ locale, posts }: Props) {
                 </div>
                 <div style={{ padding: "25px", flex: 1, display: "flex", flexDirection: "column" }}>
                   <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "12px" }}>
-                    <span style={{ backgroundColor: "#e0f2fe", color: "#0369a1", padding: "4px 12px", borderRadius: "12px", fontSize: "12px", fontWeight: 600 }}>{post.category}</span>
+                    <span style={{ backgroundColor: "#e0f2fe", color: "#0369a1", padding: "4px 12px", borderRadius: "12px", fontSize: "12px", fontWeight: 600 }}>{BLOG_CATEGORY_LABELS[post.category]?.[lang] || post.category}</span>
                     <span style={{ color: "#64748b", fontSize: "12px" }}>{post.date}</span>
                   </div>
                   <h2 style={{ fontSize: "18px", fontWeight: 700, margin: "0 0 12px 0", lineHeight: 1.4, color: "#0f172a" }}>{post.title}</h2>

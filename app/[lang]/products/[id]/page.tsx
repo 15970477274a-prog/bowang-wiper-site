@@ -10,6 +10,7 @@ import { allProducts } from "../../../data/products";
 import { WIPER_SIZE_LABELS } from "../../../data/wiperSizeLabels";
 import { blogPosts } from "../../../data/blog";
 import { getBlogTranslation } from "../../../data/blogTranslations";
+import { BLOG_CATEGORY_LABELS } from "../../../data/blogCategoryLabels";
 import { getProductTranslation } from "../../../data/productTranslations";
 import { productUniqueContent } from "../../../data/productUniqueContent";
 import { handLocalized } from "../../../data/handLocalized";
@@ -673,7 +674,7 @@ const relatedBlog = blogPosts
                       <Image src={post.image} alt={(getBlogTranslation(post.id, lang)?.title || post.title)} width={400} height={225} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                     </div>
                     <div className="blog-card-body">
-                      <span className="card-tag">{post.category}</span>
+                      <span className="card-tag">{BLOG_CATEGORY_LABELS[post.category]?.[lang] || post.category}</span>
                       <h3 style={{fontSize:"15px",fontWeight:700,margin:"10px 0 8px",lineHeight:1.4}}>{(getBlogTranslation(post.id, lang)?.title || post.title)}</h3>
                       <p className="card-text">{(getBlogTranslation(post.id, lang)?.excerpt || post.excerpt).substring(0, 100)}...</p>
                     </div>

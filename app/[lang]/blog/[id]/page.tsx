@@ -11,6 +11,7 @@ import { getBlogTranslation } from "../../../data/blogTranslations";
 import { allProducts } from "../../../data/products";
 import { WIPER_SIZE_LABELS } from "../../../data/wiperSizeLabels";
 import { getBlogFaq } from "../../../data/blogFaqs";
+import { BLOG_CATEGORY_LABELS } from "../../../data/blogCategoryLabels";
 
 export default function BlogDetail() {
   const params = useParams();
@@ -167,7 +168,7 @@ export default function BlogDetail() {
       {/* Hero Banner */}
       <section style={{ padding: "80px 20px 40px", background: "linear-gradient(rgba(15,23,42,0.85),rgba(15,23,42,0.85))", color: "white", textAlign: "center" }}>
         <div style={{ maxWidth: "800px", margin: "0 auto" }}>
-          <span style={{ display: "inline-block", backgroundColor: "var(--accent-strong)", color: "white", padding: "6px 16px", borderRadius: "20px", fontSize: "12px", fontWeight: 700, textTransform: "uppercase", marginBottom: "20px" }}>{post.category}</span>
+          <span style={{ display: "inline-block", backgroundColor: "var(--accent-strong)", color: "white", padding: "6px 16px", borderRadius: "20px", fontSize: "12px", fontWeight: 700, textTransform: "uppercase", marginBottom: "20px" }}>{BLOG_CATEGORY_LABELS[post.category]?.[lang] || post.category}</span>
           <h1 style={{ fontSize: "36px", fontWeight: 800, lineHeight: 1.3, marginBottom: "20px" }}>{postTitle}</h1>
           <p style={{ color: "#64748b", fontSize: "16px", lineHeight: 1.6, marginBottom: "20px" }}>{postExcerpt}</p>
           <div style={{ display: "flex", justifyContent: "center", gap: "20px", fontSize: "13px", color: "#64748b" }}>
