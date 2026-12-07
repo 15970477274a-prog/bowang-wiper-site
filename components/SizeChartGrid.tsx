@@ -91,6 +91,101 @@ const ZH_ALIASES: Record<string, string> = {
   "吉姆西": "GMC",
 };
 
+/**
+ * Chinese names buyers actually use for individual models. Keyed by the model
+ * name as it appears in the catalogue, so a Chinese query lands on the model
+ * page instead of falling through to "no results".
+ */
+const ZH_MODEL_ALIASES: Record<string, string> = {
+  Camry: "凯美瑞",
+  "GR Corolla": "卡罗拉 花冠",
+  RAV4: "荣放 RAV4",
+  Sequoia: "红杉",
+  Accord: "雅阁",
+  Civic: "思域",
+  Odyssey: "奥德赛",
+  Pilot: "飞行员",
+  Forester: "森林人",
+  Outback: "傲虎",
+  Crosstrek: "旭豹",
+  Impreza: "翼豹",
+  Ascent: "攀登者",
+  Wrangler: "牧马人",
+  "Grand Cherokee": "大切诺基",
+  Compass: "指南者",
+  Renegade: "自由侠",
+  Wagoneer: "瓦格纳",
+  Cayenne: "卡宴",
+  Macan: "迈凯",
+  Panamera: "帕拉梅拉",
+  Taycan: "泰坎",
+  Sportage: "狮跑",
+  Sorento: "索兰托",
+  Carnival: "嘉华",
+  Seltos: "赛图斯",
+  Niro: "极睿",
+  Soul: "秀尔",
+  Telluride: "特柳赖德",
+  Palisade: "帕里斯帝",
+  Kona: "昂希诺",
+  Veracruz: "维拉克斯",
+  Atlas: "途昂",
+  Teramont: "途昂",
+  Taos: "探歌",
+  Arteon: "阿腾",
+  Escape: "翼虎",
+  Expedition: "征服者",
+  Tahoe: "太浩",
+  Suburban: "萨博班",
+  Escalade: "凯雷德",
+  Enclave: "昂科雷",
+  Encore: "昂科拉",
+  Navigator: "领航员",
+  Aviator: "飞行家",
+  Corsair: "冒险家",
+  Nautilus: "航海家",
+  Outlander: "欧蓝德",
+  "Eclipse Cross": "奕歌",
+  Mirage: "劲炫",
+  "Outlander Sport": "劲炫",
+  RVR: "劲炫",
+  Ariya: "艾睿雅",
+  Leaf: "聆风",
+  Pathfinder: "探路者",
+  Armada: "无敌舰队",
+  "3": "马自达3 昂克赛拉",
+  "A4 Quattro": "A4L",
+  "A6 Quattro": "A6L",
+  "Q5": "Q5L",
+  "Q3": "Q3",
+  "Atlas Cross Sport": "途昂X",
+  "Cross Sport": "途昂X",
+  "CR-V": "思威",
+  "F-150": "猛禽",
+  "Mustang Mach-E": "电马",
+  "Transit Custom": "全顺",
+  "Bolt EUV": "博尔特",
+  "Bolt EV": "博尔特",
+  EcoSport: "翼搏",
+  Rogue: "奇骏",
+  Terrain: "特雷恩",
+  Acadia: "阿卡迪亚",
+  Yukon: "育空",
+  "Yukon XL": "育空",
+  Giulia: "朱丽叶",
+  Giulietta: "朱丽叶",
+  Stelvio: "斯坦维",
+  Tonale: "托纳利",
+  "500X": "菲亚特500",
+  "500L": "菲亚特500",
+  "500E": "菲亚特500",
+  "Q5 Sportback": "Q5L",
+  "SQ5 Sportback": "SQ5",
+  "Grand Wagoneer": "大瓦格纳",
+  "Grand Wagoneer L": "大瓦格纳",
+  "Wagoneer L": "瓦格纳",
+};
+
 const norm = (s: string) => s.toLowerCase().replace(/[\s\-_/.]+/g, " ").trim();
 
 /** Alias names that belong to a make, so "宝马" finds BMW in the haystack. */
@@ -99,6 +194,29 @@ const aliasTermsFor = (make: string) =>
     .filter((k) => ZH_ALIASES[k] === make)
     .join(" ");
 
+/** Alias terms for one model, so "凯美瑞" finds Camry. */
+const modelAliasFor = (model: string) => ZH_MODEL_ALIASES[model] || "";
+
+const CJK = /[\u3400-\u9fff]/;
+
+/**
+ * Chinese shoppers rarely put a space between brand and model ("宝马X5",
+ * "丰田凯美瑞"), so a single token can hold both. Try the token whole first,
+ * then split it at every position and accept when both halves are present.
+ * Both halves must be at least two characters, otherwise a stray digit in a
+ * model code ("宝马5" vs "X5") would match things it should not.
+ */
+const matchesToken = (hay: string, tk: string) => {
+  if (hay.includes(tk)) return true;
+  if (!CJK.test(tk) || tk.length < 4) return false;
+  for (let i = 2; i <= tk.length - 2; i++) {
+    const head = tk.slice(0, i);
+    const tail = tk.slice(i);
+    if (hay.includes(head) && hay.includes(tail)) return true;
+  }
+  return false;
+};
+
 export default function SizeChartGrid({ models, makes, lang, labels }: Props) {
   const [query, setQuery] = useState("");
 
@@ -106,7 +224,17 @@ export default function SizeChartGrid({ models, makes, lang, labels }: Props) {
     () =>
       models.map((m) => ({
         ...m,
-        hay: norm(m.make + " " + m.model + " " + m.slug + " " + aliasTermsFor(m.make)),
+        hay: norm(
+          m.make +
+            " " +
+            m.model +
+            " " +
+            m.slug +
+            " " +
+            aliasTermsFor(m.make) +
+            " " +
+            modelAliasFor(m.model)
+        ),
       })),
     [models]
   );
@@ -118,7 +246,7 @@ export default function SizeChartGrid({ models, makes, lang, labels }: Props) {
 
   const filtered = useMemo(() => {
     if (!tokens.length) return indexed;
-    return indexed.filter((m) => tokens.every((tk) => m.hay.includes(tk)));
+    return indexed.filter((m) => tokens.every((tk) => matchesToken(m.hay, tk)));
   }, [indexed, tokens]);
 
   /** Keep the original make order; drop makes with no remaining model. */
