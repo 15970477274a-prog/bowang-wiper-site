@@ -10,6 +10,7 @@ import { blogPosts } from "../../../data/blog";
 import { getBlogTranslation } from "../../../data/blogTranslations";
 import { allProducts } from "../../../data/products";
 import { WIPER_SIZE_LABELS } from "../../../data/wiperSizeLabels";
+import { getBlogFaq } from "../../../data/blogFaqs";
 
 export default function BlogDetail() {
   const params = useParams();
@@ -26,6 +27,7 @@ export default function BlogDetail() {
   const postTitle = blogTrans?.title || post.title;
   const postExcerpt = blogTrans?.excerpt || post.excerpt;
   const postContent = blogTrans?.content || post.content;
+  const faq = getBlogFaq(post.id, lang);
 
   const articleUrl = "https://www.lelionautopart.com/" + lang + "/blog/" + post.id;
   const articleSchema = {
@@ -51,6 +53,18 @@ export default function BlogDetail() {
       {"@type":"ListItem","position":3,"name":postTitle,"item":articleUrl}
     ]
   };
+
+  const faqSchema = faq && faq.pairs.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": faq.pairs.map((p) => ({
+          "@type": "Question",
+          "name": p.q,
+          "acceptedAnswer": { "@type": "Answer", "text": p.a },
+        })),
+      }
+    : null;
 
   const renderInline = (text: string, key: string | number) => {
     // Render markdown links [label](/path) and **bold** segments
@@ -148,6 +162,7 @@ export default function BlogDetail() {
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(articleSchema)}}/>
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(breadcrumbSchema)}}/>
+      {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faqSchema)}}/>}
 
       {/* Hero Banner */}
       <section style={{ padding: "80px 20px 40px", background: "linear-gradient(rgba(15,23,42,0.85),rgba(15,23,42,0.85))", color: "white", textAlign: "center" }}>
@@ -172,6 +187,21 @@ export default function BlogDetail() {
         <div style={{ fontSize: "16px", lineHeight: 1.9, color: "#334155" }}>
           {renderContent(postContent)}
         </div>
+
+        {/* FAQ: rendered from the same data as the FAQPage schema above, so the
+            structured data never claims a question the page does not show. */}
+        {faq && faq.pairs.length > 0 && (
+          <div style={{ marginTop: "44px", paddingTop: "32px", borderTop: "1px solid #e2e8f0" }}>
+            <h2 style={{ fontSize: "24px", fontWeight: 800, margin: "0 0 6px", color: "#0f172a" }}>{faq.heading}</h2>
+            <p style={{ color: "#64748b", fontSize: "14.5px", margin: "0 0 20px" }}>{faq.intro}</p>
+            {faq.pairs.map((pair, qi) => (
+              <div key={qi} style={{ border: "1px solid #e8eef6", borderRadius: "12px", padding: "18px 20px", marginBottom: "12px", backgroundColor: "#fbfdff" }}>
+                <h3 style={{ fontSize: "16px", fontWeight: 700, margin: "0 0 8px", color: "#0f172a", lineHeight: 1.45 }}>{pair.q}</h3>
+                <p style={{ fontSize: "14.5px", lineHeight: 1.75, color: "#475569", margin: 0 }}>{pair.a}</p>
+              </div>
+            ))}
+          </div>
+        )}
 
         {/* Tags */}
         <div style={{ marginTop: "40px", paddingTop: "30px", borderTop: "1px solid #e2e8f0", display: "flex", gap: "8px", flexWrap: "wrap" }}>

@@ -17,6 +17,10 @@ const COPY: Record<string, Record<string, string>> = {
     title: "Wiper Blade Size Chart",
     home: "Home",
     sub: "Driver and passenger wiper blade lengths by vehicle make, model and year. Find the size, then match it to a blade.",
+    metaTitle: "{m} wiper blade size ({y}) | Lelion",
+    metaTitleShort: "{m} wiper blade size | Lelion",
+    metaDesc: "{m} wiper blade sizes: driver {d} inch, passenger {p} inch{rear}. Full year table.",
+    metaRear: ", rear {r} inch",
     h1: "Wiper Blade Size Chart by Vehicle",
     searchCue: "Choose your make, then find the model and year.",
     driver: "Driver side",
@@ -51,6 +55,10 @@ const COPY: Record<string, Record<string, string>> = {
     title: "Tabla de medidas de escobillas",
     home: "Inicio",
     sub: "Longitudes de escobilla del conductor y del acompañante por marca, modelo y año. Encuentre la medida y elija la escobilla.",
+    metaTitle: "{m}: medida de escobilla ({y}) | Lelion",
+    metaTitleShort: "{m}: medida de escobilla | Lelion",
+    metaDesc: "{m}: escobilla del conductor {d} pulgadas, del acompañante {p} pulgadas{rear}. Tabla completa por año.",
+    metaRear: ", trasera {r} pulgadas",
     h1: "Tabla de medidas de escobillas por vehículo",
     searchCue: "Elija la marca y busque el modelo y el año.",
     driver: "Lado del conductor",
@@ -85,6 +93,10 @@ const COPY: Record<string, Record<string, string>> = {
     title: "Таблица размеров щёток стеклоочистителя",
     home: "Главная",
     sub: "Длины щёток со стороны водителя и пассажира по марке, модели и году. Найдите размер и подберите щётку.",
+    metaTitle: "{m}: размер щётки стеклоочистителя ({y}) | Lelion",
+    metaTitleShort: "{m}: размер щётки стеклоочистителя | Lelion",
+    metaDesc: "{m}: щётка со стороны водителя {d} дюймов, со стороны пассажира {p} дюймов{rear}. Полная таблица по годам.",
+    metaRear: ", задняя {r} дюймов",
     h1: "Таблица размеров щёток по автомобилю",
     searchCue: "Выберите марку, затем найдите модель и год.",
     driver: "Сторона водителя",
@@ -119,6 +131,10 @@ const COPY: Record<string, Record<string, string>> = {
     title: "Tableau des tailles de balais d'essuie-glace",
     home: "Accueil",
     sub: "Longueurs côté conducteur et côté passager par marque, modèle et année. Trouvez la taille, puis choisissez le balai.",
+    metaTitle: "{m} : taille de balai essuie-glace ({y}) | Lelion",
+    metaTitleShort: "{m} : taille de balai essuie-glace | Lelion",
+    metaDesc: "{m} : balai côté conducteur {d} pouces, côté passager {p} pouces{rear}. Tableau complet par année.",
+    metaRear: ", arrière {r} pouces",
     h1: "Tableau des tailles de balais par véhicule",
     searchCue: "Choisissez la marque, puis le modèle et l'année.",
     driver: "Côté conducteur",
@@ -153,6 +169,10 @@ const COPY: Record<string, Record<string, string>> = {
     title: "Wischerblatt-Größentabelle",
     home: "Start",
     sub: "Längen für Fahrer- und Beifahrerseite nach Marke, Modell und Baujahr. Größe finden, dann Wischerblatt wählen.",
+    metaTitle: "{m}: Wischerblatt-Größe ({y}) | Lelion",
+    metaTitleShort: "{m}: Wischerblatt-Größe | Lelion",
+    metaDesc: "{m}: Fahrerblatt {d} Zoll, Beifahrerblatt {p} Zoll{rear}. Vollständige Tabelle nach Baujahr.",
+    metaRear: ", Heckwischer {r} Zoll",
     h1: "Wischerblatt-Größentabelle nach Fahrzeug",
     searchCue: "Marke wählen, dann Modell und Baujahr finden.",
     driver: "Fahrerseite",
@@ -187,6 +207,10 @@ const COPY: Record<string, Record<string, string>> = {
     title: "雨刮片尺寸对照表",
     home: "首页",
     sub: "按品牌、车型、年份查询主驾与副驾雨刮片长度。查到尺寸后即可对应选片。",
+    metaTitle: "{m} 雨刮片尺寸（{y}）| Lelion",
+    metaTitleShort: "{m} 雨刮片尺寸 | Lelion",
+    metaDesc: "{m} 雨刮片尺寸：主驾 {d} 英寸，副驾 {p} 英寸{rear}。含完整年份对照表。",
+    metaRear: "，后窗 {r} 英寸",
     h1: "按车型查询雨刮片尺寸",
     searchCue: "先选品牌，再找到车型与年份。",
     driver: "主驾侧",
@@ -228,11 +252,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const years = rows.map((r) => r.year);
   const from = Math.min(...years), to = Math.max(...years);
   const span = from === to ? String(from) : from + "–" + to;
-  const title = first.make + " " + first.model + " wiper blade size (" + span + ") | Lelion";
-  const description =
-    first.make + " " + first.model + " wiper blade sizes: driver " + first.driverIn +
-    " inch, passenger " + first.passengerIn + " inch" +
-    (first.rearIn ? ", rear " + first.rearIn + " inch" : "") + ". Full year table.";
+  // Title/description are localised per language. The English pair keeps the
+  // original keyword-led wording; other languages use their own template so a
+  // Chinese/Spanish/Russian/French/German page never ships an English <title>.
+  const modelName = first.make + " " + first.model;
+  const rearText = first.rearIn ? (t.metaRear || "").replace("{r}", String(first.rearIn)) : "";
+  const fill = (tpl: string) =>
+    tpl
+      .replace("{m}", modelName)
+      .replace("{y}", span)
+      .replace("{d}", String(first.driverIn))
+      .replace("{p}", String(first.passengerIn))
+      .replace("{rear}", rearText);
+  const titleFull = fill(t.metaTitle);
+  const title = titleFull.length > 68 ? fill(t.metaTitleShort) : titleFull;
+  const description = fill(t.metaDesc);
   const canonicalPath = "/" + lang + "/wiper-blade-size/" + slug;
   return {
     metadataBase: new URL("https://www.lelionautopart.com"),
