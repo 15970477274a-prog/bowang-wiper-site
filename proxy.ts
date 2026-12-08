@@ -4,15 +4,6 @@ import type { NextRequest } from "next/server";
 const locales = ["en", "es", "ru", "fr", "de", "zh"];
 const defaultLocale = "en";
 
-function getLocale(request: NextRequest): string {
-  const acceptLanguage = request.headers.get("accept-language") || "";
-  for (const lang of acceptLanguage.split(",")) {
-    const code = lang.split(";")[0].trim().substring(0, 2).toLowerCase();
-    if (locales.includes(code)) return code;
-  }
-  return defaultLocale;
-}
-
 /** Collapse trailing slashes; the canonical form has none (`/en`, not `/en/`). */
 function stripTrailingSlash(pathname: string): string {
   return pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname;
@@ -58,37 +49,28 @@ export default function proxy(request: NextRequest) {
     return NextResponse.next();
   }
 
-  // Redirect to the default locale (permanent — collapses link equity and
-  // prevents duplicate-content pairs for legacy non-prefixed URLs).
-  // `normalized` keeps the destination free of a trailing slash so the locale
-  // redirect lands directly on the canonical URL in a single hop.
-  const locale = getLocale(request);
-
-  // The bare root is an entry point, not a legacy URL: rewrite it to the detected
-  // locale and answer 200, so a visitor pays one round trip instead of a redirect
-  // plus a request. A 301 here would also have to pick a language up front, which
-  // is what pinned everyone to /en before (next.config's `/` -> `/en` rule ran
-  // ahead of this middleware).
+  // The bare root always resolves to the site default language, English.
+  //
+  // It used to be negotiated from Accept-Language and rewritten to that locale
+  // with a 200, which meant a browser whose first language is Chinese landed on
+  // /zh and a first-time visitor could never tell what the site's default is.
+  // The site is an English-first B2B export catalogue and every page advertises
+  // x-default as /en, so the root is now a permanent (301) hop to /en: one
+  // canonical entry point, no per-visitor variation, and nothing for a shared
+  // cache to get wrong. Visitors who want another language use the header
+  // switcher, and the localised URLs (/es, /ru, /fr, /de, /zh) stay untouched.
   if (normalized === "/") {
-    const rewriteUrl = new URL(`/${locale}`, request.url);
-    rewriteUrl.search = request.nextUrl.search;
-    const response = NextResponse.rewrite(rewriteUrl);
-    // The HTML served for `/` now depends on Accept-Language, so a shared cache
-    // must not hand one language's copy to another language's visitor: the
-    // prerendered page below would otherwise be stored once for a year
-    // (s-maxage=31536000) with whoever arrived first deciding the language.
-    //
-    // `Vary: Accept-Language` is the correct signal but Next.js overwrites the
-    // Vary header for RSC responses, so it cannot be relied on alone; the CDN
-    // directives below are what actually keep `/` out of the shared cache.
-    // Vercel-CDN-Cache-Control wins over the page's own Cache-Control.
-    response.headers.set("Vary", "Accept-Language");
-    response.headers.set("CDN-Cache-Control", "no-store");
-    response.headers.set("Vercel-CDN-Cache-Control", "no-store");
-    return response;
+    const rootUrl = new URL(`/${defaultLocale}`, request.url);
+    rootUrl.search = request.nextUrl.search;
+    return NextResponse.redirect(rootUrl, 301);
   }
 
-  const newUrl = new URL(`/${locale}${normalized}`, request.url);
+  // Every other non-prefixed path is a legacy or unprefixed URL, so it is sent to
+  // the default locale. This used to follow Accept-Language too; a single 301
+  // destination per URL is what keeps link equity and duplicate-content handling
+  // predictable. `normalized` keeps the destination slash-free so the redirect
+  // lands directly on the canonical URL in a single hop.
+  const newUrl = new URL(`/${defaultLocale}${normalized}`, request.url);
   newUrl.search = request.nextUrl.search;
   return NextResponse.redirect(newUrl, 301);
 }

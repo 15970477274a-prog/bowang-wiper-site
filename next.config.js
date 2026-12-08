@@ -30,19 +30,18 @@ const nextConfig = {
   },
   async headers() {
     return [
-      // The bare root is language-negotiated by the middleware (see proxy.ts), so
-      // the same URL yields six different bodies. Never let a shared cache keep
-      // one of them: the prerendered page otherwise arrives with
-      // s-maxage=31536000, i.e. whoever visits first sets the language for a
-      // year. Next.js rewrites the Vary header on RSC responses, so the CDN
-      // directives are the ones that actually take effect.
+      // The bare root is a constant 301 to /en (see proxy.ts), so the response is
+      // the same for every visitor and may be cached at the edge. It used to be
+      // negotiated from Accept-Language, which forced Vary plus two no-store
+      // directives because the same URL produced six bodies.
       { source: "/", headers: [
-        { key: "Vary", value: "Accept-Language" },
-        { key: "CDN-Cache-Control", value: "no-store" },
-        { key: "Vercel-CDN-Cache-Control", value: "no-store" },
+        { key: "Cache-Control", value: "public, max-age=0, s-maxage=86400" },
       ] },
       { source: "/(.*)", headers: [
-        { key: "Vary", value: "Accept-Language" },
+        // No `Vary: Accept-Language` any more: once the root stopped being
+        // negotiated, no response in the app depends on the request's language
+        // (each locale is its own URL), and a Vary on it only split every cache
+        // entry six ways for identical bytes.
         { key: "X-Content-Type-Options", value: "nosniff" },
         { key: "X-Frame-Options", value: "SAMEORIGIN" },
         { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
@@ -96,20 +95,22 @@ module.exports = { ...nextConfig, async redirects() { return [
   // the Vercel project. Host-specific rules must come first, otherwise { source: "/" }
   // would match the apex root before the host rule is evaluated.
   //
-  // The apex root now lands on `https://www.../` rather than `/en`: the bare root
-  // is language-detected by the middleware (see proxy.ts), and pinning it to /en
-  // here would hand an English page to a French visitor.
-  { source: "/", has: [{ type: "host", value: "lelionautopart.com" }], destination: "https://www.lelionautopart.com/", statusCode: 301 },
+  // The apex root lands on `https://www.../` rather than `/en` so that host
+  // collapse stays a single, host-only concern; the bare root on www then does
+  // its own 301 to /en in the middleware (see proxy.ts).
+  // The apex root jumps straight to the English home in one hop: the bare root on
+  // www is itself a 301 to /en (see proxy.ts), so pointing at `/` here would make
+  // an apex visitor pay two redirects for nothing.
+  { source: "/", has: [{ type: "host", value: "lelionautopart.com" }], destination: "https://www.lelionautopart.com/en", statusCode: 301 },
   { source: "/:path+", has: [{ type: "host", value: "lelionautopart.com" }], destination: "https://www.lelionautopart.com/:path+", statusCode: 301 },
   // There is deliberately no `{ source: "/", destination: "/en" }` rule here.
-  // next.config redirects are evaluated BEFORE middleware, so that rule used to
-  // win the race and sent every visitor to /en regardless of Accept-Language.
-  // The bare root is now owned by the middleware, which rewrites it to the
-  // detected locale in a single response.
+  // next.config redirects are evaluated BEFORE middleware, so a site-wide root
+  // rule here would bypass the middleware's trailing-slash and query-string
+  // handling entirely. The bare root is owned by proxy.ts, which 301s it to /en.
   { source: "/:lang/Catalog.pdf", destination: "/Catalog.pdf", permanent: true },
   // Legacy slugs point at the unprefixed path, not at /en: next.config redirects
-  // run before the middleware, so a hardcoded /en handed a German visitor the
-  // English page while /about itself correctly resolved to /de/about.
+  // run before the middleware, so the middleware adds the locale prefix (and now
+  // always adds /en, the site default) while keeping the corrected slug.
   //
   // statusCode 301 rather than permanent:true, which Next maps to 308 — same SEO
   // meaning, but the acceptance criteria for this change name 301 explicitly.
