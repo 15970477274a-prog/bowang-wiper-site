@@ -550,6 +550,47 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 }
 .banner-subtitle { color: var(--text-muted); max-width: 600px; margin: 0 auto; }
 
+/* Blog listing banner: the factory gate itself (four-storey block, sliding gate
+   and the carved company nameplate) rather than a flat navy slab — the gate is
+   the one still that says "this is a real plant you can visit", which is what a
+   buyer landing on /blog is trying to work out. Anchored at 92% so the
+   nameplate and gate stay inside the strip on a 3:1 crop; the scrim is heavier
+   than the product banners because gold lettering on dark stone sits right
+   under the headline. */
+.banner-gate {
+  padding: 78px 20px; color: #ffffff; text-align: center;
+  border-bottom: 1px solid #1e293b;
+  background:
+    radial-gradient(125% 160% at 50% 42%,
+      rgba(15,23,42,0.78) 0%,
+      rgba(15,23,42,0.88) 55%,
+      rgba(15,23,42,0.94) 100%),
+    linear-gradient(to top, rgba(15,23,42,0.55) 0%, rgba(15,23,42,0) 45%),
+    url("/media/factory-gate-banner.webp") center 92% / cover no-repeat;
+}
+.banner-gate .banner-title { font-size: var(--h1-blog, 36px); font-weight: 800; margin: 0 0 14px; text-shadow: 0 2px 14px rgba(0,0,0,0.5); }
+.banner-gate .banner-subtitle {
+  color: #d7dee7; max-width: 640px; margin: 0 auto; font-size: 16px; line-height: 1.65;
+  text-shadow: 0 1px 10px rgba(0,0,0,0.45);
+}
+@media (max-width: 768px) {
+  .banner-gate {
+    padding: 70px 18px 62px;
+    /* portrait crops the 3:1 still to its middle half; 60% 100% keeps the
+       sliding gate and the carved nameplate in frame instead of a stretch of
+       blank facade above them. */
+    background:
+      radial-gradient(150% 175% at 46% 48%,
+        rgba(15,23,42,0.74) 0%,
+        rgba(15,23,42,0.88) 58%,
+        rgba(15,23,42,0.94) 100%),
+      linear-gradient(to top, rgba(15,23,42,0.6) 0%, rgba(15,23,42,0) 50%),
+      url("/media/factory-gate-banner.webp") 60% 100% / cover no-repeat;
+  }
+  .banner-gate .banner-title { font-size: 30px; }
+  .banner-gate .banner-subtitle { font-size: 15px; }
+}
+
 .about-layout { display: flex; gap: 60px; flex-wrap: wrap; align-items: center; }
 .about-content { flex: 1 1 500px; }
 .about-stats { flex: 1 1 400px; }

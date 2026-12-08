@@ -74,10 +74,10 @@ export default function BlogClient({ locale, posts }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogListingSchema) }} />
 
-      {/* Banner */}
-      <section style={{padding: "80px 20px", color: "white", textAlign: "center", borderBottom: "1px solid #1e293b", backgroundColor: "#0f172a" }}>
-        <h1 style={{ fontSize: "var(--h1-blog, 42px)", fontWeight: 800, marginBottom: "15px" }}>{t.blogPageTitle}</h1>
-        <p style={{ color: "#64748b", maxWidth: "650px", margin: "0 auto", fontSize: "16px", lineHeight: 1.6 }}>
+      {/* Banner — factory gate photo behind the title, see .banner-gate */}
+      <section className="banner-gate">
+        <h1 className="banner-title">{t.blogPageTitle}</h1>
+        <p className="banner-subtitle">
           {t.blogPageSub}
         </p>
       </section>
