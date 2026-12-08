@@ -260,6 +260,7 @@ export const fr: TranslationDict = {
     stat3Label: "Pays d'exportation",
     stat4Value: "1,5M+",
     stat4Label: "Cycles de durabilité",
+    videoQcCta: "Réserver une inspection en direct",
     videoQcTitle: "Inspection qualité à distance",
     videoQcDesc: "Avant expédition, inspection vidéo en direct à distance ou vidéos d'inspection produit fournies par votre commercial dédié.",
     watchFactoryVideo: "Voir la vidéo de l'usine",

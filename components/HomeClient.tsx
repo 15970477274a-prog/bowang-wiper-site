@@ -275,6 +275,199 @@ export default function HomeClient({ locale, featured, posts }: Props) {
           border-color: #0284c7;
           color: #ffffff;
         }
+        /* Remote-inspection panel: one full-width dark video card instead of a
+           two-column text/thumbnail split. The copy column used to sit alone in a
+           mostly empty dark box while the right column carried all the height;
+           here the still fills the frame, the copy sits on a scrim, and the play
+           control is the primary affordance. Motion is decorative only (slow
+           drift on the still + pulsing ring) and is switched off under
+           prefers-reduced-motion. The still is lazy-loaded and below the fold, so
+           it stays out of the LCP path. */
+        .vqc-panel {
+          position: relative;
+          display: grid;
+          grid-template-columns: minmax(0, 1fr) auto;
+          align-items: center;
+          gap: clamp(20px, 4vw, 56px);
+          min-height: clamp(360px, 40vw, 480px);
+          padding: clamp(26px, 4vw, 60px);
+          border-radius: 20px;
+          overflow: hidden;
+          background: #0b1220;
+          box-shadow: 0 28px 60px -34px rgba(15, 23, 42, 0.55);
+          isolation: isolate;
+        }
+        .vqc-media {
+          position: absolute;
+          inset: 0;
+          z-index: 0;
+        }
+        .vqc-media img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transform: scale(1.05);
+          animation: vqcDrift 30s ease-in-out infinite alternate;
+        }
+        .vqc-scrim {
+          position: absolute;
+          inset: 0;
+          z-index: 1;
+          background:
+            linear-gradient(96deg, rgba(8, 15, 28, 0.93) 0%, rgba(8, 15, 28, 0.86) 34%, rgba(8, 15, 28, 0.55) 64%, rgba(8, 15, 28, 0.3) 100%),
+            linear-gradient(270deg, rgba(8, 15, 28, 0.78) 0%, rgba(8, 15, 28, 0.52) 16%, rgba(8, 15, 28, 0) 40%),
+            linear-gradient(0deg, rgba(8, 15, 28, 0.6) 0%, rgba(8, 15, 28, 0) 52%);
+        }
+        .vqc-copy {
+          position: relative;
+          z-index: 2;
+          max-width: 620px;
+          color: #ffffff;
+        }
+        .vqc-title {
+          margin: 0 0 14px;
+          font-size: clamp(22px, 2.8vw, 34px);
+          font-weight: 800;
+          line-height: 1.2;
+          letter-spacing: -0.01em;
+        }
+        .vqc-desc {
+          margin: 0 0 26px;
+          color: #cbd5e1;
+          font-size: clamp(14.5px, 1.2vw, 16.5px);
+          line-height: 1.7;
+        }
+        .vqc-actions {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 12px;
+          align-items: center;
+        }
+        .vqc-cta {
+          display: inline-block;
+          padding: 13px 30px;
+          border-radius: 9px;
+          background: #ffffff;
+          color: #0f172a;
+          font-size: 15px;
+          font-weight: 700;
+          text-decoration: none;
+          transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+        }
+        .vqc-cta:hover {
+          background: var(--accent-strong);
+          color: #ffffff;
+          transform: translateY(-1px);
+        }
+        .vqc-play {
+          position: relative;
+          z-index: 2;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 12px;
+          margin-right: clamp(0px, 2.4vw, 34px);
+          padding: 0;
+          border: 0;
+          background: none;
+          color: #ffffff;
+          cursor: pointer;
+        }
+        .vqc-play-disc {
+          position: relative;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: clamp(74px, 8vw, 96px);
+          aspect-ratio: 1 / 1;
+          border-radius: 50%;
+          background: #dc2626;
+          box-shadow: 0 14px 34px rgba(220, 38, 38, 0.42);
+          transition: transform 0.22s ease, background 0.22s ease;
+        }
+        .vqc-play:hover .vqc-play-disc {
+          transform: scale(1.06);
+          background: #ef4444;
+        }
+        .vqc-play-disc::after {
+          content: "";
+          position: absolute;
+          inset: 0;
+          border-radius: 50%;
+          border: 2px solid rgba(220, 38, 38, 0.85);
+          animation: vqcPulse 2.6s ease-out infinite;
+        }
+        .vqc-play-tri {
+          width: 0;
+          height: 0;
+          margin-left: 6px;
+          border-top: 13px solid transparent;
+          border-bottom: 13px solid transparent;
+          border-left: 21px solid #ffffff;
+        }
+        .vqc-play-label {
+          max-width: 132px;
+          padding: 6px 12px;
+          border-radius: 999px;
+          background: rgba(8, 15, 28, 0.66);
+          border: 1px solid rgba(255, 255, 255, 0.16);
+          -webkit-backdrop-filter: blur(6px);
+          backdrop-filter: blur(6px);
+          text-align: center;
+          line-height: 1.35;
+          font-size: 13.5px;
+          font-weight: 600;
+          letter-spacing: 0.01em;
+          color: #f1f5f9;
+        }
+        .vqc-frame {
+          position: absolute;
+          inset: 0;
+          z-index: 3;
+          width: 100%;
+          height: 100%;
+          border: 0;
+          background: #000000;
+        }
+        @keyframes vqcDrift {
+          from { transform: scale(1.04) translate3d(0, 0, 0); }
+          to   { transform: scale(1.13) translate3d(-1.2%, -1.4%, 0); }
+        }
+        @keyframes vqcPulse {
+          0%   { transform: scale(0.92); opacity: 0.85; }
+          70%  { transform: scale(1.28); opacity: 0; }
+          100% { transform: scale(1.28); opacity: 0; }
+        }
+        @media (max-width: 767px) {
+          .vqc-panel {
+            grid-template-columns: 1fr;
+            justify-items: start;
+          }
+          .vqc-scrim {
+            background:
+              linear-gradient(180deg, rgba(8, 15, 28, 0.94) 0%, rgba(8, 15, 28, 0.86) 45%, rgba(8, 15, 28, 0.72) 100%),
+              linear-gradient(0deg, rgba(8, 15, 28, 0.66) 0%, rgba(8, 15, 28, 0) 58%);
+          }
+          .vqc-play {
+            flex-direction: row;
+            margin-right: 0;
+            margin-top: 8px;
+          }
+          .vqc-play-label {
+            max-width: none;
+            text-align: left;
+          }
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .vqc-media img,
+          .vqc-play-disc::after {
+            animation: none;
+          }
+          .vqc-media img {
+            transform: none;
+          }
+        }
       `}</style>
 {/* REPLACED WITH PROFESSIONAL RAIN-DRIVING BANNER */}
       <section id="hero" className="hero-home">
@@ -326,41 +519,40 @@ export default function HomeClient({ locale, featured, posts }: Props) {
               </div>
             ))}
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(320px, 100%), 1fr))", gap: "30px", alignItems: "stretch" }}>
-            <div style={{ backgroundColor: "#0f172a", color: "white", borderRadius: "14px", padding: "40px", display: "flex", flexDirection: "column", justifyContent: "center" }}>
-              <div style={{ fontSize: "clamp(20px, 2.4vw, 26px)", fontWeight: 800, marginBottom: "15px" }}>{t.videoQcTitle}</div>
-              <p style={{ color: "#cbd5e1", lineHeight: 1.7, fontSize: "16px", margin: 0 }}>{t.videoQcDesc}</p>
+          <div className="vqc-panel">
+            <div className="vqc-media" aria-hidden="true">
+              <img
+                src="https://i.ytimg.com/vi/ppMeBaDm2hk/maxresdefault.jpg"
+                alt=""
+                width={1280}
+                height={720}
+                loading="lazy"
+                decoding="async"
+              />
             </div>
-            <div style={{ position: "relative", borderRadius: "14px", overflow: "hidden", minHeight: "300px", backgroundColor: "#000" }}>
-              {playVideo ? (
-                              <iframe
-                                src="https://www.youtube.com/embed/ppMeBaDm2hk?autoplay=1"
-                                title="Lelion Wiper Factory Tour"
-                                style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%", border: 0 }}
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowFullScreen
-                              />
-                            ) : (
-                              <button
-                                type="button"
-                                onClick={() => setPlayVideo(true)}
-                                aria-label="Play the Lelion factory tour video"
-                                style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%", padding: 0, border: 0, cursor: "pointer", backgroundColor: "#000", display: "flex", alignItems: "center", justifyContent: "center" }}
-                              >
-                                <img
-                                  src="https://i.ytimg.com/vi/ppMeBaDm2hk/hqdefault.jpg"
-                                  alt=""
-                                  loading="lazy"
-                                  width={480}
-                                  height={360}
-                                  style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%", objectFit: "cover" }}
-                                />
-                                <span style={{ position: "relative", width: "72px", height: "72px", borderRadius: "50%", backgroundColor: "#dc2626", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 8px 24px rgba(0,0,0,0.4)" }}>
-                                  <span style={{ width: 0, height: 0, borderTop: "14px solid transparent", borderBottom: "14px solid transparent", borderLeft: "22px solid #fff", marginLeft: "6px" }} />
-                                </span>
-                              </button>
-                            )}
+            <div className="vqc-scrim" aria-hidden="true" />
+            {playVideo && (
+              <iframe
+                className="vqc-frame"
+                src="https://www.youtube.com/embed/ppMeBaDm2hk?autoplay=1&rel=0"
+                title="Lelion Wiper Factory Tour"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            )}
+            <div className="vqc-copy">
+              <h2 className="vqc-title">{t.videoQcTitle}</h2>
+              <p className="vqc-desc">{t.videoQcDesc}</p>
+              <div className="vqc-actions">
+                <Link href={l("/contact")} className="vqc-cta">{t.videoQcCta}</Link>
+              </div>
             </div>
+            {!playVideo && (
+              <button type="button" className="vqc-play" onClick={() => setPlayVideo(true)} aria-label={t.watchFactoryVideo}>
+                <span className="vqc-play-disc"><span className="vqc-play-tri" /></span>
+                <span className="vqc-play-label">{t.watchFactoryVideo}</span>
+              </button>
+            )}
           </div>
         </div>
       </section>

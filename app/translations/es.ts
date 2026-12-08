@@ -260,6 +260,7 @@ export const es: TranslationDict = {
     stat3Label: "Países de exportación",
     stat4Value: "1.5M+",
     stat4Label: "Ciclos de durabilidad",
+    videoQcCta: "Reservar inspección en vivo",
     videoQcTitle: "Inspección de calidad por video",
     videoQcDesc: "Antes del envío, ofrecemos inspección remota por video en vivo o videos de inspección del producto a través de su representante comercial.",
     watchFactoryVideo: "Ver video de fábrica",

@@ -261,6 +261,7 @@ export interface TranslationDict {
   stat3Label: string;
   stat4Value: string;
   stat4Label: string;
+  videoQcCta: string;
   videoQcTitle: string;
   videoQcDesc: string;
   watchFactoryVideo: string;
