@@ -56,11 +56,17 @@ export default function ProductsClient({ locale, products }: Props) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
+      {/* LCP: the banner background is a CSS url() inside a class, which the
+          preload scanner cannot discover from the markup alone. Declaring it
+          here lets the fetch start with the HTML. Same file as the home hero,
+          so a visitor arriving from the home page already has it cached. */}
+      <link rel="preload" as="image" href="/hero-factory-2026.webp" fetchPriority="high" />
+
       {/* Banner */}
-      <section style={{ backgroundColor: "#0f172a", padding: "60px 20px", color: "white", textAlign: "center", borderBottom: "1px solid #1e293b" }}>
-        <h1 style={{ fontSize: "36px", fontWeight: 800, marginBottom: "15px" }}>{t.productsBannerTitle}</h1>
-        <p style={{ color: "#64748b", maxWidth: "600px", margin: "0 auto" }}>{t.productsBannerSub}</p>
-        <p style={{ marginTop: "22px" }}>
+      <section className="banner-photo">
+        <h1 className="banner-title">{t.productsBannerTitle}</h1>
+        <p className="banner-subtitle">{t.productsBannerSub}</p>
+        <p className="banner-cta">
           <Link href={l("/products/all")} style={{ display: "inline-block", backgroundColor: "var(--accent-strong)", color: "#ffffff", padding: "12px 28px", borderRadius: "8px", fontSize: "15px", fontWeight: 600, textDecoration: "none" }}>{t.viewFullCatalog}</Link>
         </p>
       </section>

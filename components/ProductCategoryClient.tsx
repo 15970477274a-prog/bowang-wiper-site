@@ -184,7 +184,7 @@ export default function ProductCategoryClient({ locale, slug, products }: Props)
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(collectionSchema)}} />
 
 
-      <section className="banner-dark">
+      <section className="banner-photo">
         <h1 className="banner-title">{getCategoryName()}</h1>
         <p className="banner-subtitle">{t.categoryBannerSub}</p>
       </section>

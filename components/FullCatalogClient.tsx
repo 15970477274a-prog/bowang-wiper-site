@@ -49,7 +49,7 @@ export default function FullCatalogClient({ locale, products }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(breadcrumbSchema)}} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(collectionSchema)}} />
 
-      <section className="banner-dark">
+      <section className="banner-photo">
         <h1 className="banner-title">{t.fullCatalogTitle}</h1>
         <p className="banner-subtitle">{t.productsBannerSub}</p>
       </section>

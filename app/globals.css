@@ -1,4 +1,4 @@
-﻿/* ===== CSS Variables (Theme) ===== */
+/* ===== CSS Variables (Theme) ===== */
 :root {
   --primary: #0f172a;
   --secondary: #1e293b;
@@ -507,6 +507,47 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   background-color: #0f172a;
 }
 .banner-title { font-size: 36px; font-weight: 800; margin: 0 0 15px; }
+
+/* Photo banner for the product listings. Same still as the home hero, so the
+   catalogue reads as part of the same factory story instead of a flat slab of
+   navy. The scrim is a radial wash rather than a flat tint: the still is
+   brightest around the machine in the centre-right, which is exactly where the
+   headline sits, so the centre is kept at 0.80-0.88 alpha and the edges are
+   allowed to show more of the photo. */
+.banner-photo {
+  padding: 86px 20px; color: #ffffff; text-align: center;
+  border-bottom: 1px solid #1e293b;
+  background:
+    radial-gradient(120% 150% at 50% 38%,
+      rgba(15,23,42,0.80) 0%,
+      rgba(15,23,42,0.88) 58%,
+      rgba(15,23,42,0.93) 100%),
+    url("/hero-factory-2026.webp") center 44% / cover no-repeat;
+}
+.banner-photo .banner-title {
+  font-size: 36px; font-weight: 800; margin: 0 0 15px;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.42);
+}
+.banner-photo .banner-subtitle {
+  color: #d3dce6; max-width: 620px; margin: 0 auto; font-size: 16px; line-height: 1.65;
+  text-shadow: 0 1px 8px rgba(0,0,0,0.38);
+}
+.banner-photo .banner-cta { margin: 24px 0 0; }
+@media (max-width: 768px) {
+  .banner-photo {
+    padding: 62px 18px;
+    /* a portrait viewport crops the 3:1 still hard from both sides. 58% centres
+       the HAITIAN machine behind the headline; further left is only blurred
+       ceiling, further right puts a bright machine panel under the copy. */
+    background:
+      radial-gradient(140% 160% at 40% 45%,
+        rgba(15,23,42,0.80) 0%,
+        rgba(15,23,42,0.88) 60%,
+        rgba(15,23,42,0.93) 100%),
+      url("/hero-factory-2026.webp") 58% center / cover no-repeat;
+  }
+  .banner-photo .banner-title { font-size: 28px; }
+}
 .banner-subtitle { color: var(--text-muted); max-width: 600px; margin: 0 auto; }
 
 .about-layout { display: flex; gap: 60px; flex-wrap: wrap; align-items: center; }
