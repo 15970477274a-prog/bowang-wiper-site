@@ -11,6 +11,19 @@ import type { ProductListItem } from "../app/data/productList";
 
 type Props = { locale: Locale; slug: string; products: ProductListItem[] };
 
+// Label on the collapsed series-overview line. The copy itself stays in the
+// server-rendered HTML inside <details> so it is still indexable and quotable;
+// only the presentation changed (it used to be a 4-line wall of text directly
+// under the banner).
+const INTRO_LABEL: Record<string, string> = {
+  en: "About this series",
+  es: "Sobre esta serie",
+  ru: "Об этой серии",
+  fr: "À propos de cette série",
+  de: "Über diese Serie",
+  zh: "系列介绍",
+};
+
 export default function ProductCategoryClient({ locale, slug, products }: Props) {
   const urlLang = locale;
   const category = CATEGORY_MAP[slug];
@@ -177,8 +190,38 @@ export default function ProductCategoryClient({ locale, slug, products }: Props)
           transition: background .2s ease, color .2s ease, border-color .2s ease;
         }
         .lc-btn-ghost:hover { background: #0284c7; border-color: #0284c7; color: #ffffff; }
-        .category-intro { max-width: 980px; margin: 0 auto 8px; padding: 0 20px; }
-        .category-intro p { font-size: 16px; line-height: 1.75; color: #334155; }
+        .category-intro { max-width: 980px; margin: 0 auto 4px; padding: 0 20px; }
+        .category-intro summary {
+          display: inline-flex;
+          align-items: center;
+          gap: 7px;
+          cursor: pointer;
+          list-style: none;
+          padding: 7px 0 7px;
+          font-size: 13px;
+          font-weight: 600;
+          line-height: 1.2;
+          color: #94a3b8;
+          transition: color .2s ease;
+        }
+        .category-intro summary::-webkit-details-marker { display: none; }
+        .category-intro summary::before {
+          content: "";
+          width: 6px;
+          height: 6px;
+          border-right: 1.5px solid currentColor;
+          border-bottom: 1.5px solid currentColor;
+          transform: rotate(-45deg);
+          transition: transform .2s ease;
+        }
+        .category-intro[open] summary::before { transform: rotate(45deg); }
+        .category-intro summary:hover { color: #64748b; }
+        .category-intro p {
+          font-size: 14.5px;
+          line-height: 1.75;
+          color: #64748b;
+          margin: 2px 0 10px;
+        }
       `}</style>
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(breadcrumbSchema)}} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(collectionSchema)}} />
@@ -190,7 +233,10 @@ export default function ProductCategoryClient({ locale, slug, products }: Props)
       </section>
 
       <section className="category-intro">
-        <p>{categoryIntros[slug]?.[urlLang] || categoryIntros[slug]?.en || ""}</p>
+        <details>
+          <summary>{INTRO_LABEL[urlLang] || INTRO_LABEL.en}</summary>
+          <p>{categoryIntros[slug]?.[urlLang] || categoryIntros[slug]?.en || ""}</p>
+        </details>
       </section>
 
       <section className="section">
