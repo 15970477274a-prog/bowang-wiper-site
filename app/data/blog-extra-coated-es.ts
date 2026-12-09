@@ -72,26 +72,5 @@ La primera es que el recubrimiento se desgasta con el tiempo. El efecto hidrorre
 La segunda se refiere al líquido lavaparabrisas: necesitas un líquido lavaparabrisas específico. Los limpiadores con amoníaco lo eliminan. Eso convierte el líquido que repones en una elección real y no en algo incidental, porque un limpiador con amoníaco actúa en contra de la capa que la escobilla ha estado depositando. Si tu líquido lavaparabrisas actual es un limpiador con amoníaco, cambiarlo es lo más útil que puedes hacer para proteger el recubrimiento.
 
 Ninguna de las dos observaciones cambia lo que es el producto. Ambas deben estar en la página, porque un comprador que entiende que el recubrimiento se desgasta y que un líquido lavaparabrisas inadecuado lo elimina sacará más provecho de la escobilla que alguien que se sorprende por cualquiera de las dos cosas.
-
-## Preguntas frecuentes
-
-### ¿Qué es un limpiaparabrisas de silicona recubierta?
-
-Un limpiaparabrisas de silicona recubierta empuja el agua fuera del parabrisas como uno normal y, al mismo tiempo, deja una capa hidrorrepelente en el vidrio.
-
-### ¿Cómo se aplica el agente hidrorrepelente?
-
-Se mezcla con la silicona durante la fabricación de la escobilla; no se pulveriza sobre ella. Con el tiempo, aflora a la superficie y cada barrido lleva una pequeña cantidad a tu vidrio.
-
-### ¿La capa hidrorrepelente dura para siempre?
-
-No. El recubrimiento se desgasta con el tiempo, así que el efecto no es permanente.
-
-### ¿Qué líquido lavaparabrisas debo usar?
-
-Un líquido lavaparabrisas específico. Los limpiadores con amoníaco eliminan el recubrimiento, por lo que no se debe usar un limpiador con amoníaco.
-
-### ¿Por qué el vidrio se vuelve resbaladizo?
-
-La lluvia se agrupa en gotas y rueda hacia fuera en lugar de extenderse en una película. De noche, los faros de los vehículos que vienen en sentido contrario deslumbran menos.`,
+`,
 };

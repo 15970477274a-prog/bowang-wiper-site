@@ -724,36 +724,6 @@ La méthode la plus fiable est un essai payant : un MOQ, un SKU, votre étiquett
 - Conditions de paiement standard (acompte + solde contre documents, ou L/C)
 - Inspection préalable à l'expédition réservée pour la première commande
 
-## FAQ : les questions que se posent vraiment les acheteurs
-
-### Comment savoir si une usine de balais est réelle et pas une société de négoce ?
-
-Vérifiez la licence auprès de la société enregistrée, faites une visite en visioconférence, confirmez que l'échantillon part de l'adresse de l'usine et contrôlez son empreinte traçable dans les annuaires et les exportations. Les négociants peuvent être des partenaires légitimes, mais vous devez savoir à qui vous parlez.
-
-### Quelles certifications doit avoir un fabricant de balais d'essuie-glace ?
-
-ISO 9001 est le socle. Pour l'UE, vérifiez le marquage CE selon la directive applicable ; pour les États-Unis, demandez selon quelle norme le produit a été testé (par exemple SAE J903) et exigez le rapport réel.
-
-### Quel est un MOQ raisonnable pour des balais auprès d'une usine chinoise ?
-
-Cela varie selon le modèle, mais un vrai fabricant exige généralement quelques centaines de pièces par taille ou modèle pour les produits standard et davantage pour les produits à marque privée ou avec outillage. Un MOQ anormalement bas signifie souvent que vous parlez à un négociant.
-
-### Combien de temps prend une commande OEM typique de balais ?
-
-Pour un balai plat ou hybride standard à votre marque, deux à quatre semaines de production après validation de l'échantillon sont courantes, plus le transport. L'outillage ou un emballage spécial ajoute du temps — confirmez le planning par écrit avant l'acompte.
-
-### Dois-je utiliser une inspection avant expédition pour ma première commande ?
-
-Oui. Une inspection par un tiers avant le paiement du solde vous protège sur la quantité, la qualité et l'emballage. Elle coûte une petite fraction de la valeur du conteneur et constitue le levier le plus fort sur une première commande.
-
-### Quelles conditions de paiement sont standard pour un premier achat ?
-
-Un acompte de 30 % avec solde contre copie du connaissement, ou une lettre de crédit pour les montants importants. Évitez les paiements anticipés à 100 % et les versements sur des comptes personnels.
-
-### Les certifications comme ISO 9001 garantissent-elles la qualité des balais ?
-
-Non : elles montrent que l'usine fonctionne avec un système qualité certifié, ce qui améliore les chances, mais ne garantit pas le comportement d'un balai précis sur vos véhicules cibles. Testez des échantillons selon votre propre spécification avant de passer à l'échelle.
-
 ## L'essentiel
 
 Vérifier un fabricant de balais est un processus en cinq couches : identité juridique, certifications vérifiables, empreinte chez les tiers, échantillons physiques et conditions commerciales écrites — suivi d'une commande d'essai payante avec inspection indépendante. Chaque couche repose sur des preuves publiques ou peu coûteuses et, ensemble, elles éliminent l'essentiel du risque de votre première commande en gros.
@@ -854,28 +824,6 @@ Un fournisseur qui ne peut pas répondre par écrit vous dit quelque chose d'uti
 3. Laisser la gamme grandir référence par référence sans remesurer la couverture.
 4. Commander un emballage de vente pour un marché qui ne veut que des cartons en vrac.
 5. Engager un catalogue complet en marque propre avant d'avoir mesuré un seul cycle de réassort.
-
-## Questions fréquentes
-
-**Un type est-il plus rentable que l'autre ?**
-
-En soi, non. Le beam tourne souvent plus vite et l'hybride rapporte souvent plus par unité. Lequel est plus rentable dépend du climat de votre marché, du comportement de retour de vos clients et du capital que chaque type immobilise.
-
-**Faut-il stocker les deux ?**
-
-La plupart des distributeurs devraient. Les deux types servent des clients différents et les avoir tous les deux vous évite d'être écarté sur le prix dans l'une ou l'autre conversation. La question est la proportion, pas le choix.
-
-**Comment fixer la proportion ?**
-
-Partez des données de climat et de parc de l'étape 1, puis ajustez après une saison complète de réassort. Ne fixez pas la proportion à partir d'un catalogue.
-
-**La marque propre doit-elle couvrir toute la gamme ?**
-
-Non, et au départ elle ne le devrait que rarement. Mettez votre marque sur les références qui tournent déjà le plus vite, validez le pack et le montage, puis étendez.
-
-**Quel chiffre demander en premier ?**
-
-La part de votre parc local que votre gamme actuelle couvre, calculée longueur par longueur. C'est le seul chiffre qui vous dit si vous êtes surstocké ou sous-couvert.
 
 ## Prochaine étape
 

@@ -72,26 +72,5 @@ La première est que le traitement s'use avec le temps. L'effet hydrofuge n'est 
 La deuxième concerne le liquide lave-glace : il vous faut un liquide lave-glace dédié. Les nettoyants à l'ammoniaque l'éliminent. Le liquide que vous rajoutez devient ainsi un véritable choix et non un détail, car un nettoyant à base d'ammoniaque agit contre la couche que la lame a déposée. Si votre liquide lave-glace actuel est un nettoyant à l'ammoniaque, le remplacer est la chose la plus utile que vous puissiez faire pour protéger le traitement.
 
 Aucune de ces remarques ne change la nature du produit. Toutes deux appartiennent à cette page, car un acheteur qui comprend que le traitement s'use et qu'un mauvais liquide lave-glace l'éliminera tirera meilleur parti de la lame que celui qui est surpris par l'un ou l'autre de ces faits.
-
-## Questions fréquentes
-
-### Qu'est-ce qu'un essuie-glace en silicone traité ?
-
-Un essuie-glace en silicone traité repousse l'eau sur le pare-brise comme un essuie-glace ordinaire et dépose en même temps une couche hydrofuge sur le verre.
-
-### Comment l'agent hydrofuge est-il appliqué ?
-
-Il est mélangé au silicone lors de la fabrication de la lame — il n'est pas pulvérisé sur celle-ci. Avec le temps, il remonte à la surface, et chaque passage en dépose un peu sur votre verre.
-
-### La couche hydrofuge dure-t-elle éternellement ?
-
-Non. Le traitement s'use avec le temps, l'effet n'est donc pas permanent.
-
-### Quel liquide lave-glace utiliser ?
-
-Un liquide lave-glace dédié. Les nettoyants à l'ammoniaque éliminent le traitement, il ne faut donc pas utiliser de nettoyant à base d'ammoniaque.
-
-### Pourquoi le verre devient-il glissant ?
-
-La pluie forme des perles et s'écoule au lieu de s'étaler en un film. La nuit, les phares des véhicules venant en sens inverse éblouissent moins.`,
+`,
 };

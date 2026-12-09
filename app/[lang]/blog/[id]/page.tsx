@@ -10,7 +10,7 @@ import { blogPosts } from "../../../data/blog";
 import { getBlogTranslation } from "../../../data/blogTranslations";
 import { allProducts } from "../../../data/products";
 import { WIPER_SIZE_LABELS } from "../../../data/wiperSizeLabels";
-import { getBlogFaq } from "../../../data/blogFaqs";
+import { getBlogSourceBlock, BLOG_BYLINE_LABELS } from "../../../data/blogSources";
 import { BLOG_CATEGORY_LABELS } from "../../../data/blogCategoryLabels";
 
 export default function BlogDetail() {
@@ -28,7 +28,8 @@ export default function BlogDetail() {
   const postTitle = blogTrans?.title || post.title;
   const postExcerpt = blogTrans?.excerpt || post.excerpt;
   const postContent = blogTrans?.content || post.content;
-  const faq = getBlogFaq(post.id, lang);
+  const byline = BLOG_BYLINE_LABELS[lang] || BLOG_BYLINE_LABELS.en;
+  const sourceBlock = getBlogSourceBlock(post.id, lang);
 
   const articleUrl = "https://www.lelionautopart.com/" + lang + "/blog/" + post.id;
   const articleSchema = {
@@ -43,6 +44,9 @@ export default function BlogDetail() {
     "publisher": {"@type":"Organization","name":"Ningbo Zhenhai Bowang Autoparts Co., Ltd."},
     "mainEntityOfPage": {"@type":"WebPage","@id":articleUrl},
     "keywords": post.tags.join(", "),
+    ...(sourceBlock && sourceBlock.items.length
+      ? { "citation": sourceBlock.items.map((s) => (s.url ? { "@type": "CreativeWork", "name": s.label, "url": s.url } : { "@type": "CreativeWork", "name": s.label })) }
+      : {}),
   };
 
   const breadcrumbSchema = {
@@ -54,18 +58,6 @@ export default function BlogDetail() {
       {"@type":"ListItem","position":3,"name":postTitle,"item":articleUrl}
     ]
   };
-
-  const faqSchema = faq && faq.pairs.length
-    ? {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": faq.pairs.map((p) => ({
-          "@type": "Question",
-          "name": p.q,
-          "acceptedAnswer": { "@type": "Answer", "text": p.a },
-        })),
-      }
-    : null;
 
   const renderInline = (text: string, key: string | number) => {
     // Render markdown links [label](/path) and **bold** segments
@@ -163,7 +155,6 @@ export default function BlogDetail() {
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(articleSchema)}}/>
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(breadcrumbSchema)}}/>
-      {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faqSchema)}}/>}
 
       {/* Hero Banner */}
       <section style={{ padding: "80px 20px 40px", background: "linear-gradient(rgba(15,23,42,0.85),rgba(15,23,42,0.85))", color: "white", textAlign: "center" }}>
@@ -171,9 +162,9 @@ export default function BlogDetail() {
           <span style={{ display: "inline-block", backgroundColor: "var(--accent-strong)", color: "white", padding: "6px 16px", borderRadius: "20px", fontSize: "12px", fontWeight: 700, textTransform: "uppercase", marginBottom: "20px" }}>{BLOG_CATEGORY_LABELS[post.category]?.[lang] || post.category}</span>
           <h1 style={{ fontSize: "36px", fontWeight: 800, lineHeight: 1.3, marginBottom: "20px" }}>{postTitle}</h1>
           <p style={{ color: "#64748b", fontSize: "16px", lineHeight: 1.6, marginBottom: "20px" }}>{postExcerpt}</p>
-          <div style={{ display: "flex", justifyContent: "center", gap: "20px", fontSize: "13px", color: "#64748b" }}>
-            <span>{post.author}</span>
-            <span>{post.date}</span>
+          <div style={{ display: "flex", justifyContent: "center", flexWrap: "wrap", gap: "18px", fontSize: "13px", color: "#94a3b8" }}>
+            <span>{byline.writtenBy} <strong style={{ color: "#e2e8f0", fontWeight: 600 }}>{post.author}</strong></span>
+            <span>{byline.published} {post.date}</span>
           </div>
         </div>
       </section>
@@ -189,18 +180,31 @@ export default function BlogDetail() {
           {renderContent(postContent)}
         </div>
 
-        {/* FAQ: rendered from the same data as the FAQPage schema above, so the
-            structured data never claims a question the page does not show. */}
-        {faq && faq.pairs.length > 0 && (
+        {/* Sources: every article carries an explicit provenance block. Posts
+            that rest on an outside document list it with its URL; posts that
+            rest only on our own records say so rather than hinting at a
+            citation that does not exist. */}
+        {sourceBlock && (
           <div style={{ marginTop: "44px", paddingTop: "32px", borderTop: "1px solid #e2e8f0" }}>
-            <h2 style={{ fontSize: "24px", fontWeight: 800, margin: "0 0 6px", color: "#0f172a" }}>{faq.heading}</h2>
-            <p style={{ color: "#64748b", fontSize: "14.5px", margin: "0 0 20px" }}>{faq.intro}</p>
-            {faq.pairs.map((pair, qi) => (
-              <div key={qi} style={{ border: "1px solid #e8eef6", borderRadius: "12px", padding: "18px 20px", marginBottom: "12px", backgroundColor: "#fbfdff" }}>
-                <h3 style={{ fontSize: "16px", fontWeight: 700, margin: "0 0 8px", color: "#0f172a", lineHeight: 1.45 }}>{pair.q}</h3>
-                <p style={{ fontSize: "14.5px", lineHeight: 1.75, color: "#475569", margin: 0 }}>{pair.a}</p>
-              </div>
-            ))}
+            <h2 style={{ fontSize: "20px", fontWeight: 800, margin: "0 0 10px", color: "#0f172a" }}>{sourceBlock.heading}</h2>
+            <p style={{ color: "#64748b", fontSize: "14px", lineHeight: 1.7, margin: "0 0 14px" }}>{sourceBlock.intro}</p>
+            {sourceBlock.items.length > 0 && (
+              <ul style={{ margin: "0 0 14px", paddingLeft: "20px" }}>
+                {sourceBlock.items.map((s, si) => (
+                  <li key={si} style={{ fontSize: "14px", lineHeight: 1.7, color: "#475569", marginBottom: "8px" }}>
+                    {s.url ? (
+                      <a href={s.url} target="_blank" rel="noopener noreferrer" style={{ color: "var(--accent-strong)", textDecoration: "underline" }}>{s.label}</a>
+                    ) : (
+                      <span>{s.label}</span>
+                    )}
+                    {s.note && <span style={{ display: "block", color: "#94a3b8", fontSize: "13px" }}>{s.note}</span>}
+                  </li>
+                ))}
+              </ul>
+            )}
+            <p style={{ color: "#94a3b8", fontSize: "13px", lineHeight: 1.7, margin: 0 }}>
+              {byline.reviewedNote} · {byline.updated} {post.date}
+            </p>
           </div>
         )}
 
@@ -239,18 +243,23 @@ export default function BlogDetail() {
           <div style={{ maxWidth: "900px", margin: "0 auto" }}>
             <h2 style={{ fontSize: "24px", fontWeight: 800, textAlign: "center", marginBottom: "30px", color: "#0f172a" }}>{t.relatedArticles}</h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(300px, 100%), 1fr))", gap: "24px" }}>
-              {related.map(rp => (
+              {related.map(rp => {
+                const rt = getBlogTranslation(rp.id, lang);
+                const rTitle = rt?.title || rp.title;
+                const rExcerpt = rt?.excerpt || rp.excerpt;
+                return (
                 <Link key={rp.id} href={l("/blog/" + rp.id)} style={{ textDecoration: "none", color: "inherit" }}>
                   <div style={{ backgroundColor: "white", borderRadius: "12px", overflow: "hidden", boxShadow: "0 4px 12px rgba(0,0,0,0.06)" }}>
-                    <Image src={rp.image} alt={rp.title} width={400} height={225} style={{ width: "100%", height: "200px", objectFit: "cover" }} />
+                    <Image src={rp.image} alt={rTitle} width={400} height={225} style={{ width: "100%", height: "200px", objectFit: "cover" }} />
                     <div style={{ padding: "20px" }}>
-                      <span style={{ fontSize: "12px", color: "var(--accent-strong)", fontWeight: 700 }}>{rp.category}</span>
-                      <h3 style={{ fontSize: "16px", fontWeight: 700, margin: "10px 0", color: "#0f172a", lineHeight: 1.4 }}>{rp.title}</h3>
-                      <p style={{ fontSize: "14px", color: "#64748b", lineHeight: 1.5 }}>{rp.excerpt.substring(0, 100)}...</p>
+                      <span style={{ fontSize: "12px", color: "var(--accent-strong)", fontWeight: 700 }}>{BLOG_CATEGORY_LABELS[rp.category]?.[lang] || rp.category}</span>
+                      <h3 style={{ fontSize: "16px", fontWeight: 700, margin: "10px 0", color: "#0f172a", lineHeight: 1.4 }}>{rTitle}</h3>
+                      <p style={{ fontSize: "14px", color: "#64748b", lineHeight: 1.5 }}>{rExcerpt.substring(0, 100)}...</p>
                     </div>
                   </div>
                 </Link>
-              ))}
+                );
+              })}
             </div>
           </div>
         </section>

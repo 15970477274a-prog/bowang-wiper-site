@@ -724,36 +724,6 @@ Die zuverlässigste Prüfmethode ist ein bezahlter Test: ein MOQ, eine SKU, Ihre
 - Standard-Zahlungsbedingungen (Anzahlung + Zahlung gegen Dokumente oder Akkreditiv)
 - Dritt-Inspektion vor Versand für den Erstauftrag gebucht
 
-## FAQ: Lieferantenprüfungs-Fragen, die Käufer wirklich stellen
-
-### Woran erkenne ich, ob eine Wischerblatt-Fabrik echt ist und kein Händler?
-
-Gleichen Sie die Lizenz mit der eingetragenen Gesellschaft ab, machen Sie eine Video-Werksbesichtigung, prüfen Sie, dass das Muster von der Fabrikadresse versendet wird, und kontrollieren Sie den nachvollziehbaren Fußabdruck in Verzeichnissen und Exporten. Händler können legitime Partner sein – aber Sie sollten wissen, mit wem Sie es zu tun haben.
-
-### Welche Zertifizierungen sollte ein Wischerblatt-Hersteller haben?
-
-ISO 9001 ist die Basis. Für die EU prüfen Sie die CE-Kennzeichnung gegen die richtige Richtlinie; für den US-Markt fragen Sie, nach welcher Norm geprüft wurde (z. B. SAE J903), und verlangen Sie den Prüfbericht.
-
-### Welches MOQ ist bei einer chinesischen Fabrik für Wischerblätter angemessen?
-
-Je nach Modell, aber ein echter Hersteller verlangt in der Regel einige Hundert Stück pro Größe oder Modell für Standardware und mehr für Eigenmarken- oder Werkzeugprodukte. Ein ungewöhnlich niedriges MOQ bedeutet meist, dass Sie mit einem Händler sprechen.
-
-### Wie lange dauert ein typischer OEM-Auftrag für Wischerblätter?
-
-Für einen Standard-Balken- oder Hybrid-Wischer mit Ihrer Marke sind nach Musterfreigabe zwei bis vier Wochen Produktionszeit üblich, plus Versand. Sonderwerkzeug oder spezielle Verpackung verlängern den Zeitraum – bestätigen Sie den Zeitplan vor der Anzahlung schriftlich.
-
-### Sollte ich beim Erstauftrag eine Vorversand-Inspektion nutzen?
-
-Ja. Eine Dritt-Inspektion vor der Restzahlung schützt Sie bei Menge, Qualität und Verpackung. Sie kostet einen kleinen Bruchteil des Containerwerts und ist der stärkste Hebel bei einem Erstauftrag.
-
-### Welche Zahlungsbedingungen sind für Erstkäufer üblich?
-
-30 % Anzahlung mit Restbetrag gegen Konnossementskopie oder ein Akkreditiv bei größeren Beträgen. Vermeiden Sie 100 % Vorauszahlung und Zahlungen auf private Konten.
-
-### Garantieren Zertifikate wie ISO 9001 die Qualität der Wischerblätter?
-
-Nein: Sie zeigen, dass die Fabrik ein zertifiziertes Qualitätssystem betreibt, was die Wahrscheinlichkeit erhöht – aber sie garantieren nicht, dass ein bestimmtes Blatt auf Ihren Zielfahrzeugen gut funktioniert. Testen Sie Muster nach Ihrer eigenen Spezifikation, bevor Sie skalieren.
-
 ## Fazit
 
 Die Prüfung eines Wischerblatt-Herstellers ist ein Prozess in fünf Schichten: rechtliche Identität, verifizierbare Zertifikate, Dritt-Fußabdruck, physische Muster und schriftliche Handelskonditionen – gefolgt von einem bezahlten Testauftrag mit unabhängiger Inspektion. Jede Schicht nutzt öffentliche oder kostengünstige Nachweise, und zusammen nehmen sie den größten Teil des Risikos aus Ihrer ersten Großbestellung.
@@ -854,28 +824,6 @@ Ein Lieferant, der das nicht schriftlich beantworten kann, sagt Ihnen etwas Nüt
 3. Das Sortiment Artikel für Artikel wachsen lassen, ohne die Abdeckung neu zu messen.
 4. Verkaufsverpackung für einen Markt bestellen, der nur Bulk-Kartons will.
 5. Einen kompletten Eigenmarken-Katalog beauftragen, bevor ein einziger Nachbestellzyklus gemessen ist.
-
-## Häufige Fragen
-
-**Ist eine Bauart rentabler als die andere?**
-
-Für sich genommen nicht. Flachbalken drehen meist schneller, Hybrid bringt oft mehr pro Stück. Was rentabler ist, hängt vom Klima Ihres Marktes, dem Retourenverhalten Ihrer Kunden und dem gebundenen Kapital ab.
-
-**Sollte ich beide lagern?**
-
-Die meisten Distributoren sollten das. Beide Bauarten bedienen unterschiedliche Kunden, und mit beiden werden Sie in keinem der beiden Gespräche über den Preis hinausgedrängt. Die Frage ist das Verhältnis, nicht die Wahl.
-
-**Wie lege ich das Verhältnis fest?**
-
-Ausgehend von Klima und Fahrzeugbestand aus Schritt 1, angepasst nach einer vollen Saison Nachbestelldaten. Legen Sie das Verhältnis nicht nach einem Katalog fest.
-
-**Muss die Eigenmarke das ganze Sortiment abdecken?**
-
-Nein, und zu Beginn selten. Belegen Sie die schnellst drehenden Artikel mit Ihrer Marke, prüfen Sie Packung und Anwendung, dann erweitern Sie.
-
-**Welche eine Zahl sollte ich zuerst anfragen?**
-
-Den Anteil Ihres lokalen Fahrzeugbestands, den Ihr aktuelles Sortiment abdeckt — Länge für Länge gerechnet. Nur diese Zahl sagt Ihnen, ob Sie überbevorratet oder unterabgedeckt sind.
 
 ## Nächster Schritt
 

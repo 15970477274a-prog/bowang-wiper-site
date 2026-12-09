@@ -724,36 +724,6 @@ El método más fiable es un ensayo pagado: un MOQ, un SKU, su etiqueta, su insp
 - Condiciones de pago estándar (depósito + saldo contra documentos, o carta de crédito)
 - Inspección de terceros previa al embarque reservada para el primer pedido
 
-## Preguntas frecuentes sobre verificación de proveedores
-
-### ¿Cómo sé si una fábrica de escobillas es real y no una empresa comercial?
-
-Verifique la licencia contra la empresa registrada, haga una visita por videollamada, confirme que la muestra se envía desde la dirección de la fábrica y compruebe que tiene huella rastreable en directorios y exportaciones. Los comerciales pueden ser socios legítimos, pero debe saber que trata con uno.
-
-### ¿Qué certificaciones debe tener un fabricante de escobillas?
-
-ISO 9001 es la base. Para la UE, verifique el marcado CE contra la directiva correcta; para EE. UU., pregunte contra qué norma se ensayó (por ejemplo, SAE J903) y solicite el informe real.
-
-### ¿Cuál es un MOQ razonable para escobillas de una fábrica china?
-
-Varía por modelo, pero un fabricante real suele exigir unos cientos de piezas por tamaño o modelo para estándar y más para productos con etiqueta propia o utillaje. Un MOQ inusualmente bajo suele indicar que habla con un comercial.
-
-### ¿Cuánto tarda un pedido OEM típico de escobillas?
-
-Para una escobilla beam o híbrida estándar con su etiqueta, son habituales dos a cuatro semanas de producción tras aprobar la muestra, más el envío. El utillaje o embalaje especial añade tiempo: confirme el calendario por escrito antes del depósito.
-
-### ¿Debo usar inspección previa al embarque en mi primer pedido?
-
-Sí. Una inspección de terceros antes del pago del saldo le protege en cantidad, calidad y embalaje. Cuesta una fracción del valor del contenedor y es la palanca más fuerte en un primer pedido.
-
-### ¿Qué condiciones de pago son habituales para compradores primerizos?
-
-Depósito del 30% con saldo contra copia del conocimiento de embarque, o carta de crédito para importes mayores. Evite anticipos del 100% y pagos a cuentas personales.
-
-### ¿Las certificaciones como ISO 9001 garantizan la calidad de las escobillas?
-
-No: demuestran que la fábrica opera un sistema de calidad certificado, lo que mejora las probabilidades, pero no garantizan el rendimiento en sus vehículos objetivo. Pruebe muestras con su propia especificación antes de escalar.
-
 ## Conclusión
 
 Verificar un fabricante de escobillas es un proceso de cinco capas: identidad legal, certificaciones verificables, huella en terceros, muestras físicas y condiciones comerciales por escrito, seguido de un pedido de prueba pagado con inspección independiente. Cada capa usa evidencia pública o de bajo coste y, juntas, eliminan la mayor parte del riesgo de su primer pedido al por mayor.
@@ -854,28 +824,6 @@ Un proveedor que no puede responder esto por escrito le está diciendo algo úti
 3. Dejar que la gama crezca referencia a referencia sin volver a medir la cobertura.
 4. Pedir embalaje de venta para un mercado que solo quiere cajas a granel.
 5. Comprometer un catálogo completo de marca propia antes de medir un solo ciclo de reposición.
-
-## Preguntas frecuentes
-
-**¿Es un tipo más rentable que el otro?**
-
-Por sí solo, no. El tipo viga suele rotar más rápido y la híbrida suele ganar más por unidad. Cuál es más rentable depende del clima de su mercado, del comportamiento de devoluciones de sus clientes y de cuánto capital inmoviliza cada tipo.
-
-**¿Debería almacenar ambos?**
-
-La mayoría de los distribuidores debería. Los dos tipos sirven a clientes distintos y tener ambos le protege de quedar fuera por precio en cualquiera de las dos conversaciones. La cuestión es la proporción, no la elección.
-
-**¿Cómo decido la proporción?**
-
-Parta de las entradas de clima y parque del Paso 1 y ajústela cuando tenga una temporada completa de datos de reposición. No fije la proporción a partir de un catálogo.
-
-**¿La marca propia tiene que cubrir toda la gama?**
-
-No, y al principio rara vez debería. Marque con su marca las referencias que ya rotan más rápido, valide el envase y la aplicación, y luego amplíe.
-
-**¿Qué única cifra debería pedir primero?**
-
-El porcentaje de su parque local que cubre su gama actual, calculado longitud por longitud. Es la única cifra que le dice si tiene sobrestock o falta de cobertura.
 
 ## Siguiente paso
 

@@ -18,6 +18,11 @@ import { universalExtraEs } from "./blog-extra-universal-es";
 import { universalExtraRu } from "./blog-extra-universal-ru";
 import { universalExtraFr } from "./blog-extra-universal-fr";
 import { universalExtraDe } from "./blog-extra-universal-de";
+import { esArticle } from "./blog-china-es";
+import { ruArticle } from "./blog-china-ru";
+import { frArticle } from "./blog-china-fr";
+import { deArticle } from "./blog-china-de";
+import { zhArticle } from "./blog-china-zh";
 
 export interface BlogTranslation {
   title: string;
@@ -42,7 +47,6 @@ export const blogTranslations: Record<string, Record<string, BlogTranslation>> =
     de: { title: coatedMeta.de.title, excerpt: coatedMeta.de.excerpt },
     zh: { title: coatedMeta.zh.title, excerpt: coatedMeta.zh.excerpt },
   },
-
 
   "how-to-choose-wiper-blade-manufacturer": {
     es: {
@@ -1134,36 +1138,6 @@ FOB（船上交货）价格是您支付给制造商、货物在中国港口备�
 - 付款条款标准（定金 + 凭单付款，或信用证）
 - 首单已约第三方装运前验货
 
-## 常见问题：买家真正会问的供应商核验问题
-
-### 怎么判断一家雨刮工厂是真的而不是贸易公司？
-
-核验营业执照与登记主体是否一致、做视频直播看厂、确认样品从工厂地址寄出，并确认公司在平台与出口渠道有可追溯的足迹。贸易公司也可以是合规的合作伙伴，但你应当知道自己面对的是什么。
-
-### 雨刮片制造商应该有哪些认证？
-
-ISO 9001 质量管理体系是底线。出口欧盟要按正确的产品指令核 CE 标识；出口美国要问雨刮按什么性能标准测试（如 SAE J903）并索要实际检测报告。
-
-### 从中国工厂订雨刮片，合理的 MOQ 是多少？
-
-因型号而异，但正规制造商通常要求标准雨刮按尺寸/型号数百件起订，定制贴牌或开模产品更高。异常低的"任意数量都行"通常意味着你在跟贸易商谈。
-
-### 典型的 OEM 雨刮订单要多久？
-
-样品确认后，贴你标签的标准无骨/复合雨刮生产交期通常 2-4 周，另加海运时间。定制开模或特殊包装会增加时间——付定金前务必以书面确认排期。
-
-### 首单要不要做装运前验货？
-
-要。第三方在付尾款前验货，能保护你的数量、质量与包装。费用通常只占货值很小一部分，是首单最有力的风控杠杆。
-
-### 首次合作通常采用什么付款方式？
-
-常见 30% 定金 + 凭提单副本付尾款，金额较大用信用证。避免 100% 预付和付到个人账户。
-
-### ISO 9001 认证能保证雨刮片质量吗？
-
-不能。它说明工厂运行着通过认证的质量体系，能提高概率，但不保证某款雨刮在你的目标车型上表现良好。请按你自己的规格和客户车辆实测样品，再考虑放量。
-
 ## 结语
 
 核验雨刮片制造商是五层流程：法律身份、可核验的证书、第三方足迹、实物样品、书面商务条款——然后是一次带独立验货的付费试单。每一层都使用公开或低成本证据，叠加起来就能消除首单的大部分风险。
@@ -1174,7 +1148,6 @@ ISO 9001 质量管理体系是底线。出口欧盟要按正确的产品指令�
     `
     }
   },
-
 
   "hybrid-vs-beam-wiper-blades-stocking-guide": {
     es: {
@@ -1289,43 +1262,30 @@ ISO 9001 质量管理体系是底线。出口欧盟要按正确的产品指令�
 4. 给一个只要散装纸箱的市场订了零售包装。
 5. 在一个补货周期都还没测出来之前，就压上整条私标目录。
 
-## 常见问题
-
-**哪一类更赚钱？**
-
-单看产品本身，没有答案。无骨通常周转更快，混动通常单件利润更高。哪一类更赚钱，取决于你市场的气候、客户的退货行为，以及每一类各占用你多少资金。
-
-**要不要两类都备？**
-
-多数分销商应该都备。两类服务的是不同客户，同时备货能让你不被任何一场对话用价格挤出局。要定的是比例，不是二选一。
-
-**比例怎么定？**
-
-先按第一步的气候与车龄输入起步，等跑完一个完整旺季的补货数据再调整。不要按产品目录去定比例。
-
-**私标必须覆盖整条目录吗？**
-
-不需要，起步阶段通常也不该。先给周转最快的 SKU 做私标，验证包装与适配，再往外扩。
-
-**最该先要的一个数字是什么？**
-
-你现有目录对本地车队的覆盖率，按长度逐条计算。它是唯一能告诉你"是压货太多还是覆盖不足"的数字。
-
 ## 下一步
 
 如果你正在规划下个季度的选品，把你的市场画像、主销车型结构和目前在备的长度发给我们。我们会回你一份建议组合、与之匹配的[混动雨刮片](/products/category/hybrid)与[有骨雨刮片](/products/category/frame-wiper)，以及适合你渠道的包装方案。涉及品牌与包装，可先看我们的[OEM 与私标指南](/blog/oem-private-label-wiper-blades-guide)，也可以直接[联系出口团队](/contact)。
 `
     },
   },
+
+  "china-wiper-industry-2026-regulation": {
+    es: { title: esArticle.title, excerpt: esArticle.excerpt },
+    ru: { title: ruArticle.title, excerpt: ruArticle.excerpt },
+    fr: { title: frArticle.title, excerpt: frArticle.excerpt },
+    de: { title: deArticle.title, excerpt: deArticle.excerpt },
+    zh: { title: zhArticle.title, excerpt: zhArticle.excerpt },
+  },
 };
 
 // Merge full article bodies from the per-language fragment files.
+const CHINA_KEY = "china-wiper-industry-2026-regulation";
 const contentsByLang: Record<string, Record<string, string>> = {
-  es: { ...esContents, ...coatedExtraEs, ...universalExtraEs },
-  ru: { ...ruContents, ...coatedExtraRu, ...universalExtraRu },
-  fr: { ...frContents, ...coatedExtraFr, ...universalExtraFr },
-  de: { ...deContents, ...coatedExtraDe, ...universalExtraDe },
-  zh: { ...coatedExtraZh },
+  es: { ...esContents, ...coatedExtraEs, ...universalExtraEs, [CHINA_KEY]: esArticle.content },
+  ru: { ...ruContents, ...coatedExtraRu, ...universalExtraRu, [CHINA_KEY]: ruArticle.content },
+  fr: { ...frContents, ...coatedExtraFr, ...universalExtraFr, [CHINA_KEY]: frArticle.content },
+  de: { ...deContents, ...coatedExtraDe, ...universalExtraDe, [CHINA_KEY]: deArticle.content },
+  zh: { ...coatedExtraZh, [CHINA_KEY]: zhArticle.content },
 };
 
 for (const lang of Object.keys(contentsByLang)) {

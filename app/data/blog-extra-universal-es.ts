@@ -116,34 +116,5 @@ El embalaje también varía según el tipo: las escobillas universales y de haz 
 Lelion Autoparts fabrica escobillas universales, de haz, híbridas y de ajuste específico en dos fábricas certificadas ISO 9001 que suman 20,000+ m². Puede abastecerse de los tres tipos con un único proveedor, lo que simplifica el control de calidad, la coherencia del embalaje y la consolidación de contenedores. Ejemplos de nuestro catálogo: la [escobilla universal sin marco BW-802](/products/bw-802-universal-wiper-blade), la [escobilla multifunción BW-861 con 23 adaptadores](/products/bw-861-multifunction-wiper-blade) y modelos de ajuste específico como la [BW-201 para Tesla Model X](/products/bw-201-spray-wiper-blade-tesla-modelx).
 
 Todos los modelos admiten marca propia, embalaje personalizado y muestras de preproducción antes de los pedidos al por mayor.
-
-## Preguntas frecuentes
-
-### ¿Qué tipo de escobilla dura más?
-
-Las híbridas duran más, normalmente 18-24 meses, seguidas de las de haz con 12-18 meses. Las universales con estructura promedian 6-12 meses. Los bordes de goma de silicona alargan la vida útil de los tres tipos aproximadamente un 30-50% frente al caucho natural.
-
-### ¿Son mejores las escobillas de haz que las universales?
-
-Para la mayoría de los vehículos modernos, sí. Las escobillas de haz ofrecen presión uniforme, menor sustentación aerodinámica y una limpieza más limpia a alta velocidad. La contrapartida es el precio: a nivel FOB cuestan aproximadamente el doble. Para mercados económicos o aplicaciones de flota, las universales siguen siendo la opción de valor.
-
-### ¿Funcionan las escobillas híbridas con nieve y hielo?
-
-Sí: la carcasa aerodinámica es su principal ventaja. Evita que la nieve y el hielo se acumulen en el mecanismo de la escobilla, que es el modo de fallo de las universales con estructura en invierno. Las híbridas son la elección preferida en los mercados escandinavo, canadiense y alpino.
-
-### ¿Puedo instalar una escobilla de haz en un coche antiguo?
-
-Normalmente sí, si la escobilla se entrega con el juego de adaptadores adecuado. Muchas escobillas de haz incluyen de 10-22 adaptadores que cubren la mayoría de los brazos de limpiaparabrisas. Consulte la lista de compatibilidad de adaptadores antes de pedir; también existen modelos de ajuste específico para vehículos antiguos comunes.
-
-### ¿Cuál es el MOQ al mezclar tipos de escobillas en un solo pedido?
-
-La mayoría de los fabricantes, incluido Lelion, permiten contenedores de modelos mixtos. Un pedido inicial típico es de 500 pcs por modelo con 2-3 modelos combinados para alcanzar el volumen de contenedor. Combinar universales, de haz e híbridas en un mismo envío es práctica habitual y mejora la eficiencia del flete.
-
-### ¿Qué tipo de escobilla debo almacenar para el comercio electrónico?
-
-Para Amazon y la venta online, las escobillas de haz dominan la demanda de búsqueda en EE. UU. y la UE. Almacene haz como SKU principal, híbridas para la gama de precio premium y una gama universal limitada para palabras clave económicas. El embalaje compacto importa: reduce las tarifas FBA por unidad.
-
----
-
-**Sobre el autor:** esta guía fue elaborada por el equipo técnico de Lelion, el grupo de ingeniería de exportación de Ningbo Zhenhai Bowang Autoparts Co., Ltd. El equipo cuenta con más de 18+ años de experiencia combinada en diseño de escobillas, ensayos de calidad (ISO 9259, SAE J903, ASTM B117) y exportación al mercado de repuestos a 60+ países. Para consultas de especificaciones o asesoramiento de abastecimiento, [contacte con nuestro equipo de exportación](/contact) o solicite muestras de preproducción.`,
+`,
 };
