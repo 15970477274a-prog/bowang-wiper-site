@@ -31,6 +31,10 @@ export interface HomeSectionsCopy {
   certCta: string;
   /** Shown where a certificate has no published scan. */
   certNoScan: string;
+  /** Third card: the rubber physical-property test report. */
+  certReportName: string;
+  certReportIssuer: string;
+  certReportAlt: string;
   stepsTitle: string;
   stepsSub: string;
   stepsCta: string;
@@ -57,6 +61,9 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
     certSub: "ISO 9001:2015 quality management system and CE conformity, with certificate numbers published in full so your QA team can verify them.",
     certCta: "See the certificates and their numbers",
     certNoScan: "Scan of this assessment is not published; the certificate numbers above are the verifiable reference.",
+    certReportName: "Rubber physical-property test report",
+    certReportIssuer: "Rubber compound test · 23 Jun 2023",
+    certReportAlt: "Physics-property test report sheet for the rubber strip, standard Q/TD-2016, tested 23 June 2023",
     stepsTitle: "How to start — 5 steps",
     stepsSub: "From first enquiry to a shipped container. No account, no minimum commitment to get a quote.",
     stepsCta: "See the full OEM/ODM process",
@@ -88,6 +95,9 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
     certSub: "Sistema de gestión de la calidad ISO 9001:2015 y conformidad CE, con los números de certificado publicados íntegramente para que su equipo de calidad pueda verificarlos.",
     certCta: "Ver los certificados y sus números",
     certNoScan: "El escaneo de esta evaluación no está publicado; los números de certificado anteriores son la referencia verificable.",
+    certReportName: "Informe de propiedades físicas del caucho",
+    certReportIssuer: "Ensayo del compuesto · 23 jun 2023",
+    certReportAlt: "Informe de ensayo de propiedades físicas de la goma, norma Q/TD-2016, ensayado el 23 de junio de 2023",
     stepsTitle: "Cómo empezar — 5 pasos",
     stepsSub: "Desde la primera consulta hasta el contenedor embarcado. Sin cuenta y sin compromiso mínimo para recibir una cotización.",
     stepsCta: "Ver el proceso OEM/ODM completo",
@@ -119,6 +129,9 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
     certSub: "Система менеджмента качества ISO 9001:2015 и соответствие CE; номера сертификатов опубликованы полностью, чтобы ваша служба качества могла их проверить.",
     certCta: "Смотреть сертификаты и их номера",
     certNoScan: "Скан этой оценки не опубликован; номера сертификатов выше служат проверяемой ссылкой.",
+    certReportName: "Протокол физических испытаний резины",
+    certReportIssuer: "Испытание компаунда · 23.06.2023",
+    certReportAlt: "Протокол испытаний физических свойств резиновой пластины, стандарт Q/TD-2016, дата 23.06.2023",
     stepsTitle: "Как начать — 5 шагов",
     stepsSub: "От первого запроса до отгруженного контейнера. Без регистрации и без минимальных обязательств для получения цены.",
     stepsCta: "Смотреть полный процесс OEM/ODM",
@@ -150,6 +163,9 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
     certSub: "Système de management de la qualité ISO 9001:2015 et conformité CE, avec les numéros de certificat publiés intégralement pour que votre service qualité puisse les vérifier.",
     certCta: "Voir les certificats et leurs numéros",
     certNoScan: "Le scan de cette évaluation n'est pas publié ; les numéros de certificat ci-dessus font référence.",
+    certReportName: "Rapport de propriétés physiques du caoutchouc",
+    certReportIssuer: "Essai du mélange · 23 juin 2023",
+    certReportAlt: "Rapport d'essai des propriétés physiques de la bande de caoutchouc, norme Q/TD-2016, essai du 23 juin 2023",
     stepsTitle: "Comment démarrer — 5 étapes",
     stepsSub: "De la première demande au conteneur expédié. Sans compte et sans engagement minimum pour obtenir un devis.",
     stepsCta: "Voir le processus OEM/ODM complet",
@@ -181,6 +197,9 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
     certSub: "ISO 9001:2015-Qualitätsmanagementsystem und CE-Konformität — die Zertifikatsnummern sind vollständig veröffentlicht, damit Ihre Qualitätssicherung sie prüfen kann.",
     certCta: "Zertifikate und Nummern ansehen",
     certNoScan: "Ein Scan dieser Bewertung ist nicht veröffentlicht; die Zertifikatsnummern oben sind der prüfbare Nachweis.",
+    certReportName: "Prüfbericht physikalische Eigenschaften",
+    certReportIssuer: "Gummimischung · 23.06.2023",
+    certReportAlt: "Prüfbericht der physikalischen Eigenschaften des Gummistreifens, Norm Q/TD-2016, geprüft am 23.06.2023",
     stepsTitle: "So starten Sie — 5 Schritte",
     stepsSub: "Von der ersten Anfrage bis zum verladenen Container. Kein Konto und keine Mindestabnahme, um ein Angebot zu erhalten.",
     stepsCta: "Den vollständigen OEM/ODM-Prozess ansehen",
@@ -212,6 +231,9 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
     certSub: "ISO 9001:2015 质量管理体系与 CE 合规，证书编号完整公开，方便贵司质量部门核验。",
     certCta: "查看证书及编号",
     certNoScan: "该评估报告暂未公布扫描件，以上证书编号可作为核验依据。",
+    certReportName: "橡胶物理性能试验报告",
+    certReportIssuer: "胶料试验 · 2023年6月23日",
+    certReportAlt: "橡胶胶条物理性能试验报告，执行标准 Q/TD-2016，测试日期 2023年6月23日",
     stepsTitle: "合作流程 —— 5 步",
     stepsSub: "从第一次询价到装柜出运。无需注册账号，询价不设最低起订量门槛。",
     stepsCta: "查看完整 OEM/ODM 流程",
