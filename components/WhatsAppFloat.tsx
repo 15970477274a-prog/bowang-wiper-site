@@ -1,23 +1,47 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { trackInquiry } from "../lib/analytics";
 import { homeSections, type HomeSectionsLang } from "../app/data/homeSections";
 
 /**
- * Floating contact stack, bottom-right, present on every page.
+ * Floating action stack, bottom-right, present on every page.
  *
- * Three touchpoints instead of the single WhatsApp bubble: a buyer who does not
- * use WhatsApp (most of the EU and North America trade accounts) previously had
- * to scroll to the footer. The label is revealed on hover/focus on pointer
- * devices and is always rendered for screen readers via aria-label, so the
- * stack stays 56px wide on mobile.
+ * Three contact channels plus a back-to-top control.
+ *
+ * The buttons are icon-only. Previous versions animated a text label open on
+ * hover, which made three circles slide and shove each other every time the
+ * pointer crossed them; the icons (speech bubble / envelope / WhatsApp mark) do
+ * not need a caption, and each button keeps its aria-label so assistive tech
+ * still names it.
  */
 export default function WhatsAppFloat() {
   const pathname = usePathname();
   const locale = pathname?.split("/")[1] || "en";
   const hs = homeSections[locale as HomeSectionsLang] || homeSections.en;
+
+  /*
+   * Back-to-top only makes sense once there is something above the fold to go
+   * back to. One viewport of scroll is the threshold: below that the button
+   * would be a decoration, and it would compete with the contact buttons that
+   * are the reason this stack exists.
+   */
+  const [showTop, setShowTop] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setShowTop(window.scrollY > window.innerHeight);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  const scrollToTop = () => {
+    // Respect the OS-level motion preference: animate only when allowed.
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+  };
 
   const items = [
     {
@@ -61,13 +85,25 @@ export default function WhatsAppFloat() {
 
   return (
     <div className="contact-float" role="complementary" aria-label="Contact Lelion">
+      {showTop ? (
+        <button
+          type="button"
+          className="cf-btn cf-top"
+          onClick={scrollToTop}
+          aria-label={hs.floatBackToTop}
+          title={hs.floatBackToTop}
+        >
+          <span className="cf-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+              <path d="M12 19V5" />
+              <path d="m5 12 7-7 7 7" />
+            </svg>
+          </span>
+        </button>
+      ) : null}
       {items.map((item) => {
-        const inner = (
-          <>
-            <span className="cf-icon">{item.icon}</span>
-            <span className="cf-label">{item.label}</span>
-          </>
-        );
+        // Icon only. aria-label carries the name.
+        const inner = <span className="cf-icon">{item.icon}</span>;
 
         if (item.key === "inquiry") {
           return (
