@@ -1350,9 +1350,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAghvnLvQYovJmW7QYwuBc4uBc.jpg",
+    image: "/products/bw-405-frame-wiper-blade.jpg",
 
-    gallery: ["/products/ABUIABACGAAghvnLvQYojrLvuwcwuBc4uBc.jpg", "/products/ABUIABACGAAghfnLvQYo9sbrIjC4Fzi4Fw.jpg", "/products/ABUIABACGAAghfnLvQYo1qGhuQQwuBc4uBc.jpg", "/products/ABUIABACGAAghfnLvQYomN34uwcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAghvnLvQYojrLvuwcwuBc4uBc.jpg", "/products/ABUIABACGAAghfnLvQYo9sbrIjC4Fzi4Fw.jpg", "/products/ABUIABACGAAghfnLvQYo1qGhuQQwuBc4uBc.jpg", "/products/ABUIABACGAAghfnLvQYomN34uwcwuBc4uBc.jpg", "/products/ABUIABACGAAghvnLvQYovJmW7QYwuBc4uBc.jpg"],
 
     technicalDetails: {"Product Model":"BW-405","Category":"Frame Wiper","Size":"14-28\"","Color":"Black","Fitment":"LELION Auto Accessories Windscreen Frame Wiper Blades BW-405","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3508,9 +3508,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgsuyTzQYogP3y_wMwuBc4uBc.jpg",
+    image: "/products/bw-410-metal-frame-wiper-blade.jpg",
 
-    gallery: ["/products/ABUIABACGAAgoeyTzQYoso-qpwQw6Ac46Ac.jpg", "/products/ABUIABACGAAgoOyTzQYo_LLOzwIw6Ac46Ac.jpg", "/products/ABUIABACGAAgwPyOvwYopN6ZwgUw7gU4wgI.jpg"],
+    gallery: ["/products/ABUIABACGAAgoeyTzQYoso-qpwQw6Ac46Ac.jpg", "/products/ABUIABACGAAgoOyTzQYo_LLOzwIw6Ac46Ac.jpg", "/products/ABUIABACGAAgwPyOvwYopN6ZwgUw7gU4wgI.jpg", "/products/ABUIABACGAAgsuyTzQYogP3y_wMwuBc4uBc.jpg"],
 
     technicalDetails: {"Product Model":"BW-410","Category":"Frame Wiper","Size":"14-28\"","Color":"Black","Fitment":"Metal Frame Windshield Wiper Blade BW-410","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3540,9 +3540,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg6uLBwAYojp729wIwuBc4uBc.jpg",
+    image: "/products/bw-407-metal-frame-wiper-blade.jpg",
 
-    gallery: ["/products/ABUIABACGAAg7OLBwAYo4Ky7lwcwuBc4uBc.jpg", "/products/ABUIABACGAAg7OLBwAYo7Jq6jAEwuBc4uBc.jpg", "/products/ABUIABACGAAgwPyOvwYopN6ZwgUw7gU4wgI.jpg"],
+    gallery: ["/products/ABUIABACGAAg7OLBwAYo4Ky7lwcwuBc4uBc.jpg", "/products/ABUIABACGAAg7OLBwAYo7Jq6jAEwuBc4uBc.jpg", "/products/ABUIABACGAAgwPyOvwYopN6ZwgUw7gU4wgI.jpg", "/products/ABUIABACGAAg6uLBwAYojp729wIwuBc4uBc.jpg"],
 
     technicalDetails: {"Product Model":"BW-407","Category":"Frame Wiper","Size":"14-28\"","Color":"Black","Fitment":"Metal Frame Wiper Blade BW-407 for U-Hook Wiper Arm","OEM Service":"Custom Logo / Custom Packaging Available"},
 
