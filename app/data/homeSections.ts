@@ -18,6 +18,14 @@ export interface HomeSectionsCopy {
   tabsSubtitle: string;
   viewAll: string;
   viewAllIn: string;
+  /**
+   * Plural forms of the counted unit, as [one, few, many]. English/Spanish/
+   * French/German use [0] and [2]; Russian needs all three (4 модели but
+   * 84 моделей); Chinese repeats one form.
+   */
+  modelUnit: [string, string, string];
+  /** Count-first family CTA. Placeholders: {n} count, {u} unit, {name} series. */
+  viewAllCount: string;
   certTitle: string;
   certSub: string;
   certCta: string;
@@ -38,9 +46,11 @@ export interface HomeSectionsCopy {
 export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
   en: {
     tabsTitle: "What we manufacture",
-    tabsSubtitle: "Eight product families, 300+ models. Pick a series to see the models that represent it, or open the full catalogue.",
+    tabsSubtitle: "Eight product families, 300+ model numbers in total. Each series is shown with three representative models — open a series for every size and vehicle application in it.",
     viewAll: "View all",
     viewAllIn: "View all in",
+    modelUnit: ["model", "models", "models"],
+    viewAllCount: "{name} — see all {n} {u}",
     certTitle: "Certified and independently audited",
     certSub: "ISO 9001:2015 quality management system and CE conformity, with certificate numbers published in full so your QA team can verify them.",
     certCta: "See the certificates and their numbers",
@@ -66,9 +76,11 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
   },
   es: {
     tabsTitle: "Lo que fabricamos",
-    tabsSubtitle: "Ocho familias de producto, más de 300 modelos. Elija una serie para ver los modelos que la representan o abra el catálogo completo.",
+    tabsSubtitle: "Ocho familias de producto, más de 300 referencias en total. Cada serie se muestra con tres modelos representativos: abra una serie para ver todas sus medidas y aplicaciones de vehículo.",
     viewAll: "Ver todo",
     viewAllIn: "Ver todo en",
+    modelUnit: ["modelo", "modelos", "modelos"],
+    viewAllCount: "{name} — ver los {n} {u}",
     certTitle: "Certificados y auditados por terceros",
     certSub: "Sistema de gestión de la calidad ISO 9001:2015 y conformidad CE, con los números de certificado publicados íntegramente para que su equipo de calidad pueda verificarlos.",
     certCta: "Ver los certificados y sus números",
@@ -94,9 +106,11 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
   },
   ru: {
     tabsTitle: "Что мы производим",
-    tabsSubtitle: "Восемь семейств продукции, более 300 моделей. Выберите серию, чтобы увидеть её модели, или откройте полный каталог.",
+    tabsSubtitle: "Восемь семейств продукции, более 300 артикулов. Каждая серия показана тремя характерными моделями — откройте серию, чтобы увидеть все размеры и применяемость по автомобилям.",
     viewAll: "Смотреть все",
     viewAllIn: "Смотреть все в",
+    modelUnit: ["модель", "модели", "моделей"],
+    viewAllCount: "{name} — все {n} {u}",
     certTitle: "Сертифицировано и проверено независимым аудитом",
     certSub: "Система менеджмента качества ISO 9001:2015 и соответствие CE; номера сертификатов опубликованы полностью, чтобы ваша служба качества могла их проверить.",
     certCta: "Смотреть сертификаты и их номера",
@@ -122,9 +136,11 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
   },
   fr: {
     tabsTitle: "Ce que nous fabriquons",
-    tabsSubtitle: "Huit familles de produits, plus de 300 modèles. Choisissez une série pour voir les modèles qui la représentent, ou ouvrez le catalogue complet.",
+    tabsSubtitle: "Huit familles de produits, plus de 300 références au total. Chaque série est présentée avec trois modèles représentatifs : ouvrez une série pour voir toutes ses dimensions et applications véhicules.",
     viewAll: "Tout voir",
     viewAllIn: "Tout voir en",
+    modelUnit: ["modèle", "modèles", "modèles"],
+    viewAllCount: "{name} — voir les {n} {u}",
     certTitle: "Certifié et audité par un tiers",
     certSub: "Système de management de la qualité ISO 9001:2015 et conformité CE, avec les numéros de certificat publiés intégralement pour que votre service qualité puisse les vérifier.",
     certCta: "Voir les certificats et leurs numéros",
@@ -150,9 +166,11 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
   },
   de: {
     tabsTitle: "Was wir fertigen",
-    tabsSubtitle: "Acht Produktfamilien, über 300 Modelle. Wählen Sie eine Serie, um die passenden Modelle zu sehen, oder öffnen Sie den Gesamtkatalog.",
+    tabsSubtitle: "Acht Produktfamilien, über 300 Artikelnummern insgesamt. Jede Serie ist mit drei repräsentativen Modellen gezeigt – öffnen Sie eine Serie für alle Größen und Fahrzeuganwendungen.",
     viewAll: "Alle ansehen",
     viewAllIn: "Alle ansehen in",
+    modelUnit: ["Modell", "Modelle", "Modelle"],
+    viewAllCount: "{name} — alle {n} {u} ansehen",
     certTitle: "Zertifiziert und unabhängig auditiert",
     certSub: "ISO 9001:2015-Qualitätsmanagementsystem und CE-Konformität — die Zertifikatsnummern sind vollständig veröffentlicht, damit Ihre Qualitätssicherung sie prüfen kann.",
     certCta: "Zertifikate und Nummern ansehen",
@@ -178,9 +196,11 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
   },
   zh: {
     tabsTitle: "我们生产什么",
-    tabsSubtitle: "八大产品系列，300 多款型号。选择一个系列查看代表型号，或打开完整产品目录。",
+    tabsSubtitle: "八大产品系列，共 300 多款型号。每个系列展示三款代表型号，点开系列可查看该系列全部尺寸与车型适配。",
     viewAll: "查看全部",
     viewAllIn: "查看全部",
+    modelUnit: ["款型号", "款型号", "款型号"],
+    viewAllCount: "{name} — 查看全部 {n} {u}",
     certTitle: "已认证，并经第三方审核",
     certSub: "ISO 9001:2015 质量管理体系与 CE 合规，证书编号完整公开，方便贵司质量部门核验。",
     certCta: "查看证书及编号",

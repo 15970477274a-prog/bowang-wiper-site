@@ -30,6 +30,10 @@ export type HomeTabItem = {
 export type HomeTab = {
   /** Category slug, also the anchor id and the "view all" target. */
   slug: string;
+  /** How many SKUs the whole family holds, for the tab badge. The panel itself
+   *  shows only the three representative models, so without this the badge
+   *  would read "3" on every tab and tell the visitor nothing. */
+  total: number;
   /** Translation key for the tab label (reuses the footer category labels). */
   labelKey: string;
   /** Untranslated category name, used as a fallback and for the schema. */
@@ -39,11 +43,17 @@ export type HomeTab = {
 
 type TabDef = { slug: string; category: string; ids: string[] };
 
+/** Cards rendered per tab. Three keeps each panel on one row on desktop, which
+ *  is what makes the centred layout read as deliberate rather than ragged. */
+const HOME_TAB_CARDS = 3;
+
 /**
- * Eight tabs, 3-6 cards each, 40 cards in total. Every id below is a real SKU
- * (verified against `allProducts`); the small series — Universal and Hybrid
- * only have three products each — carry their whole range instead of being
- * padded with duplicates.
+ * Eight tabs, three cards each, 24 cards in total. Every id below is a real SKU
+ * (verified against `allProducts`). The lists are ordered best-first: each tab
+ * renders the first three as its representative models, so the head of every
+ * list is the flagship of that family and the tail is spare depth. The small
+ * series — Universal and Hybrid — only have three products each, which is why
+ * the lists were never padded with duplicates.
  */
 const HOME_TABS: TabDef[] = [
   {
@@ -139,6 +149,7 @@ const HOME_TABS: TabDef[] = [
 export function homeTabs(locale: string): HomeTab[] {
   return HOME_TABS.map((tab) => {
     const items: HomeTabItem[] = tab.ids
+      .slice(0, HOME_TAB_CARDS)
       .map((id) => allProducts.find((p) => p.id === id))
       .filter((product): product is NonNullable<typeof product> => Boolean(product))
       .map((product) => {
@@ -154,6 +165,7 @@ export function homeTabs(locale: string): HomeTab[] {
 
     return {
       slug: tab.slug,
+      total: allProducts.filter((p) => p.category === tab.category).length,
       labelKey: CATEGORY_LABEL_KEYS[tab.category] || "",
       category: tab.category,
       items,

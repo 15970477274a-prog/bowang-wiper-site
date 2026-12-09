@@ -101,6 +101,21 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
   const l = (p: string) => "/" + urlLang + p;
   const wiperLabels = WIPER_SIZE_LABELS[urlLang] || WIPER_SIZE_LABELS.en;
   const hs = homeSections[(urlLang as HomeSectionsLang)] || homeSections.en;
+
+  // Pluralise the family-CTA unit. Russian is the only locale here that selects
+  // on the last two digits (4 модели / 84 моделей / 24 модели); the rest pick
+  // singular only for exactly one.
+  const modelUnit = (n: number) => {
+    const [one, few, many] = hs.modelUnit;
+    if (urlLang === "ru") {
+      const d = n % 10;
+      const dd = n % 100;
+      if (d === 1 && dd !== 11) return one;
+      if (d >= 2 && d <= 4 && (dd < 12 || dd > 14)) return few;
+      return many;
+    }
+    return n === 1 ? one : many;
+  };
   const [activeTab, setActiveTab] = useState(0);
   const reviews = [
     { text: "Great product and service, will work with Ken once again.", name: "W****l", meta: "United States · 25 Aug 2026" },
@@ -516,11 +531,14 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
         }
         .hw-grid {
           display: grid;
-          grid-template-columns: repeat(auto-fill, minmax(min(196px, 100%), 1fr));
-          gap: 22px;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 24px;
+          max-width: 940px;
+          margin: 0 auto;
         }
         .hw-card {
           display: flex;
+          min-width: 0;
           flex-direction: column;
           background: #ffffff;
           border: 1px solid #e8eef6;
@@ -679,6 +697,7 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
           margin: 0;
         }
         @media (max-width: 1019px) {
+          .hw-grid { gap: 16px; }
           .hw-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
           .hw-step:last-child { grid-column: 1 / -1; }
         }
@@ -796,16 +815,17 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
               onClick={() => setActiveTab(i)}
             >
               {tab.labelKey ? t[tab.labelKey as keyof typeof t] : tab.category}
-              <span className="hw-tab-count">{tab.items.length}</span>
+              <span className="hw-tab-count">{tab.total}</span>
             </button>
           ))}
         </div>
         {/* Every panel is rendered, not just the selected one. The wall exists to
-            put forty model links on the page, and a crawler only reads the DOM:
-            mounting a panel on click would leave thirty-six of them invisible to
-            search and to AI answer engines. Inactive panels are hidden with the
-            `hidden` attribute instead, which keeps them out of the tab order and
-            the accessibility tree while staying in the crawlable markup. */}
+            put the model links on the page, and a crawler only reads the DOM:
+            mounting a panel on click would leave twenty-one of the twenty-four
+            invisible to search and to AI answer engines. Inactive panels are
+            hidden with the `hidden` attribute instead, which keeps them out of the
+            tab order and the accessibility tree while staying in the crawlable
+            markup. */}
         {tabs.map((tab, i) => (
           <div
             key={tab.slug}
@@ -834,7 +854,12 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
         ))}
         <p className="hw-all">
           <Link href={tabs[activeTab] ? l(`/products/category/${tabs[activeTab].slug}/all`) : l("/products")}>
-            {hs.viewAllIn} {tabs[activeTab] ? (tabs[activeTab].labelKey ? t[tabs[activeTab].labelKey as keyof typeof t] : tabs[activeTab].category) : t.navProducts} →
+            {tabs[activeTab]
+              ? hs.viewAllCount
+                  .replace("{n}", String(tabs[activeTab].total))
+                  .replace("{u}", modelUnit(tabs[activeTab].total))
+                  .replace("{name}", tabs[activeTab].labelKey ? String(t[tabs[activeTab].labelKey as keyof typeof t]) : tabs[activeTab].category)
+              : `${hs.viewAll} ${String(t.navProducts)}`} →
           </Link>
         </p>
       </section>
