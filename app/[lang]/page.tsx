@@ -2,6 +2,7 @@ import { allProducts } from "../data/products";
 import { getProductTranslation } from "../data/productTranslations";
 import HomeClient, { type FeaturedProduct, type BlogCard } from "../../components/HomeClient";
 import { blogListItems } from "../data/blogList";
+import { homeTabs } from "../data/homeTabs";
 
 type Props = { params: Promise<{ lang: string }> };
 
@@ -65,5 +66,10 @@ export default async function Page({ params }: Props) {
       date: post.date,
     }));
 
-  return <HomeClient locale={locale} featured={featured} posts={posts} />;
+  // Eight tabs, forty curated cards: the browse surface the home page never
+  // had. Resolved on the server, so the browser still receives a few kilobytes
+  // of card data rather than the whole catalogue.
+  const tabs = homeTabs(locale);
+
+  return <HomeClient locale={locale} featured={featured} posts={posts} tabs={tabs} />;
 }

@@ -5,7 +5,14 @@
  */
 
 export type InquiryEventParams = {
-  source: "home_form" | "contact_form" | "whatsapp_float" | "whatsapp_button" | "email_button" | "phone_link";
+  source:
+    | "home_form"
+    | "contact_form"
+    | "whatsapp_float"
+    | "whatsapp_button"
+    | "email_button"
+    | "phone_link"
+    | "float_inquiry";
   product?: string;
   locale?: string;
 };

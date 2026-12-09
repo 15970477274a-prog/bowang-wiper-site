@@ -7,6 +7,8 @@ import { translations, Locale } from "../app/translations";
 import PackagingSection from "./PackagingSection";
 import { WIPER_SIZE_LABELS } from "../app/data/wiperSizeLabels";
 import { trackInquiry } from "../lib/analytics";
+import { homeTabs, type HomeTab } from "../app/data/homeTabs";
+import { homeSections, type HomeSectionsLang } from "../app/data/homeSections";
 
 export type FeaturedProduct = {
   id: string;
@@ -29,6 +31,7 @@ type Props = {
   locale: Locale;
   featured: FeaturedProduct[];
   posts: BlogCard[];
+  tabs: HomeTab[];
 };
 
 /**
@@ -41,7 +44,7 @@ type Props = {
  * three featured cards. The page is now a server component (app/[lang]/page.tsx)
  * that passes only those three products down as props.
  */
-export default function HomeClient({ locale, featured, posts }: Props) {
+export default function HomeClient({ locale, featured, posts, tabs }: Props) {
   const urlLang = locale;
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [playVideo, setPlayVideo] = useState(false);
@@ -97,6 +100,9 @@ export default function HomeClient({ locale, featured, posts }: Props) {
   const t = translations[urlLang];
   const l = (p: string) => "/" + urlLang + p;
   const wiperLabels = WIPER_SIZE_LABELS[urlLang] || WIPER_SIZE_LABELS.en;
+  const hs = homeSections[(urlLang as HomeSectionsLang)] || homeSections.en;
+  const [activeTab, setActiveTab] = useState(0);
+  const activeItems = tabs[activeTab]?.items ?? tabs[0]?.items ?? [];
   const reviews = [
     { text: "Great product and service, will work with Ken once again.", name: "W****l", meta: "United States · 25 Aug 2026" },
     { text: "Great products, great prices—their staff are very professional.", name: "T****a", meta: "United States · 02 Aug 2026" },
@@ -468,6 +474,222 @@ export default function HomeClient({ locale, featured, posts }: Props) {
             transform: none;
           }
         }
+        /* ------------------------------------------------------------------
+           Category tab wall. The home page used to show three curated cards and
+           nothing else, so the 300+ SKU range had no browse surface above the
+           fold. Eight tabs, three to six cards each: the tab strip is the only
+           interactive part, and the cards reuse the featured-card language so
+           the page does not grow a second visual system.
+           ------------------------------------------------------------------ */
+        .hw-tabs {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 10px;
+          justify-content: center;
+          margin: 0 auto 38px;
+          max-width: 1080px;
+        }
+        .hw-tab {
+          appearance: none;
+          border: 1px solid #dbe5f0;
+          background: #ffffff;
+          color: #334155;
+          font-size: 13.5px;
+          font-weight: 600;
+          line-height: 1;
+          padding: 11px 17px;
+          border-radius: 999px;
+          cursor: pointer;
+          transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+        }
+        .hw-tab:hover { border-color: #9dc4e4; color: #0369a1; }
+        .hw-tab.is-on {
+          background: #0284c7;
+          border-color: #0284c7;
+          color: #ffffff;
+        }
+        .hw-tab-count {
+          display: inline-block;
+          margin-left: 7px;
+          font-size: 11.5px;
+          font-weight: 700;
+          opacity: 0.72;
+        }
+        .hw-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fill, minmax(min(196px, 100%), 1fr));
+          gap: 22px;
+        }
+        .hw-card {
+          display: flex;
+          flex-direction: column;
+          background: #ffffff;
+          border: 1px solid #e8eef6;
+          border-radius: 14px;
+          overflow: hidden;
+          box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+          transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+        }
+        .hw-card:hover {
+          transform: translateY(-4px);
+          border-color: #cfe3f5;
+          box-shadow: 0 18px 32px -18px rgba(15, 23, 42, 0.28);
+        }
+        .hw-shot {
+          aspect-ratio: 1 / 1;
+          background: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          overflow: hidden;
+          border-bottom: 1px solid #f2f6fb;
+        }
+        .hw-body {
+          display: flex;
+          flex-direction: column;
+          flex: 1;
+          padding: 14px 14px 16px;
+        }
+        .hw-name {
+          font-size: 13.5px;
+          font-weight: 700;
+          line-height: 1.45;
+          color: #0f172a;
+          margin: 0 0 8px;
+          min-height: 3.9em;
+          display: -webkit-box;
+          -webkit-line-clamp: 3;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+        }
+        .hw-meta {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 6px;
+          margin: auto 0 0;
+        }
+        .hw-chip {
+          font-size: 11px;
+          font-weight: 600;
+          color: #0f172a;
+          background: #f1f5f9;
+          border-radius: 999px;
+          padding: 4px 9px;
+          white-space: nowrap;
+        }
+        .hw-chip-lead { color: #0369a1; background: #e0f2fe; }
+        .hw-all {
+          text-align: center;
+          margin: 38px 0 0;
+        }
+        .hw-all a {
+          display: inline-block;
+          padding: 12px 28px;
+          border: 1px solid #cbd9e8;
+          border-radius: 9px;
+          color: #0369a1;
+          font-weight: 700;
+          font-size: 14px;
+          text-decoration: none;
+          transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+        .hw-all a:hover {
+          background: #0284c7;
+          border-color: #0284c7;
+          color: #ffffff;
+        }
+
+        /* Certificate strip. The numbers a buyer would actually verify, at
+           reading size -- the /certifications page keeps the full register. */
+        .hw-cert {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+          gap: 18px;
+          margin: 0 0 30px;
+        }
+        .hw-cert-item {
+          background: #ffffff;
+          border: 1px solid #e2e8f0;
+          border-left: 4px solid #0284c7;
+          border-radius: 10px;
+          padding: 20px 22px;
+        }
+        .hw-cert-name {
+          font-size: 15px;
+          font-weight: 800;
+          color: #0f172a;
+          margin: 0 0 7px;
+        }
+        .hw-cert-num {
+          font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+          font-size: 13px;
+          font-weight: 600;
+          color: #0369a1;
+          word-break: break-all;
+          margin: 0 0 5px;
+        }
+        .hw-cert-issuer {
+          font-size: 12.5px;
+          color: #64748b;
+          margin: 0;
+        }
+
+        /* Five-step rail. Same visual grammar as the OEM/ODM page rail
+           (.proc-rail) but scoped locally so the homepage does not depend on
+           a stylesheet owned by another route. */
+        .hw-steps {
+          display: grid;
+          grid-template-columns: repeat(5, minmax(0, 1fr));
+          gap: 16px;
+          list-style: none;
+          margin: 0;
+          padding: 0;
+          counter-reset: hwstep;
+        }
+        .hw-step {
+          position: relative;
+          background: #ffffff;
+          border: 1px solid #e2e8f0;
+          border-radius: 12px;
+          padding: 24px 20px 22px;
+        }
+        .hw-step-num {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          width: 30px;
+          height: 30px;
+          border-radius: 50%;
+          background: #0284c7;
+          color: #ffffff;
+          font-size: 14px;
+          font-weight: 800;
+          margin: 0 0 14px;
+        }
+        .hw-step-title {
+          font-size: 14.5px;
+          font-weight: 700;
+          color: #0f172a;
+          line-height: 1.4;
+          margin: 0 0 8px;
+        }
+        .hw-step-desc {
+          font-size: 13px;
+          color: #64748b;
+          line-height: 1.6;
+          margin: 0;
+        }
+        @media (max-width: 1019px) {
+          .hw-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+          .hw-step:last-child { grid-column: 1 / -1; }
+        }
+        @media (max-width: 640px) {
+          .hw-steps { grid-template-columns: 1fr; }
+          .hw-step:last-child { grid-column: auto; }
+          .hw-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+          .hw-tabs { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; -webkit-overflow-scrolling: touch; }
+          .hw-tab { flex: 0 0 auto; }
+        }
       `}</style>
 {/* REPLACED WITH PROFESSIONAL RAIN-DRIVING BANNER */}
       <section id="hero" className="hero-home">
@@ -557,30 +779,106 @@ export default function HomeClient({ locale, featured, posts }: Props) {
         </div>
       </section>
       <section style={{ padding: "clamp(54px, 8vw, 100px) 20px", maxWidth: "1440px", margin: "0 auto" }}>
-        <div style={{ textAlign: "center", marginBottom: "60px" }}>
-          <h2 style={{ fontSize: "clamp(25px, 3.2vw, 36px)", fontWeight: 800, color: "#0f172a" }}>{t.featuredCategories}</h2>
+        <div style={{ textAlign: "center", marginBottom: "40px" }}>
+          <h2 style={{ fontSize: "clamp(25px, 3.2vw, 36px)", fontWeight: 800, color: "#0f172a" }}>{hs.tabsTitle}</h2>
           <div style={{ height: "4px", width: "60px", backgroundColor: "#0284c7", margin: "15px auto" }}></div>
+          <p style={{ color: "#64748b", maxWidth: "760px", margin: "0 auto", lineHeight: 1.65 }}>{hs.tabsSubtitle}</p>
         </div>
-        <div className="hg-3 hg-feat">
-          {featured.map(p => {
-              const pName = p.name;
-              const pDesc = p.desc;
-              return (
-            <div key={p.id} className="feat-card">
-               <div className="feat-shot">
-                 <Image src={p.image} alt={pName} width={400} height={400} sizes="(max-width: 699px) 92vw, (max-width: 1019px) 45vw, 30vw" style={{ width: "100%", height: "100%", objectFit: "contain" }} loading="lazy" />
-               </div>
-               <div className="feat-body">
-                 <h3 className="feat-name">{pName}</h3>
-                 <p className="feat-desc">{pDesc}</p>
-                 <div className="feat-pills"><span className="feat-pill">MOQ {p.moq}{t.perOrder}</span><span className="feat-pill feat-pill-lead">{t.leadTimeLabel} {t.leadTimeValue}</span></div>
-                 <Link href={l(`/products/${p.id}`)} className="feat-cta">{t.viewProducts}</Link>
-               </div>
-            </div>
-          )})}
+        <div className="hw-tabs" role="tablist" aria-label={hs.tabsTitle}>
+          {tabs.map((tab, i) => (
+            <button
+              key={tab.slug}
+              type="button"
+              role="tab"
+              id={"hw-tab-" + tab.slug}
+              aria-selected={activeTab === i}
+              aria-controls="hw-panel"
+              className={"hw-tab" + (activeTab === i ? " is-on" : "")}
+              onClick={() => setActiveTab(i)}
+            >
+              {tab.labelKey ? t[tab.labelKey as keyof typeof t] : tab.category}
+              <span className="hw-tab-count">{tab.items.length}</span>
+            </button>
+          ))}
         </div>
-        <div style={{ textAlign: "center", marginTop: "60px" }}>
-           <Link href={l("/products")} style={{ background: "linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url('/hero-factory-2026.webp') center/cover no-repeat", color: "white", padding: "15px 40px", borderRadius: "8px", textDecoration: "none", fontWeight: "bold" }}>{t.enterProductCenter}</Link>
+        <div id="hw-panel" role="tabpanel" aria-labelledby={"hw-tab-" + (tabs[activeTab]?.slug || "multifunction")}>
+          <div className="hw-grid">
+            {activeItems.map((p) => (
+              <Link key={p.id} href={l(`/products/${p.id}`)} className="hw-card">
+                <span className="hw-shot">
+                  <Image src={p.image} alt={p.name} width={300} height={300} sizes="(max-width: 640px) 45vw, (max-width: 1019px) 30vw, 200px" style={{ width: "100%", height: "100%", objectFit: "contain" }} loading="lazy" />
+                </span>
+                <span className="hw-body">
+                  <span className="hw-name">{p.name}</span>
+                  <span className="hw-meta">
+                    <span className="hw-chip">MOQ {p.moq}</span>
+                    <span className="hw-chip hw-chip-lead">{p.tag}</span>
+                  </span>
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+        <p className="hw-all">
+          <Link href={tabs[activeTab] ? l(`/products/category/${tabs[activeTab].slug}/all`) : l("/products")}>
+            {hs.viewAllIn} {tabs[activeTab] ? (tabs[activeTab].labelKey ? t[tabs[activeTab].labelKey as keyof typeof t] : tabs[activeTab].category) : t.navProducts} →
+          </Link>
+        </p>
+      </section>
+
+      {/* Certification strip. Sits directly under the catalogue so a procurement
+          visitor meets the verifiable numbers before the factory pitch, and it is
+          the same three certificates published in full on /certifications. */}
+      <section style={{ padding: "clamp(46px, 6vw, 78px) 20px", backgroundColor: "#f8fafc" }}>
+        <div style={{ maxWidth: "1440px", margin: "0 auto" }}>
+          <div style={{ textAlign: "center", marginBottom: "34px" }}>
+            <h2 style={{ fontSize: "clamp(22px, 2.6vw, 30px)", fontWeight: 800, color: "#0f172a" }}>{hs.certTitle}</h2>
+            <div style={{ height: "4px", width: "60px", backgroundColor: "#0284c7", margin: "15px auto" }}></div>
+            <p style={{ color: "#64748b", maxWidth: "760px", margin: "0 auto", lineHeight: 1.65 }}>{hs.certSub}</p>
+          </div>
+          <div className="hw-cert">
+            {[
+              { name: "ISO 9001:2015", num: "No. 134956", issuer: "NQA" },
+              { name: "CE Certification", num: "No. M.2022.206.C79712", issuer: "UDEM" },
+              { name: "EN ISO 12100:2010", num: "Reference standard", issuer: "Product safety assessment" },
+            ].map((c) => (
+              <div className="hw-cert-item" key={c.num}>
+                <p className="hw-cert-name">{c.name}</p>
+                <p className="hw-cert-num">{c.num}</p>
+                <p className="hw-cert-issuer">{c.issuer}</p>
+              </div>
+            ))}
+          </div>
+          <p style={{ textAlign: "center", margin: 0 }}>
+            <Link href={l("/certifications")} style={{ color: "var(--accent-strong)", fontSize: "14.5px", fontWeight: 600, textDecoration: "none" }}>{hs.certCta} →</Link>
+          </p>
+        </div>
+      </section>
+
+      {/* Five-step summary. The full process lives on /oem-odm; this is the
+          three-line version a first-time buyer needs before they will open a
+          quote form, so the site does not hide its strongest conversion path
+          behind a second-level page. */}
+      <section style={{ padding: "clamp(46px, 6.5vw, 86px) 20px", backgroundColor: "#ffffff" }}>
+        <div style={{ maxWidth: "1440px", margin: "0 auto" }}>
+          <div style={{ textAlign: "center", marginBottom: "38px" }}>
+            <h2 style={{ fontSize: "clamp(22px, 2.6vw, 30px)", fontWeight: 800, color: "#0f172a" }}>{hs.stepsTitle}</h2>
+            <div style={{ height: "4px", width: "60px", backgroundColor: "#0284c7", margin: "15px auto" }}></div>
+            <p style={{ color: "#64748b", maxWidth: "720px", margin: "0 auto", lineHeight: 1.65 }}>{hs.stepsSub}</p>
+          </div>
+          <ol className="hw-steps">
+            {hs.steps.map((s, i) => (
+              <li className="hw-step" key={i}>
+                <span className="hw-step-num">{i + 1}</span>
+                <h3 className="hw-step-title">{s.title.replace(/^[^\u00b7]{1,20}\u00b7\s*/, "")}</h3>
+                <p className="hw-step-desc">{s.desc}</p>
+              </li>
+            ))}
+          </ol>
+          <p style={{ textAlign: "center", margin: "34px 0 0" }}>
+            <Link href={l("/oem-odm")} style={{ color: "var(--accent-strong)", fontSize: "14.5px", fontWeight: 600, textDecoration: "none" }}>{hs.stepsCta} →</Link>
+            <span style={{ display: "block", color: "#94a3b8", fontSize: "13px", marginTop: "10px" }}>{hs.stepsNote}</span>
+          </p>
         </div>
       </section>
 

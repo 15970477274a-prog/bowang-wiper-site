@@ -6,10 +6,18 @@ import Image from "next/image";
 import { translations, Locale } from "../app/translations";
 import { CATEGORY_MAP, CATEGORY_LABEL_KEYS } from "../app/data/categories";
 import type { ProductListItem } from "../app/data/productList";
+import { homeSections, type HomeSectionsLang } from "../app/data/homeSections";
 
-type Props = { locale: Locale; products: ProductListItem[] };
+type Props = {
+  locale: Locale;
+  products: ProductListItem[];
+  /** Non-empty when the page is answering the header search field. */
+  query?: string;
+  /** Size of the unfiltered catalogue, for the "no match" copy. */
+  totalCount?: number;
+};
 
-export default function FullCatalogClient({ locale, products }: Props) {
+export default function FullCatalogClient({ locale, products, query = "", totalCount = 0 }: Props) {
   const urlLang = locale;
 
   useEffect(() => {
@@ -18,6 +26,8 @@ export default function FullCatalogClient({ locale, products }: Props) {
 
   const t = translations[urlLang];
   const l = (p: string) => "/" + urlLang + p;
+  const hs = homeSections[(urlLang as HomeSectionsLang)] || homeSections.en;
+  const isSearch = query.length > 0;
 
   const getCategoryName = (category: string) => {
     const key = CATEGORY_LABEL_KEYS[category];
@@ -37,7 +47,7 @@ export default function FullCatalogClient({ locale, products }: Props) {
   const collectionSchema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "name": t.fullCatalogTitle + " | Lelion Autoparts",
+    "name": (isSearch ? hs.searchResults : t.fullCatalogTitle) + " | Lelion Autoparts",
     "description": t.productsBannerSub,
     "url": "https://www.lelionautopart.com/" + urlLang + "/products/all",
     "inLanguage": urlLang,
@@ -50,8 +60,10 @@ export default function FullCatalogClient({ locale, products }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(collectionSchema)}} />
 
       <section className="banner-photo">
-        <h1 className="banner-title">{t.fullCatalogTitle}</h1>
-        <p className="banner-subtitle">{t.productsBannerSub}</p>
+        <h1 className="banner-title">{isSearch ? hs.searchResults : t.fullCatalogTitle}</h1>
+        <p className="banner-subtitle">
+          {isSearch ? "\u201c" + query + "\u201d \u00b7 " + products.length + " / " + totalCount : t.productsBannerSub}
+        </p>
       </section>
 
       <section className="section">
@@ -60,7 +72,36 @@ export default function FullCatalogClient({ locale, products }: Props) {
             <Link href={l("/products")} style={{color:"var(--accent-strong)",fontWeight:600,textDecoration:"none",fontSize:"14px"}}>{t.backToProducts}</Link>
           </p>
 
-          {Object.entries(CATEGORY_MAP).map(([slug, category]) => {
+          {isSearch && products.length === 0 && (
+            <div style={{maxWidth:"620px",margin:"0 auto 40px",textAlign:"center",backgroundColor:"#f8fafc",border:"1px solid #e2e8f0",borderRadius:"12px",padding:"34px 26px"}}>
+              <p style={{color:"#334155",fontSize:"15px",lineHeight:1.7,margin:"0 0 20px"}}>{hs.searchNoResults}</p>
+              <Link href={l("/products/all")} style={{display:"inline-block",backgroundColor:"var(--accent-strong)",color:"#ffffff",padding:"11px 26px",borderRadius:"8px",fontSize:"14px",fontWeight:600,textDecoration:"none"}}>{hs.searchClear}</Link>
+            </div>
+          )}
+
+          {isSearch && products.length > 0 && (
+            <div style={{marginBottom:"55px"}}>
+              <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fill, minmax(min(170px, 100%), 1fr))",gap:"18px"}}>
+                {products.map(p => (
+                  <Link key={p.id} href={l("/products/" + p.id)} style={{
+                    textDecoration:"none",color:"inherit",backgroundColor:"white",borderRadius:"12px",
+                    border:"1px solid #f1f5f9",padding:"12px",display:"flex",flexDirection:"column",gap:"10px"
+                  }}>
+                    <span style={{position:"relative",display:"block",height:"130px",backgroundColor:"#f8fafc",borderRadius:"8px"}}>
+                      <Image src={p.image} alt={p.name} fill sizes="(max-width: 768px) 50vw, 20vw" style={{ objectFit: "contain", padding: "10px" }} loading="lazy" />
+                    </span>
+                    <span style={{fontSize:"13.5px",fontWeight:700,color:"#0f172a",lineHeight:"1.4"}}>{p.name}</span>
+                    <span style={{fontSize:"11.5px",color:"#94a3b8"}}>MOQ {p.moq}</span>
+                  </Link>
+                ))}
+              </div>
+              <p style={{marginTop:"26px"}}>
+                <Link href={l("/products/all")} style={{color:"var(--accent-strong)",fontWeight:600,textDecoration:"none",fontSize:"14px"}}>{hs.searchClear}</Link>
+              </p>
+            </div>
+          )}
+
+          {!isSearch && Object.entries(CATEGORY_MAP).map(([slug, category]) => {
             const items = products.filter(p => p.category === category);
             if (items.length === 0) return null;
             return (

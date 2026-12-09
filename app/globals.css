@@ -1099,3 +1099,119 @@ html[lang^="zh"] { --h1-hero: 56px; }
   font-size: 13px;
   color: var(--text-secondary-strong);
 }
+
+/* ---------------------------------------------------------------------------
+   Header search field (2026-12-09).
+
+   The site had no search at all, so a visitor holding a model number had to
+   guess a category and scroll. The field submits a plain GET to
+   /<lang>/products/all?q=..., which the catalogue filters on the server: no
+   product data is shipped to render the box, and the result is a real URL a
+   crawler or a customer can share.
+
+   Desktop positions it between the nav links and the quote button; the mobile
+   overlay gets its own full-width copy as the first item.
+   --------------------------------------------------------------------------- */
+.hdr-search {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  padding: 0 4px 0 13px;
+  height: 34px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+.hdr-search:focus-within {
+  background-color: rgba(255, 255, 255, 0.16);
+  border-color: var(--accent-glow);
+}
+.hdr-search-input {
+  appearance: none;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #fff;
+  font-size: 13px;
+  width: 132px;
+  min-width: 0;
+  padding: 0;
+}
+.hdr-search-input::placeholder { color: rgba(226, 232, 240, 0.75); }
+/* Chrome draws its own clear button, which is invisible on the dark header. */
+.hdr-search-input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+.hdr-search-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: #cbd5e1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+.hdr-search-btn:hover { color: #fff; background-color: rgba(255, 255, 255, 0.14); }
+.hdr-search-mobile { width: 100%; height: 44px; margin: 0 0 8px; }
+.hdr-search-mobile .hdr-search-input { width: 100%; font-size: 15px; }
+@media (max-width: 1180px) {
+  /* Below this width the nav already wraps; a fixed-width field pushes the
+     quote button onto a second line, so the field is the first thing to go.
+     The mobile overlay keeps its copy, and the icon is not needed here. */
+  .nav .hdr-search { display: none; }
+}
+
+/* ---------------------------------------------------------------------------
+   Floating contact stack (components/WhatsAppFloat.tsx)
+
+   Replaces the single 60px WhatsApp bubble with three actions: send an inquiry,
+   email, WhatsApp. Order is deliberate — inquiry first because a purchase-order
+   enquiry is worth more than a chat, WhatsApp last because it is the one channel
+   this audience already knows.
+   -------------------------------------------------------------------------- */
+.contact-float {
+  position: fixed; bottom: 26px; right: 22px; z-index: 9999;
+  display: flex; flex-direction: column; gap: 10px; align-items: flex-end;
+}
+.cf-btn {
+  display: flex; align-items: center; justify-content: center;
+  width: 52px; height: 52px; border-radius: var(--radius-full);
+  color: #ffffff; text-decoration: none;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.22);
+  transition: transform 0.18s ease, width 0.18s ease, box-shadow 0.18s ease;
+  overflow: hidden;
+}
+.cf-btn .cf-icon { display: flex; align-items: center; justify-content: center; flex: 0 0 52px; }
+.cf-btn .cf-label {
+  max-width: 0; opacity: 0; white-space: nowrap;
+  font-size: 13px; font-weight: 600; letter-spacing: 0.01em;
+  transition: max-width 0.18s ease, opacity 0.18s ease, margin 0.18s ease;
+}
+.cf-btn:hover, .cf-btn:focus-visible { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(15, 23, 42, 0.28); }
+.cf-btn:hover .cf-label, .cf-btn:focus-visible .cf-label {
+  max-width: 150px; opacity: 1; margin: 0 14px 0 0;
+}
+.cf-inquiry { background-color: var(--accent-strong); }
+.cf-email   { background-color: #334155; }
+.cf-whatsapp{ background-color: var(--whatsapp); }
+.cf-btn:focus-visible { outline: 3px solid var(--accent-glow); outline-offset: 2px; }
+
+/* Touch devices cannot hover, and a label that only appears on hover would be
+   invisible there — the aria-label still names each button, so keep the circle. */
+@media (hover: none) {
+  .cf-btn { width: 50px; height: 50px; }
+  .cf-btn .cf-icon { flex-basis: 50px; }
+  .cf-btn:hover .cf-label, .cf-btn:focus-visible .cf-label { max-width: 0; opacity: 0; margin: 0; }
+  .contact-float { bottom: 18px; right: 16px; gap: 8px; }
+}
+@media (max-width: 640px) {
+  .contact-float { bottom: 14px; right: 12px; gap: 8px; }
+  .cf-btn { width: 46px; height: 46px; }
+  .cf-btn .cf-icon { flex-basis: 46px; }
+  .cf-btn .cf-icon svg { width: 21px; height: 21px; }
+}
