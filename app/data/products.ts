@@ -706,7 +706,7 @@ export const allProducts: Product[] = [
 
 
 
-    image: "/products/ABUIABACGAAgl8y2vQYorPOy7QIwuBc4uBc.jpg",
+    image: "/media/bw-808-hybrid-wiper-blade-main.webp",
 
 
 

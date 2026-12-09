@@ -1958,7 +1958,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgvb2EvgYoy9yRqQUwuBc4uBc.jpg",
+    image: "/media/bw-904-bus-truck-wiper-blade-main.webp",
 
     gallery: ["/products/ABUIABACGAAgvL2EvgYoqsar5gQwuBc4uBc.jpg", "/products/ABUIABACGAAgvb2EvgYo6LGb7wMwuBc4uBc.jpg", "/products/ABUIABACGAAgvb2EvgYoiPj2QDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgvb2EvgYogd7CxQQwuBc4uBc.jpg", "/products/ABUIABACGAAgvb2EvgYo7PbY0wEwuBc4uBc.jpg"],
 
