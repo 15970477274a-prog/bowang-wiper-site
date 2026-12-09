@@ -71,12 +71,18 @@ a { color: inherit; text-decoration: none; }
   max-width: var(--max-width); margin: 0 auto;
   padding: 15px 20px;
   display: flex; justify-content: space-between; align-items: center;
+  gap: 20px;
 }
-.header-brand { display: flex; flex-direction: column; }
+.header-brand { display: flex; flex-direction: column; flex: 0 0 auto; }
 .header-title { font-size: 20px; font-weight: bold; letter-spacing: 0.05em; color: var(--accent-glow); }
 .header-subtitle { font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; }
-.nav { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
-.nav-link { color: var(--text-light); text-decoration: none; font-size: 14px; font-weight: 500; transition: color 0.2s; }
+/* Desktop keeps the bar on a single line. Wrapping is what pushed the language
+   select onto a second row once the search field was added: the row needs ~1100px
+   and any item that does not fit drops to the next line instead of shrinking.
+   Space is taken from the search field (the only elastic item) and, failing that,
+   the field is hidden by the breakpoint below — never by wrapping. */
+.nav { display: flex; gap: 14px; align-items: center; flex-wrap: nowrap; flex: 0 1 auto; min-width: 0; }
+.nav-link { color: var(--text-light); text-decoration: none; font-size: 14px; font-weight: 500; transition: color 0.2s; white-space: nowrap; }
 .nav-link:hover { color: var(--accent-glow); }
 .nav-link.active { color: var(--accent-glow); font-weight: 600; }
 .nav-cta {
@@ -84,12 +90,14 @@ a { color: inherit; text-decoration: none; }
   padding: 8px 16px; border-radius: var(--radius-sm);
   text-decoration: none; font-size: 14px; font-weight: bold;
   transition: background-color 0.2s;
+  white-space: nowrap; flex: 0 0 auto;
 }
 .nav-cta:hover { background-color: var(--accent-hover); }
 .lang-select {
   background-color: var(--secondary); color: #fff;
   border: 1px solid #475569; padding: 6px 12px;
   border-radius: var(--radius-sm); cursor: pointer; font-size: 13px;
+  flex: 0 0 auto;
 }
 
 .hero-overlay {
@@ -1112,6 +1120,13 @@ html[lang^="zh"] { --h1-hero: 56px; }
    Desktop positions it between the nav links and the quote button; the mobile
    overlay gets its own full-width copy as the first item.
    --------------------------------------------------------------------------- */
+/* The field is the elastic item on a one-line bar: it gives up width first so
+   the links and the language select never wrap. At 1180px and below it is
+   dropped and the overlay copy in the mobile menu takes over — the breakpoint is
+   set by the placeholder, not by the links: at 1180px the field is 147px, which
+   leaves 104px of text area, just enough for the longest placeholder (96px). One
+   step narrower and the placeholder clips to "Model or OE", which reads as a
+   broken field rather than a compact one. */
 .hdr-search {
   display: flex;
   align-items: center;
@@ -1121,6 +1136,8 @@ html[lang^="zh"] { --h1-hero: 56px; }
   border-radius: 999px;
   padding: 0 4px 0 13px;
   height: 34px;
+  flex: 0 1 179px;
+  min-width: 0;
   transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 .hdr-search:focus-within {
@@ -1134,7 +1151,7 @@ html[lang^="zh"] { --h1-hero: 56px; }
   background: transparent;
   color: #fff;
   font-size: 13px;
-  width: 132px;
+  width: 100%;
   min-width: 0;
   padding: 0;
 }
@@ -1154,15 +1171,20 @@ html[lang^="zh"] { --h1-hero: 56px; }
   border-radius: 50%;
   cursor: pointer;
   padding: 0;
+  flex: 0 0 auto;
   transition: color 0.2s ease, background-color 0.2s ease;
 }
 .hdr-search-btn:hover { color: #fff; background-color: rgba(255, 255, 255, 0.14); }
 .hdr-search-mobile { width: 100%; height: 44px; margin: 0 0 8px; }
 .hdr-search-mobile .hdr-search-input { width: 100%; font-size: 15px; }
-@media (max-width: 1180px) {
-  /* Below this width the nav already wraps; a fixed-width field pushes the
-     quote button onto a second line, so the field is the first thing to go.
-     The mobile overlay keeps its copy, and the icon is not needed here. */
+@media (max-width: 1179px) {
+  /* Below this width the row genuinely cannot fit on one line (brand + links +
+     quote button already need ~980px), so wrapping is allowed again — but the
+     line is right-aligned so it reads as a deliberate second row rather than a
+     stray item. Desktop widths keep the nowrap rule above. */
+  .nav { flex-wrap: wrap; justify-content: flex-end; row-gap: 10px; }
+  /* The search field is the first thing to go: the mobile overlay keeps a
+     full-width copy, and the links must not be squeezed to make room for it. */
   .nav .hdr-search { display: none; }
 }
 
