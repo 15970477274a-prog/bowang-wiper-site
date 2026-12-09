@@ -1072,8 +1072,13 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
             <div className="hg-3 hg-blog">
               {posts.map((post) => (
                 <div key={post.id} style={{ backgroundColor: "#ffffff", borderRadius: "12px", overflow: "hidden", border: "1px solid #e2e8f0", display: "flex", flexDirection: "column" }}>
-                  <Link href={l(`/blog/${post.id}`)} style={{ display: "block", backgroundColor: "#f1f5f9" }}>
-                    <Image src={post.image} alt={post.title} width={400} height={225} sizes="(max-width: 640px) 100vw, 400px" style={{ width: "100%", height: "auto", display: "block" }} loading="lazy" />
+                  {/* Fixed 200px frame with object-fit: cover, matching the blog index
+                      (components/BlogClient.tsx). Without a fixed height each image set
+                      its own from its intrinsic ratio, and the three newest posts carry
+                      ratios of 3.00, 1.78 and 1.00 — a 267px spread that left the row
+                      ragged. The 3:1 factory shot is cropped at the sides by design. */}
+                  <Link href={l(`/blog/${post.id}`)} style={{ display: "block", height: "200px", overflow: "hidden", backgroundColor: "#f1f5f9" }}>
+                    <Image src={post.image} alt={post.title} width={400} height={225} sizes="(max-width: 640px) 100vw, 400px" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
                   </Link>
                   <div style={{ padding: "26px", display: "flex", flexDirection: "column", flexGrow: 1 }}>
                     <div style={{ color: "#94a3b8", fontSize: "13px", marginBottom: "10px" }}>{post.date}</div>
