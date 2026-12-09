@@ -39,16 +39,6 @@ Le rapport cite l'Asie du Sud-Est, l'Amérique du Sud et l'Europe de l'Est comme
 
 Cette lecture tient. Les acheteurs de ces régions ont toujours comparé un prix rendu à un équivalent de marque et tranché sur l'écart. Ce qui a changé, c'est le plancher de conformité sous le produit. L'écart est plus étroit qu'avant, et la comparaison intègre désormais une documentation que l'acheteur ne réclamait pas auparavant.
 
-## Quatre points à consigner par écrit avant la prochaine commande
-
-**La piste des lots, pas le certificat.** Un certificat prouve qu'un essai a été réussi une fois, sur un échantillon. Une piste de lots prouve que la bande contenue dans ce carton est celle qui a été testée.
-
-**Comment la ligne de caoutchouc est maîtrisée.** Température de mélangeage, temps de vulcanisation, méthode de finition. Un fournisseur qui parle de contrôles plutôt que de marques d'équipement répond à la question que vous avez réellement posée.
-
-**Quelles références se trouvent derrière un calculateur d'essuie-glace électronique.** Si vous vendez sur des marchés à forte proportion de véhicules récents, le tableau d'application doit le préciser. S'il ne le fait pas, le tableau est obsolète.
-
-**Les rapports sectoriels comme orientation, pas comme chiffres.** Le rapport 2026 vous indique où vont la réglementation et la technologie. Il ne vous donnera pas une taille de marché pour un business case. Prenez ces données dans vos propres registres d'expédition et dans les taux de réassort de vos clients.
-
 ## Ce qu'il faut en retenir
 
 Une pièce qui était autrefois du caoutchouc et de l'acier purs relève désormais en partie de la chimie du caoutchouc, en partie de la documentation, et de plus en plus de l'électronique.

@@ -1,6 +1,6 @@
 export const deArticle = {
   title:
-    "Die chinesische Scheibenwischer-Industrie 2026: strengere Regeln, saubererer Gummi, intelligentere Wischer",
+    "Die chinesische Scheibenwischer-Industrie 2026: strengere Regeln, sauberer Gummi, intelligentere Wischer",
   excerpt:
     "Drei regulatorische Verschiebungen in China erreichen Einkäufer über die Unterlagen des Lieferanten: mehr Rückverfolgbarkeit, sauberere Gummilinien und Normen für elektronische Wischer.",
   content: `## Zuerst die Kurzfassung
@@ -38,16 +38,6 @@ Für den Aftermarket zählt das an den Rändern. Ein Wischblatt kann maßlich pe
 Der Bericht nennt Südostasien, Südamerika und Osteuropa als Märkte, in denen chinesische Scheibenwischer zunehmend akzeptiert werden, und nennt als Grund das Preis-Leistungs-Verhältnis.
 
 Diese Lesart hält stand. Einkäufer in diesen Regionen haben schon immer einen Landed-Price mit dem eines Markenäquivalents verglichen und anhand der Differenz entschieden. Verschoben hat sich die Konformitätsuntergrenze unter dem Produkt. Die Lücke ist schmaler geworden, und der Vergleich umfasst heute Unterlagen, die der Einkäufer früher nicht verlangt hat.
-
-## Vier Punkte, die Sie vor der nächsten Bestellung schriftlich festhalten sollten
-
-**Die Chargenspur, nicht das Zertifikat.** Ein Zertifikat belegt, dass eine Prüfung einmal an einer Stichprobe bestanden wurde. Eine Chargenspur belegt, dass der Streifen in diesem Container der Streifen ist, der geprüft wurde.
-
-**Wie die Gummilinie geregelt wird.** Mischtemperatur, Vulkanisationszeit, Nachbearbeitungsverfahren. Ein Lieferant, der über Regelungen statt über Gerätemarken spricht, beantwortet die Frage, die Sie tatsächlich gestellt haben.
-
-**Welche SKUs hinter einer elektronischen Wischersteuerung stehen.** Wenn Sie in Märkte mit hohem Anteil aktueller Fahrzeugmodelle verkaufen, sollte die Anwendungstabelle das ausweisen. Tut sie es nicht, ist die Tabelle veraltet.
-
-**Branchenberichte als Richtung, nicht als Zahlen.** Der Bericht von 2026 sagt Ihnen, wohin Regulierung und Technik gehen. Eine Marktgröße für einen Business Case liefert er nicht. Die nehmen Sie aus Ihren eigenen Versanddaten und den Nachbestellquoten Ihrer Kunden.
 
 ## Was das zusammengenommen bedeutet
 

@@ -1663,7 +1663,7 @@ If you are planning next season's range, send us your market profile, the vehicl
   {
     id: "china-wiper-industry-2026-regulation",
     title: "China's Wiper Blade Industry in 2026: Stricter Rules, Cleaner Rubber, Smarter Wipers",
-    excerpt: "Three regulatory shifts are reaching Chinese wiper blade suppliers in 2026: tighter recall traceability, stricter rubber processing rules and new electronic wiper standards. Here is what each one changes at the quoting stage, and the four points worth writing into the next order.",
+    excerpt: "Three regulatory shifts are reaching Chinese wiper blade suppliers in 2026: tighter recall traceability, stricter rubber processing rules and new electronic wiper standards. Here is what each one changes at the quoting stage.",
     date: "2026-12-09",
     author: "Lelion Technical Team",
     category: "Industry Knowledge",
@@ -1705,16 +1705,6 @@ For the aftermarket this matters at the edges. A blade can be dimensionally perf
 The report names Southeast Asia, South America and Eastern Europe as markets where Chinese wiper blades are being accepted more readily, and gives value for money as the reason.
 
 That reading holds up. Buyers in those regions have always compared a landed price against a brand-name equivalent and decided on the gap. What has shifted is the compliance floor underneath the product. The gap is narrower than it was, and the comparison now includes documentation the buyer did not used to ask for.
-
-## Four things to put in writing before the next order
-
-**The batch trail, not the certificate.** A certificate proves a test passed once, on a sample. A batch trail proves the strip in this container is the strip that was tested.
-
-**How the rubber line is controlled.** Mixing temperature, curing time, finishing method. A supplier who talks about controls rather than equipment brands is answering the question you actually asked.
-
-**Which SKUs sit behind an electronic wiper controller.** If you sell into markets with a high share of late-model vehicles, the fitting chart should say so. If it does not, the chart is out of date.
-
-**Industry reports as direction, not as numbers.** The 2026 report tells you where regulation and technology are heading. It will not give you a market size for a business case. Get those from your own shipment records and your customers' reorder rates.
 
 ## What it adds up to
 

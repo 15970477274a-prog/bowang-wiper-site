@@ -38,16 +38,6 @@ El informe señala el Sudeste Asiático, Sudamérica y Europa del Este como merc
 
 Esa lectura se sostiene. Los compradores de esas regiones siempre han comparado un precio puesto en destino con el de un equivalente de marca y han decidido en función de la diferencia. Lo que ha cambiado es el piso de cumplimiento bajo el producto. La brecha es más estrecha que antes, y la comparación ahora incluye documentación que el comprador no solía pedir.
 
-## Cuatro cosas que conviene poner por escrito antes del próximo pedido
-
-**El rastro del lote, no el certificado.** Un certificado prueba que una prueba se superó una vez, sobre una muestra. Un rastro de lote prueba que la tira de este contenedor es la tira que se sometió a prueba.
-
-**Cómo se controla la línea de caucho.** Temperatura de mezcla, tiempo de curado, método de acabado. Un proveedor que habla de controles y no de marcas de equipos está respondiendo la pregunta que usted realmente hizo.
-
-**Qué SKU están detrás de un controlador electrónico de limpiaparabrisas.** Si vende en mercados con una alta proporción de vehículos de modelos recientes, la tabla de aplicación debería indicarlo. Si no lo hace, la tabla está desactualizada.
-
-**Los informes del sector como dirección, no como cifras.** El informe de 2026 le dice hacia dónde van la regulación y la tecnología. No le dará un tamaño de mercado para un caso de negocio. Esos datos salen de sus propios registros de envíos y de las tasas de recompra de sus clientes.
-
 ## Qué se concluye
 
 Una pieza que antes era caucho y acero puros ahora es en parte química del caucho, en parte documentación y, cada vez más, en parte electrónica.
