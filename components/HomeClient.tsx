@@ -102,7 +102,6 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
   const wiperLabels = WIPER_SIZE_LABELS[urlLang] || WIPER_SIZE_LABELS.en;
   const hs = homeSections[(urlLang as HomeSectionsLang)] || homeSections.en;
   const [activeTab, setActiveTab] = useState(0);
-  const activeItems = tabs[activeTab]?.items ?? tabs[0]?.items ?? [];
   const reviews = [
     { text: "Great product and service, will work with Ken once again.", name: "W****l", meta: "United States · 25 Aug 2026" },
     { text: "Great products, great prices—their staff are very professional.", name: "T****a", meta: "United States · 02 Aug 2026" },
@@ -792,7 +791,7 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
               role="tab"
               id={"hw-tab-" + tab.slug}
               aria-selected={activeTab === i}
-              aria-controls="hw-panel"
+              aria-controls={"hw-panel-" + tab.slug}
               className={"hw-tab" + (activeTab === i ? " is-on" : "")}
               onClick={() => setActiveTab(i)}
             >
@@ -801,24 +800,38 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
             </button>
           ))}
         </div>
-        <div id="hw-panel" role="tabpanel" aria-labelledby={"hw-tab-" + (tabs[activeTab]?.slug || "multifunction")}>
-          <div className="hw-grid">
-            {activeItems.map((p) => (
-              <Link key={p.id} href={l(`/products/${p.id}`)} className="hw-card">
-                <span className="hw-shot">
-                  <Image src={p.image} alt={p.name} width={300} height={300} sizes="(max-width: 640px) 45vw, (max-width: 1019px) 30vw, 200px" style={{ width: "100%", height: "100%", objectFit: "contain" }} loading="lazy" />
-                </span>
-                <span className="hw-body">
-                  <span className="hw-name">{p.name}</span>
-                  <span className="hw-meta">
-                    <span className="hw-chip">MOQ {p.moq}</span>
-                    <span className="hw-chip hw-chip-lead">{p.tag}</span>
+        {/* Every panel is rendered, not just the selected one. The wall exists to
+            put forty model links on the page, and a crawler only reads the DOM:
+            mounting a panel on click would leave thirty-six of them invisible to
+            search and to AI answer engines. Inactive panels are hidden with the
+            `hidden` attribute instead, which keeps them out of the tab order and
+            the accessibility tree while staying in the crawlable markup. */}
+        {tabs.map((tab, i) => (
+          <div
+            key={tab.slug}
+            id={"hw-panel-" + tab.slug}
+            role="tabpanel"
+            aria-labelledby={"hw-tab-" + tab.slug}
+            hidden={activeTab !== i}
+          >
+            <div className="hw-grid">
+              {tab.items.map((p) => (
+                <Link key={p.id} href={l(`/products/${p.id}`)} className="hw-card">
+                  <span className="hw-shot">
+                    <Image src={p.image} alt={p.name} width={300} height={300} sizes="(max-width: 640px) 45vw, (max-width: 1019px) 30vw, 200px" style={{ width: "100%", height: "100%", objectFit: "contain" }} loading="lazy" />
                   </span>
-                </span>
-              </Link>
-            ))}
+                  <span className="hw-body">
+                    <span className="hw-name">{p.name}</span>
+                    <span className="hw-meta">
+                      <span className="hw-chip">MOQ {p.moq}</span>
+                      <span className="hw-chip hw-chip-lead">{p.tag}</span>
+                    </span>
+                  </span>
+                </Link>
+              ))}
+            </div>
           </div>
-        </div>
+        ))}
         <p className="hw-all">
           <Link href={tabs[activeTab] ? l(`/products/category/${tabs[activeTab].slug}/all`) : l("/products")}>
             {hs.viewAllIn} {tabs[activeTab] ? (tabs[activeTab].labelKey ? t[tabs[activeTab].labelKey as keyof typeof t] : tabs[activeTab].category) : t.navProducts} →
