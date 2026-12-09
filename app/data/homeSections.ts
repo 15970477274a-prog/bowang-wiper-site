@@ -46,6 +46,8 @@ export interface HomeSectionsCopy {
   searchClear: string;
   floatEmail: string;
   floatInquiry: string;
+  /** Back-to-top control in the floating stack. */
+  floatBackToTop: string;
   steps: ProcessStep[];
 }
 
@@ -76,6 +78,7 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
 
     floatEmail: "Email us",
     floatInquiry: "Send inquiry",
+    floatBackToTop: "Back to top",
     steps: [
       { title: "Step 1 · Requirement discussion", desc: "Tell us your target quantity, product type, target market and packaging idea. We confirm feasibility and quote." },
       { title: "Step 2 · Drawing & material confirmation", desc: "We prepare technical drawings and confirm rubber grade, frame style and connector type." },
@@ -110,6 +113,7 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
 
     floatEmail: "Escríbanos",
     floatInquiry: "Enviar consulta",
+    floatBackToTop: "Volver arriba",
     steps: [
       { title: "Paso 1 · Análisis de requisitos", desc: "Indíquenos su cantidad objetivo, tipo de producto, mercado de destino e idea de embalaje. Confirmamos la viabilidad y presupuesto." },
       { title: "Paso 2 · Planos y confirmación de materiales", desc: "Preparamos los planos técnicos y confirmamos la calidad de la goma, el tipo de armazón y el tipo de conector." },
@@ -144,6 +148,7 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
 
     floatEmail: "Написать нам",
     floatInquiry: "Отправить запрос",
+    floatBackToTop: "Наверх",
     steps: [
       { title: "Шаг 1 · Обсуждение требований", desc: "Сообщите нам желаемый объём, тип продукта, целевой рынок и идею упаковки. Мы подтверждаем возможность и даём цену." },
       { title: "Шаг 2 · Чертёж и подтверждение материалов", desc: "Мы готовим технические чертежи и подтверждаем класс резины, тип каркаса и тип адаптера." },
@@ -178,6 +183,7 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
 
     floatEmail: "Écrivez-nous",
     floatInquiry: "Envoyer une demande",
+    floatBackToTop: "Retour en haut",
     steps: [
       { title: "Étape 1 · Analyse du besoin", desc: "Indiquez-nous votre quantité cible, le type de produit, le marché visé et votre idée d'emballage. Nous confirmons la faisabilité et chiffrons." },
       { title: "Étape 2 · Plans et confirmation des matériaux", desc: "Nous préparons les plans techniques et confirmons la qualité de caoutchouc, le type d'armature et le type de connecteur." },
@@ -212,6 +218,7 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
 
     floatEmail: "Schreiben Sie uns",
     floatInquiry: "Anfrage senden",
+    floatBackToTop: "Nach oben",
     steps: [
       { title: "Schritt 1 · Anforderungsgespräch", desc: "Nennen Sie uns Ihre Zielmenge, Produktart, Zielmarkt und Verpackungsidee. Wir prüfen die Machbarkeit und kalkulieren." },
       { title: "Schritt 2 · Zeichnung und Materialbestätigung", desc: "Wir erstellen technische Zeichnungen und bestätigen Gummiqualität, Rahmenart und Anschlusstyp." },
@@ -246,6 +253,7 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
 
     floatEmail: "发送邮件",
     floatInquiry: "发送询价",
+    floatBackToTop: "返回顶部",
     steps: [
       { title: "第 1 步 · 需求沟通", desc: "告知目标数量、产品类型、目标市场与包装构想。我们确认可行性并报价。" },
       { title: "第 2 步 · 图纸与材料确认", desc: "我们制作技术图纸，并确认胶料等级、骨架结构与接口类型。" },
