@@ -629,7 +629,38 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
           border: 1px solid #e2e8f0;
           border-left: 4px solid #0284c7;
           border-radius: 10px;
-          padding: 20px 22px;
+          padding: 18px 20px 20px;
+          display: flex;
+          flex-direction: column;
+        }
+        /* Certificate scan. The two documents are portrait (686x856 and 637x900),
+           so the frame is fixed-height with object-fit:contain — a crop would cut
+           the seal and signature that make the certificate worth showing. */
+        .hw-cert-shot {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          height: 190px;
+          margin-bottom: 16px;
+          background: #f8fafc;
+          border: 1px solid #eef2f7;
+          border-radius: 8px;
+          overflow: hidden;
+          padding: 8px;
+        }
+        .hw-cert-copy {
+          margin-top: auto;
+        }
+        .hw-cert-shot-empty {
+          border-style: dashed;
+          border-color: #cbd5e1;
+        }
+        .hw-cert-empty-text {
+          font-size: 12.5px;
+          line-height: 1.5;
+          color: #94a3b8;
+          text-align: center;
+          max-width: 210px;
         }
         .hw-cert-name {
           font-size: 15px;
@@ -880,14 +911,57 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
           </div>
           <div className="hw-cert">
             {[
-              { name: "ISO 9001:2015", num: "No. 134956", issuer: "NQA" },
-              { name: "CE Certification", num: "No. M.2022.206.C79712", issuer: "UDEM" },
-              { name: "EN ISO 12100:2010", num: "Reference standard", issuer: "Product safety assessment" },
+              {
+                name: "ISO 9001:2015",
+                num: "No. 134956",
+                issuer: "NQA",
+                img: "/media/cert-iso-9001-134956.webp",
+                alt: "ISO 9001:2015 certificate No. 134956 issued to Ningbo Zhenhai Bowang Autoparts by NQA",
+              },
+              {
+                name: "CE Certification",
+                num: "No. M.2022.206.C79712",
+                issuer: "UDEM",
+                img: "/media/cert-ce-udem.webp",
+                alt: "CE certificate No. M.2022.206.C79712 issued by UDEM",
+              },
+              {
+                name: "EN ISO 12100:2010",
+                num: "Reference standard",
+                issuer: "Product safety assessment",
+                // No scan is published for this one. The only other file on disk is
+                // a rubber test report, which is a different document — putting it
+                // under this caption would misrepresent what it is.
+                img: null,
+                alt: null,
+              },
             ].map((c) => (
               <div className="hw-cert-item" key={c.num}>
-                <p className="hw-cert-name">{c.name}</p>
-                <p className="hw-cert-num">{c.num}</p>
-                <p className="hw-cert-issuer">{c.issuer}</p>
+                {c.img ? (
+                  <span className="hw-cert-shot">
+                    <Image
+                      src={c.img}
+                      alt={c.alt || c.name}
+                      width={686}
+                      height={856}
+                      sizes="(max-width: 700px) 90vw, 260px"
+                      style={{ width: "100%", height: "100%", objectFit: "contain" }}
+                      loading="lazy"
+                    />
+                  </span>
+                ) : (
+                  /* No scan is published for this entry. An empty frame reads as a
+                     broken image, and the only other file on disk is a rubber test
+                     report — a different document — so the slot states the fact. */
+                  <span className="hw-cert-shot hw-cert-shot-empty">
+                    <span className="hw-cert-empty-text">{hs.certNoScan}</span>
+                  </span>
+                )}
+                <div className="hw-cert-copy">
+                  <p className="hw-cert-name">{c.name}</p>
+                  <p className="hw-cert-num">{c.num}</p>
+                  <p className="hw-cert-issuer">{c.issuer}</p>
+                </div>
               </div>
             ))}
           </div>
