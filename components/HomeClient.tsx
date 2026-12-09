@@ -705,6 +705,10 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
           .hw-steps { grid-template-columns: 1fr; }
           .hw-step:last-child { grid-column: auto; }
           .hw-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+          /* Three cards in a two-column grid leaves the last one stranded on the
+             left of row two. Span it across both tracks but hold it at one card
+             width and centre it, so the group still reads as balanced. */
+          .hw-card:nth-child(3) { grid-column: 1 / -1; justify-self: center; width: calc((100% - 14px) / 2); }
           .hw-tabs { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; -webkit-overflow-scrolling: touch; }
           .hw-tab { flex: 0 0 auto; }
         }
