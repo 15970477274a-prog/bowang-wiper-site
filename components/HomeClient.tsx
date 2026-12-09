@@ -926,14 +926,16 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
                 alt: "CE certificate No. M.2022.206.C79712 issued by UDEM",
               },
               {
-                name: "EN ISO 12100:2010",
-                num: "Reference standard",
-                issuer: "Product safety assessment",
-                // No scan is published for this one. The only other file on disk is
-                // a rubber test report, which is a different document — putting it
-                // under this caption would misrepresent what it is.
-                img: null,
-                alt: null,
+                // The scan on disk is the rubber compound's physical-property test
+                // report (Q/TD-2016, tested 2023-06-23), NOT the ISO 12100 safety
+                // assessment. The caption names the document that is actually shown;
+                // lending it the ISO 12100 label would mislabel a real certificate,
+                // and buyers do verify these numbers.
+                name: hs.certReportName,
+                num: "Q/TD-2016",
+                issuer: hs.certReportIssuer,
+                img: "/media/report-physical-properties.webp",
+                alt: hs.certReportAlt,
               },
             ].map((c) => (
               <div className="hw-cert-item" key={c.num}>
@@ -950,9 +952,9 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
                     />
                   </span>
                 ) : (
-                  /* No scan is published for this entry. An empty frame reads as a
-                     broken image, and the only other file on disk is a rubber test
-                     report — a different document — so the slot states the fact. */
+                  /* Guard: if a future entry has no scan, say so rather than render an
+                     empty frame that reads as a broken image. All three entries
+                     currently carry an image. */
                   <span className="hw-cert-shot hw-cert-shot-empty">
                     <span className="hw-cert-empty-text">{hs.certNoScan}</span>
                   </span>
