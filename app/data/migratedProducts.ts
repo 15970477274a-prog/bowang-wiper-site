@@ -930,9 +930,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgoLe2vQYoxuKW4wMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgoLe2vQYoxNDrjAcwuBc4uBc.jpg",
 
-    gallery: ["/products/ABUIABACGAAgoLe2vQYoxN2tpAYwuBc4uBc.jpg", "/products/ABUIABACGAAgoLe2vQYoh9eHWDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgoLe2vQYo9_bU9gEwuBc4uBc.jpg", "/products/ABUIABACGAAgoLe2vQYoxNDrjAcwuBc4uBc.jpg", "/products/ABUIABACGAAgoLe2vQYolMb08wQwuBc4uBc.jpg", "/products/ABUIABACGAAgoLe2vQYo1Mul7AcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgoLe2vQYoxN2tpAYwuBc4uBc.jpg", "/products/ABUIABACGAAgoLe2vQYoh9eHWDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgoLe2vQYo9_bU9gEwuBc4uBc.jpg", "/products/ABUIABACGAAgoLe2vQYoxuKW4wMwuBc4uBc.jpg", "/products/ABUIABACGAAgoLe2vQYolMb08wQwuBc4uBc.jpg", "/products/ABUIABACGAAgoLe2vQYo1Mul7AcwuBc4uBc.jpg"],
 
     technicalDetails: {"Product Model":"BW-866","Category":"Multifunction","Size":"14-28\"","Color":"Black","Fitment":"Car Windshield Wiper - Ningbo Zhenhai Bowang Auto Parts Co., Ltd","OEM Service":"Custom Logo / Custom Packaging Available"},
 
