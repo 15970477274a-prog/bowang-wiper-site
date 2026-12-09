@@ -72,12 +72,20 @@ const nextConfig = {
       { source: "/:path*.(pdf|woff|woff2)", headers: [
         { key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" },
       ] },
-      // llms.txt changes a few times a year, but browsers should still see an
-      // edit immediately: keep max-age at 0 and let the CDN hold it for a day.
-      // Without s-maxage every AI crawler fetch went to the origin (2.7s cold),
-      // which is what made the Lighthouse llms-txt audit time out.
+      // llms.txt and llms-full.txt are plain static files - nothing renders them
+      // per request - so the only thing between a crawler and the bytes is the
+      // CDN cache. Lighthouse's "agentic browsing > llms.txt" audit fetches with
+      // a hard 2s budget (core/gather/gatherers/agentic/llms-txt.js) and
+      // disableCache: true, so a cache MISS turns into an origin round trip that
+      // blows the budget. With s-maxage=86400 every PoP went cold once a day,
+      // which is why the audit passed and failed at random on identical content.
+      // 30 days + stale-while-revalidate keeps every PoP warm; a browser still
+      // revalidates after an hour, so an edit shows up without a purge.
       { source: "/llms.txt", headers: [
-        { key: "Cache-Control", value: "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800" },
+        { key: "Cache-Control", value: "public, max-age=3600, s-maxage=2592000, stale-while-revalidate=2592000" },
+      ] },
+      { source: "/llms-full.txt", headers: [
+        { key: "Cache-Control", value: "public, max-age=3600, s-maxage=2592000, stale-while-revalidate=2592000" },
       ] },
     ];
   },
