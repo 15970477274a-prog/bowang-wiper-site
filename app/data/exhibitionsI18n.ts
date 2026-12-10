@@ -45,7 +45,7 @@ export interface ExhibitionsCopy {
 
 export const exhibitionsI18n: Record<ExhibitionsLang, ExhibitionsCopy> = {
   en: {
-    heroTitle: "Meet Lelion: Industry Trade Shows, Factory Visits and Direct Buyer Meetings",
+    heroTitle: "Trade Shows, Factory Visits and Direct Buyer Meetings",
     heroSub: "Lelion Autoparts regularly attends automotive aftermarket trade shows and welcomes buyers who want to see the factory, inspect samples and review quality evidence in person. Whether you meet our team at an event, visit our Ningbo plant or join a live video walkthrough, the conversation starts with your product list, your market and your order requirements. Tell us what you need and we will arrange the right format.",
     heroBtn1: "Explore meeting options",
     heroBtn2: "Request a meeting",
@@ -99,7 +99,7 @@ export const exhibitionsI18n: Record<ExhibitionsLang, ExhibitionsCopy> = {
   },
 
   es: {
-    heroTitle: "Conozca a Lelion: ferias del sector, visitas a la fábrica y reuniones directas con compradores",
+    heroTitle: "Ferias del sector, visitas a fábrica y reuniones con compradores",
     heroSub: "Lelion Autoparts asiste con regularidad a ferias del sector de posventa automotriz y recibe con gusto a compradores que desean ver la fábrica, inspeccionar muestras y revisar pruebas de calidad en persona. Ya sea que nos encuentre en un evento, visite nuestra planta en Ningbo o participe en una visita guiada por videollamada en directo, la conversación comienza con su lista de productos, su mercado y sus requisitos de pedido. Díganos qué necesita y le organizaremos el formato adecuado.",
     heroBtn1: "Explorar opciones de reunión",
     heroBtn2: "Solicitar una reunión",
@@ -153,7 +153,7 @@ export const exhibitionsI18n: Record<ExhibitionsLang, ExhibitionsCopy> = {
   },
 
   ru: {
-    heroTitle: "Знакомьтесь с LELION: отраслевые выставки, визиты на завод и прямые встречи с покупателями",
+    heroTitle: "Выставки, визиты на завод и встречи с покупателями",
     heroSub: "Lelion Autoparts регулярно участвует в выставках автомобильного послепродажного рынка и приглашает покупателей, которые хотят увидеть завод, осмотреть образцы и изучить доказательства качества лично. Встретьтесь ли вы с нашей командой на мероприятии, приедете на завод в Нинбо или присоединитесь к онлайн-экскурсии, разговор начинается с вашего перечня продуктов, рынка и требований к заказу. Расскажите, что вам нужно, и мы подберём подходящий формат.",
     heroBtn1: "Узнать о форматах встреч",
     heroBtn2: "Запросить встречу",
@@ -207,7 +207,7 @@ export const exhibitionsI18n: Record<ExhibitionsLang, ExhibitionsCopy> = {
   },
 
   fr: {
-    heroTitle: "Découvrez Lelion : salons professionnels, visites d'usine et rencontres directes avec les acheteurs",
+    heroTitle: "Salons professionnels, visites d'usine et rencontres acheteurs",
     heroSub: "Lelion Autoparts participe régulièrement à des salons de l'après-vente automobile et accueille les acheteurs qui souhaitent voir l'usine, examiner des échantillons et consulter des preuves qualité en personne. Que vous rencontriez notre équipe lors d'un événement, que vous visitiez notre site de Ningbo ou que vous suiviez une visite guidée en direct par vidéo, la conversation commence par votre liste de produits, votre marché et vos exigences de commande. Dites-nous ce dont vous avez besoin et nous organiserons le format adapté.",
     heroBtn1: "Découvrir les options de rencontre",
     heroBtn2: "Demander un rendez-vous",
@@ -261,7 +261,7 @@ export const exhibitionsI18n: Record<ExhibitionsLang, ExhibitionsCopy> = {
   },
 
   de: {
-    heroTitle: "Lelion kennenlernen: Fachmessen, Werksbesuche und direkte Käufergespräche",
+    heroTitle: "Fachmessen, Werksbesuche und direkte Käufergespräche",
     heroSub: "Lelion Autoparts nimmt regelmäßig an Fachmessen des Kfz-Ersatzteilmarktes teil und heißt Käufer willkommen, die unsere Fabrik sehen, Muster prüfen und Qualitätsnachweise persönlich besprechen möchten. Ob Sie unser Team auf einer Veranstaltung treffen, unser Werk in Ningbo besuchen oder an einer Live-Videobesichtigung teilnehmen – das Gespräch beginnt mit Ihrer Produktliste, Ihrem Markt und Ihren Bestellanforderungen. Sagen Sie uns, was Sie brauchen, und wir organisieren das passende Format.",
     heroBtn1: "Gesprächsformate entdecken",
     heroBtn2: "Gespräch anfragen",

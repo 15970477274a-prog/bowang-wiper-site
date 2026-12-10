@@ -186,7 +186,7 @@ export const en: TranslationDict = {
     blogCtaSub: "Browse our complete wiper blade catalog or contact our export team for bulk pricing.",
     wiperBladesWord: "Wiper Blades",
     aboutPageTitle: "About Lelion Autoparts | OEM/ODM Wiper Blade Manufacturer",
-    aboutPageDesc: "ISO 9001 certified wiper blade manufacturer. Two factories totaling 20,000+ sqm plus an 8,000 sqm warehouse near Ningbo port, exporting to 60+ countries since 2007.",
+    aboutPageDesc: "ISO 9001 certified wiper blade manufacturer. Two factories of 20,000+ sqm and an 8,000 sqm warehouse near Ningbo port, exporting to 60+ countries since 2007.",
     wholesaleStatus: "Wholesale Status:",
     wholesaleStatusValue: "Factory Direct · In Stock · Ready to Ship",
     perOrder: " per order",

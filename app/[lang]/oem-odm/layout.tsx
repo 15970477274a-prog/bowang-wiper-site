@@ -9,22 +9,22 @@ const meta: Record<string, { title: string; description: string }> = {
   en: {
     title: "OEM & ODM Wiper Blades — Custom Manufacturing | LELION",
     description:
-      "OEM and ODM windshield wiper blades by LELION: minimum order from 500 pcs, sampling 7–15 days, 7 working days for in-stock items and 15–35 working days for custom production.",
+      "OEM and ODM wiper blades from LELION: MOQ 500 pcs, sampling 7–15 days, 7 working days from stock, 15–35 working days for custom production.",
   },
   es: {
     title: "Escobillas OEM y ODM — Fabricación personalizada | LELION",
     description:
-      "Escobillas limpiaparabrisas OEM y ODM de LELION: pedido mínimo desde 500 unidades, muestreo 7–15 días, 7 días laborables en stock y 15–35 días laborables para producción personalizada.",
+      "Escobillas OEM y ODM de LELION: pedido mínimo 500 unidades, muestreo 7–15 días, 7 días laborables en stock y 15–35 días para producción a medida.",
   },
   ru: {
-    title: "Щётки стеклоочистителя OEM и ODM — изготовление на заказ | LELION",
+    title: "Щётки OEM и ODM — изготовление на заказ | LELION",
     description:
-      "Щётки стеклоочистителя OEM и ODM от LELION: минимальный заказ от 500 шт., изготовление образцов 7–15 дней, 7 рабочих дней со склада и 15–35 рабочих дней под заказ.",
+      "Щётки OEM и ODM от LELION: заказ от 500 шт., образцы 7–15 дней, 7 рабочих дней со склада и 15–35 рабочих дней под заказ.",
   },
   fr: {
     title: "Balais OEM et ODM — fabrication sur mesure | LELION",
     description:
-      "Balais d'essuie-glace OEM et ODM par LELION : commande minimale à partir de 500 pièces, échantillonnage 7–15 jours, 7 jours ouvrés en stock et 15–35 jours ouvrés sur mesure.",
+      "Balais OEM et ODM par LELION : commande dès 500 pièces, échantillons 7–15 jours, 7 jours ouvrés en stock et 15–35 jours ouvrés sur mesure.",
   },
   de: {
     title: "OEM- und ODM-Wischerblätter — Sonderanfertigung | LELION",

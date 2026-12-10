@@ -186,7 +186,7 @@ export const de: TranslationDict = {
     blogCtaSub: "Durchsuchen Sie unseren vollständigen Wischerblatt-Katalog oder kontaktieren Sie unser Exportteam für Großhandelspreise.",
     wiperBladesWord: "Wischerblätter",
     aboutPageTitle: "Über Lelion Autoparts | OEM/ODM-Wischerblatt-Hersteller",
-    aboutPageDesc: "ISO 9001 zertifizierter Wischerblatt-Hersteller. Zwei Werke mit insgesamt über 20.000 m² plus ein 8.000 m² Lager nahe dem Hafen Ningbo, Export in über 60 Länder seit 2007.",
+    aboutPageDesc: "ISO 9001 zertifizierter Wischerblatt-Hersteller. Zwei Werke mit 20.000+ m² und ein 8.000 m² Lager am Hafen Ningbo, Export in 60+ Länder seit 2007.",
     wholesaleStatus: "Großhandelsstatus:",
     wholesaleStatusValue: "Direkt ab Werk · Auf Lager · Versandbereit",
     perOrder: " pro Bestellung",

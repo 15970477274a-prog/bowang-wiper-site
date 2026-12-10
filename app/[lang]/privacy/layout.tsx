@@ -9,10 +9,10 @@ type Props = { params: Promise<{ lang: string }> };
 // descriptions and Google reported them as duplicates.
 const DESCRIPTIONS: Record<string, string> = {
   "en": "How Lelion Autoparts collects, uses and protects the company and order data you submit through an inquiry, quotation request or sample order.",
-  "es": "Cómo Lelion Autoparts recopila, utiliza y protege los datos de empresa y de pedido que usted envía en una consulta, solicitud de cotización o pedido de muestras.",
+  "es": "Cómo Lelion Autoparts recopila, usa y protege los datos de empresa y pedido que envía en una consulta, cotización o pedido de muestras.",
   "ru": "Как Lelion Autoparts собирает, использует и защищает данные компании и заказа, которые вы отправляете в запросе, заявке на расчёт или заказе образцов.",
-  "fr": "Comment Lelion Autoparts collecte, utilise et protège les données d'entreprise et de commande que vous transmettez lors d'une demande, d'un devis ou d'une commande d'échantillons.",
-  "de": "Wie Lelion Autoparts die Firmen- und Bestelldaten erhebt, nutzt und schützt, die Sie bei einer Anfrage, einem Angebotswunsch oder einer Musterbestellung übermitteln.",
+  "fr": "Comment Lelion Autoparts collecte, utilise et protège les données d'entreprise et de commande transmises lors d'une demande, d'un devis ou d'un échantillon.",
+  "de": "Wie Lelion Autoparts Firmen- und Bestelldaten erhebt, nutzt und schützt, die Sie bei Anfrage, Angebotswunsch oder Musterbestellung übermitteln.",
   "zh": "Lelion Autoparts 如何收集、使用与保护您在询盘、报价申请或样品订单中提交的企业信息与订单数据，以及您可以如何查询、更正或删除这些信息。",
 };
 

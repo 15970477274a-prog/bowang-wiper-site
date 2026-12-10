@@ -14,9 +14,9 @@ const titles: Record<string, string> = {
 
 const descriptions: Record<string, string> = {
   en: "Verified lab test data for Lelion wiper rubber refill: 500,000 cycles, 18.9 MPa tensile strength, 482.5% elongation, and ozone resistance.",
-  es: "Datos de laboratorio verificados del caucho de escobillas Lelion: 500.000 ciclos, 18,9 MPa de resistencia a la tracción, 482,5% de alargamiento y resistencia al ozono.",
+  es: "Datos de laboratorio del caucho Lelion: 500.000 ciclos, 18,9 MPa de resistencia a la tracción, 482,5% de alargamiento y resistencia al ozono.",
   ru: "Проверенные лабораторные данные резины стеклоочистителей Lelion: 500 000 циклов, 18,9 МПа прочность на разрыв, 482,5% удлинение и озоностойкость.",
-  fr: "Données de laboratoire vérifiées du caoutchouc des balais Lelion : 500 000 cycles, 18,9 MPa de résistance à la traction, 482,5% d'allongement et résistance à l'ozone.",
+  fr: "Données de laboratoire du caoutchouc Lelion : 500 000 cycles, 18,9 MPa de résistance à la traction, 482,5 % d'allongement et résistance à l'ozone.",
   de: "Verifizierte Labordaten des Lelion-Wischergummis: 500.000 Zyklen, 18,9 MPa Zugfestigkeit, 482,5% Dehnung und Ozonbeständigkeit.",
   zh: "Lelion 雨刮胶条经第三方实验室验证：500,000 次刮刷循环、18.9 MPa 拉伸强度、482.5% 断裂伸长率，并通过臭氧老化与低温屈挠测试，原始报告可索取。",
 };

@@ -59,7 +59,7 @@ export default function AboutPage() {
 
     en: {
 
-      bannerTitle: "Excellence in Manufacturing",
+      bannerTitle: "About LELION: Wiper Blade Manufacturer Since 2007",
 
       bannerSub: "Leading the global wiper blade industry through continuous innovation and strict quality control standards.",
 
@@ -103,7 +103,7 @@ export default function AboutPage() {
 
     zh: {
 
-      bannerTitle: "卓越制造",
+      bannerTitle: "关于 LELION：自 2007 年的雨刮片制造商",
 
       bannerSub: "通过持续创新和严格的质量控制标准引领全球雨刮片行业。",
 
@@ -147,7 +147,7 @@ export default function AboutPage() {
 
     es: {
 
-      bannerTitle: "Excelencia en Fabricación",
+      bannerTitle: "Sobre LELION: fabricante de escobillas desde 2007",
 
       bannerSub: "Liderando la industria global de escobillas limpiaparabrisas a través de la innovación continua y estándares estrictos de calidad.",
 
@@ -191,7 +191,7 @@ export default function AboutPage() {
 
     ru: {
 
-      bannerTitle: "Превосходство в Производстве",
+      bannerTitle: "О LELION: производитель щёток с 2007 года",
 
       bannerSub: "Лидерство в мировой индустрии щеток стеклоочистителя благодаря непрерывным инновациям и строгим стандартам качества.",
 
@@ -235,7 +235,7 @@ export default function AboutPage() {
 
     fr: {
 
-      bannerTitle: "Excellence en Fabrication",
+      bannerTitle: "À propos de LELION : fabricant de balais depuis 2007",
 
       bannerSub: "À la pointe de l'industrie mondiale des balais d'essuie-glace grâce à l'innovation continue et aux normes de qualité strictes.",
 
@@ -279,7 +279,7 @@ export default function AboutPage() {
 
     de: {
 
-      bannerTitle: "Exzellenz in der Fertigung",
+      bannerTitle: "Über LELION: Wischerblatt-Hersteller seit 2007",
 
       bannerSub: "Führend in der globalen Wischerblattindustrie durch kontinuierliche Innovation und strenge Qualitätsstandards.",
 

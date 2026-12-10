@@ -40,7 +40,7 @@ export interface CertificationsCopy {
 
 export const certificationsI18n: Record<CertificationsLang, CertificationsCopy> = {
   en: {
-    heroTitle: "Lelion Certifications: ISO 9001:2015 No. 134956 and CE No. M.2022.206.C79712",
+    heroTitle: "Certifications: ISO 9001:2015 No. 134956 and CE No. M.2022.206.C79712",
     heroSub: "Ningbo Zhenhai Bowang Autoparts Co., Ltd. is an ISO 9001:2015 certified wiper blade manufacturer (certificate No. 134956, issued by NQA), and its wiper blades carry CE certification No. M.2022.206.C79712 issued by UDEM. Both certificate numbers are published below so procurement and QA teams can verify them before placing an order.",
     heroBtn1: "View the certificate table",
     heroBtn2: "Request certificate copies",
@@ -87,7 +87,7 @@ export const certificationsI18n: Record<CertificationsLang, CertificationsCopy> 
   },
 
   es: {
-    heroTitle: "Certificaciones de Lelion: ISO 9001:2015 No. 134956 y CE No. M.2022.206.C79712",
+    heroTitle: "Certificaciones: ISO 9001:2015 No. 134956 y CE No. M.2022.206.C79712",
     heroSub: "Ningbo Zhenhai Bowang Autoparts Co., Ltd. es un fabricante de limpiaparabrisas certificado según ISO 9001:2015 (certificado No. 134956, emitido por NQA), y sus limpiaparabrisas cuentan con la certificación CE No. M.2022.206.C79712 emitida por UDEM. Ambos números se publican a continuación para que los equipos de compras y de garantía de calidad puedan verificarlos antes de realizar un pedido.",
     heroBtn1: "Ver la tabla de certificados",
     heroBtn2: "Solicitar copias de los certificados",
@@ -134,7 +134,7 @@ export const certificationsI18n: Record<CertificationsLang, CertificationsCopy> 
   },
 
   ru: {
-    heroTitle: "Сертификаты LELION: ISO 9001:2015 No. 134956 и CE No. M.2022.206.C79712",
+    heroTitle: "Сертификаты: ISO 9001:2015 No. 134956 и CE No. M.2022.206.C79712",
     heroSub: "Компания Ningbo Zhenhai Bowang Autoparts Co., Ltd. — производитель щёток стеклоочистителей с сертификатом ISO 9001:2015 (No. 134956, выдан NQA), а её щётки имеют сертификат CE No. M.2022.206.C79712, выданный UDEM. Оба номера опубликованы ниже, чтобы отделы закупок и контроля качества могли проверить их перед размещением заказа.",
     heroBtn1: "Открыть таблицу сертификатов",
     heroBtn2: "Запросить копии сертификатов",
@@ -181,7 +181,7 @@ export const certificationsI18n: Record<CertificationsLang, CertificationsCopy> 
   },
 
   fr: {
-    heroTitle: "Certifications Lelion : ISO 9001:2015 No. 134956 et CE No. M.2022.206.C79712",
+    heroTitle: "Certifications : ISO 9001:2015 No. 134956 et CE No. M.2022.206.C79712",
     heroSub: "Ningbo Zhenhai Bowang Autoparts Co., Ltd. est un fabricant d'essuie-glaces certifié ISO 9001:2015 (certificat No. 134956, délivré par NQA) et ses essuie-glaces portent la certification CE No. M.2022.206.C79712 délivrée par UDEM. Les deux numéros de certificat sont publiés ci-dessous afin que les équipes achats et qualité puissent les vérifier avant de passer commande.",
     heroBtn1: "Voir le tableau des certificats",
     heroBtn2: "Demander des copies des certificats",
@@ -228,7 +228,7 @@ export const certificationsI18n: Record<CertificationsLang, CertificationsCopy> 
   },
 
   de: {
-    heroTitle: "LELION-Zertifizierungen: ISO 9001:2015 No. 134956 und CE No. M.2022.206.C79712",
+    heroTitle: "Zertifikate: ISO 9001:2015 Nr. 134956 und CE Nr. M.2022.206.C79712",
     heroSub: "Die Ningbo Zhenhai Bowang Autoparts Co., Ltd. ist ein nach ISO 9001:2015 zertifizierter Wischblatt-Hersteller (Zertifikat No. 134956, ausgestellt von NQA), und ihre Wischblätter tragen die von UDEM ausgestellte CE-Zertifizierung No. M.2022.206.C79712. Beide Zertifikatsnummern sind unten veröffentlicht, damit Einkaufs- und QA-Teams sie vor einer Bestellung prüfen können.",
     heroBtn1: "Zertifikatstabelle ansehen",
     heroBtn2: "Zertifikatskopien anfordern",

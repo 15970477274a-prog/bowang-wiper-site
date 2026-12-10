@@ -278,7 +278,7 @@ const oem: Record<string, Copy> = {
 
   es: {
 
-    h1: "Escobillas limpiaparabrisas OEM y ODM — Fabricación personalizada por LELION",
+    h1: "Fabricación de Escobillas OEM y ODM para Marcas Propias",
 
     sub: "Escobillas limpiaparabrisas de marca blanca y desarrollo personalizado, fabricadas en Ningbo, China.",
 

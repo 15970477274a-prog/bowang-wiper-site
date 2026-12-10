@@ -45,7 +45,7 @@ export interface QualityCopy {
 
 export const qualityI18n: Record<QualityLang, QualityCopy> = {
   en: {
-    heroTitle: "Lelion Quality Control: 1,500,000 Wipe-Cycle Testing and Traceable Batch Inspection",
+    heroTitle: "Wiper Quality Control: 1.5M Wipe-Cycle Test and Batch Traceability",
     heroSub: "Every Lelion wiper blade is backed by a documented quality process. Our laboratory tests blades to 1,500,000 wipe cycles (1.5M) and additionally runs salt spray, ozone and low-temperature flexibility tests. The manufacturing system holds ISO 9001:2015 certificate No. 134956 (NQA), and buyers can inspect goods by live video before shipment.",
     heroBtn1: "View the test table",
     heroBtn2: "Request inspection evidence",
@@ -97,7 +97,7 @@ export const qualityI18n: Record<QualityLang, QualityCopy> = {
   },
 
   es: {
-    heroTitle: "Control de calidad de Lelion: ensayos de 1.500.000 ciclos de limpieza e inspección trazable por lote",
+    heroTitle: "Control de calidad: 1.500.000 ciclos e inspección trazable por lote",
     heroSub: "Cada limpiaparabrisas Lelion respalda un proceso de calidad documentado. Nuestro laboratorio somete las hojas a 1.500.000 ciclos de limpieza (1.5M) y realiza además ensayos de niebla salina, ozono y flexibilidad a baja temperatura. El sistema de fabricación cuenta con el certificado ISO 9001:2015 No. 134956 emitido por NQA, y los compradores pueden inspeccionar la mercancía por vídeo en directo antes del envío.",
     heroBtn1: "Ver la tabla de ensayos",
     heroBtn2: "Solicitar pruebas de inspección",
@@ -149,7 +149,7 @@ export const qualityI18n: Record<QualityLang, QualityCopy> = {
   },
 
   ru: {
-    heroTitle: "Контроль качества LELION: испытания на 1 500 000 циклов очистки и прослеживаемость партий",
+    heroTitle: "Контроль качества: 1 500 000 циклов и прослеживаемость партий",
     heroSub: "Каждая щётка LELION производится по документированному процессу контроля качества. Наша лаборатория испытывает щётки на 1 500 000 циклов очистки (1.5M) и дополнительно проводит испытания на соляной туман, озон и гибкость при низких температурах. Производственная система работает по ISO 9001:2015, сертификат No. 134956 выдан NQA; покупатели могут осмотреть товар в прямом видеоэфире перед отгрузкой.",
     heroBtn1: "Смотреть таблицу испытаний",
     heroBtn2: "Запросить доказательства проверки",
@@ -201,7 +201,7 @@ export const qualityI18n: Record<QualityLang, QualityCopy> = {
   },
 
   fr: {
-    heroTitle: "Contrôle qualité Lelion : essais de 1 500 000 cycles d'essuyage et inspection des lots traçable",
+    heroTitle: "Contrôle qualité : 1 500 000 cycles et traçabilité des lots",
     heroSub: "Chaque essuie-glace Lelion s'appuie sur un processus qualité documenté. Notre laboratoire soumet les lames à 1 500 000 cycles d'essuyage (1.5M) et réalise en plus des essais au brouillard salin, à l'ozone et de souplesse à basse température. Le système de fabrication est certifié ISO 9001:2015, certificat No. 134956 délivré par NQA, et les acheteurs peuvent inspecter les marchandises par vidéo en direct avant expédition.",
     heroBtn1: "Voir le tableau des essais",
     heroBtn2: "Demander les preuves d'inspection",
@@ -253,7 +253,7 @@ export const qualityI18n: Record<QualityLang, QualityCopy> = {
   },
 
   de: {
-    heroTitle: "LELION Qualitätskontrolle: 1.500.000 Wischzyklen-Prüfung und rückverfolgbare Chargeninspektion",
+    heroTitle: "Qualitätskontrolle: 1.500.000 Wischzyklen und Chargen-Rückverfolgung",
     heroSub: "Jedes LELION-Wischblatt stützt sich auf einen dokumentierten Qualitätsprozess. Unser Labor prüft die Blätter auf 1.500.000 Wischzyklen (1.5M) und führt zusätzlich Salznebel-, Ozon- und Tieftemperatur-Flexibilitätstests durch. Das Fertigungssystem ist nach ISO 9001:2015 zertifiziert, Zertifikat No. 134956 ausgestellt von NQA; Käufer können die Ware vor dem Versand per Live-Video prüfen.",
     heroBtn1: "Prüftabelle ansehen",
     heroBtn2: "Prüfnachweise anfordern",
