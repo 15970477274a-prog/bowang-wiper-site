@@ -171,6 +171,91 @@ export function buildTitle(name: string, options: TitleOptions = {}): string {
 }
 
 /**
+ * Title builder for EDITORIAL pages (blog articles).
+ *
+ * `buildTitle()` is tuned for the imported catalogue: product names share long
+ * generic prefixes ("Wholesale Car External Accessories Front Windshield
+ * Wiper Blade for BMW 5 SERIES 2004-2009") and the differentiating vehicle and
+ * year sit at the END, so `condenseText()` deliberately drops leading words.
+ *
+ * Editorial titles are the opposite: the head carries the topic keyword
+ * ("China's Wiper Blade Industry in 2026: ...", "Wiper Blade Quality Testing:
+ * ..."). Reusing `condenseText()` there published headless fragments — 58 of 72
+ * blog titles were affected, e.g. "in 2026: Stricter Rules, Cleaner Rubber,
+ * Smarter Wipers" and "Testing: Complete Inspection Guide Before Bulk Orders".
+ *
+ * This helper therefore cuts the TAIL only:
+ *   1. the plain title, if it fits;
+ *   2. the branded title, if it fits;
+ *   3. otherwise the deepest clause boundary (dash, colon, comma, bracket) at
+ *      or after 45% of the budget, so the head survives;
+ *   4. if there is no boundary, the last space — a word is never cut in half;
+ *   5. trailing function words left dangling by the cut are stripped.
+ *
+ * The brand suffix is dropped rather than truncated, because a head cut short
+ * by the brand reservation produced fragments like
+ * "Universelle vs Flachbalken- vs | Lelion Autoparts".
+ */
+const ARTICLE_BOUNDARY = [
+  " — ", " – ", " | ", ": ", "：", "；", "; ", ", ", "，", "、", " (", " - ",
+];
+
+/** Function words that must not be left dangling at the end of a cut title. */
+const ARTICLE_DANGLING =
+  /\s+(?:per|the|and|of|a|to|in|with|for|from|by|or|as|on|at|is|are|its|this|that|an|y|e|de|del|la|el|los|las|con|para|por|en|un|una|und|der|die|das|des|dem|den|mit|für|von|im|zur|zum|et|le|les|du|pour|avec|sur|dans|au|aux|и|в|на|с|для|по|из|от|до|как|что|или)$/i;
+
+function cleanArticleTail(text: string): string {
+  let value = trimEdges(text);
+  let previous = "";
+  while (previous !== value) {
+    previous = value;
+    value = trimEdges(value.replace(ARTICLE_DANGLING, ""));
+  }
+  return value;
+}
+
+/** Keep the head of `text`, cutting at the deepest clause boundary within `max`. */
+function clampArticleHead(text: string, max: number = TITLE_MAX): string {
+  const value = squash(text);
+  if (value.length <= max) return value;
+
+  const floor = Math.floor(max * 0.45);
+  const bounds: number[] = [];
+  for (const token of ARTICLE_BOUNDARY) {
+    const index = value.lastIndexOf(token, max);
+    if (index >= floor) bounds.push(index);
+  }
+  if (bounds.length) {
+    const cut = Math.max(...bounds);
+    return cleanArticleTail(value.slice(0, cut));
+  }
+
+  const piece = value.slice(0, max);
+  const space = piece.lastIndexOf(" ");
+  return cleanArticleTail(space > 0 ? piece.slice(0, space) : piece);
+}
+
+/**
+ * Build a <title> for an editorial page, preserving the leading keywords.
+ * Never exceeds `max` and never ends in a partial word.
+ */
+export function buildArticleTitle(
+  name: string,
+  options: TitleOptions = {}
+): string {
+  const max = options.max ?? TITLE_MAX;
+  const brand = options.brand === undefined ? BRAND_NAME : options.brand;
+  const value = squash(name);
+
+  if (value.length <= max) return value;
+  if (brand) {
+    const branded = value + " | " + brand;
+    if (branded.length <= max) return branded;
+  }
+  return clampArticleHead(value, max);
+}
+
+/**
  * Build a page meta description that is unique per page.
  *
  * If the source description is shorter than {@link SHORT_DESC} characters the

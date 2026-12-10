@@ -1,5 +1,5 @@
 import { alternatesWithHreflang } from "../../../../lib/hreflang";
-import { buildDescription, buildTitle } from "../../../../lib/seo";
+import { buildArticleTitle, buildDescription } from "../../../../lib/seo";
 import type { Metadata } from "next";
 import { blogPosts } from "../../../data/blog";
 import { getBlogTranslation } from "../../../data/blogTranslations";
@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const trans = getBlogTranslation(id, lang);
   const postTitle = trans?.title || post.title;
   const excerpt = trans?.excerpt || post.excerpt;
-  const title = buildTitle(postTitle);
+  const title = buildArticleTitle(postTitle);
   const description = buildDescription(excerpt, postTitle);
   const canonicalPath = "/" + lang + "/blog/" + post.id;
 
