@@ -761,6 +761,17 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   .mobile-menu-overlay.open { display: flex; }
 }
 
+/* Tablet band: 769-1049px has room for the brand but not for the eight nav
+   items (~681px) plus the brand (270px) plus the shell padding. Rather than
+   wrap the links onto a second line -- which stretched the bar to 98-108px,
+   taller than the phone layout -- hand navigation to the hamburger overlay.
+   From 1050px up the full row fits on one line again. */
+@media (min-width: 769px) and (max-width: 1049px) {
+  .nav { display: none; }
+  .hamburger { display: block; flex: 0 0 auto; }
+  .header-inner { flex-direction: row; gap: 10px; padding: 10px 14px; }
+}
+
 /* Narrow phones: shrink the wordmark and the logo so brand + hamburger still fit
    on one row down to 320px without the title wrapping to a second line. */
 @media (max-width: 420px) {
@@ -1197,11 +1208,12 @@ html[lang^="zh"] { --h1-hero: 56px; }
 .hdr-search-mobile { width: 100%; height: 44px; margin: 0 0 8px; }
 .hdr-search-mobile .hdr-search-input { width: 100%; font-size: 15px; }
 @media (max-width: 1179px) {
-  /* Below this width the row genuinely cannot fit on one line (brand + links +
-     quote button already need ~980px), so wrapping is allowed again — but the
-     line is right-aligned so it reads as a deliberate second row rather than a
-     stray item. Desktop widths keep the nowrap rule above. */
-  .nav { flex-wrap: wrap; justify-content: flex-end; row-gap: 10px; }
+  /* The eight nav items need ~681px of run and the brand takes 270px, so the
+     row stops fitting below ~993px. From 1049px down to 769px the row is
+     replaced by the hamburger (see the band rule further down) rather than
+     letting the links wrap onto a second line, which inflated the header to
+     98-108px -- taller than the phone layout. */
+  .nav { flex-wrap: nowrap; justify-content: flex-end; row-gap: 10px; }
   /* The search field is the first thing to go: the mobile overlay keeps a
      full-width copy, and the links must not be squeezed to make room for it. */
   .nav .hdr-search { display: none; }
