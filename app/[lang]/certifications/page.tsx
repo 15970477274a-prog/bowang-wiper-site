@@ -2,7 +2,9 @@
 
 import { useParams } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 import { certificationsI18n, CertificationsLang } from "../../data/certificationsI18n";
+import { certificateScans, certificateScansSection } from "../../data/certificateScans";
 
 /**
  * /[lang]/certifications — Verified certifications evidence page.
@@ -25,6 +27,7 @@ export default function CertificationsPage() {
   const lang: CertificationsLang = languages.includes(urlLang) ? urlLang : "en";
   const c = certificationsI18n[lang];
   const labels = c.navLabels;
+  const scansCopy = certificateScansSection[lang];
   const pageUrl = "https://www.lelionautopart.com/" + lang + "/certifications";
 
   const organizationSchema = {
@@ -139,6 +142,50 @@ export default function CertificationsPage() {
         <p style={{ fontSize: "13px", color: "#64748b", marginTop: "18px", lineHeight: 1.6 }}>
           {c.certNote}
         </p>
+      </section>
+
+      {/* Certificate scans — the documents behind the numbers above */}
+      <section style={{ padding: "80px 20px", backgroundColor: "#ffffff", borderTop: "1px solid #e2e8f0" }}>
+        <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
+          <h2 style={{ fontSize: "32px", fontWeight: 800, marginBottom: "16px", color: "#0f172a" }}>{scansCopy.title}</h2>
+          <p style={{ fontSize: "16px", lineHeight: 1.8, color: "#475569", marginBottom: "36px", maxWidth: "850px" }}>
+            {scansCopy.intro}
+          </p>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(300px, 100%), 1fr))", gap: "28px" }}>
+            {certificateScans.map((scan) => {
+              const copy = scan.copy[lang];
+              return (
+                <figure key={scan.id} style={{ margin: 0, backgroundColor: "#f8fafc", border: "1px solid #e2e8f0", borderRadius: "12px", overflow: "hidden" }}>
+                  <a href={scan.image} target="_blank" rel="noopener" style={{ display: "block", position: "relative", aspectRatio: String(scan.width) + " / " + String(scan.height), backgroundColor: "#e2e8f0" }}>
+                    <Image src={scan.image} alt={copy.alt} fill sizes="(max-width: 700px) 100vw, 340px" style={{ objectFit: "contain" }} />
+                  </a>
+                  <figcaption style={{ padding: "20px 20px 22px" }}>
+                    <h3 style={{ margin: "0 0 10px", fontSize: "18px", lineHeight: 1.4, color: "#0f172a" }}>{copy.name}</h3>
+                    <dl style={{ margin: "0 0 12px", fontSize: "13px", lineHeight: 1.6, color: "#475569" }}>
+                      <div style={{ display: "flex", gap: "6px" }}>
+                        <dt style={{ fontWeight: 700, flex: "0 0 auto" }}>{scansCopy.numberLabel}:</dt>
+                        <dd style={{ margin: 0, color: "#0284c7", fontWeight: 700, wordBreak: "break-all" }}>{scan.number}</dd>
+                      </div>
+                      <div style={{ display: "flex", gap: "6px" }}>
+                        <dt style={{ fontWeight: 700, flex: "0 0 auto" }}>{scansCopy.issuerLabel}:</dt>
+                        <dd style={{ margin: 0 }}>{copy.issuer}</dd>
+                      </div>
+                      <div style={{ display: "flex", gap: "6px" }}>
+                        <dt style={{ fontWeight: 700, flex: "0 0 auto" }}>{scansCopy.validityLabel}:</dt>
+                        <dd style={{ margin: 0 }}>{copy.validity}</dd>
+                      </div>
+                    </dl>
+                    <p style={{ margin: "0 0 14px", fontSize: "14px", lineHeight: 1.7, color: "#475569" }}>{copy.description}</p>
+                    <a href={scan.image} target="_blank" rel="noopener" style={{ fontSize: "14px", fontWeight: 700, color: "#0284c7", textDecoration: "none" }}>{scansCopy.viewLabel} →</a>
+                  </figcaption>
+                </figure>
+              );
+            })}
+          </div>
+          <p style={{ fontSize: "13px", color: "#64748b", marginTop: "24px", lineHeight: 1.6, maxWidth: "850px" }}>
+            {scansCopy.note}
+          </p>
+        </div>
       </section>
 
       {/* What the certifications mean for buyers */}
