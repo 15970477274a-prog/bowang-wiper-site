@@ -121,8 +121,8 @@ export const certificateScans: CertificateScan[] = [
   {
     id: "business-license",
     image: "/media/cert-business-license.webp",
-    width: 1152,
-    height: 864,
+    width: 1400,
+    height: 924,
     number: "91330211554512032L",
     copy: {
       en: {
@@ -130,7 +130,7 @@ export const certificateScans: CertificateScan[] = [
         issuer: "Ningbo Zhenhai District Market Supervision Administration",
         validity: "Incorporated 6 May 2010 · in force",
         description:
-          "Registered as Ningbo Zhenhai Bowang Autoparts Co., Ltd. on 6 May 2010 with registered capital of RMB 500,000. The licensed scope covers manufacture of automotive parts and accessories, moulds and plastic products, plus import and export. Wiper blade manufacturing predates the current legal entity: the business has been producing wiper blades since 2007.",
+          "Registered as Ningbo Zhenhai Bowang Autoparts Co., Ltd. on 6 May 2010 with registered capital of RMB 500,000. The licensed scope covers manufacture of automotive parts and accessories, machining of mechanical parts, mould making and the sale of plastic products, plus import and export. Wiper blade manufacturing predates the current legal entity: the business has been producing wiper blades since 2007. This copy was re-issued on 25 April 2024.",
         alt: "Business licence of Ningbo Zhenhai Bowang Autoparts Co., Ltd. (Lelion Autoparts), unified social credit code 91330211554512032L",
       },
       es: {
@@ -138,7 +138,7 @@ export const certificateScans: CertificateScan[] = [
         issuer: "Administración de Supervisión del Mercado del Distrito de Zhenhai, Ningbo",
         validity: "Constituida el 6 de mayo de 2010 · vigente",
         description:
-          "Registrada como Ningbo Zhenhai Bowang Autoparts Co., Ltd. el 6 de mayo de 2010 con un capital registrado de 500.000 RMB. El objeto social autorizado abarca la fabricación de piezas y accesorios de automoción, moldes y productos plásticos, además de importación y exportación. La fabricación de escobillas es anterior a la sociedad actual: la empresa produce escobillas desde 2007.",
+          "Registrada como Ningbo Zhenhai Bowang Autoparts Co., Ltd. el 6 de mayo de 2010 con un capital registrado de 500.000 RMB. El objeto social autorizado abarca la fabricación de piezas y accesorios de automoción, el mecanizado de piezas mecánicas, la fabricación de moldes y la venta de productos plásticos, además de importación y exportación. La fabricación de escobillas es anterior a la sociedad actual: la empresa produce escobillas desde 2007. Esta copia se expidió de nuevo el 25 de abril de 2024.",
         alt: "Licencia de actividad de Ningbo Zhenhai Bowang Autoparts Co., Ltd. (Lelion Autoparts), código de crédito social unificado 91330211554512032L",
       },
       ru: {
@@ -146,7 +146,7 @@ export const certificateScans: CertificateScan[] = [
         issuer: "Управление надзора за рынком района Чжэньхай, Нинбо",
         validity: "Зарегистрировано 6 мая 2010 г. · действует",
         description:
-          "Компания зарегистрирована как Ningbo Zhenhai Bowang Autoparts Co., Ltd. 6 мая 2010 года с уставным капиталом 500 000 юаней. Разрешённые виды деятельности охватывают производство автомобильных деталей и принадлежностей, пресс-форм и изделий из пластмасс, а также импорт и экспорт. Производство щёток стеклоочистителя началось раньше, чем существует текущее юридическое лицо: компания выпускает щётки с 2007 года.",
+          "Компания зарегистрирована как Ningbo Zhenhai Bowang Autoparts Co., Ltd. 6 мая 2010 года с уставным капиталом 500 000 юаней. Разрешённые виды деятельности охватывают производство автомобильных деталей и принадлежностей, механическую обработку деталей, изготовление пресс-форм и продажу изделий из пластмасс, а также импорт и экспорт. Производство щёток стеклоочистителя началось раньше, чем существует текущее юридическое лицо: компания выпускает щётки с 2007 года. Этот экземпляр перевыдан 25 апреля 2024 года.",
         alt: "Свидетельство о регистрации Ningbo Zhenhai Bowang Autoparts Co., Ltd. (Lelion Autoparts), единый код 91330211554512032L",
       },
       fr: {
@@ -154,7 +154,7 @@ export const certificateScans: CertificateScan[] = [
         issuer: "Administration de supervision du marché du district de Zhenhai, Ningbo",
         validity: "Constituée le 6 mai 2010 · en vigueur",
         description:
-          "Enregistrée sous le nom de Ningbo Zhenhai Bowang Autoparts Co., Ltd. le 6 mai 2010 avec un capital social de 500 000 RMB. L'objet social autorisé couvre la fabrication de pièces et accessoires automobiles, de moules et de produits plastiques, ainsi que l'import-export. La fabrication de balais d'essuie-glace est antérieure à la société actuelle : l'entreprise produit des balais depuis 2007.",
+          "Enregistrée sous le nom de Ningbo Zhenhai Bowang Autoparts Co., Ltd. le 6 mai 2010 avec un capital social de 500 000 RMB. L'objet social autorisé couvre la fabrication de pièces et accessoires automobiles, l'usinage de pièces mécaniques, la fabrication de moules et la vente de produits plastiques, ainsi que l'import-export. La fabrication de balais d'essuie-glace est antérieure à la société actuelle : l'entreprise produit des balais depuis 2007. Le présent exemplaire a été délivré à nouveau le 25 avril 2024.",
         alt: "Licence d'exploitation de Ningbo Zhenhai Bowang Autoparts Co., Ltd. (Lelion Autoparts), code de crédit social unifié 91330211554512032L",
       },
       de: {
@@ -162,7 +162,7 @@ export const certificateScans: CertificateScan[] = [
         issuer: "Marktaufsichtsbehörde des Bezirks Zhenhai, Ningbo",
         validity: "Gegründet am 6. Mai 2010 · gültig",
         description:
-          "Eingetragen als Ningbo Zhenhai Bowang Autoparts Co., Ltd. am 6. Mai 2010 mit einem Stammkapital von 500.000 RMB. Der zugelassene Geschäftsbereich umfasst die Herstellung von Kfz-Teilen und -Zubehör, Formen und Kunststoffprodukten sowie Import und Export. Die Wischerblattfertigung ist älter als die heutige Gesellschaft: Wischerblätter werden seit 2007 produziert.",
+          "Eingetragen als Ningbo Zhenhai Bowang Autoparts Co., Ltd. am 6. Mai 2010 mit einem Stammkapital von 500.000 RMB. Der zugelassene Geschäftsbereich umfasst die Herstellung von Kfz-Teilen und -Zubehör, die Bearbeitung mechanischer Teile, den Formenbau und den Verkauf von Kunststoffprodukten sowie Import und Export. Die Wischerblattfertigung ist älter als die heutige Gesellschaft: Wischerblätter werden seit 2007 produziert. Diese Ausfertigung wurde am 25. April 2024 neu ausgestellt.",
         alt: "Gewerbeerlaubnis der Ningbo Zhenhai Bowang Autoparts Co., Ltd. (Lelion Autoparts), einheitlicher Sozialkreditcode 91330211554512032L",
       },
       zh: {
@@ -170,7 +170,7 @@ export const certificateScans: CertificateScan[] = [
         issuer: "宁波市镇海区市场监督管理局",
         validity: "2010年5月6日成立 · 持续有效",
         description:
-          "公司于2010年5月6日登记设立为宁波市镇海博王汽车配件有限公司，注册资本人民币50万元。经营范围包括汽车零部件及配件制造、模具制造、塑料制品制造以及进出口业务。雨刮片生产早于现法人主体：公司自2007年起即从事雨刮片制造。",
+          "公司于2010年5月6日登记设立为宁波市镇海博王汽车配件有限公司，注册资本人民币50万元。经营范围包括汽车零部件及配件制造；机械零件、零部件加工；模具制造；塑料制品销售；货物进出口、技术进出口、进出口代理。雨刮片生产早于现法人主体：公司自2007年起即从事雨刮片制造。本执照为2024年4月25日换发。",
         alt: "宁波市镇海博王汽车配件有限公司（LELION）营业执照，统一社会信用代码91330211554512032L",
       },
     },
