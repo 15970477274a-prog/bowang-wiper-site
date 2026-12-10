@@ -13,7 +13,7 @@ const DESCRIPTIONS: Record<string, string> = {
   "ru": "Как Lelion Autoparts собирает, использует и защищает данные компании и заказа, которые вы отправляете в запросе, заявке на расчёт или заказе образцов.",
   "fr": "Comment Lelion Autoparts collecte, utilise et protège les données d'entreprise et de commande transmises lors d'une demande, d'un devis ou d'un échantillon.",
   "de": "Wie Lelion Autoparts Firmen- und Bestelldaten erhebt, nutzt und schützt, die Sie bei Anfrage, Angebotswunsch oder Musterbestellung übermitteln.",
-  "zh": "Lelion Autoparts 如何收集、使用与保护您在询盘、报价申请或样品订单中提交的企业信息与订单数据，以及您可以如何查询、更正或删除这些信息。",
+  "zh": "Lelion Autoparts 如何收集、使用与保护您在询盘、报价或样品订单中提交的企业信息与订单数据，及您的查询、更正与删除权利。",
 };
 
 

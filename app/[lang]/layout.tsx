@@ -72,7 +72,7 @@ const descriptions: Record<string, string> = {
 
   de: "OEM/ODM-Wischerhersteller aus China. ISO 9001:2015-Werk, CE-konforme Produkte, MOQ 500 Stk. (100/Größe), 7 Tage Lager, Gratismuster. Angebot in 12h.",
 
-  zh: "中国 OEM/ODM 雨刮片制造商。ISO 9001:2015 工厂，符合 CE 的产品，起订 500 支（100/尺寸），现货 7 天，免费打样，全球发货，12 小时报价。",
+  zh: "中国 OEM/ODM 雨刮片制造商。ISO 9001:2015 工厂，CE 认证产品，起订 500 支，现货 7 天，免费打样，全球发货，12 小时报价。",
 
 };
 

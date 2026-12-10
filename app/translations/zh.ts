@@ -186,7 +186,7 @@ export const zh: TranslationDict = {
     blogCtaSub: "浏览我们完整的雨刮片目录，或联系我们的出口团队获取批发价格。",
     wiperBladesWord: "雨刮片",
     aboutPageTitle: "关于 Lelion | OEM/ODM 雨刮片制造商",
-    aboutPageDesc: "通过 ISO 9001 认证的雨刮片制造商。两厂合计 20,000+㎡ 厂房，另配宁波港 8,000㎡ 仓库，自 2007 年起出口至 60 多个国家，年产 1,000 万支以上。",
+    aboutPageDesc: "通过 ISO 9001 认证的雨刮片制造商。两厂合计 20,000+㎡，宁波港 8,000㎡ 仓库，2007 年起出口 60 多个国家，年产 1,000 万支以上。",
     wholesaleStatus: "批发状态：",
     wholesaleStatusValue: "工厂直供 · 现货 · 随时发货",
     perOrder: "（每单）",
