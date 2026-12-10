@@ -76,6 +76,9 @@ a { color: inherit; text-decoration: none; }
 .header-brand { display: flex; flex-direction: column; flex: 0 0 auto; }
 .header-title { font-size: 20px; font-weight: bold; letter-spacing: 0.05em; color: var(--accent-glow); }
 .header-subtitle { font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; }
+/* Class (not an inline style) so the small-phone media query below can
+   actually override the logo height; inline styles beat any stylesheet rule. */
+.header-logo { height: 56px; width: auto; }
 /* Desktop keeps the bar on a single line. Wrapping is what pushed the language
    select onto a second row once the search field was added: the row needs ~1100px
    and any item that does not fit drops to the next line instead of shrinking.
@@ -654,8 +657,12 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 .back-link:hover { text-decoration: underline; }
 
 @media (max-width: 768px) {
-  .header-inner { flex-direction: column; gap: 15px; }
+  /* Brand left, hamburger right, on one row. This block used to switch the bar to
+     a column, which stacked the hamburger under a centred logo and pushed the
+     header to ~143px tall — a third of a phone screen spent on chrome. */
+  .header-inner { flex-direction: row; gap: 10px; padding: 10px 14px; }
   .nav { flex-wrap: wrap; justify-content: center; gap: 12px; }
+  .hamburger { flex: 0 0 auto; }
   .section { padding: 60px 15px; }
   .section-title { font-size: 26px; }
   .hero-title { font-size: 32px; }
@@ -752,6 +759,14 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   .nav { display: none; }
   .mobile-menu-overlay { display: none; }
   .mobile-menu-overlay.open { display: flex; }
+}
+
+/* Narrow phones: shrink the wordmark and the logo so brand + hamburger still fit
+   on one row down to 320px without the title wrapping to a second line. */
+@media (max-width: 420px) {
+  .header-logo { height: 44px; }
+  .header-title { font-size: 16px; }
+  .header-subtitle { font-size: 8.5px; letter-spacing: 0.5px; }
 }
 
 
