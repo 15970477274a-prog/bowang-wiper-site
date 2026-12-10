@@ -201,7 +201,7 @@ export const es: TranslationDict = {
     downloadCatalog: "Descargar Catálogo",
     techSpecsTitle: "Especificaciones Técnicas —",
     techSpecsSubtitle: "Especificaciones de ingeniería detalladas para",
-    packingPageTitle: "Embalaje limpiaparabrisas 12–28" | Cajas y CBM",
+    packingPageTitle: "Embalaje limpiaparabrisas 12–28 in | Cajas y CBM",
     packingSubtitle: "Datos de embalaje de nuestra gama de 12–28 pulgadas. Es una referencia general de la gama, no la especificación de un solo modelo.",
     packingPageDesc: "Unidades por caja, dimensiones y CBM de limpiaparabrisas de 12–28 pulgadas para calcular contenedor y flete. Más de 28 pulgadas, cotización aparte.",
     packingLinkLabel: "Ver la referencia de embalaje para limpiaparabrisas de 12–28 pulgadas",
