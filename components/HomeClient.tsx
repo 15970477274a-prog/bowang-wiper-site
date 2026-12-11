@@ -10,6 +10,7 @@ import { trackInquiry } from "../lib/analytics";
 import { homeTabs, type HomeTab } from "../app/data/homeTabs";
 import { homeSections, type HomeSectionsLang } from "../app/data/homeSections";
 import { CATEGORY_MAP, CATEGORY_LABEL_KEYS, CATEGORY_SLUGS } from "../app/data/categories";
+import { sizeSectionCopy } from "../app/data/sizeSectionCopy";
 
 export type FeaturedProduct = {
   id: string;
@@ -102,6 +103,10 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
   const l = (p: string) => "/" + urlLang + p;
   const wiperLabels = WIPER_SIZE_LABELS[urlLang] || WIPER_SIZE_LABELS.en;
   const hs = homeSections[(urlLang as HomeSectionsLang)] || homeSections.en;
+  // Split once so the guide link can be an inline <a> inside the sentence rather
+  // than a separate line: H2 -> paragraph -> CTA stays three levels.
+  const sizeCopy = sizeSectionCopy[(urlLang as keyof typeof sizeSectionCopy)] || sizeSectionCopy.en;
+  const sizeIdx = sizeCopy.text.indexOf(sizeCopy.anchor);
 
   // Pluralise the family-CTA unit. Russian is the only locale here that selects
   // on the last two digits (4 модели / 84 моделей / 24 модели); the rest pick
@@ -982,8 +987,18 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
             <h2 style={{ fontSize: "clamp(22px, 2.6vw, 30px)", fontWeight: 800, color: "#ffffff", margin: "0 0 10px", lineHeight: 1.25 }}>
               {wiperLabels.homeTitle}
             </h2>
-            <p style={{ color: "#94a3b8", fontSize: "15px", lineHeight: 1.65, margin: 0, maxWidth: "640px" }}>
-              {wiperLabels.homeSub}
+            <p style={{ color: "#94a3b8", fontSize: "15px", lineHeight: 1.7, margin: 0, maxWidth: "640px" }}>
+              {sizeIdx >= 0 ? (
+                <>
+                  {sizeCopy.text.slice(0, sizeIdx)}
+                  <Link href={l("/wiper-blade-size")} style={{ color: "#e2e8f0", textDecoration: "underline", textUnderlineOffset: "2px" }}>
+                    {sizeCopy.anchor}
+                  </Link>
+                  {sizeCopy.text.slice(sizeIdx + sizeCopy.anchor.length)}
+                </>
+              ) : (
+                sizeCopy.text
+              )}
             </p>
           </div>
           <Link
