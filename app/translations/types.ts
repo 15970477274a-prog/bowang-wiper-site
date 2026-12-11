@@ -73,7 +73,6 @@ export interface TranslationDict {
   contactEmailLabel: string;
   contactCompanyLabel: string;
   contactProductLabel: string;
-  contactProductRange: string;
   contactMessageLabel: string;
   contactWhatsappLabel: string;
   contactWhatsappPlaceholder: string;
@@ -269,8 +268,6 @@ export interface TranslationDict {
   reviewsTitle: string;
   reviewsSubtitle: string;
   reviewsSource: string;
-  reviewsBadge: string;
-  hwAllCats: string;
   consentMarketingLabel: string;
   consentNotice: string;
   footerPrivacy: string;
