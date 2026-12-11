@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { packagingOptions, packagingNote, packagingTableHead } from "../app/data/packagingOptions";
+import { packagingOptions, packagingNote } from "../app/data/packagingOptions";
 import type { PackagingLocale } from "../app/data/packagingOptions";
 
 interface PackagingProps {
@@ -34,7 +34,6 @@ function pick(map: Record<PackagingLocale, string>, locale: string): string {
  */
 export default function PackagingSection({ title, desc, locale }: PackagingProps) {
   const note = pick(packagingNote, locale);
-  const head = packagingTableHead[(LOCALES as string[]).includes(locale) ? (locale as PackagingLocale) : "en"];
 
   return (
     <section className="pack-sec">
@@ -45,43 +44,31 @@ export default function PackagingSection({ title, desc, locale }: PackagingProps
           <p className="pack-desc">{desc}</p>
         </div>
 
-        <div className="packing-scroll" style={{ maxWidth: "1100px" }}>
-          <table className="packing-table pack-table">
-            <thead>
-              <tr>
-                <th scope="col">{head.no}</th>
-                <th scope="col">{head.name}</th>
-                <th scope="col">{head.spec}</th>
-                <th scope="col">{head.desc}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {packagingOptions.map((item, i) => {
-                const name = pick(item.name, locale);
-                const text = pick(item.desc, locale);
-                return (
-                  <tr key={item.id}>
-                    <td className="pack-no">{String(i + 1).padStart(2, "0")}</td>
-                    <td>
-                      <span className="pack-cell">
-                        <Image
-                          src={item.img}
-                          alt={name}
-                          width={64}
-                          height={64}
-                          sizes="56px"
-                          className="pack-thumb"
-                        />
-                        <span className="pack-label">{name}</span>
-                      </span>
-                    </td>
-                    <td className="pack-spec-cell">{item.spec}</td>
-                    <td>{text}</td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
+        <div className="pack-grid">
+          {packagingOptions.map((item, i) => {
+            const name = pick(item.name, locale);
+            const text = pick(item.desc, locale);
+            return (
+              <div className="pack-tile" key={item.id}>
+                <div className="pack-img">
+                  <span aria-hidden="true" className="pack-num">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <Image
+                    src={item.img}
+                    alt={name}
+                    width={400}
+                    height={400}
+                    sizes="(max-width: 560px) 45vw, (max-width: 900px) 30vw, 220px"
+                    className="pack-photo"
+                  />
+                </div>
+                <h3 className="pack-name">{name}</h3>
+                <span className="pack-spec">{item.spec}</span>
+                <p className="pack-text">{text}</p>
+              </div>
+            );
+          })}
         </div>
 
         <p className="pack-note">{note}</p>
@@ -98,7 +85,7 @@ export default function PackagingSection({ title, desc, locale }: PackagingProps
         }
         .pack-head {
           text-align: center;
-          margin-bottom: 40px;
+          margin-bottom: 48px;
         }
         .pack-title {
           font-size: 36px;
@@ -119,23 +106,72 @@ export default function PackagingSection({ title, desc, locale }: PackagingProps
           margin: 0 auto;
           line-height: 1.7;
         }
-        /* Twelve options as a table: a procurement buyer reads this as a list of
-           specifications, and an answer engine can lift a row. The thumbnail stays
-           because the material is the thing being chosen — a bare name would make
-           "PP hex box" and "PP frosted box" look interchangeable. */
-        .pack-table { min-width: 720px; }
-        .pack-no { color: #94a3b8; font-variant-numeric: tabular-nums; white-space: nowrap; }
-        .pack-cell { display: inline-flex; align-items: center; gap: 10px; }
-        .pack-thumb {
-          width: 44px; height: 44px; flex: 0 0 auto;
-          object-fit: contain; background: #ffffff;
-          border: 1px solid #eef2f7; border-radius: 6px; padding: 2px;
+        .pack-grid {
+          display: grid;
+          grid-template-columns: repeat(5, minmax(0, 1fr));
+          gap: 18px;
         }
-        .pack-label { font-weight: 700; color: #0f172a; }
-        .pack-spec-cell { white-space: nowrap; color: #0369a1; font-weight: 600; }
+        .pack-tile {
+          display: flex;
+          flex-direction: column;
+          padding: 14px;
+          background: #f8fafc;
+          border: 1px solid #e2e8f0;
+          border-radius: 12px;
+        }
+        .pack-img {
+          position: relative;
+          width: 100%;
+          aspect-ratio: 1 / 1;
+          background: #ffffff;
+          border: 1px solid #eef2f7;
+          border-radius: 10px;
+          margin-bottom: 12px;
+          overflow: hidden;
+        }
+        .pack-num {
+          position: absolute;
+          top: 6px;
+          left: 9px;
+          font-size: 12px;
+          font-weight: 800;
+          color: #cbd5e1;
+          letter-spacing: 0.5px;
+          z-index: 1;
+        }
+        .pack-photo {
+          width: 100%;
+          height: 100%;
+          object-fit: contain;
+          padding: 8px;
+          box-sizing: border-box;
+        }
+        .pack-name {
+          font-size: 15px;
+          font-weight: 700;
+          color: #0f172a;
+          margin: 0 0 8px;
+          line-height: 1.35;
+        }
+        .pack-spec {
+          align-self: flex-start;
+          font-size: 11.5px;
+          font-weight: 600;
+          color: #0369a1;
+          background: #e0f2fe;
+          border-radius: 4px;
+          padding: 2px 7px;
+          margin-bottom: 9px;
+          white-space: nowrap;
+        }
+        .pack-text {
+          font-size: 13px;
+          color: #475569;
+          line-height: 1.6;
+          margin: 0;
+        }
         .pack-note {
-          max-width: 1100px;
-          margin: 22px auto 0;
+          margin: 26px 0 0;
           padding: 16px 18px;
           border-left: 3px solid #0284c7;
           background: #f8fafc;
@@ -144,12 +180,21 @@ export default function PackagingSection({ title, desc, locale }: PackagingProps
           line-height: 1.7;
           color: #475569;
         }
+        @media (max-width: 1080px) {
+          .pack-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        }
         @media (max-width: 900px) {
           .pack-sec { padding: 64px 16px; }
           .pack-title { font-size: 28px; }
-          .pack-thumb { width: 38px; height: 38px; }
+          .pack-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
         }
-`}</style>
+        @media (max-width: 560px) {
+          .pack-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+          .pack-tile { padding: 10px; }
+          .pack-name { font-size: 14px; }
+          .pack-text { font-size: 12.5px; }
+        }
+      `}</style>
     </section>
   );
 }

@@ -262,8 +262,6 @@ export const de: TranslationDict = {
     stat3Label: "Exportländer",
     stat4Value: "1,5 Mio.+",
     stat4Label: "Haltbarkeitszyklen",
-    statColLabel: "Kennzahl",
-    statColValue: "Wert",
     videoQcCta: "Live-Inspektion buchen",
     videoQcTitle: "Video-Qualitätskontrolle aus der Ferne",
     videoQcDesc: "Vor dem Versand bieten wir Live-Videoinspektion aus der Ferne oder aufgezeichnete Prüfvideos über Ihren zuständigen Vertriebsmitarbeiter.",

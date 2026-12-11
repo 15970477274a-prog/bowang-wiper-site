@@ -35,11 +35,6 @@ export interface HomeSectionsCopy {
   certReportName: string;
   certReportIssuer: string;
   certReportAlt: string;
-  certColStandard: string;
-  certColIssuer: string;
-  certColNumber: string;
-  certColScope: string;
-  certColValidity: string;
   stepsTitle: string;
   stepsSub: string;
   stepsCta: string;
@@ -71,11 +66,6 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
     certReportName: "Rubber physical-property test report",
     certReportIssuer: "Rubber compound test · 23 Jun 2023",
     certReportAlt: "Physics-property test report sheet for the rubber strip, standard Q/TD-2016, tested 23 June 2023",
-    certColStandard: "Certification",
-    certColIssuer: "Issued by",
-    certColNumber: "Certificate no.",
-    certColScope: "Scope",
-    certColValidity: "Valid until",
     stepsTitle: "How to start — 5 steps",
     stepsSub: "From first enquiry to a shipped container. No account, no minimum commitment to get a quote.",
     stepsCta: "See the full OEM/ODM process",
@@ -111,11 +101,6 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
     certReportName: "Informe de propiedades físicas del caucho",
     certReportIssuer: "Ensayo del compuesto · 23 jun 2023",
     certReportAlt: "Informe de ensayo de propiedades físicas de la goma, norma Q/TD-2016, ensayado el 23 de junio de 2023",
-    certColStandard: "Certificación",
-    certColIssuer: "Emitido por",
-    certColNumber: "N.º de certificado",
-    certColScope: "Alcance",
-    certColValidity: "Válido hasta",
     stepsTitle: "Cómo empezar — 5 pasos",
     stepsSub: "Desde la primera consulta hasta el contenedor embarcado. Sin cuenta y sin compromiso mínimo para recibir una cotización.",
     stepsCta: "Ver el proceso OEM/ODM completo",
@@ -151,11 +136,6 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
     certReportName: "Протокол физических испытаний резины",
     certReportIssuer: "Испытание компаунда · 23.06.2023",
     certReportAlt: "Протокол испытаний физических свойств резиновой пластины, стандарт Q/TD-2016, дата 23.06.2023",
-    certColStandard: "Сертификат",
-    certColIssuer: "Орган выдачи",
-    certColNumber: "Номер",
-    certColScope: "Область действия",
-    certColValidity: "Действует до",
     stepsTitle: "Как начать — 5 шагов",
     stepsSub: "От первого запроса до отгруженного контейнера. Без регистрации и без минимальных обязательств для получения цены.",
     stepsCta: "Смотреть полный процесс OEM/ODM",
@@ -191,11 +171,6 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
     certReportName: "Rapport de propriétés physiques du caoutchouc",
     certReportIssuer: "Essai du mélange · 23 juin 2023",
     certReportAlt: "Rapport d'essai des propriétés physiques de la bande de caoutchouc, norme Q/TD-2016, essai du 23 juin 2023",
-    certColStandard: "Certification",
-    certColIssuer: "Émis par",
-    certColNumber: "N° de certificat",
-    certColScope: "Périmètre",
-    certColValidity: "Valable jusqu'au",
     stepsTitle: "Comment démarrer — 5 étapes",
     stepsSub: "De la première demande au conteneur expédié. Sans compte et sans engagement minimum pour obtenir un devis.",
     stepsCta: "Voir le processus OEM/ODM complet",
@@ -231,11 +206,6 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
     certReportName: "Prüfbericht physikalische Eigenschaften",
     certReportIssuer: "Gummimischung · 23.06.2023",
     certReportAlt: "Prüfbericht der physikalischen Eigenschaften des Gummistreifens, Norm Q/TD-2016, geprüft am 23.06.2023",
-    certColStandard: "Zertifizierung",
-    certColIssuer: "Ausgestellt von",
-    certColNumber: "Zertifikat-Nr.",
-    certColScope: "Geltungsbereich",
-    certColValidity: "Gültig bis",
     stepsTitle: "So starten Sie — 5 Schritte",
     stepsSub: "Von der ersten Anfrage bis zum verladenen Container. Kein Konto und keine Mindestabnahme, um ein Angebot zu erhalten.",
     stepsCta: "Den vollständigen OEM/ODM-Prozess ansehen",
@@ -271,11 +241,6 @@ export const homeSections: Record<HomeSectionsLang, HomeSectionsCopy> = {
     certReportName: "橡胶物理性能试验报告",
     certReportIssuer: "胶料试验 · 2023年6月23日",
     certReportAlt: "橡胶胶条物理性能试验报告，执行标准 Q/TD-2016，测试日期 2023年6月23日",
-    certColStandard: "认证 / 标准",
-    certColIssuer: "发证机构",
-    certColNumber: "证书号",
-    certColScope: "覆盖范围",
-    certColValidity: "有效期",
     stepsTitle: "合作流程 —— 5 步",
     stepsSub: "从第一次询价到装柜出运。无需注册账号，询价不设最低起订量门槛。",
     stepsCta: "查看完整 OEM/ODM 流程",

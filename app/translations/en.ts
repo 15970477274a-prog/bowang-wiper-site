@@ -262,8 +262,6 @@ export const en: TranslationDict = {
     stat3Label: "Export Countries",
     stat4Value: "1.5M+",
     stat4Label: "Durability Test Cycles",
-    statColLabel: "Metric",
-    statColValue: "Value",
     videoQcCta: "Book a Live Inspection",
     videoQcTitle: "Remote Video Quality Inspection",
     videoQcDesc: "Before shipment, we support live remote video inspection or provide recorded product inspection videos through your dedicated sales representative.",
