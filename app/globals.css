@@ -76,9 +76,6 @@ a { color: inherit; text-decoration: none; }
 .header-brand { display: flex; flex-direction: column; flex: 0 0 auto; }
 .header-title { font-size: 20px; font-weight: bold; letter-spacing: 0.05em; color: var(--accent-glow); }
 .header-subtitle { font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; }
-/* Class (not an inline style) so the small-phone media query below can
-   actually override the logo height; inline styles beat any stylesheet rule. */
-.header-logo { height: 56px; width: auto; }
 /* Desktop keeps the bar on a single line. Wrapping is what pushed the language
    select onto a second row once the search field was added: the row needs ~1100px
    and any item that does not fit drops to the next line instead of shrinking.
@@ -102,6 +99,90 @@ a { color: inherit; text-decoration: none; }
   border-radius: var(--radius-sm); cursor: pointer; font-size: 13px;
   flex: 0 0 auto;
 }
+
+/* ===== Floating transparent header =====
+   Base .header is a solid dark sticky bar that reserves 86px of layout.
+   On banner pages (home, listings, about, contact, …) it becomes fixed and
+   transparent so the hero photo runs edge to edge under the white links.
+   Scrolling past 24px returns a near-opaque backdrop so those same white
+   links stay legible over light sections further down the page. */
+.header--overlay {
+  position: fixed;
+  background-color: transparent;
+  box-shadow: none;
+}
+.header--overlay.header--scrolled {
+  background-color: rgba(15, 23, 42, 0.92);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+/* Product detail and /privacy start on white, where white links would be
+   invisible — they keep the solid bar and the flow space it reserves. */
+.header--solid {
+  background-color: var(--primary);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.header-logo { display: block; height: 56px; width: auto; }
+
+/* ===== Products megamenu =====
+   The 14 categories are grouped into four short lists so the panel reads as a
+   mini sitemap instead of a wall of links. It opens on hover/focus-within, so
+   it also works with keyboard tabbing. */
+.nav-item { position: relative; }
+.nav-caret { font-size: 9px; margin-left: 4px; vertical-align: 1px; }
+.nav-dropdown {
+  position: absolute; top: 100%; left: 0;
+  z-index: 60;
+  width: max-content;
+  margin-top: 14px;
+  padding: 22px 26px 20px;
+  background-color: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  display: grid;
+  grid-template-columns: repeat(4, max-content);
+  column-gap: 34px;
+  row-gap: 18px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
+}
+/* A hairline bridge between the link and the panel keeps the hover alive while
+   the pointer travels the 14px gap. */
+.nav-item:hover::after,
+.nav-item:focus-within::after {
+  content: "";
+  position: absolute;
+  top: 100%; left: 0; right: 0;
+  height: 14px;
+}
+.nav-item:hover .nav-dropdown,
+.nav-item:focus-within .nav-dropdown {
+  opacity: 1; visibility: visible; transform: translateY(0);
+}
+.nav-group { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.nav-group-title {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--accent-glow);
+  margin-bottom: 2px;
+}
+.nav-group-link {
+  color: #cbd5e1; font-size: 13.5px; text-decoration: none;
+  transition: color 0.15s; white-space: nowrap;
+}
+.nav-group-link:hover { color: #fff; }
+.nav-dropdown-all {
+  grid-column: 1 / -1;
+  margin-top: 6px; padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--accent-glow); font-size: 13px; font-weight: 600;
+  text-decoration: none; white-space: nowrap;
+  width: max-content;
+}
+.nav-dropdown-all:hover { color: #fff; }
 
 .hero-overlay {
   padding: 120px 20px; text-align: center;
@@ -657,12 +738,8 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 .back-link:hover { text-decoration: underline; }
 
 @media (max-width: 768px) {
-  /* Brand left, hamburger right, on one row. This block used to switch the bar to
-     a column, which stacked the hamburger under a centred logo and pushed the
-     header to ~143px tall — a third of a phone screen spent on chrome. */
-  .header-inner { flex-direction: row; gap: 10px; padding: 10px 14px; }
+  .header-inner { flex-direction: column; gap: 15px; }
   .nav { flex-wrap: wrap; justify-content: center; gap: 12px; }
-  .hamburger { flex: 0 0 auto; }
   .section { padding: 60px 15px; }
   .section-title { font-size: 26px; }
   .hero-title { font-size: 32px; }
@@ -747,6 +824,28 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 }
 .mobile-menu-overlay a:hover { color: var(--accent-glow); }
 .mobile-menu-overlay .nav-cta { font-size: 18px; padding: 12px 30px; }
+/* The 14 categories as a compact two-column chip grid inside the drawer, so a
+   phone user can reach any category without scrolling the full nav twice. */
+.mobile-subcats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 14px;
+  width: min(360px, 100%);
+  padding: 0 8px;
+}
+.mobile-subcats a {
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 7px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.mobile-subcats a:hover { color: #fff; border-color: var(--accent-glow); }
 .mobile-menu-overlay .lang-select-mobile {
   background-color: var(--secondary); color: #fff;
   border: 1px solid #475569; padding: 10px 20px;
@@ -759,25 +858,6 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   .nav { display: none; }
   .mobile-menu-overlay { display: none; }
   .mobile-menu-overlay.open { display: flex; }
-}
-
-/* Tablet band: 769-1049px has room for the brand but not for the eight nav
-   items (~681px) plus the brand (270px) plus the shell padding. Rather than
-   wrap the links onto a second line -- which stretched the bar to 98-108px,
-   taller than the phone layout -- hand navigation to the hamburger overlay.
-   From 1050px up the full row fits on one line again. */
-@media (min-width: 769px) and (max-width: 1049px) {
-  .nav { display: none; }
-  .hamburger { display: block; flex: 0 0 auto; }
-  .header-inner { flex-direction: row; gap: 10px; padding: 10px 14px; }
-}
-
-/* Narrow phones: shrink the wordmark and the logo so brand + hamburger still fit
-   on one row down to 320px without the title wrapping to a second line. */
-@media (max-width: 420px) {
-  .header-logo { height: 44px; }
-  .header-title { font-size: 16px; }
-  .header-subtitle { font-size: 8.5px; letter-spacing: 0.5px; }
 }
 
 
@@ -1208,12 +1288,11 @@ html[lang^="zh"] { --h1-hero: 56px; }
 .hdr-search-mobile { width: 100%; height: 44px; margin: 0 0 8px; }
 .hdr-search-mobile .hdr-search-input { width: 100%; font-size: 15px; }
 @media (max-width: 1179px) {
-  /* The eight nav items need ~681px of run and the brand takes 270px, so the
-     row stops fitting below ~993px. From 1049px down to 769px the row is
-     replaced by the hamburger (see the band rule further down) rather than
-     letting the links wrap onto a second line, which inflated the header to
-     98-108px -- taller than the phone layout. */
-  .nav { flex-wrap: nowrap; justify-content: flex-end; row-gap: 10px; }
+  /* Below this width the row genuinely cannot fit on one line (brand + links +
+     quote button already need ~980px), so wrapping is allowed again — but the
+     line is right-aligned so it reads as a deliberate second row rather than a
+     stray item. Desktop widths keep the nowrap rule above. */
+  .nav { flex-wrap: wrap; justify-content: flex-end; row-gap: 10px; }
   /* The search field is the first thing to go: the mobile overlay keeps a
      full-width copy, and the links must not be squeezed to make room for it. */
   .nav .hdr-search { display: none; }
@@ -1240,26 +1319,18 @@ html[lang^="zh"] { --h1-hero: 56px; }
   overflow: hidden;
 }
 .cf-btn .cf-icon { display: flex; align-items: center; justify-content: center; flex: 0 0 52px; }
-/* No hover label: the circles are icon-only and keep their aria-label. The old
-   label animated max-width open, which made the whole stack shift sideways on
-   hover — three buttons doing that in turn was the ugliest part of the page. */
+.cf-btn .cf-label {
+  max-width: 0; opacity: 0; white-space: nowrap;
+  font-size: 13px; font-weight: 600; letter-spacing: 0.01em;
+  transition: max-width 0.18s ease, opacity 0.18s ease, margin 0.18s ease;
+}
 .cf-btn:hover, .cf-btn:focus-visible { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(15, 23, 42, 0.28); }
+.cf-btn:hover .cf-label, .cf-btn:focus-visible .cf-label {
+  max-width: 150px; opacity: 1; margin: 0 14px 0 0;
+}
 .cf-inquiry { background-color: var(--accent-strong); }
 .cf-email   { background-color: #334155; }
 .cf-whatsapp{ background-color: var(--whatsapp); }
-/* Back-to-top: neutral rather than a brand colour, so it reads as a page
-   control and not as a fourth contact channel. */
-.cf-top {
-  background-color: #ffffff;
-  color: #0f172a;
-  border: 1px solid #e2e8f0;
-  cursor: pointer;
-  padding: 0;
-  font: inherit;
-}
-.cf-top:hover, .cf-top:focus-visible { background-color: #f8fafc; }
-/* a little air between the page control and the contact channels */
-.cf-top + .cf-btn { margin-top: 6px; }
 .cf-btn:focus-visible { outline: 3px solid var(--accent-glow); outline-offset: 2px; }
 
 /* Touch devices cannot hover, and a label that only appears on hover would be
@@ -1267,6 +1338,7 @@ html[lang^="zh"] { --h1-hero: 56px; }
 @media (hover: none) {
   .cf-btn { width: 50px; height: 50px; }
   .cf-btn .cf-icon { flex-basis: 50px; }
+  .cf-btn:hover .cf-label, .cf-btn:focus-visible .cf-label { max-width: 0; opacity: 0; margin: 0; }
   .contact-float { bottom: 18px; right: 16px; gap: 8px; }
 }
 @media (max-width: 640px) {

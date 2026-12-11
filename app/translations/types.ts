@@ -182,6 +182,10 @@ export interface TranslationDict {
   catBusTruck: string;
   catSnowWiper: string;
   catWiperParts: string;
+  megaBlades: string;
+  megaSpecialty: string;
+  megaHeavyDuty: string;
+  megaParts: string;
   categoryBannerSub: string;
   categoryNotFoundDesc: string;
   wiperBladesWord: string;

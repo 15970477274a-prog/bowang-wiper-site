@@ -1,11 +1,53 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { homeSections, type HomeSectionsLang } from "../app/data/homeSections";
 import Image from "next/image";
 import Link from "next/link";
 import { useLanguage } from "./LanguageContext";
-import { translations, Locale } from "../app/translations";
+import { translations, Locale, type TranslationDict } from "../app/translations";
+
+// Desktop megamenu: the 14 product categories grouped so the panel reads as a
+// small sitemap rather than a wall of links. Group labels use the mega* keys,
+// each item uses its existing short cat* label (same wording as the category
+// pages themselves, so the menu is self-consistent across languages).
+const MEGA_GROUPS: { labelKey: keyof TranslationDict; items: { slug: string; labelKey: keyof TranslationDict }[] }[] = [
+  {
+    labelKey: "megaBlades",
+    items: [
+      { slug: "universal", labelKey: "catUniversal" },
+      { slug: "specific-fit", labelKey: "catSpecificFit" },
+      { slug: "multifunction", labelKey: "catMultifunction" },
+      { slug: "hybrid", labelKey: "catHybrid" },
+      { slug: "frame-wiper", labelKey: "catFrameWiper" },
+      { slug: "specific-fit-frame-wiper", labelKey: "catSpecificFitFrame" },
+    ],
+  },
+  {
+    labelKey: "megaSpecialty",
+    items: [
+      { slug: "rear-wiper", labelKey: "catRearWiper" },
+      { slug: "rear-wiper-combo", labelKey: "catRearWiperCombo" },
+      { slug: "colored-wiper-blade", labelKey: "catColoredWiper" },
+      { slug: "electric-spray-wiper", labelKey: "catElectricSpray" },
+    ],
+  },
+  {
+    labelKey: "megaHeavyDuty",
+    items: [
+      { slug: "bus-truck-wiper", labelKey: "catBusTruck" },
+      { slug: "snow-wiper", labelKey: "catSnowWiper" },
+    ],
+  },
+  {
+    labelKey: "megaParts",
+    items: [
+      { slug: "wiper-arm", labelKey: "catWiperArm" },
+      { slug: "wiper-parts", labelKey: "catWiperParts" },
+    ],
+  },
+];
 
 export default function Header() {
   const { lang, setLang } = useLanguage();
@@ -32,6 +74,39 @@ export default function Header() {
   const l = (path: string) => "/" + lang + path;
   const hs = homeSections[(lang as HomeSectionsLang)] || homeSections.en;
 
+  // The bar floats over the first screen instead of reserving 86px of layout,
+  // so the hero photo runs edge to edge. Two exceptions keep it readable:
+  //  .header--solid  product detail pages and /privacy start on white, where
+  //                  white links would be invisible, so they keep the solid bar
+  //                  and the flow space it needs.
+  //  .header--scrolled once scrolled, a near-opaque backdrop returns for every
+  //                  page so the same white links stay legible over light
+  //                  sections below the banner.
+  const pathname = usePathname() || "";
+  const solidTop =
+    /^\/[a-z]{2}\/products\/(?!all\/?$|category\/)[^/]+\/?$/.test(pathname) ||
+    /^\/[a-z]{2}\/privacy\/?$/.test(pathname);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    if (solidTop) {
+      document.body.removeAttribute("data-nav");
+      return;
+    }
+    document.body.setAttribute("data-nav", "overlay");
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      document.body.removeAttribute("data-nav");
+    };
+  }, [solidTop]);
+
+  const headerClass =
+    "header " +
+    (solidTop ? "header--solid" : "header--overlay" + (scrolled ? " header--scrolled" : ""));
+
   // Plain GET form: the browser navigates to /<lang>/products/all?q=... and the
   // catalogue filters on the server, so no product data is shipped to render the
   // field and the result page stays crawlable as a real URL.
@@ -46,11 +121,21 @@ export default function Header() {
 
   return (
     <>
-      <header className="header">
+      <header className={headerClass}>
         <div className="header-inner">
           <div className="header-brand">
             <Link href={l("/")} style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: "12px" }}>
-              <Image src="/logo.jpg" alt="Lelion Wiper" width={112} height={56} priority className="header-logo" />
+              {/* logo.jpg has an opaque white plate, which would read as a white
+                  box once the bar is transparent; the light lockup is the same
+                  mark on transparent pixels. */}
+              <Image
+                src={solidTop ? "/logo.jpg" : "/logo-lockup-light.webp"}
+                alt="Lelion Wiper"
+                width={solidTop ? 112 : 153}
+                height={56}
+                priority
+                className="header-logo"
+              />
               <div>
                 <span className="header-title">LELION WIPER</span>
                 <span className="header-subtitle" style={{ display: "block" }}>Autoparts Manufacturer</span>
@@ -66,7 +151,22 @@ export default function Header() {
           </button>
           <nav className="nav">
             <Link href={l("/")} className="nav-link">{t.navHome}</Link>
-            <Link href={l("/products")} className="nav-link">{t.navProducts}</Link>
+            <div className="nav-item">
+              <Link href={l("/products")} className="nav-link">{t.navProducts}<span className="nav-caret" aria-hidden="true">▾</span></Link>
+              <div className="nav-dropdown">
+                {MEGA_GROUPS.map((group) => (
+                  <div className="nav-group" key={group.labelKey}>
+                    <div className="nav-group-title">{t[group.labelKey]}</div>
+                    {group.items.map((item) => (
+                      <Link key={item.slug} href={l("/products/category/" + item.slug)} className="nav-group-link">
+                        {t[item.labelKey]}
+                      </Link>
+                    ))}
+                  </div>
+                ))}
+                <Link href={l("/products/all")} className="nav-dropdown-all">{t.allWipers} →</Link>
+              </div>
+            </div>
             <Link href={l("/oem-odm")} className="nav-link">{t.navOemOdm}</Link>
             <Link href={l("/blog")} className="nav-link">{t.navBlog || "Blog"}</Link>
             <Link href={l("/about")} className="nav-link">{t.navAboutUs}</Link>
@@ -113,6 +213,11 @@ export default function Header() {
         </form>
         <a href={l("/")} onClick={closeMobileMenu}>{t.navHome}</a>
         <a href={l("/products")} onClick={closeMobileMenu}>{t.navProducts}</a>
+        <div className="mobile-subcats">
+          {MEGA_GROUPS.map((group) => group.items.map((item) => (
+            <a key={item.slug} href={l("/products/category/" + item.slug)} onClick={closeMobileMenu}>{t[item.labelKey]}</a>
+          )))}
+        </div>
         <a href={l("/oem-odm")} onClick={closeMobileMenu}>{t.navOemOdm}</a>
         <a href={l("/blog")} onClick={closeMobileMenu}>{t.navBlog || "Blog"}</a>
         <a href={l("/about")} onClick={closeMobileMenu}>{t.navAboutUs}</a>
