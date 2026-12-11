@@ -14,6 +14,7 @@ export const de: TranslationDict = {
     heroTitle: "Professioneller Scheibenwischer-Hersteller aus China",
     heroSubtitle: "Ningbo Zhenhai Bowang Autoparts Co., Ltd. ist auf die OEM- und ODM-Produktion von Hochleistungs-Scheibenwischerblättern spezialisiert. Wir liefern erstklassige Haltbarkeit, perfektes Wischen und globale Exportlogistik.",
     heroInquireBtn: "Jetzt Anfragen",
+    quoteBandTitle: "Größenliste zur Hand? Fordern Sie ein Angebot an.",
     heroProductsBtn: "Unsere Produkte",
     hpMoq: "MOQ 500 Stk. (100 pro Größe)",
     hpLead: "Lagerware in 7 Tagen",

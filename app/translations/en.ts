@@ -14,6 +14,7 @@ export const en: TranslationDict = {
     heroTitle: "Professional Wiper Blade Manufacturer From China",
     heroSubtitle: "Ningbo Zhenhai Bowang Autoparts Co., Ltd. specializes in OEM & ODM production of high-performance wiper blades. We deliver premium durability, perfect wiping, and global export logistics.",
     heroInquireBtn: "Inquire Now",
+    quoteBandTitle: "Have a size list? Get a quote for it.",
     heroProductsBtn: "Our Products",
     hpMoq: "MOQ 500 pcs (100 per size)",
     hpLead: "Stock ships in 7 days",

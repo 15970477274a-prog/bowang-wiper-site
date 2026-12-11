@@ -14,6 +14,7 @@ export const es: TranslationDict = {
     heroTitle: "Fabricante Profesional de Escobillas Limpiaparabrisas en China",
     heroSubtitle: "Ningbo Zhenhai Bowang Autoparts Co., Ltd. se especializa en la producción OEM y ODM de escobillas limpiaparabrisas de alto rendimiento. Ofrecemos durabilidad superior, limpieza perfecta y logística de exportación global.",
     heroInquireBtn: "Consulte Ahora",
+    quoteBandTitle: "¿Tiene una lista de medidas? Pida una cotización.",
     heroProductsBtn: "Nuestros Productos",
     hpMoq: "MOQ 500 uds (100 por tamaño)",
     hpLead: "Stock en 7 días",
