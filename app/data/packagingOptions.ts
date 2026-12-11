@@ -24,6 +24,25 @@ export const packagingNote: L = {
   zh: "以上任一包装的定制 logo 印刷，需整单达到 2000 件以上；不足 2000 件，或客户无法提供包装设计稿，需另收费用。",
 };
 
+/**
+ * Column labels for the packaging table on the home page.
+ *
+ * The tiles became a table in the December 2026 structure pass: a buyer choosing
+ * a pack is comparing material and carton quantity row by row, and an answer
+ * engine can lift one row. The thumbnail stays in the name cell, because "PP hex
+ * box" and "PP frosted box" read as interchangeable without the photo.
+ */
+export type PackagingHead = { no: string; name: string; spec: string; desc: string };
+
+export const packagingTableHead: Record<PackagingLocale, PackagingHead> = {
+  en: { no: "No.", name: "Packaging", spec: "Material / spec", desc: "Description" },
+  es: { no: "N.º", name: "Envase", spec: "Material / medida", desc: "Descripción" },
+  fr: { no: "N°", name: "Emballage", spec: "Matériau / format", desc: "Description" },
+  de: { no: "Nr.", name: "Verpackung", spec: "Material / Maß", desc: "Beschreibung" },
+  ru: { no: "№", name: "Упаковка", spec: "Материал / размер", desc: "Описание" },
+  zh: { no: "编号", name: "包装", spec: "材质 / 规格", desc: "说明" },
+};
+
 export const packagingOptions: PackagingOption[] = [
   {
     id: "pp-clear-window",

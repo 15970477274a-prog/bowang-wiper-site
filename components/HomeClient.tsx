@@ -617,72 +617,6 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
           color: #ffffff;
         }
 
-        /* Certificate strip. The numbers a buyer would actually verify, at
-           reading size -- the /certifications page keeps the full register. */
-        .hw-cert {
-          display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
-          gap: 18px;
-          margin: 0 0 30px;
-        }
-        .hw-cert-item {
-          background: #ffffff;
-          border: 1px solid #e2e8f0;
-          border-left: 4px solid #0284c7;
-          border-radius: 10px;
-          padding: 18px 20px 20px;
-          display: flex;
-          flex-direction: column;
-        }
-        /* Certificate scan. The two documents are portrait (686x856 and 637x900),
-           so the frame is fixed-height with object-fit:contain — a crop would cut
-           the seal and signature that make the certificate worth showing. */
-        .hw-cert-shot {
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          height: 190px;
-          margin-bottom: 16px;
-          background: #f8fafc;
-          border: 1px solid #eef2f7;
-          border-radius: 8px;
-          overflow: hidden;
-          padding: 8px;
-        }
-        .hw-cert-copy {
-          margin-top: auto;
-        }
-        .hw-cert-shot-empty {
-          border-style: dashed;
-          border-color: #cbd5e1;
-        }
-        .hw-cert-empty-text {
-          font-size: 12.5px;
-          line-height: 1.5;
-          color: #94a3b8;
-          text-align: center;
-          max-width: 210px;
-        }
-        .hw-cert-name {
-          font-size: 15px;
-          font-weight: 800;
-          color: #0f172a;
-          margin: 0 0 7px;
-        }
-        .hw-cert-num {
-          font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-          font-size: 13px;
-          font-weight: 600;
-          color: #0369a1;
-          word-break: break-all;
-          margin: 0 0 5px;
-        }
-        .hw-cert-issuer {
-          font-size: 12.5px;
-          color: #64748b;
-          margin: 0;
-        }
-
         /* Five-step rail. Same visual grammar as the OEM/ODM page rail
            (.proc-rail) but scoped locally so the homepage does not depend on
            a stylesheet owned by another route. */
@@ -782,18 +716,28 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
             <div style={{ height: "4px", width: "60px", backgroundColor: "#0284c7", margin: "15px auto" }}></div>
             <p style={{ color: "#64748b", maxWidth: "640px", margin: "0 auto" }}>{t.statsSubtitle}</p>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(220px, 100%), 1fr))", gap: "25px", marginBottom: "50px" }}>
-            {[
-              { v: t.stat1Value, l: t.stat1Label },
-              { v: t.stat2Value, l: t.stat2Label },
-              { v: t.stat3Value, l: t.stat3Label },
-              { v: t.stat4Value, l: t.stat4Label }
-            ].map((s, i) => (
-              <div key={i} style={{ textAlign: "center", padding: "clamp(22px, 3vw, 35px) 20px", backgroundColor: "#f8fafc", borderRadius: "12px", border: "1px solid #e2e8f0" }}>
-                <div style={{ fontSize: "clamp(26px, 3.5vw, 38px)", fontWeight: 800, color: "#0284c7" }}>{s.v}</div>
-                <div style={{ color: "#475569", fontSize: "15px", marginTop: "8px" }}>{s.l}</div>
-              </div>
-            ))}
+          <div className="packing-scroll" style={{ maxWidth: "760px", marginBottom: "50px" }}>
+            <table className="packing-table">
+              <thead>
+                <tr>
+                  <th scope="col">{t.statColLabel}</th>
+                  <th scope="col">{t.statColValue}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  { v: t.stat1Value, l: t.stat1Label },
+                  { v: t.stat2Value, l: t.stat2Label },
+                  { v: t.stat3Value, l: t.stat3Label },
+                  { v: t.stat4Value, l: t.stat4Label }
+                ].map((s) => (
+                  <tr key={s.l}>
+                    <td>{s.l}</td>
+                    <td style={{ fontWeight: 800, fontSize: "20px", color: "#0284c7", whiteSpace: "nowrap" }}>{s.v}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
           <div className="vqc-panel">
             <div className="vqc-media" aria-hidden="true">
@@ -921,63 +865,77 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
             <div style={{ height: "4px", width: "60px", backgroundColor: "#0284c7", margin: "15px auto" }}></div>
             <p style={{ color: "#64748b", maxWidth: "760px", margin: "0 auto", lineHeight: 1.65 }}>{hs.certSub}</p>
           </div>
-          <div className="hw-cert">
-            {[
-              {
-                name: "ISO 9001:2015",
-                num: "No. 134956",
-                issuer: "NQA",
-                img: "/media/cert-iso-9001-134956.webp",
-                alt: "ISO 9001:2015 certificate No. 134956 issued to Ningbo Zhenhai Bowang Autoparts by NQA",
-              },
-              {
-                name: "CE Certification",
-                num: "No. M.2022.206.C79712",
-                issuer: "UDEM",
-                img: "/media/cert-ce-udem.webp",
-                alt: "CE certificate No. M.2022.206.C79712 issued by UDEM",
-              },
-              {
-                // The scan on disk is the rubber compound's physical-property test
-                // report (Q/TD-2016, tested 2023-06-23), NOT the ISO 12100 safety
-                // assessment. The caption names the document that is actually shown;
-                // lending it the ISO 12100 label would mislabel a real certificate,
-                // and buyers do verify these numbers.
-                name: hs.certReportName,
-                num: "Q/TD-2016",
-                issuer: hs.certReportIssuer,
-                img: "/media/report-physical-properties.webp",
-                alt: hs.certReportAlt,
-              },
-            ].map((c) => (
-              <div className="hw-cert-item" key={c.num}>
-                {c.img ? (
-                  <span className="hw-cert-shot">
-                    <Image
-                      src={c.img}
-                      alt={c.alt || c.name}
-                      width={686}
-                      height={856}
-                      sizes="(max-width: 700px) 90vw, 260px"
-                      style={{ width: "100%", height: "100%", objectFit: "contain" }}
-                      loading="lazy"
-                    />
-                  </span>
-                ) : (
-                  /* Guard: if a future entry has no scan, say so rather than render an
-                     empty frame that reads as a broken image. All three entries
-                     currently carry an image. */
-                  <span className="hw-cert-shot hw-cert-shot-empty">
-                    <span className="hw-cert-empty-text">{hs.certNoScan}</span>
-                  </span>
-                )}
-                <div className="hw-cert-copy">
-                  <p className="hw-cert-name">{c.name}</p>
-                  <p className="hw-cert-num">{c.num}</p>
-                  <p className="hw-cert-issuer">{c.issuer}</p>
-                </div>
-              </div>
-            ))}
+          {/* Certificate summary as a table: the numbers are what a QA team checks,
+              so they get their own columns and stay byte-identical. The scan stays as a
+              thumbnail linked to /certifications — the full sheets are still one click
+              away, which is what makes the numbers checkable. Scope and validity are
+              not published anywhere on the site, so those cells say "—" rather than
+              asserting a validity period the factory has never given us. */}
+          <div className="packing-scroll" style={{ maxWidth: "1000px" }}>
+            <table className="packing-table" style={{ minWidth: "760px" }}>
+              <thead>
+                <tr>
+                  <th scope="col">{hs.certColStandard}</th>
+                  <th scope="col">{hs.certColIssuer}</th>
+                  <th scope="col">{hs.certColNumber}</th>
+                  <th scope="col">{hs.certColScope}</th>
+                  <th scope="col">{hs.certColValidity}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  {
+                    name: "ISO 9001:2015",
+                    num: "No. 134956",
+                    issuer: "NQA",
+                    img: "/media/cert-iso-9001-134956.webp",
+                    alt: "ISO 9001:2015 certificate No. 134956 issued to Ningbo Zhenhai Bowang Autoparts by NQA",
+                  },
+                  {
+                    name: "CE Certification",
+                    num: "No. M.2022.206.C79712",
+                    issuer: "UDEM",
+                    img: "/media/cert-ce-udem.webp",
+                    alt: "CE certificate No. M.2022.206.C79712 issued by UDEM",
+                  },
+                  {
+                    // The scan on disk is the rubber compound's physical-property test
+                    // report (Q/TD-2016, tested 2023-06-23), NOT the ISO 12100 safety
+                    // assessment. The caption names the document that is actually shown;
+                    // lending it the ISO 12100 label would mislabel a real certificate,
+                    // and buyers do verify these numbers.
+                    name: hs.certReportName,
+                    num: "Q/TD-2016",
+                    issuer: hs.certReportIssuer,
+                    img: "/media/report-physical-properties.webp",
+                    alt: hs.certReportAlt,
+                  },
+                ].map((c) => (
+                  <tr key={c.num}>
+                    <td>
+                      <span style={{ display: "inline-flex", alignItems: "center", gap: "10px" }}>
+                        <Link href={l("/certifications")} style={{ flex: "0 0 auto", display: "block", lineHeight: 0 }}>
+                          <Image
+                            src={c.img}
+                            alt={c.alt || c.name}
+                            width={36}
+                            height={45}
+                            sizes="36px"
+                            style={{ width: "36px", height: "45px", objectFit: "cover", borderRadius: "4px", border: "1px solid #e2e8f0" }}
+                            loading="lazy"
+                          />
+                        </Link>
+                        <span style={{ fontWeight: 700, color: "#0f172a" }}>{c.name}</span>
+                      </span>
+                    </td>
+                    <td>{c.issuer}</td>
+                    <td style={{ fontFamily: "ui-monospace, SFMono-Regular, Menlo, monospace", whiteSpace: "nowrap" }}>{c.num}</td>
+                    <td style={{ color: "#94a3b8" }}>—</td>
+                    <td style={{ color: "#94a3b8" }}>—</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
           <p style={{ textAlign: "center", margin: 0 }}>
             <Link href={l("/certifications")} style={{ color: "var(--accent-strong)", fontSize: "14.5px", fontWeight: 600, textDecoration: "none" }}>{hs.certCta} →</Link>
@@ -1122,11 +1080,29 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
           <div style={{ display: "flex", flexDirection: "column", gap: "15px" }}>
             {faqItems.map((item, idx) => (
               <div key={idx} style={{ backgroundColor: "#ffffff", borderRadius: "12px", border: "1px solid #e2e8f0", overflow: "hidden" }}>
-                <button onClick={() => toggleFaq(idx)} style={{ width: "100%", padding: "clamp(14px, 2vw, 20px) clamp(16px, 2.5vw, 30px)", display: "flex", justifyContent: "space-between", alignItems: "center", backgroundColor: "transparent", border: "none", cursor: "pointer", textAlign: "left" }}>
-                  <span style={{ fontSize: "clamp(15px, 1.6vw, 18px)", fontWeight: 700, color: openFaq === idx ? "var(--accent-strong)" : "#0f172a" }}>{item.q}</span>
-                  <span style={{ fontSize: "24px", color: "#64748b", transform: openFaq === idx ? "rotate(45deg)" : "rotate(0)", transition: "transform 0.3s" }}>+</span>
-                </button>
-                <div style={{ maxHeight: openFaq === idx ? "300px" : "0", overflow: "hidden", transition: "all 0.3s ease-out", padding: openFaq === idx ? "0 30px 25px 30px" : "0 30px" }}>
+                {/* The question is a heading, not a span: an answer engine reads a Q/A
+                    pair from the heading structure, and the toggle needs its state
+                    exposed. The button stays inside the h3 so the whole row is the
+                    click target and the tab order is unchanged. */}
+                <h3 style={{ margin: 0 }}>
+                  <button
+                    type="button"
+                    id={`faq-btn-${idx}`}
+                    aria-expanded={openFaq === idx}
+                    aria-controls={`faq-panel-${idx}`}
+                    onClick={() => toggleFaq(idx)}
+                    style={{ width: "100%", padding: "clamp(14px, 2vw, 20px) clamp(16px, 2.5vw, 30px)", display: "flex", justifyContent: "space-between", alignItems: "center", backgroundColor: "transparent", border: "none", cursor: "pointer", textAlign: "left", font: "inherit", lineHeight: 1.2 }}
+                  >
+                    <span style={{ fontSize: "clamp(15px, 1.6vw, 18px)", fontWeight: 700, color: openFaq === idx ? "var(--accent-strong)" : "#0f172a" }}>{item.q}</span>
+                    <span aria-hidden="true" style={{ fontSize: "24px", color: "#64748b", transform: openFaq === idx ? "rotate(45deg)" : "rotate(0)", transition: "transform 0.3s" }}>+</span>
+                  </button>
+                </h3>
+                <div
+                  id={`faq-panel-${idx}`}
+                  role="region"
+                  aria-labelledby={`faq-btn-${idx}`}
+                  style={{ maxHeight: openFaq === idx ? "300px" : "0", overflow: "hidden", transition: "all 0.3s ease-out", padding: openFaq === idx ? "0 30px 25px 30px" : "0 30px" }}
+                >
                   <p style={{ fontSize: "16px", color: "#64748b", lineHeight: 1.6, margin: 0 }}>{item.a}</p>
                 </div>
               </div>

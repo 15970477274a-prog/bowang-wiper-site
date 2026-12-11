@@ -262,6 +262,8 @@ export const zh: TranslationDict = {
     stat3Label: "出口国家",
     stat4Value: "150万+",
     stat4Label: "耐久测试次数",
+    statColLabel: "指标",
+    statColValue: "数值",
     videoQcCta: "预约远程验货",
     videoQcTitle: "远程视频质检",
     videoQcDesc: "出货前支持客户远程视频验货，或由对接业务员提供所需产品的检验视频。",
