@@ -1275,3 +1275,25 @@ html[lang^="zh"] { --h1-hero: 56px; }
   .cf-btn .cf-icon { flex-basis: 46px; }
   .cf-btn .cf-icon svg { width: 21px; height: 21px; }
 }
+
+/* Category links under the tab wall. The tab buttons only switch panels, so
+   before this row eight of the fourteen categories had no <a href> reachable
+   from the front page. Kept to one wrapped line of text links so it adds height
+   only where it is needed. */
+.hw-cats {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center;
+  gap: 6px 14px; max-width: 960px; margin: 26px auto 0; font-size: 13px; line-height: 1.6;
+}
+.hw-cats-label { color: #0f172a; font-weight: 700; }
+.hw-cats a { color: #475569; text-decoration: none; border-bottom: 1px solid transparent; }
+.hw-cats a:hover { color: var(--accent-strong); border-bottom-color: currentColor; }
+/* On a phone 14 wrapped category links cost 200-300 px (Russian names are the
+   worst case). Collapse to the same single-line horizontal strip the tab row above
+   already uses, so the block stays ~34 px tall and every link keeps its real href. */
+@media (max-width: 768px) {
+  .hw-cats {
+    flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto;
+    padding-bottom: 6px; -webkit-overflow-scrolling: touch;
+  }
+  .hw-cats-label, .hw-cats a { flex: 0 0 auto; white-space: nowrap; }
+}

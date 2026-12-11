@@ -9,6 +9,7 @@ import { WIPER_SIZE_LABELS } from "../app/data/wiperSizeLabels";
 import { trackInquiry } from "../lib/analytics";
 import { homeTabs, type HomeTab } from "../app/data/homeTabs";
 import { homeSections, type HomeSectionsLang } from "../app/data/homeSections";
+import { CATEGORY_MAP, CATEGORY_LABEL_KEYS, CATEGORY_SLUGS } from "../app/data/categories";
 
 export type FeaturedProduct = {
   id: string;
@@ -897,6 +898,17 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
               : `${hs.viewAll} ${String(t.navProducts)}`} →
           </Link>
         </p>
+        <nav className="hw-cats" aria-label={t.hwAllCats}>
+          <span className="hw-cats-label">{t.hwAllCats}:</span>
+          {CATEGORY_SLUGS.map((slug) => {
+            const label = CATEGORY_LABEL_KEYS[CATEGORY_MAP[slug]];
+            return (
+              <Link key={slug} href={l(`/products/category/${slug}`)}>
+                {label ? String(t[label as keyof typeof t]) : CATEGORY_MAP[slug]}
+              </Link>
+            );
+          })}
+        </nav>
       </section>
 
       {/* Certification strip. Sits directly under the catalogue so a procurement
@@ -1037,7 +1049,7 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
       <section style={{ padding: "clamp(50px, 7vw, 90px) 20px", backgroundColor: "#f8fafc" }}>
         <div style={{ maxWidth: "1440px", margin: "0 auto" }}>
           <div style={{ textAlign: "center", marginBottom: "55px" }}>
-            <div style={{ display: "inline-block", backgroundColor: "var(--accent-strong)", color: "white", padding: "8px 20px", borderRadius: "20px", fontSize: "14px", fontWeight: 700, marginBottom: "18px" }}>4.7 / 5 · 101 Reviews</div>
+            <div style={{ display: "inline-block", backgroundColor: "var(--accent-strong)", color: "white", padding: "8px 20px", borderRadius: "20px", fontSize: "14px", fontWeight: 700, marginBottom: "18px" }}>{t.reviewsBadge}</div>
             <h2 style={{ fontSize: "clamp(24px, 3vw, 34px)", fontWeight: 800, color: "#0f172a" }}>{t.reviewsTitle}</h2>
             <div style={{ height: "4px", width: "60px", backgroundColor: "#0284c7", margin: "15px auto" }}></div>
             <p style={{ color: "#64748b" }}>{t.reviewsSubtitle}</p>
@@ -1136,8 +1148,8 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
               <input type="email" name="email" required value={formData.email} onChange={handleChange} placeholder={t.contactEmailLabel} style={{ width: "100%", padding: "14px", border: "1px solid #e2e8f0", borderRadius: "8px" }} />
             </div>
             <input type="text" name="company" value={formData.company} onChange={handleChange} placeholder={t.contactCompanyLabel} style={{ width: "100%", padding: "14px", border: "1px solid #e2e8f0", borderRadius: "8px", marginBottom: "25px" }} />
-            <select name="product" aria-label="Product range" value={formData.product} onChange={handleChange} style={{ width: "100%", padding: "14px", border: "1px solid #e2e8f0", borderRadius: "8px", marginBottom: "25px" }}>
-              <option value="Universal Wiper Blades">Universal</option><option value="Specific Fit Wiper Blades">Specific Fit</option><option value="Multifunction Wiper Blades">Multifunction</option>
+            <select name="product" aria-label={t.contactProductRange} value={formData.product} onChange={handleChange} style={{ width: "100%", padding: "14px", border: "1px solid #e2e8f0", borderRadius: "8px", marginBottom: "25px" }}>
+              <option value="Universal Wiper Blades">{t.footerUniversal}</option><option value="Specific Fit Wiper Blades">{t.footerSpecific}</option><option value="Multifunction Wiper Blades">{t.footerMultifunction}</option>
             </select>
             <textarea name="message" required rows={4} value={formData.message} onChange={handleChange} placeholder={t.contactMessagePlaceholder} style={{ width: "100%", padding: "14px", border: "1px solid #e2e8f0", borderRadius: "8px", marginBottom: "35px" }} />
             {status.submitted && <div style={{ backgroundColor: "#ecfdf5", color: "#065f46", padding: "15px", borderRadius: "8px", marginBottom: "25px" }}><strong>{t.contactSuccessMsg}</strong></div>}
