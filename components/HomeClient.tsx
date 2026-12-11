@@ -177,10 +177,10 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
 
   return (
     <main style={{ fontFamily: "system-ui, -apple-system, sans-serif", color: "#1e293b", backgroundColor: "#fcfcfc" }}>
-      {/* LCP: the hero photo. Declared twice with a media split so a phone never
-          preloads the 1920 px file it is about to ignore. */}
-      <link rel="preload" as="image" href="/hero-factory-2026-1280w.webp" media="(max-width: 900px)" fetchPriority="high" />
-      <link rel="preload" as="image" href="/hero-factory-2026.webp" media="(min-width: 901px)" fetchPriority="high" />
+      {/* LCP: the hero background is a CSS url() inside an inline style, which the
+          preload scanner cannot discover. Declaring it explicitly lets the browser
+          start the fetch with the HTML instead of waiting for style resolution. */}
+      <link rel="preload" as="image" href="/hero-factory-2026.webp" fetchPriority="high" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
       <style>{`
@@ -408,8 +408,8 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
           width: clamp(74px, 8vw, 96px);
           aspect-ratio: 1 / 1;
           border-radius: 50%;
-          background: #0287c7;
-          box-shadow: 0 14px 34px rgba(2, 135, 199, 0.42);
+          background: #dc2626;
+          box-shadow: 0 14px 34px rgba(220, 38, 38, 0.42);
           transition: transform 0.22s ease, background 0.22s ease;
         }
         .vqc-play:hover .vqc-play-disc {
@@ -686,33 +686,30 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
       `}</style>
 {/* REPLACED WITH PROFESSIONAL RAIN-DRIVING BANNER */}
       <section id="hero" className="hero-home">
-        <picture className="hero-home-bg" aria-hidden="true">
-          <source media="(max-width: 900px)" srcSet="/hero-factory-2026-1280w.webp" />
-          <img src="/hero-factory-2026.webp" alt="" width={1920} height={640} fetchPriority="high" decoding="async" />
-        </picture>
         <div className="hero-home-inner">
         <div className="hero-home-copy">
-          <span style={{ backgroundColor: "var(--accent-strong)", padding: "6px 16px", borderRadius: "20px", fontSize: "12px", fontWeight: "bold", textTransform: "uppercase", marginBottom: "18px", display: "inline-block", letterSpacing: "0.04em" }}>{t.heroTag}</span>
-          <h1 style={{ fontSize: "var(--h1-hero, clamp(34px, 5vw, 56px))", fontWeight: 800, marginBottom: "18px", lineHeight: 1.12, textShadow: "0 2px 12px rgba(0,0,0,0.35)", maxWidth: "620px" }}>{t.heroTitle}</h1>
-          <p style={{ fontSize: "clamp(15px, 1.6vw, 18px)", color: "#dbe4ee", marginBottom: "18px", lineHeight: 1.65, maxWidth: "600px", textShadow: "0 1px 6px rgba(0,0,0,0.3)" }}>{t.heroSubtitle}</p>
-          {/* The five trust chips that used to sit below the buttons are folded in
-              here: four were paraphrase duplicates of these checks, and the fifth
-              ("60+ countries") is the only line they added. No claim is dropped. */}
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "10px 26px", justifyContent: "flex-start", marginBottom: "24px", fontSize: "15px", fontWeight: 600, maxWidth: "600px" }}>
+          <span style={{ backgroundColor: "var(--accent-strong)", padding: "6px 16px", borderRadius: "20px", fontSize: "12px", fontWeight: "bold", textTransform: "uppercase", marginBottom: "22px", display: "inline-block", letterSpacing: "0.04em" }}>{t.heroTag}</span>
+          <h1 style={{ fontSize: "var(--h1-hero, clamp(34px, 5vw, 56px))", fontWeight: 800, marginBottom: "22px", lineHeight: 1.12, textShadow: "0 2px 12px rgba(0,0,0,0.35)", maxWidth: "620px" }}>{t.heroTitle}</h1>
+          <p style={{ fontSize: "clamp(15px, 1.6vw, 18px)", color: "#dbe4ee", marginBottom: "26px", lineHeight: 1.65, maxWidth: "600px", textShadow: "0 1px 6px rgba(0,0,0,0.3)" }}>{t.heroSubtitle}</p>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "10px 26px", justifyContent: "flex-start", marginBottom: "32px", fontSize: "15px", fontWeight: 600, maxWidth: "600px" }}>
             <span>✓ {t.hpMoq}</span>
             <span>✓ {t.hpLead}</span>
             <span>✓ {t.hpCert}</span>
             <span>✓ {t.hpSample}</span>
-            <span>✓ {t.trustShipping}</span>
           </div>
           <div style={{ display: "flex", gap: "16px", justifyContent: "flex-start", flexWrap: "wrap" }}>
             <Link href={l("/contact")} className="btn-primary" style={{ padding: "clamp(13px, 2vw, 18px) clamp(22px, 4vw, 45px)", fontSize: "clamp(15px, 1.6vw, 18px)", textDecoration: "none", backgroundColor: "var(--accent-strong)", color: "white", borderRadius: "8px", fontWeight: "bold", boxShadow: "0 10px 25px rgba(3, 105, 161, 0.4)" }}>{t.heroInquireBtn}</Link>
             <Link href={l("/products")} className="btn-secondary" style={{ padding: "clamp(13px, 2vw, 18px) clamp(22px, 4vw, 45px)", fontSize: "clamp(15px, 1.6vw, 18px)", backgroundColor: "white", color: "#0f172a", textDecoration: "none", borderRadius: "8px", fontWeight: "bold" }}>{t.heroProductsBtn}</Link>
           </div>
-          <p style={{ marginTop: "12px", fontSize: "14px", color: "#a8b6c6" }}>
+          <p style={{ marginTop: "20px", fontSize: "14px", color: "#a8b6c6" }}>
             {t.hpHint} <Link href={l("/products/bw-861-multifunction-wiper-blade")} style={{ color: "#fff", textDecoration: "underline" }}>BW-861</Link>
           </p>
-          <p style={{ marginTop: "12px", fontSize: "13px", color: "#e2e8f0" }}>{t.trustSampleNote}</p>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", justifyContent: "flex-start", marginTop: "44px", maxWidth: "640px" }}>
+            {[t.trustMoa, t.trustLeadTime, t.trustShipping, t.trustCert, t.trustSample].map((item, i) => (
+              <span key={i} style={{ backgroundColor: "rgba(255,255,255,0.12)", border: "1px solid rgba(255,255,255,0.25)", padding: "10px 18px", borderRadius: "8px", fontSize: "14px", fontWeight: 600 }}>{item}</span>
+            ))}
+          </div>
+          <p style={{ marginTop: "18px", fontSize: "13px", color: "#e2e8f0" }}>{t.trustSampleNote}</p>
         </div>
         </div>
       </section>
@@ -750,10 +747,10 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
           <div className="vqc-panel">
             <div className="vqc-media" aria-hidden="true">
               <img
-                src="/hero-video-poster.webp"
+                src="https://i.ytimg.com/vi/ppMeBaDm2hk/maxresdefault.jpg"
                 alt=""
-                width={960}
-                height={540}
+                width={1280}
+                height={720}
                 loading="lazy"
                 decoding="async"
               />
@@ -1013,7 +1010,7 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
         </div>
       </section>
 
-      <PackagingSection title={t.packagingTitle} desc={t.packagingDesc} locale={urlLang} moreLabel={t.packingLinkLabel} moreHref={l("/packing")} />
+      <PackagingSection title={t.packagingTitle} desc={t.packagingDesc} locale={urlLang} />
 
       {/* Carton reference entry point: one line, so it does not add a block. */}
       <div style={{ textAlign: "center", padding: "0 20px 24px", backgroundColor: "#ffffff" }}>
@@ -1021,21 +1018,6 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
           {t.packingLinkLabel}
         </Link>
       </div>
-
-      {/* The page had no inquiry entry between the hero and the form roughly 12,000 px
-          further down. This band sits ahead of the reviews, so a buyer who has just read
-          three testimonials is one click from the form. Same dark treatment as the size
-          strip, one line only, so it stays around 110 px on a phone. */}
-      <section style={{ padding: "clamp(18px, 3vw, 36px) 20px", backgroundColor: "#0f172a" }}>
-        <div style={{ maxWidth: "1440px", margin: "0 auto", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "10px" }}>
-          <p style={{ margin: 0, color: "#ffffff", fontSize: "clamp(16px, 1.9vw, 21px)", fontWeight: 700, lineHeight: 1.35 }}>
-            {t.quoteBandTitle}
-          </p>
-          <Link href="#contact" style={{ flex: "0 0 auto", display: "inline-block", padding: "11px 26px", backgroundColor: "var(--accent-strong)", color: "#ffffff", borderRadius: "8px", textDecoration: "none", fontWeight: 700, fontSize: "15px" }}>
-            {t.heroInquireBtn} →
-          </Link>
-        </div>
-      </section>
 
       <section style={{ padding: "clamp(50px, 7vw, 90px) 20px", backgroundColor: "#f8fafc" }}>
         <div style={{ maxWidth: "1440px", margin: "0 auto" }}>

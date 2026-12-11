@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { packagingOptions, packagingNote, packagingTableHead } from "../app/data/packagingOptions";
 import type { PackagingLocale } from "../app/data/packagingOptions";
 
@@ -9,8 +8,6 @@ interface PackagingProps {
   title: string;
   desc: string;
   locale: string;
-  moreLabel: string;
-  moreHref: string;
 }
 
 const LOCALES: PackagingLocale[] = ["en", "es", "ru", "fr", "de", "zh"];
@@ -35,7 +32,7 @@ function pick(map: Record<PackagingLocale, string>, locale: string): string {
  *
  * The tiles are not links, so they render no pointer cursor and no hover lift.
  */
-export default function PackagingSection({ title, desc, locale, moreLabel, moreHref }: PackagingProps) {
+export default function PackagingSection({ title, desc, locale }: PackagingProps) {
   const note = pick(packagingNote, locale);
   const head = packagingTableHead[(LOCALES as string[]).includes(locale) ? (locale as PackagingLocale) : "en"];
 
@@ -63,7 +60,7 @@ export default function PackagingSection({ title, desc, locale, moreLabel, moreH
                 const name = pick(item.name, locale);
                 const text = pick(item.desc, locale);
                 return (
-                  <tr key={item.id} className={i >= 3 ? "pack-row-extra" : undefined}>
+                  <tr key={item.id}>
                     <td className="pack-no">{String(i + 1).padStart(2, "0")}</td>
                     <td>
                       <span className="pack-cell">
@@ -86,10 +83,6 @@ export default function PackagingSection({ title, desc, locale, moreLabel, moreH
             </tbody>
           </table>
         </div>
-
-        <p className="pack-more">
-          <Link href={moreHref}>{moreLabel} →</Link>
-        </p>
 
         <p className="pack-note">{note}</p>
       </div>
@@ -140,15 +133,6 @@ export default function PackagingSection({ title, desc, locale, moreLabel, moreH
         }
         .pack-label { font-weight: 700; color: #0f172a; }
         .pack-spec-cell { white-space: nowrap; color: #0369a1; font-weight: 600; }
-        /* Nine of the ten packs are folded away on a phone (the table was the
-           tallest block on the page); the full ten-row table stays on desktop and
-           on /packing, which is where the link goes. */
-        .pack-more { display: none; text-align: center; margin: 16px 0 0; }
-        .pack-more a { color: var(--accent-strong); font-weight: 700; font-size: 14px; }
-        @media (max-width: 768px) {
-          .pack-row-extra { display: none; }
-          .pack-more { display: block; }
-        }
         .pack-note {
           max-width: 1100px;
           margin: 22px auto 0;

@@ -14,7 +14,6 @@ export const zh: TranslationDict = {
     heroTitle: "来自中国的专业雨刮片制造商",
     heroSubtitle: "宁波镇海博王汽车配件有限公司专注于高性能雨刮片的OEM和ODM生产。我们提供卓越的耐用性、完美的刮拭效果和全球出口物流。",
     heroInquireBtn: "立即询价",
-    quoteBandTitle: "有尺寸清单？直接发来报价。",
     heroProductsBtn: "我们的产品",
     hpMoq: "起订量 500 支（每尺寸 100 支）",
     hpLead: "现货 7 天发货",

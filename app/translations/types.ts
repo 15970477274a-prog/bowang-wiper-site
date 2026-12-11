@@ -14,7 +14,6 @@ export interface TranslationDict {
   heroTitle: string;
   heroSubtitle: string;
   heroInquireBtn: string;
-  quoteBandTitle: string;
   heroProductsBtn: string;
   hpMoq: string;
   hpLead: string;

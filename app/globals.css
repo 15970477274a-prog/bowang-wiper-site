@@ -262,51 +262,29 @@ a { color: inherit; text-decoration: none; }
   }
 }
 .hero-home {
-  position: relative;
-  overflow: hidden;
-  padding: 120px 20px;
+  padding: 150px 20px;
   text-align: left;
   color: #fff;
-  background-color: #0f172a;
+  background:
+    linear-gradient(90deg,
+      rgba(15,23,42,0.74) 0%,
+      rgba(15,23,42,0.60) 32%,
+      rgba(15,23,42,0.34) 56%,
+      rgba(15,23,42,0.16) 100%),
+    url("/hero-factory-2026.webp") center/cover no-repeat;
 }
-/* The photo is an <img> inside <picture>, not a CSS background. A media query on the
-   source lets a phone fetch the 1280 px file (67 KB) instead of the 1920 px one
-   (162 KB), and a real <img> exposes currentSrc, so the swap can be measured rather
-   than assumed. The gradient moves to ::before so it still sits over the photo. */
-.hero-home-bg {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  display: block;
-}
-.hero-home-bg img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 50% center;
-}
-.hero-home::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background: linear-gradient(90deg,
-    rgba(15,23,42,0.74) 0%,
-    rgba(15,23,42,0.60) 32%,
-    rgba(15,23,42,0.34) 56%,
-    rgba(15,23,42,0.16) 100%);
-}
-.hero-home-inner { position: relative; z-index: 2; max-width: 1440px; margin: 0 auto; }
+.hero-home-inner { max-width: 1440px; margin: 0 auto; }
 .hero-home-copy  { max-width: 640px; }
 
 @media (max-width: 768px) {
-  /* 56 px top keeps the eyebrow clear of the 64 px header without the 84 px gap;
-      the portrait crop still needs the left shift to keep the blue band in frame. */
-  .hero-home { padding: 56px 18px 48px; }
-  .hero-home-bg img { object-position: 22% center; }
-  .hero-home::before { background: linear-gradient(rgba(15,23,42,0.78), rgba(15,23,42,0.80)); }
+  .hero-home {
+    padding: 84px 18px 88px;
+    /* portrait viewport crops the photo horizontally: shifting the background
+       left keeps the flat blue band (behind the headline) in frame */
+    background:
+      linear-gradient(rgba(15,23,42,0.78), rgba(15,23,42,0.80)),
+      url("/hero-factory-2026.webp") 22% center / cover no-repeat;
+  }
   .hero-home-copy { max-width: 100%; }
 }
 
