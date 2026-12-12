@@ -1,12 +1,24 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { homeSections, type HomeSectionsLang } from "../app/data/homeSections";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useLanguage } from "./LanguageContext";
 import { translations, Locale, type TranslationDict } from "../app/translations";
+
+// Language options. Kept next to the component because the custom dropdown renders
+// them itself — a native <select> cannot style its popup (no border, transparent
+// falls back to white), which is why this list exists as data.
+const LANG_OPTIONS: { value: Locale; label: string }[] = [
+  { value: "en", label: "English" },
+  { value: "es", label: "Español" },
+  { value: "ru", label: "Русский" },
+  { value: "fr", label: "Français" },
+  { value: "de", label: "Deutsch" },
+  { value: "zh", label: "中文" },
+];
 
 // Submenu: the 14 product categories as one flat list (no invented groupings).
 // Each item reuses its short cat* label — the same wording as the category pages
@@ -32,6 +44,27 @@ export default function Header() {
   const { lang, setLang } = useLanguage();
   const [mobileMenu, setMobileMenu] = useState(false);
   const closeMobileMenu = () => setMobileMenu(false);
+
+  // Custom language dropdown. The native <select> popup cannot be styled, so the
+  // list is rendered by hand and needs its own open state, outside-click and Escape.
+  const [langOpen, setLangOpen] = useState(false);
+  const langRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!langOpen) return;
+    const onDown = (e: MouseEvent) => {
+      if (langRef.current && !langRef.current.contains(e.target as Node)) setLangOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setLangOpen(false);
+    };
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [langOpen]);
   const t = translations[lang];
   // The language switcher has no visible label, so it needs an accessible name.
   const langAria: Record<Locale, string> = {
@@ -168,9 +201,46 @@ export default function Header() {
                   </svg>
                 </button>
               </form>
-              <select value={lang} onChange={(e) => handleLangChange(e.target.value as Locale)} aria-label={langAria[lang]} className="lang-select">
-                <option value="en">English</option><option value="es">Español</option><option value="ru">Русский</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="zh">中文</option>
-              </select>
+              {/* Custom dropdown: the expanded list is transparent with a 1px black
+                  border, which a native <select> popup cannot do. */}
+              <div className="lang-dd" ref={langRef}>
+                <button
+                  type="button"
+                  className="lang-select lang-dd-btn"
+                  aria-haspopup="listbox"
+                  aria-expanded={langOpen}
+                  aria-label={langAria[lang]}
+                  onClick={() => setLangOpen((v) => !v)}
+                >
+                  <span>{LANG_OPTIONS.find((o) => o.value === lang)?.label ?? lang}</span>
+                  <span className="lang-dd-caret" aria-hidden="true">▾</span>
+                </button>
+                {langOpen ? (
+                  <ul className="lang-list" role="listbox" aria-label={langAria[lang]}>
+                    {LANG_OPTIONS.map((o) => (
+                      <li
+                        key={o.value}
+                        role="option"
+                        aria-selected={o.value === lang}
+                        tabIndex={0}
+                        onClick={() => {
+                          handleLangChange(o.value);
+                          setLangOpen(false);
+                        }}
+                        onKeyDown={(e) => {
+                          if (e.key === "Enter" || e.key === " ") {
+                            e.preventDefault();
+                            handleLangChange(o.value);
+                            setLangOpen(false);
+                          }
+                        }}
+                      >
+                        {o.label}
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
+              </div>
             </div>
         </div>
       </header>
