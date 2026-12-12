@@ -129,21 +129,22 @@ export default function Header() {
         <div className="header-inner">
           <div className="header-brand">
             <Link href={l("/")} style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: "12px" }}>
-              {/* logo.jpg has an opaque white plate, which would read as a white
-                  box once the bar is transparent; the light lockup is the same
-                  mark on transparent pixels. */}
+              {/* Two files because the artwork is a full lockup: logo.jpg keeps the
+                  original colours on its white plate for the solid-bar pages, while
+                  logo-lockup-light.webp is the same mark with the wordmark knocked out
+                  to white on transparent pixels for the overlay bar. A black wordmark
+                  would be invisible over the dark hero. */}
               <Image
                 src={solidTop ? "/logo.jpg" : "/logo-lockup-light.webp"}
-                alt="Lelion Wiper"
-                width={solidTop ? 112 : 153}
-                height={56}
+                alt="Lelion Wiper — Professional Wiper Blade Manufacturer"
+                width={130}
+                height={46}
                 priority
                 className="header-logo"
               />
-              <div>
-                <span className="header-title">LELION WIPER</span>
-                <span className="header-subtitle" style={{ display: "block" }}>Autoparts Manufacturer</span>
-              </div>
+              {/* The lockup already carries 雷利欧 and LELION, so only the strapline is
+                  rendered as live text — a matching title would print LELION twice. */}
+              <span className="header-subtitle">Autoparts Manufacturer</span>
             </Link>
           </div>
           <button
