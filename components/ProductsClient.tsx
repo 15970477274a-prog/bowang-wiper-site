@@ -8,6 +8,22 @@ import { CATEGORY_MAP, CATEGORY_LABEL_KEYS } from "../app/data/categories";
 import Pager from "./Pager";
 import type { ProductListItem } from "../app/data/productList";
 
+/**
+ * Sidebar "Hot Products" strip. Stored as ids rather than copied records so the
+ * block always reflects the real catalogue: names are already localised by the
+ * server and the images are the actual product photos.
+ *
+ * BW-802 ships in blue/yellow/purple; the blue one is featured here.
+ */
+const HOT_PRODUCT_IDS = [
+  "bw-802-blue-colored-wiper-blade-bw-802-blue",
+  "bw-808-bw-808-golden-hybrid-wiper-blade",
+  "bw-861-color-wiper-blade-pink",
+  "bw-410-bw-410-metal-frame-wiper-blade",
+  "bw-026-toyota-vitz-yaris-front-wiper-arm-8521152520",
+  "bw-904-267",
+];
+
 type Props = { locale: Locale; products: ProductListItem[] };
 
 export default function ProductsClient({ locale, products }: Props) {
@@ -30,6 +46,11 @@ export default function ProductsClient({ locale, products }: Props) {
     : products.filter(p => p.category === activeCategory);
   
   const totalPages = Math.max(1, Math.ceil(filteredProducts.length / ITEMS_PER_PAGE));
+  // Resolve the featured ids against the localised list the server sent.
+  const hotProducts = HOT_PRODUCT_IDS
+    .map((id) => products.find((p) => p.id === id))
+    .filter((p): p is ProductListItem => Boolean(p));
+
   const paginatedProducts = filteredProducts.slice((currentPage - 1) * ITEMS_PER_PAGE, currentPage * ITEMS_PER_PAGE);
   
   // Reset to page 1 when category changes
@@ -93,6 +114,41 @@ export default function ProductsClient({ locale, products }: Props) {
                   );
                 })}
               </ul>
+
+            {/* Hot Products — fills the empty space under the series filter. Only
+                products that exist in the catalogue are rendered, so a missing id
+                degrades to a shorter list instead of a broken card. */}
+            {hotProducts.length > 0 ? (
+              <div className="pl-hot">
+                <h3 className="pl-hot-title">{t.hotProducts}</h3>
+                <ul className="pl-hot-list">
+                  {hotProducts.map((hp) => {
+                    // specs[0] is "Product Model: BW-802-Blue" — surface the model so
+                    // the SKU the buyer is looking for is visible, since three of these
+                    // six product names do not contain it.
+                    const model = (hp.specs || [])
+                      .map((s) => s.match(/Product Model:\s*(.+)$/i))
+                      .find(Boolean)?.[1];
+                    return (
+                      <li key={hp.id} className="pl-hot-item">
+                        <Link href={l(`/products/${hp.id}`)} className="pl-hot-link">
+                          <span className="pl-hot-thumb">
+                            <Image src={hp.image} alt={hp.name} fill sizes="64px" style={{ objectFit: "contain" }} />
+                          </span>
+                          <span className="pl-hot-text">
+                            <span className="pl-hot-name">{hp.name}</span>
+                            <span className="pl-hot-meta">
+                              {model ? <span className="pl-hot-model">{model}</span> : null}
+                              <span className="pl-hot-cat">{hp.category}</span>
+                            </span>
+                          </span>
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            ) : null}
           </aside>
 
           {/* Product Grid - Fixed Image Display */}

@@ -146,6 +146,8 @@ export interface TranslationDict {
   productsBannerTitle: string;
   productsBannerSub: string;
   seriesFilter: string;
+  /** Sidebar block: featured/recommended products. */
+  hotProducts: string;
   allSeriesTitle: string;
   allWipers: string;
   viewAllInSeries: string;

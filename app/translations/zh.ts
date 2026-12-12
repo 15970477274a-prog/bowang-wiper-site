@@ -123,6 +123,7 @@ export const zh: TranslationDict = {
     productsBannerTitle: "雨刮片批发解决方案",
     productsBannerSub: "中国领先的雨刮片 OEM/ODM 制造商，为全球分销商与贴牌买家提供前雨刷、后雨刷、雨刷臂与混合型雨刮组件，支持定制包装、稳定交期与批量报价。",
     seriesFilter: "系列筛选",
+    hotProducts: "热销产品推荐",
     allSeriesTitle: "全部雨刮系列",
     allWipers: "全部雨刮",
     viewAllInSeries: "查看该系列全部产品",
