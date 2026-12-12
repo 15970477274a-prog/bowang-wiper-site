@@ -84,7 +84,22 @@ a { color: inherit; text-decoration: none; }
    and any item that does not fit drops to the next line instead of shrinking.
    Space is taken from the search field (the only elastic item) and, failing that,
    the field is hidden by the breakpoint below — never by wrapping. */
-.nav { display: flex; gap: 14px; align-items: center; flex-wrap: nowrap; flex: 0 1 auto; min-width: 0; }
+/* Three-zone row inside .header-inner: brand | links | right cluster.
+   margin-left:auto on .nav absorbs the spare width on the brand side, so the links
+   sit right of centre with a fixed 40px gap before the right cluster — the same
+   asymmetry as the reference layout. */
+.nav {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  min-width: 0;
+  /* No auto margin: .header-inner already uses space-between across three
+     children (brand, .nav, .nav-right), which splits the spare width evenly.
+     An auto margin here would consume all of it on the left and pin the links
+     against the right cluster. */
+}
 /* Right-hand group: search field + quote CTA + language select, kept together at
    the far right of the bar. The gaps here are the whole separation between those
    three controls, so they are set slightly wider than the link gap. */
