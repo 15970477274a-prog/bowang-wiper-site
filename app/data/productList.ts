@@ -48,3 +48,41 @@ export function productListItems(locale: string, category?: string): ProductList
     };
   });
 }
+
+
+/**
+ * Sidebar "Hot Products" strip.
+ *
+ * Resolved on the server from the full catalogue, not from a page's own `products`
+ * prop: category pages only serialise their own category, so a client-side lookup
+ * would find nothing there. Storing ids rather than copied records also means a
+ * renamed slug, a retranslated name or a new image flows through automatically, and
+ * an id that no longer exists simply drops out instead of rendering a broken card.
+ */
+export const HOT_PRODUCT_IDS = [
+  "bw-802-universal-wiper-blade",
+  "bw-808-hybrid-wiper",
+  "bw-861-multifunction-wiper-blade",
+  "bw-410-bw-410-metal-frame-wiper-blade",
+  "bw-026-toyota-vitz-yaris-front-wiper-arm-8521152520",
+  "bw-904-267",
+];
+
+export function hotProductItems(locale: string): ProductListItem[] {
+  const byId = new Map(allProducts.map((p) => [p.id, p]));
+  return HOT_PRODUCT_IDS.map((id) => {
+    const product = byId.get(id);
+    if (!product) return null;
+    const translation = getProductTranslation(product.id, locale);
+    const specs = translation?.specs || product.specs || [];
+    return {
+      id: product.id,
+      name: translation?.name || product.name,
+      image: product.image,
+      category: product.category,
+      tag: PRODUCT_TAG_LABELS[product.tag]?.[locale] || product.tag,
+      moq: product.moq,
+      specs: specs.slice(0, 3),
+    } as ProductListItem;
+  }).filter((p): p is ProductListItem => Boolean(p));
+}

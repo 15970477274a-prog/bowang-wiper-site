@@ -1,5 +1,5 @@
 import ProductsClient from "../../../components/ProductsClient";
-import { productListItems } from "../../data/productList";
+import { productListItems, hotProductItems } from "../../data/productList";
 
 type Props = { params: Promise<{ lang: string }> };
 const locales = ["en", "es", "ru", "fr", "de", "zh"] as const;
@@ -20,5 +20,9 @@ export default async function Page({ params }: Props) {
   const { lang } = await params;
   const locale = asLocale(lang);
 
-  return <ProductsClient locale={locale} products={productListItems(locale)} />;
+  return <ProductsClient
+      locale={locale}
+      products={productListItems(locale)}
+      hotProducts={hotProductItems(locale)}
+    />;
 }
