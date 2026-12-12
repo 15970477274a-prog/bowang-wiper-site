@@ -8,8 +8,9 @@ import { CATEGORY_MAP, CATEGORY_LABEL_KEYS } from "../app/data/categories";
 import { categoryIntros } from "../app/data/categoryIntros";
 import Pager from "./Pager";
 import type { ProductListItem } from "../app/data/productList";
+import HotProducts from "./HotProducts";
 
-type Props = { locale: Locale; slug: string; products: ProductListItem[] };
+type Props = { locale: Locale; slug: string; products: ProductListItem[]; hotProducts: ProductListItem[] };
 
 // Label on the collapsed series-overview line. The copy itself stays in the
 // server-rendered HTML inside <details> so it is still indexable and quotable;
@@ -24,7 +25,7 @@ const INTRO_LABEL: Record<string, string> = {
   zh: "系列介绍",
 };
 
-export default function ProductCategoryClient({ locale, slug, products }: Props) {
+export default function ProductCategoryClient({ locale, slug, products, hotProducts }: Props) {
   const urlLang = locale;
   const category = CATEGORY_MAP[slug];
   const [currentPage, setCurrentPage] = useState(1);
@@ -258,6 +259,8 @@ export default function ProductCategoryClient({ locale, slug, products }: Props)
                   );
                 })}
               </ul>
+
+              <HotProducts items={hotProducts} title={t.hotProducts} localePrefix={"/" + urlLang} />
             </aside>
 
             {/* Product Grid */}

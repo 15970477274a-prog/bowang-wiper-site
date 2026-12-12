@@ -1,5 +1,5 @@
 import ProductCategoryClient from "../../../../../components/ProductCategoryClient";
-import { productListItems } from "../../../../data/productList";
+import { productListItems, hotProductItems } from "../../../../data/productList";
 import { CATEGORY_MAP } from "../../../../data/categories";
 
 type Props = { params: Promise<{ lang: string; slug: string }> };
@@ -21,6 +21,7 @@ export default async function Page({ params }: Props) {
       locale={locale}
       slug={slug}
       products={category ? productListItems(locale, category) : []}
+      hotProducts={hotProductItems(locale)}
     />
   );
 }
