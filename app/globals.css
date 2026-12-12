@@ -696,6 +696,9 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
    headline sits, so the centre is kept at 0.80-0.88 alpha and the edges are
    allowed to show more of the photo. */
 .banner-photo {
+  /* Unified banner height across listing pages (reference: oem-odm hero).
+     min-height, not height, so longer localised copy can still grow. */
+  min-height: 631px;
   padding: 86px 20px; color: #ffffff; text-align: center;
   border-bottom: 1px solid #1e293b;
   background:
@@ -716,6 +719,7 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 .banner-photo .banner-cta { margin: 24px 0 0; }
 @media (max-width: 768px) {
   .banner-photo {
+    min-height: 360px;
     padding: 62px 18px;
     /* a portrait viewport crops the 3:1 still hard from both sides. 58% centres
        the HAITIAN machine behind the headline; further left is only blurred
@@ -739,6 +743,8 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
    than the product banners because gold lettering on dark stone sits right
    under the headline. */
 .banner-gate {
+  /* See .banner-photo — same unified height. */
+  min-height: 631px;
   padding: 78px 20px; color: #ffffff; text-align: center;
   border-bottom: 1px solid #1e293b;
   background:
@@ -756,6 +762,7 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 }
 @media (max-width: 768px) {
   .banner-gate {
+    min-height: 360px;
     padding: 70px 18px 62px;
     /* portrait crops the 3:1 still to its middle half; 60% 100% keeps the
        sliding gate and the carved nameplate in frame instead of a stretch of
