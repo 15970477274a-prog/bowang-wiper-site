@@ -170,11 +170,9 @@ export default function Header() {
             <Link href={l("/blog")} className="nav-link">{t.navBlog || "Blog"}</Link>
             <Link href={l("/about")} className="nav-link">{t.navAboutUs}</Link>
             <a href="/Catalog.pdf" target="_blank" className="nav-link" style={{color:"var(--accent-glow)",fontWeight:600}}>{t.navCatalog}</a>
-                        {/* Right-hand group: search, quote CTA, language. The search field used
-                to sit inside the link list, which pushed the links left and made the
-                row read as one long strip; grouping it with the CTA and language puts
-                all three controls together at the right edge. */}
-            <div className="nav-right">
+          </nav>
+          {/* Right-hand group: search, quote CTA and language. A sibling of .nav rather than a child, so the link row keeps its own space instead of being pushed against these three controls. */}
+          <div className="nav-right">
   <form className="hdr-search" role="search" onSubmit={onSubmitSearch}>
                 <input
                   type="search"
@@ -196,7 +194,6 @@ export default function Header() {
                 <option value="en">English</option><option value="es">Español</option><option value="ru">Русский</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="zh">中文</option>
               </select>
             </div>
-          </nav>
         </div>
       </header>
       <div className={"mobile-menu-overlay" + (mobileMenu ? " open" : "")}>
