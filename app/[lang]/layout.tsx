@@ -200,7 +200,7 @@ const organizationSchema = {
 
   "url": "https://www.lelionautopart.com",
 
-  "logo": "https://www.lelionautopart.com/logo.jpg",
+  "logo": "https://www.lelionautopart.com/logo-lockup.png",
 
   "brand": { "@type": "Brand", "name": "LELION" },
 
