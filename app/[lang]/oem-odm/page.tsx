@@ -1331,6 +1331,7 @@ export default function Page() {
       {/* 1. Hero — real photo background + trust chips so the page opens with imagery */}
       <section
         style={{
+          minHeight: "min(631px, 40vw + 180px)",
           padding: "112px 20px 96px",
           textAlign: "center",
           color: "#ffffff",
