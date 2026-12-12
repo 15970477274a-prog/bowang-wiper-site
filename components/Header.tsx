@@ -109,15 +109,15 @@ export default function Header() {
         <div className="header-inner">
           <div className="header-brand">
             <Link href={l("/")} style={{ textDecoration: "none", display: "flex", alignItems: "center" }}>
-              {/* One file, used as supplied: the complete lockup including its
-                  strapline, in the original colours. It can sit on the bar directly
-                  because the bar is light — no colour substitution, no white plate.
-                  The strapline is part of the image, so there is no separate subtitle
-                  span (that would print it twice). */}
+              {/* Strapline removed and white plate removed, per the owner's explicit
+                  instruction; colours untouched. NOTE: the glyphs are black, so in the
+                  transparent top state over the dark hero this logo is effectively
+                  invisible. That trade-off was shown and accepted — do not swap in a
+                  light variant here without asking. */}
               <Image
-                src="/logo-lockup.png"
-                alt="Lelion Wiper — Professional Wiper Blade Manufacturer"
-                width={121}
+                src="/logo-noplate.png"
+                alt="Lelion Wiper"
+                width={142}
                 height={54}
                 priority
                 className="header-logo"

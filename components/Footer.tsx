@@ -86,7 +86,7 @@ export default function Footer() {
           <div style={{ marginBottom: "20px" }}>
             {/* The complete lockup, strapline included — the same file the header
                 uses. No separate "LELION WIPER" line: the artwork already carries it. */}
-            <Image src="/logo-lockup.png" alt="Lelion Wiper — Professional Wiper Blade Manufacturer" width={117} height={52} style={{ height: "52px", width: "auto", marginBottom: "8px" }} />
+            <Image src="/logo-noplate.png" alt="Lelion Wiper" width={137} height={52} style={{ height: "52px", width: "auto", marginBottom: "8px" }} />
           </div>
           <p style={{ color: "#cbd5e1", lineHeight: "1.8", fontSize: "14px", maxWidth: "300px" }}>
             {t.footerBrandDesc}
