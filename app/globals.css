@@ -83,6 +83,69 @@ a { color: inherit; text-decoration: none; }
   z-index: 50;
   border-bottom: 1px solid var(--border);
   box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  /* the transparent -> white change should cross-fade rather than jump */
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+/*
+ * Overlay states. On banner pages the bar starts fixed and transparent over the
+ * dark hero; after the badge scrolls up it stays fixed but turns solid white.
+ * Product detail and /privacy use .header--solid (sticky, white) instead.
+ *
+ * The logo is the complete original artwork — black text on its own white plate —
+ * so in the transparent state it reads as a small white lockup on the hero. That is
+ * the accepted consequence of not cropping or recolouring it.
+ *
+ * Text colours follow the background: white over the hero, dark once the bar is
+ * white. Only the transparent state needs overrides; the white states use the base
+ * light-theme rules.
+ */
+.header--overlay,
+.header--overlay-solid {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+}
+.header--overlay {
+  background-color: transparent;
+  border-bottom-color: transparent;
+  box-shadow: none;
+}
+.header--overlay-solid {
+  background-color: #ffffff;
+  border-bottom-color: var(--border);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+}
+.header--solid {
+  background-color: #ffffff;
+}
+
+/* white controls while floating over the dark hero */
+.header--overlay .nav-link { color: var(--text-light); }
+.header--overlay .nav-link:hover,
+.header--overlay .nav-link.active { color: var(--accent-glow); }
+.header--overlay .lang-select {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.25);
+}
+.header--overlay .hdr-search {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.22);
+}
+.header--overlay .hdr-search-input { color: #ffffff; }
+.header--overlay .hdr-search-input::placeholder { color: rgba(226, 232, 240, 0.75); }
+.header--overlay .hdr-search-btn { color: #cbd5e1; }
+.header--overlay .hdr-search-btn:hover { color: #ffffff; background-color: rgba(255, 255, 255, 0.14); }
+.header--overlay .hamburger span { background: #ffffff; }
+.header--overlay .hdr-search:focus-within {
+  background-color: rgba(255, 255, 255, 0.16);
+  border-color: var(--accent-glow);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header { transition: none; }
 }
 .header-inner {
   /* Full-bleed with a 24px gutter, not the 1200px --max-width cap: the brand is
@@ -366,7 +429,7 @@ a { color: inherit; text-decoration: none; }
   }
 }
 .hero-home {
-  padding: 74px 20px;
+  padding: 150px 20px;
   text-align: left;
   color: #fff;
   background:
@@ -630,7 +693,7 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
    headline sits, so the centre is kept at 0.80-0.88 alpha and the edges are
    allowed to show more of the photo. */
 .banner-photo {
-  padding: 24px 20px; color: #ffffff; text-align: center;
+  padding: 86px 20px; color: #ffffff; text-align: center;
   border-bottom: 1px solid #1e293b;
   background:
     radial-gradient(120% 150% at 50% 38%,
@@ -673,7 +736,7 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
    than the product banners because gold lettering on dark stone sits right
    under the headline. */
 .banner-gate {
-  padding: 24px 20px; color: #ffffff; text-align: center;
+  padding: 78px 20px; color: #ffffff; text-align: center;
   border-bottom: 1px solid #1e293b;
   background:
     radial-gradient(125% 160% at 50% 42%,

@@ -1,9 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { homeSections, type HomeSectionsLang } from "../app/data/homeSections";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useLanguage } from "./LanguageContext";
 import { translations, Locale, type TranslationDict } from "../app/translations";
 
@@ -52,14 +53,43 @@ export default function Header() {
   const l = (path: string) => "/" + lang + path;
   const hs = homeSections[(lang as HomeSectionsLang)] || homeSections.en;
 
+  const pathname = usePathname() || "";
+  // Product detail and /privacy start on white: a transparent bar there would show
+  // white links on white, so they keep the solid white bar and its reserved space.
+  const solidTop =
+    /^\/[a-z]{2}\/products\/(?!all\/?$|category\/)[^/]+\/?$/.test(pathname) ||
+    /^\/[a-z]{2}\/privacy\/?$/.test(pathname);
+
   /*
-   * One bar style on every page. It used to be a transparent overlay on banner pages
-   * and a solid bar on product detail and /privacy, flipping to an opaque backdrop
-   * after 86px of scroll. A light bar cannot be transparent — the hero photo would
-   * show through the white and swallow the links — so the overlay state and its
-   * scroll listener are gone.
+   * Banner pages float a transparent bar over the hero, then turn it solid white
+   * once the ISO9001 badge (y=150, the hero's padding-top) meets the bar. 76px is
+   * the bar's own height (11 + 54 + 11) — an absolute px value, not a viewport
+   * fraction, which would drift with screen height and let the badge cross the
+   * links on tall displays.
    */
-  const headerClass = "header header--light";
+  const [scrolledPast, setScrolledPast] = useState(false);
+
+  useEffect(() => {
+    if (solidTop) {
+      setScrolledPast(false);
+      return;
+    }
+    const SCROLL_SOLID_AT = 76;
+    const onScroll = () => setScrolledPast(window.scrollY >= SCROLL_SOLID_AT);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [solidTop]);
+
+  // Exactly one state class at a time, so the transparent-state CSS overrides do
+  // not also apply after the bar has turned white.
+  const headerClass =
+    "header " +
+    (solidTop
+      ? "header--solid"
+      : scrolledPast
+        ? "header--overlay-solid"
+        : "header--overlay");
 
   // Plain GET form: the browser navigates to /<lang>/products/all?q=... and the
   // catalogue filters on the server, so no product data is shipped to render the
