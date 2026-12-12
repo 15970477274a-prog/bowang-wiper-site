@@ -57,11 +57,38 @@ export default function Header() {
   // listings, about, contact, …) so the hero photo runs edge to edge under the
   // white links. Only product detail pages and /privacy start on white, where
   // white links would be invisible — they keep the solid bar and its flow space.
-  // The bar stays transparent the whole way down (no scrolled backdrop).
+  //
+  // Once the page scrolls past SCROLL_SOLID_AT the overlay bar gains an opaque
+  // backdrop. Without it the bar stayed transparent all the way down and scrolled
+  // content showed straight through it, which read as the page overflowing.
+  // 150px is where the hero's "ISO9001 CERTIFIED FACTORY" badge (hero padding-top)
+  // would otherwise slide under the links.
   const pathname = usePathname() || "";
   const solidTop =
     /^\/[a-z]{2}\/products\/(?!all\/?$|category\/)[^/]+\/?$/.test(pathname) ||
     /^\/[a-z]{2}\/privacy\/?$/.test(pathname);
+
+  // Overlay pages only: flip to an opaque backdrop after the hero badge scrolls up.
+  const [scrolledPast, setScrolledPast] = useState(false);
+
+  useEffect(() => {
+    if (solidTop) {
+      document.body.removeAttribute("data-nav");
+      setScrolledPast(false);
+      return;
+    }
+    /*
+     * 150px, not a viewport fraction: it is the hero's padding-top, i.e. exactly
+     * where the ISO9001 badge sits. A viewport-relative value would fire at a
+     * different point on every screen height and let the badge cross the links on
+     * tall displays.
+     */
+    const SCROLL_SOLID_AT = 150;
+    const onScroll = () => setScrolledPast(window.scrollY >= SCROLL_SOLID_AT);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [solidTop]);
 
   useEffect(() => {
     if (solidTop) {
@@ -74,7 +101,11 @@ export default function Header() {
     };
   }, [solidTop]);
 
-  const headerClass = "header " + (solidTop ? "header--solid" : "header--overlay");
+  const headerClass =
+    "header " +
+    (solidTop
+      ? "header--solid"
+      : "header--overlay" + (scrolledPast ? " header--overlay-solid" : ""));
 
   // Plain GET form: the browser navigates to /<lang>/products/all?q=... and the
   // catalogue filters on the server, so no product data is shipped to render the
