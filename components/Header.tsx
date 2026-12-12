@@ -78,16 +78,16 @@ export default function Header() {
       return;
     }
     /*
-     * 64px = the bar's own height (9px inner padding + 46px logo + 9px). The
+     * 68px = the bar's own height (11px inner padding + 46px logo + 11px). The
      * header is position:fixed so it occupies no flow space, which means the
      * hero starts at document y=0 and its badge sits at y=150 (the hero's
-     * padding-top). The bar's bottom edge is at y=64, so scrolling brings the
+     * padding-top). The bar's bottom edge is at y=68, so scrolling brings the
      * badge up into the bar from there.
      *
      * Absolute px rather than a viewport fraction: a vh-based trigger drifts with
      * screen height and would let the badge cross the links on tall displays.
      */
-    const SCROLL_SOLID_AT = 64;
+    const SCROLL_SOLID_AT = 68;
     const onScroll = () => setScrolledPast(window.scrollY >= SCROLL_SOLID_AT);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
