@@ -1,7 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { usePathname } from "next/navigation";
+import { useState } from "react";
 import { homeSections, type HomeSectionsLang } from "../app/data/homeSections";
 import Image from "next/image";
 import Link from "next/link";
@@ -53,63 +52,14 @@ export default function Header() {
   const l = (path: string) => "/" + lang + path;
   const hs = homeSections[(lang as HomeSectionsLang)] || homeSections.en;
 
-  // The bar floats transparent over the first screen of banner pages (home,
-  // listings, about, contact, …) so the hero photo runs edge to edge under the
-  // white links. Only product detail pages and /privacy start on white, where
-  // white links would be invisible — they keep the solid bar and its flow space.
-  //
-  // Once the page scrolls past SCROLL_SOLID_AT the overlay bar gains an opaque
-  // backdrop. Without it the bar stayed transparent all the way down and scrolled
-  // content showed straight through it, which read as the page overflowing.
-  // The threshold is the bar's own height (86px): the badge sits 150px into the
-  // hero, so it reaches the underside of the bar once the page has scrolled.
-  const pathname = usePathname() || "";
-  const solidTop =
-    /^\/[a-z]{2}\/products\/(?!all\/?$|category\/)[^/]+\/?$/.test(pathname) ||
-    /^\/[a-z]{2}\/privacy\/?$/.test(pathname);
-
-  // Overlay pages only: flip to an opaque backdrop after the hero badge scrolls up.
-  const [scrolledPast, setScrolledPast] = useState(false);
-
-  useEffect(() => {
-    if (solidTop) {
-      document.body.removeAttribute("data-nav");
-      setScrolledPast(false);
-      return;
-    }
-    /*
-     * 68px = the bar's own height (11px inner padding + 46px logo + 11px). The
-     * header is position:fixed so it occupies no flow space, which means the
-     * hero starts at document y=0 and its badge sits at y=150 (the hero's
-     * padding-top). The bar's bottom edge is at y=68, so scrolling brings the
-     * badge up into the bar from there.
-     *
-     * Absolute px rather than a viewport fraction: a vh-based trigger drifts with
-     * screen height and would let the badge cross the links on tall displays.
-     */
-    const SCROLL_SOLID_AT = 68;
-    const onScroll = () => setScrolledPast(window.scrollY >= SCROLL_SOLID_AT);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, [solidTop]);
-
-  useEffect(() => {
-    if (solidTop) {
-      document.body.removeAttribute("data-nav");
-      return;
-    }
-    document.body.setAttribute("data-nav", "overlay");
-    return () => {
-      document.body.removeAttribute("data-nav");
-    };
-  }, [solidTop]);
-
-  const headerClass =
-    "header " +
-    (solidTop
-      ? "header--solid"
-      : "header--overlay" + (scrolledPast ? " header--overlay-solid" : ""));
+  /*
+   * One bar style on every page. It used to be a transparent overlay on banner pages
+   * and a solid bar on product detail and /privacy, flipping to an opaque backdrop
+   * after 86px of scroll. A light bar cannot be transparent — the hero photo would
+   * show through the white and swallow the links — so the overlay state and its
+   * scroll listener are gone.
+   */
+  const headerClass = "header header--light";
 
   // Plain GET form: the browser navigates to /<lang>/products/all?q=... and the
   // catalogue filters on the server, so no product data is shipped to render the
@@ -128,23 +78,20 @@ export default function Header() {
       <header className={headerClass}>
         <div className="header-inner">
           <div className="header-brand">
-            <Link href={l("/")} style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: "12px" }}>
-              {/* Two files because the artwork is a full lockup: logo.jpg keeps the
-                  original colours on its white plate for the solid-bar pages, while
-                  logo-lockup-light.webp is the same mark with the wordmark knocked out
-                  to white on transparent pixels for the overlay bar. A black wordmark
-                  would be invisible over the dark hero. */}
+            <Link href={l("/")} style={{ textDecoration: "none", display: "flex", alignItems: "center" }}>
+              {/* One file, used as supplied: the complete lockup including its
+                  strapline, in the original colours. It can sit on the bar directly
+                  because the bar is light — no colour substitution, no white plate.
+                  The strapline is part of the image, so there is no separate subtitle
+                  span (that would print it twice). */}
               <Image
-                src={solidTop ? "/logo.jpg" : "/logo-lockup-light.webp"}
+                src="/logo-lockup.png"
                 alt="Lelion Wiper — Professional Wiper Blade Manufacturer"
-                width={130}
-                height={46}
+                width={121}
+                height={54}
                 priority
                 className="header-logo"
               />
-              {/* The lockup already carries 雷利欧 and LELION, so only the strapline is
-                  rendered as live text — a matching title would print LELION twice. */}
-              <span className="header-subtitle">Autoparts Manufacturer</span>
             </Link>
           </div>
           <button

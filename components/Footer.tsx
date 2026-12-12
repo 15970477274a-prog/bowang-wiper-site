@@ -84,8 +84,9 @@ export default function Footer() {
         {/* Column 1: Brand + Description */}
         <div>
           <div style={{ marginBottom: "20px" }}>
-            <Image src="/logo.jpg" alt="Lelion Wiper" width={104} height={52} style={{ height: "52px", width: "auto", marginBottom: "8px" }} />
-            <div style={{ fontSize: "20px", fontWeight: 800, color: "#ffffff", letterSpacing: "0.05em" }}>LELION WIPER</div>
+            {/* The complete lockup, strapline included — the same file the header
+                uses. No separate "LELION WIPER" line: the artwork already carries it. */}
+            <Image src="/logo-lockup.png" alt="Lelion Wiper — Professional Wiper Blade Manufacturer" width={117} height={52} style={{ height: "52px", width: "auto", marginBottom: "8px" }} />
           </div>
           <p style={{ color: "#cbd5e1", lineHeight: "1.8", fontSize: "14px", maxWidth: "300px" }}>
             {t.footerBrandDesc}
