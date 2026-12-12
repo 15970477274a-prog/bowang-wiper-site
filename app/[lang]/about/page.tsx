@@ -402,6 +402,7 @@ export default function AboutPage() {
       <section style={{ 
 
         minHeight: "min(631px, 40vw + 180px)",
+          display: "flex", flexDirection: "column", justifyContent: "center",
         padding: "100px 20px", 
 
         background: "linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('/media/factory-ningbo-plant.webp') center/cover no-repeat", 
