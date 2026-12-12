@@ -72,7 +72,7 @@ a { color: inherit; text-decoration: none; }
      meant to sit flush left like the reference layout, and --max-width is shared
      with .container so it must not be changed here. */
   max-width: none; margin: 0 auto;
-  padding: 9px 24px;
+  padding: 11px 24px;
   display: flex; justify-content: space-between; align-items: center;
   gap: 20px;
 }
@@ -90,7 +90,7 @@ a { color: inherit; text-decoration: none; }
    asymmetry as the reference layout. */
 .nav {
   display: flex;
-  gap: 14px;
+  gap: 20px;
   align-items: center;
   flex-wrap: nowrap;
   flex: 0 1 auto;
@@ -109,21 +109,21 @@ a { color: inherit; text-decoration: none; }
   gap: 16px;
   flex: 0 0 auto;
 }
-.nav-link { color: var(--text-light); text-decoration: none; font-size: 14px; font-weight: 500; transition: color 0.2s; white-space: nowrap; }
+.nav-link { color: var(--text-light); text-decoration: none; font-size: 15px; font-weight: 500; transition: color 0.2s; white-space: nowrap; }
 .nav-link:hover { color: var(--accent-glow); }
 .nav-link.active { color: var(--accent-glow); font-weight: 600; }
 .nav-cta {
   background-color: var(--accent-strong); color: #fff;
-  padding: 8px 16px; border-radius: var(--radius-sm);
-  text-decoration: none; font-size: 14px; font-weight: bold;
+  padding: 9px 18px; border-radius: var(--radius-sm);
+  text-decoration: none; font-size: 15px; font-weight: bold;
   transition: background-color 0.2s;
   white-space: nowrap; flex: 0 0 auto;
 }
 .nav-cta:hover { background-color: var(--accent-hover); }
 .lang-select {
   background-color: var(--secondary); color: #fff;
-  border: 1px solid #475569; padding: 6px 12px;
-  border-radius: var(--radius-sm); cursor: pointer; font-size: 13px;
+  border: 1px solid #475569; padding: 7px 13px;
+  border-radius: var(--radius-sm); cursor: pointer; font-size: 14px;
   flex: 0 0 auto;
 }
 
@@ -1280,8 +1280,9 @@ html[lang^="zh"] { --h1-hero: 56px; }
   background-color: rgba(255, 255, 255, 0.1);
   border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: 999px;
-  padding: 0 4px 0 13px;
-  height: 34px;
+  padding: 0 4px 0 15px;
+  width: 220px;
+  height: 36px;
   min-width: 0;
   transition: border-color 0.2s ease, background-color 0.2s ease;
 }
@@ -1298,7 +1299,7 @@ html[lang^="zh"] { --h1-hero: 56px; }
   outline: none;
   background: transparent;
   color: #fff;
-  font-size: 13px;
+  font-size: 14px;
   width: 100%;
   min-width: 0;
   padding: 0;
@@ -1334,7 +1335,8 @@ html[lang^="zh"] { --h1-hero: 56px; }
   /* Below this width the right-hand group (search + CTA + language) can no longer
      hold all three on one line next to the links. The field is the widest and the
      least essential, so it goes; the mobile overlay keeps a full-width copy. */
-  .nav .hdr-search { display: none; }
+  .nav .hdr-search,
+  .nav-right .hdr-search { display: none; }
 }
 
 /* ---------------------------------------------------------------------------
