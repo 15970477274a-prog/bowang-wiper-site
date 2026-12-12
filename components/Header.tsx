@@ -78,16 +78,16 @@ export default function Header() {
       return;
     }
     /*
-     * 86px = the bar's own height (15px inner padding + 56px logo + 15px). The
+     * 64px = the bar's own height (9px inner padding + 46px logo + 9px). The
      * header is position:fixed so it occupies no flow space, which means the
      * hero starts at document y=0 and its badge sits at y=150 (the hero's
-     * padding-top). The bar's bottom edge is at y=86, so scrolling brings the
+     * padding-top). The bar's bottom edge is at y=64, so scrolling brings the
      * badge up into the bar from there.
      *
      * Absolute px rather than a viewport fraction: a vh-based trigger drifts with
      * screen height and would let the badge cross the links on tall displays.
      */
-    const SCROLL_SOLID_AT = 86;
+    const SCROLL_SOLID_AT = 64;
     const onScroll = () => setScrolledPast(window.scrollY >= SCROLL_SOLID_AT);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -170,26 +170,32 @@ export default function Header() {
             <Link href={l("/blog")} className="nav-link">{t.navBlog || "Blog"}</Link>
             <Link href={l("/about")} className="nav-link">{t.navAboutUs}</Link>
             <a href="/Catalog.pdf" target="_blank" className="nav-link" style={{color:"var(--accent-glow)",fontWeight:600}}>{t.navCatalog}</a>
-            <form className="hdr-search" role="search" onSubmit={onSubmitSearch}>
-              <input
-                type="search"
-                name="q"
-                className="hdr-search-input"
-                placeholder={hs.searchPlaceholder}
-                aria-label={hs.searchLabel}
-                autoComplete="off"
-              />
-              <button type="submit" className="hdr-search-btn" aria-label={hs.searchLabel}>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true" focusable="false">
-                  <circle cx="11" cy="11" r="7" />
-                  <line x1="16.5" y1="16.5" x2="21" y2="21" />
-                </svg>
-              </button>
-            </form>
-            <Link href={l("/contact")} className="nav-cta">{t.navGetQuote}</Link>
-            <select value={lang} onChange={(e) => handleLangChange(e.target.value as Locale)} aria-label={langAria[lang]} className="lang-select">
-              <option value="en">English</option><option value="es">Español</option><option value="ru">Русский</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="zh">中文</option>
-            </select>
+                        {/* Right-hand group: search, quote CTA, language. The search field used
+                to sit inside the link list, which pushed the links left and made the
+                row read as one long strip; grouping it with the CTA and language puts
+                all three controls together at the right edge. */}
+            <div className="nav-right">
+  <form className="hdr-search" role="search" onSubmit={onSubmitSearch}>
+                <input
+                  type="search"
+                  name="q"
+                  className="hdr-search-input"
+                  placeholder={hs.searchPlaceholder}
+                  aria-label={hs.searchLabel}
+                  autoComplete="off"
+                />
+                <button type="submit" className="hdr-search-btn" aria-label={hs.searchLabel}>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true" focusable="false">
+                    <circle cx="11" cy="11" r="7" />
+                    <line x1="16.5" y1="16.5" x2="21" y2="21" />
+                  </svg>
+                </button>
+              </form>
+              <Link href={l("/contact")} className="nav-cta">{t.navGetQuote}</Link>
+              <select value={lang} onChange={(e) => handleLangChange(e.target.value as Locale)} aria-label={langAria[lang]} className="lang-select">
+                <option value="en">English</option><option value="es">Español</option><option value="ru">Русский</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="zh">中文</option>
+              </select>
+            </div>
           </nav>
         </div>
       </header>
