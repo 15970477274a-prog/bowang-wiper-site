@@ -146,6 +146,7 @@ export const de: TranslationDict = {
     productsBannerTitle: "Großhandel Wischerblatt Lösungen",
     productsBannerSub: "Führender OEM/ODM-Hersteller in China, der Premium-Wischerkomponenten für globale Distributoren liefert.",
     seriesFilter: "Serienfilter",
+    hotProducts: "Beliebte Produkte",
     allSeriesTitle: "Alle Wischer-Serien",
     allWipers: "Alle Wischer",
     viewAllInSeries: "Alle Produkte dieser Serie anzeigen",
