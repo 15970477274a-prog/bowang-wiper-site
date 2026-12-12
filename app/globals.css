@@ -241,6 +241,10 @@ a { color: inherit; text-decoration: none; }
   cursor: pointer;
   color: var(--text-primary);
 }
+/* Inner borders: a divider between neighbouring options. `li + li` rather than a
+   border on every row, so adjacent items do not double up into a 2px line and the
+   first/last rows stay flush against the list's own border. */
+.lang-list li + li { border-top: 1px solid #000000; }
 .lang-list li[aria-selected="true"] { font-weight: 700; }
 .lang-list li:hover,
 .lang-list li:focus-visible { background: rgba(0, 0, 0, 0.07); outline: none; }
