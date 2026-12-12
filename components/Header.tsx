@@ -149,7 +149,8 @@ export default function Header() {
             <Link href={l("/about")} className="nav-link">{t.navAboutUs}</Link>
             <a href="/Catalog.pdf" target="_blank" className="nav-link" style={{color:"var(--accent-glow)",fontWeight:600}}>{t.navCatalog}</a>
           </nav>
-          {/* Right-hand group: search, quote CTA and language. A sibling of .nav rather than a child, so the link row keeps its own space instead of being pushed against these three controls. */}
+          {/* Right-hand group: search and language. A sibling of .nav so the link row
+            keeps its own space instead of being pushed against these controls. */}
           <div className="nav-right">
   <form className="hdr-search" role="search" onSubmit={onSubmitSearch}>
                 <input
@@ -167,7 +168,6 @@ export default function Header() {
                   </svg>
                 </button>
               </form>
-              <Link href={l("/contact")} className="nav-cta">{t.navGetQuote}</Link>
               <select value={lang} onChange={(e) => handleLangChange(e.target.value as Locale)} aria-label={langAria[lang]} className="lang-select">
                 <option value="en">English</option><option value="es">Español</option><option value="ru">Русский</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="zh">中文</option>
               </select>
