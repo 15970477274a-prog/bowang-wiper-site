@@ -61,8 +61,8 @@ export default function Header() {
   // Once the page scrolls past SCROLL_SOLID_AT the overlay bar gains an opaque
   // backdrop. Without it the bar stayed transparent all the way down and scrolled
   // content showed straight through it, which read as the page overflowing.
-  // 150px is where the hero's "ISO9001 CERTIFIED FACTORY" badge (hero padding-top)
-  // would otherwise slide under the links.
+  // The threshold is the bar's own height (86px): the badge sits 150px into the
+  // hero, so it reaches the underside of the bar once the page has scrolled.
   const pathname = usePathname() || "";
   const solidTop =
     /^\/[a-z]{2}\/products\/(?!all\/?$|category\/)[^/]+\/?$/.test(pathname) ||
@@ -78,12 +78,16 @@ export default function Header() {
       return;
     }
     /*
-     * 150px, not a viewport fraction: it is the hero's padding-top, i.e. exactly
-     * where the ISO9001 badge sits. A viewport-relative value would fire at a
-     * different point on every screen height and let the badge cross the links on
-     * tall displays.
+     * 86px = the bar's own height (15px inner padding + 56px logo + 15px). The
+     * header is position:fixed so it occupies no flow space, which means the
+     * hero starts at document y=0 and its badge sits at y=150 (the hero's
+     * padding-top). The bar's bottom edge is at y=86, so scrolling brings the
+     * badge up into the bar from there.
+     *
+     * Absolute px rather than a viewport fraction: a vh-based trigger drifts with
+     * screen height and would let the badge cross the links on tall displays.
      */
-    const SCROLL_SOLID_AT = 150;
+    const SCROLL_SOLID_AT = 86;
     const onScroll = () => setScrolledPast(window.scrollY >= SCROLL_SOLID_AT);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
