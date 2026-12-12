@@ -97,6 +97,7 @@ export default function ContactPage() {
 {/* REPLACED WITH GLOBAL LOGISTICS / SHIPPING BANNER */}
       <section style={{ 
         minHeight: "min(631px, 40vw + 180px)",
+          display: "flex", flexDirection: "column", justifyContent: "center",
         padding: "100px 20px", 
         background: "linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), url('/media/bw-861-multifunction-wiper-blade.webp') center/cover no-repeat", 
         color: "white", 

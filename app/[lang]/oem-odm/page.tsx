@@ -1332,6 +1332,7 @@ export default function Page() {
       <section
         style={{
           minHeight: "min(631px, 40vw + 180px)",
+          display: "flex", flexDirection: "column", justifyContent: "center",
           padding: "112px 20px 96px",
           textAlign: "center",
           color: "#ffffff",

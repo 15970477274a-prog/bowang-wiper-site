@@ -699,6 +699,10 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   /* Unified banner height across listing pages (reference: oem-odm hero).
      min-height, not height, so longer localised copy can still grow. */
   min-height: 631px;
+  /* Center the headline block vertically, like the oem-odm reference banner. */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   padding: 86px 20px; color: #ffffff; text-align: center;
   border-bottom: 1px solid #1e293b;
   background:
@@ -720,6 +724,7 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 @media (max-width: 768px) {
   .banner-photo {
     min-height: 360px;
+    display: flex; flex-direction: column; justify-content: center;
     padding: 62px 18px;
     /* a portrait viewport crops the 3:1 still hard from both sides. 58% centres
        the HAITIAN machine behind the headline; further left is only blurred
@@ -745,6 +750,10 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 .banner-gate {
   /* See .banner-photo — same unified height. */
   min-height: 631px;
+  /* Center the headline block vertically, like the oem-odm reference banner. */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   padding: 78px 20px; color: #ffffff; text-align: center;
   border-bottom: 1px solid #1e293b;
   background:
@@ -763,6 +772,7 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 @media (max-width: 768px) {
   .banner-gate {
     min-height: 360px;
+    display: flex; flex-direction: column; justify-content: center;
     padding: 70px 18px 62px;
     /* portrait crops the 3:1 still to its middle half; 60% 100% keeps the
        sliding gate and the carved nameplate in frame instead of a stretch of
