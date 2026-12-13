@@ -9,8 +9,12 @@ import { useParams } from "next/navigation";
 import Image from "next/image";
 import { translations, Locale } from "../../translations";
 import { packagingOptions, packagingNote, PackagingLocale } from "../../data/packagingOptions";
+import { MAP_WIDTH, MAP_HEIGHT, MAP_FOCUS } from "../../data/worldMap";
 
 
+
+/** Marker positions, as percentages of the map box. */
+const MARKERS = MAP_FOCUS;
 
 type Block = { t: string; d: string };
 
@@ -61,6 +65,10 @@ type Copy = {
   marketsLead: string;
 
   markets: string[];
+  mapFocusLabel: string;
+  mapHitLabel: string;
+  mapRestLabel: string;
+  mapNote: string;
 
 };
 
@@ -262,13 +270,17 @@ const oem: Record<string, Copy> = {
 
     btnCatalog: "Download E-Catalog (PDF)",
 
-    marketsTitle: "Where our wholesale buyers are",
+    marketsTitle: "Where our buyers come from",
 
     marketsLead:
 
-      "Most of our OEM and private-label volume ships to these markets, where buyers stock wiper blades the way they stock filters and brake pads: by vehicle coverage, not by campaign.",
+      "In the past 12 months we received 534 enquiries from 108 countries. The five markets marked below are where our OEM and private-label work is concentrated — buyers there stock wiper blades the way they stock filters and brake pads: by vehicle coverage, not by campaign.",
 
     markets: ["United States", "Canada", "Australia", "New Zealand", "Russia"],
+    mapFocusLabel: "Focus markets",
+    mapHitLabel: "Enquiry in the past 12 months",
+    mapRestLabel: "No enquiry yet",
+    mapNote: "102 of the 108 countries appear on the map; six island markets (Mauritius, Singapore, Bahrain, Martinique, Guadeloupe, French Polynesia) are too small to draw at this scale.",
 
     blogLead: "Read more about private-label programmes in our guide:",
 
@@ -452,13 +464,17 @@ const oem: Record<string, Copy> = {
 
     btnCatalog: "Descargar E-Catálogo (PDF)",
 
-    marketsTitle: "Dónde están nuestros compradores mayoristas",
+    marketsTitle: "De dónde vienen nuestros compradores",
 
     marketsLead:
 
-      "La mayor parte de nuestro volumen OEM y de marca blanca se envía a estos mercados, donde las escobillas se almacenan igual que los filtros y las pastillas de freno: por cobertura de vehículos, no por campaña.",
+      "En los últimos 12 meses recibimos 534 consultas de 108 países. Los cinco mercados marcados abajo son donde se concentra nuestro trabajo de OEM y marca blanca: allí los compradores almacenan escobillas igual que filtros y pastillas de freno, por cobertura de vehículos y no por campaña.",
 
     markets: ["Estados Unidos", "Canadá", "Australia", "Nueva Zelanda", "Rusia"],
+    mapFocusLabel: "Mercados prioritarios",
+    mapHitLabel: "Consulta en los últimos 12 meses",
+    mapRestLabel: "Sin consultas todavía",
+    mapNote: "102 de los 108 países aparecen en el mapa; seis mercados insulares (Mauricio, Singapur, Baréin, Martinica, Guadalupe, Polinesia Francesa) son demasiado pequeños para dibujarlos a esta escala.",
 
     blogLead: "Lea más sobre los programas de marca blanca en nuestra guía:",
 
@@ -630,13 +646,17 @@ const oem: Record<string, Copy> = {
 
     btnCatalog: "Скачать электронный каталог (PDF)",
 
-    marketsTitle: "Где находятся наши оптовые покупатели",
+    marketsTitle: "Откуда приходят наши покупатели",
 
     marketsLead:
 
-      "Основной объём OEM и private label уходит на эти рынки, где щётки закупают так же, как фильтры и тормозные колодки: по охвату моделей, а не под кампанию.",
+      "За последние 12 месяцев мы получили 534 запроса из 108 стран. Пять отмеченных ниже рынков — те, где сосредоточена наша работа по OEM и private label: там покупатели держат щётки так же, как фильтры и тормозные колодки — по охвату автомобилей, а не по рекламным кампаниям.",
 
     markets: ["США", "Канада", "Австралия", "Новая Зеландия", "Россия"],
+    mapFocusLabel: "Приоритетные рынки",
+    mapHitLabel: "Запрос за последние 12 месяцев",
+    mapRestLabel: "Запросов пока не было",
+    mapNote: "На карте показаны 102 из 108 стран; шесть островных рынков (Маврикий, Сингапур, Бахрейн, Мартиника, Гваделупа, Французская Полинезия) слишком малы для этого масштаба.",
 
     blogLead: "Подробнее о программах собственных марок — в нашем руководстве:",
 
@@ -808,13 +828,17 @@ const oem: Record<string, Copy> = {
 
     btnCatalog: "Télécharger l'E-Catalogue (PDF)",
 
-    marketsTitle: "Où se trouvent nos acheteurs en gros",
+    marketsTitle: "D'où viennent nos acheteurs",
 
     marketsLead:
 
-      "L'essentiel de notre volume OEM et marque blanche part vers ces marchés, où les balais sont stockés comme les filtres et les plaquettes : par couverture de véhicules, pas par campagne.",
+      "Au cours des 12 derniers mois, nous avons reçu 534 demandes provenant de 108 pays. Les cinq marchés signalés ci-dessous sont ceux où se concentre notre activité OEM et marque de distributeur : les acheteurs y stockent les balais comme les filtres et les plaquettes, par couverture de véhicules et non par campagne.",
 
     markets: ["États-Unis", "Canada", "Australie", "Nouvelle-Zélande", "Russie"],
+    mapFocusLabel: "Marchés prioritaires",
+    mapHitLabel: "Demande au cours des 12 derniers mois",
+    mapRestLabel: "Pas encore de demande",
+    mapNote: "102 des 108 pays figurent sur la carte ; six marchés insulaires (Maurice, Singapour, Bahreïn, Martinique, Guadeloupe, Polynésie française) sont trop petits pour être dessinés à cette échelle.",
 
     blogLead: "Pour en savoir plus sur les programmes de marque blanche, lisez notre guide :",
 
@@ -986,13 +1010,17 @@ const oem: Record<string, Copy> = {
 
     btnCatalog: "E-Katalog herunterladen (PDF)",
 
-    marketsTitle: "Wo unsere Großhandelskunden sitzen",
+    marketsTitle: "Woher unsere Käufer kommen",
 
     marketsLead:
 
-      "Der Großteil unseres OEM- und Private-Label-Volumens geht in diese Märkte, in denen Wischer wie Filter und Bremsbeläge bevorratet werden: nach Fahrzeugabdeckung, nicht nach Kampagne.",
+      "In den vergangenen 12 Monaten erhielten wir 534 Anfragen aus 108 Ländern. Die fünf markierten Märkte unten sind die, auf die sich unsere OEM- und Private-Label-Arbeit konzentriert — Käufer dort führen Wischerblätter wie Filter und Bremsbeläge: nach Fahrzeugabdeckung, nicht nach Kampagne.",
 
     markets: ["Vereinigte Staaten", "Kanada", "Australien", "Neuseeland", "Russland"],
+    mapFocusLabel: "Schwerpunktmärkte",
+    mapHitLabel: "Anfrage in den letzten 12 Monaten",
+    mapRestLabel: "Noch keine Anfrage",
+    mapNote: "102 der 108 Länder erscheinen auf der Karte; sechs Inselmärkte (Mauritius, Singapur, Bahrain, Martinique, Guadeloupe, Französisch-Polynesien) sind für diesen Maßstab zu klein.",
 
     blogLead: "Mehr über Private-Label-Programme in unserem Leitfaden:",
 
@@ -1116,13 +1144,17 @@ const oem: Record<string, Copy> = {
 
     btnCatalog: "下载电子目录（PDF）",
 
-    marketsTitle: "我们的批发客户主要分布",
+    marketsTitle: "我们的买家来自哪里",
 
     marketsLead:
 
-      "我们的 OEM 与自有品牌订单主要发往以下市场。这些市场的买家按车型覆盖面备货，而不是按单次活动备货，雨刮片和滤清器、刹车片的备货逻辑一致。",
+      "过去 12 个月，我们收到来自 108 个国家的 534 条询盘。下方标注的五个市场，是我们 OEM 与贴牌业务的重点所在——那里的买家备货雨刮片的逻辑和备滤清器、刹车片一样：看车型覆盖，而不是看促销活动。",
 
     markets: ["美国", "加拿大", "澳大利亚", "新西兰", "俄罗斯"],
+    mapFocusLabel: "重点市场",
+    mapHitLabel: "过去 12 个月有询盘",
+    mapRestLabel: "暂无询盘",
+    mapNote: "108 个国家中有 102 个显示在地图上；毛里求斯、新加坡、巴林、马提尼克、瓜德罗普、法属波利尼西亚 6 个岛屿市场在此比例下过小，无法绘制。",
 
     blogLead: "关于贴牌项目的更多内容，见我们的指南：",
 
@@ -1612,33 +1644,95 @@ export default function Page() {
           <h2 style={sectionTitle}>{c.marketsTitle}</h2>
           <div style={rule} />
           <p style={{ ...sectionLead, marginTop: "24px" }}>{c.marketsLead}</p>
-          <ul
-            style={{
-              listStyle: "none",
-              padding: 0,
-              margin: "28px 0 0",
-              display: "flex",
-              flexWrap: "wrap",
-              gap: "12px",
-            }}
-          >
-            {c.markets.map((m) => (
-              <li
-                key={m}
-                style={{
-                  border: "1px solid #cbd5e1",
-                  borderRadius: "999px",
-                  padding: "9px 20px",
-                  fontSize: "15px",
-                  fontWeight: 600,
-                  color: "#0f172a",
-                  backgroundColor: "#f8fafc",
-                }}
-              >
-                {m}
-              </li>
-            ))}
-          </ul>
+          {/* Two-layer coverage map. Base = every country with an enquiry in the past
+              12 months; top = the five priority markets. The SVG is a static asset
+              (public/world-map.svg), so this page does not carry its path data; only the
+              marker coordinates come from app/data/worldMap.ts. */}
+          <figure style={{ margin: "32px 0 0" }}>
+            <div style={{ position: "relative", width: "100%", aspectRatio: `${MAP_WIDTH} / ${MAP_HEIGHT}` }}>
+              <Image
+                src="/world-map.svg"
+                alt={c.marketsTitle}
+                fill
+                sizes="(max-width: 1100px) 100vw, 1100px"
+                style={{ objectFit: "contain" }}
+              />
+              {MARKERS.map((mk) => (
+                <span
+                  key={mk.key}
+                  aria-hidden="true"
+                  style={{
+                    position: "absolute",
+                    left: `${mk.x}%`,
+                    top: `${mk.y}%`,
+                    width: "11px",
+                    height: "11px",
+                    marginLeft: "-5.5px",
+                    marginTop: "-5.5px",
+                    borderRadius: "50%",
+                    backgroundColor: "#f97316",
+                    border: "2px solid #ffffff",
+                    boxShadow: "0 0 0 3px rgba(249,115,22,0.28)",
+                  }}
+                />
+              ))}
+            </div>
+            <figcaption
+              style={{
+                margin: "18px 0 0",
+                display: "flex",
+                flexWrap: "wrap",
+                gap: "10px 22px",
+                fontSize: "13.5px",
+                color: "#475569",
+              }}
+            >
+              <span style={{ display: "inline-flex", alignItems: "center", gap: "8px" }}>
+                <span style={{ width: "14px", height: "14px", borderRadius: "3px", backgroundColor: "#0369a1" }} />
+                {c.mapFocusLabel}
+              </span>
+              <span style={{ display: "inline-flex", alignItems: "center", gap: "8px" }}>
+                <span style={{ width: "14px", height: "14px", borderRadius: "3px", backgroundColor: "#7fc4e8" }} />
+                {c.mapHitLabel}
+              </span>
+              <span style={{ display: "inline-flex", alignItems: "center", gap: "8px" }}>
+                <span style={{ width: "14px", height: "14px", borderRadius: "3px", backgroundColor: "#dbe6f2", border: "1px solid #c2d3e4" }} />
+                {c.mapRestLabel}
+              </span>
+            </figcaption>
+            {/* The country names stay real HTML text: this is what answer engines and
+                screen readers quote, which the old pill list provided. */}
+            <ul
+              style={{
+                listStyle: "none",
+                padding: 0,
+                margin: "20px 0 0",
+                display: "flex",
+                flexWrap: "wrap",
+                gap: "12px",
+              }}
+            >
+              {c.markets.map((m) => (
+                <li
+                  key={m}
+                  style={{
+                    border: "1px solid #cbd5e1",
+                    borderRadius: "999px",
+                    padding: "9px 20px",
+                    fontSize: "15px",
+                    fontWeight: 600,
+                    color: "#0f172a",
+                    backgroundColor: "#f8fafc",
+                  }}
+                >
+                  {m}
+                </li>
+              ))}
+            </ul>
+            <p style={{ margin: "16px 0 0", fontSize: "13px", lineHeight: 1.7, color: "#64748b" }}>
+              {c.mapNote}
+            </p>
+          </figure>
         </div>
       </section>
 
