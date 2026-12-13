@@ -155,6 +155,18 @@ export default function ProductDetail() {
 
   const categoryKey = CATEGORY_LABEL_KEYS[product.category];
   const categoryLabel = categoryKey ? String(t[categoryKey as keyof typeof t]) : product.category;
+  // The related-products heading used to append `wiperBladesWord` to every
+  // category, producing "Wiper Arm Wiper Blades" / "Rear Wiper Wiper Blades".
+  // Categories whose localized name already carries the "wiper/arm/parts"
+  // concept must not get the extra word. Keyed off the stable English category
+  // name so it works for all six locales.
+  const CAT_NO_BLADE_SUFFIX = new Set([
+    "Wiper Arm", "Wiper Parts", "Rear Wiper", "Rear Wiper Combo",
+    "Bus Truck Wiper", "Snow Wiper", "Electric Spray Wiper",
+  ]);
+  const relatedCatName = CAT_NO_BLADE_SUFFIX.has(product.category)
+    ? categoryLabel
+    : `${categoryLabel} ${t.wiperBladesWord}`;
   const relatedProducts = allProducts.filter(p => p.category === product.category && p.id !== product.id).slice(0, 4);
   // The carton table covers wiper blades only. An arm or a rubber strip has no row
   // in it, so the link would be noise there; bus/truck blades are blades but sit
@@ -634,8 +646,8 @@ const relatedBlog = blogPosts
       {relatedProducts.length > 0 && (
         <section className="section section-white">
           <div className="container">
-            <h2 className="section-title">{t.moreCatProductsTitle} {categoryLabel} {t.wiperBladesWord}</h2>
-            <p className="section-subtitle">{t.moreCatProductsSubtitle} {categoryLabel} {t.wiperBladesWord}.</p>
+            <h2 className="section-title">{t.moreCatProductsTitle} {relatedCatName}</h2>
+            <p className="section-subtitle">{t.moreCatProductsSubtitle} {relatedCatName}.</p>
             <div className="grid-products">
               {relatedProducts.map(rp => (
                 <Link key={rp.id} href={l("/products/" + rp.id)} style={{textDecoration:"none",color:"inherit"}}>

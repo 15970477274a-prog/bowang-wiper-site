@@ -269,8 +269,16 @@ export function buildDescription(
 ): string {
   const body = squash(desc);
   const label = squash(name);
+  // Some catalogue records store a self-echoing "X — X" / "X - X" description
+  // (the same phrase repeated on both sides of a dash). Publishing it verbatim
+  // wastes the snippet; keep only one copy before deciding whether to append the
+  // product name. Only strip when the two halves are identical.
+  const parts = body.split(/\s+[—–-]\s+/);
+  const clean = parts.length === 2 && parts[0].trim() === parts[1].trim()
+    ? parts[0].trim()
+    : body;
   const base =
-    body.length >= SHORT_DESC || !label ? body : squash(body + " — " + label);
+    clean.length >= SHORT_DESC || !label ? clean : squash(clean + " — " + label);
   return clampDescription(base, max);
 }
 

@@ -971,7 +971,14 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 .back-link:hover { text-decoration: underline; }
 
 @media (max-width: 768px) {
-  .header-inner { flex-direction: column; gap: 15px; }
+  /* Brand left, hamburger + language right, on ONE row. A column here stacked
+     three rows and pushed the fixed header to 199px, covering the hero H1
+     (which only reserves 84px). */
+  .header-inner { flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 12px; padding: 10px 14px; }
+  /* Keep the brand block's internal column (logo above wordmark); just make the
+     three top-level groups share one row and push controls to the right. */
+  .header-brand { margin-right: auto; min-width: 0; }
+  .hamburger { flex: 0 0 auto; }
   .nav { flex-wrap: wrap; justify-content: center; gap: 12px; }
   .section { padding: 60px 15px; }
   .section-title { font-size: 26px; }

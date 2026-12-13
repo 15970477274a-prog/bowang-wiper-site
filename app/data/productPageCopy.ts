@@ -297,11 +297,11 @@ export const SIZE_OPTIONS = ["12", "14", "16", "17", "18", "19", "20", "21", "22
 
 // Company-level trust metrics (owner-confirmed figures). Values are numeric and
 // locale-independent; the labels above translate, the numbers stay put.
-// 60+ countries · 15+ years (est. 2011) · 20,000+㎡ two plants (Ningbo + Pingxiang)
+// 60+ countries · 18+ years (est. 2007) · 20,000+㎡ two plants (Ningbo + Pingxiang)
 // · 8,000㎡ warehouse beside Ningbo port.
 export const COMPANY_METRICS: { value: string; label: keyof Pick<ProductPageCopy, "companyCountriesLabel" | "companyYearsLabel" | "companyAreaLabel" | "companyWarehouseLabel"> }[] = [
   { value: "60+", label: "companyCountriesLabel" },
-  { value: "15+", label: "companyYearsLabel" },
+  { value: "18+", label: "companyYearsLabel" },
   { value: "20,000+㎡", label: "companyAreaLabel" },
   { value: "8,000㎡", label: "companyWarehouseLabel" },
 ];

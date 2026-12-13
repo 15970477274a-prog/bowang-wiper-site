@@ -69,6 +69,7 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
     email: "",
     company: "",
     product: "Universal Wiper Blades",
+    quantity: "",
     message: ""
   });
   const [status, setStatus] = useState({
@@ -104,9 +105,10 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
       if (response.ok) {
         trackInquiry({ source: "home_form", product: formData.product, locale: urlLang });
         setStatus({ submitted: true, loading: false, error: "" });
-        setFormData({ name: "", email: "", company: "", product: "Universal Wiper Blades", message: "" });
+        setFormData({ name: "", email: "", company: "", product: "Universal Wiper Blades", quantity: "", message: "" });
       } else {
-        throw new Error("Failed to send inquiry.");
+        const data = await response.json().catch(() => ({}));
+        throw new Error(data.error || "Failed to send inquiry.");
       }
     } catch (err: any) {
       setStatus({ submitted: false, loading: false, error: err.message });
@@ -1248,11 +1250,13 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
               <input type="email" name="email" required value={formData.email} onChange={handleChange} placeholder={t.contactEmailLabel} style={{ width: "100%", padding: "14px", border: "1px solid #e2e8f0", borderRadius: "8px" }} />
             </div>
             <input type="text" name="company" value={formData.company} onChange={handleChange} placeholder={t.contactCompanyLabel} style={{ width: "100%", padding: "14px", border: "1px solid #e2e8f0", borderRadius: "8px", marginBottom: "25px" }} />
+            <input type="text" name="quantity" value={formData.quantity} onChange={handleChange} placeholder="Estimated quantity (e.g. 500 pcs)" style={{ width: "100%", padding: "14px", border: "1px solid #e2e8f0", borderRadius: "8px", marginBottom: "25px" }} />
             <select name="product" aria-label="Product range" value={formData.product} onChange={handleChange} style={{ width: "100%", padding: "14px", border: "1px solid #e2e8f0", borderRadius: "8px", marginBottom: "25px" }}>
               <option value="Universal Wiper Blades">Universal</option><option value="Specific Fit Wiper Blades">Specific Fit</option><option value="Multifunction Wiper Blades">Multifunction</option>
             </select>
             <textarea name="message" required rows={4} value={formData.message} onChange={handleChange} placeholder={t.contactMessagePlaceholder} style={{ width: "100%", padding: "14px", border: "1px solid #e2e8f0", borderRadius: "8px", marginBottom: "35px" }} />
             {status.submitted && <div style={{ backgroundColor: "#ecfdf5", color: "#065f46", padding: "15px", borderRadius: "8px", marginBottom: "25px" }}><strong>{t.contactSuccessMsg}</strong></div>}
+            {status.error && !status.submitted && <div role="alert" style={{ backgroundColor: "#fef2f2", color: "#991b1b", padding: "15px", borderRadius: "8px", marginBottom: "25px" }}>{status.error}</div>}
             <button type="submit" disabled={status.loading} style={{ width: "100%", backgroundColor: "var(--accent-strong)", color: "white", padding: "16px", borderRadius: "8px", fontSize: "16px", fontWeight: "bold", cursor: "pointer" }}>{status.loading ? t.contactSubmittingBtn : t.contactSubmitBtn}</button>
           </form>
         </div>
