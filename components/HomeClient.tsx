@@ -45,6 +45,22 @@ type Props = {
  * that passes only those three products down as props.
  */
 export default function HomeClient({ locale, featured, posts, tabs }: Props) {
+
+  // Copy-to-clipboard for the certificate numbers: a buyer pastes the number into the
+  // issuer's lookup, so making it one click removes the transcribe-it-by-hand step.
+  // Reverts the label after a moment so the button does not stay stuck on "Copied".
+  const [copiedNum, setCopiedNum] = useState<string | null>(null);
+  const copyCertNumber = (num: string) => {
+    const done = () => {
+      setCopiedNum(num);
+      window.setTimeout(() => setCopiedNum((v) => (v === num ? null : v)), 1600);
+    };
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(num).then(done).catch(done);
+    } else {
+      done();
+    }
+  };
   const urlLang = locale;
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [playVideo, setPlayVideo] = useState(false);
@@ -662,12 +678,63 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
           text-align: center;
           max-width: 210px;
         }
+        /* Type chip so a third-party certificate and an in-house test report do not
+           read as the same kind of evidence. */
+        .hw-cert-badge {
+          display: inline-block;
+          font-size: 10.5px;
+          font-weight: 800;
+          letter-spacing: 0.06em;
+          text-transform: uppercase;
+          padding: 3px 9px;
+          border-radius: 4px;
+          margin-bottom: 9px;
+        }
+        .hw-cert-badge--cert { background: #e0f2fe; color: #0369a1; }
+        .hw-cert-badge--report { background: #f1f5f9; color: #64748b; }
         .hw-cert-name {
           font-size: 15px;
           font-weight: 800;
           color: #0f172a;
           margin: 0 0 7px;
         }
+        /* Number + copy affordance. The number is the thing a buyer transcribes. */
+        .hw-cert-numrow {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          margin: 0 0 5px;
+        }
+        .hw-cert-copy {
+          appearance: none;
+          border: 1px solid #cbd9e8;
+          background: #ffffff;
+          color: #0369a1;
+          font-size: 10.5px;
+          font-weight: 700;
+          padding: 2px 7px;
+          border-radius: 4px;
+          cursor: pointer;
+          white-space: nowrap;
+          transition: background 0.15s ease, color 0.15s ease;
+        }
+        .hw-cert-copy:hover { background: #e0f2fe; }
+        /* Actions row: verify (where a public registry exists) + download. */
+        .hw-cert-actions {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 8px 14px;
+          margin: 12px 0 0;
+          padding-top: 12px;
+          border-top: 1px solid #f1f5f9;
+        }
+        .hw-cert-actions a {
+          font-size: 12.5px;
+          font-weight: 700;
+          color: var(--accent-strong);
+          text-decoration: none;
+        }
+        .hw-cert-actions a:hover { text-decoration: underline; }
         .hw-cert-num {
           font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
           font-size: 13px;
@@ -917,6 +984,12 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
                 issuer: "NQA",
                 img: "/media/cert-iso-9001-134956.webp",
                 alt: "ISO 9001:2015 certificate No. 134956 issued to Ningbo Zhenhai Bowang Autoparts by NQA",
+                kind: "cert" as const,
+                /* NQA's public verify page was returning 503 (site maintenance) when
+                   this was written, so the card links to our own register rather than
+                   to a link that may be down for a buyer. */
+                verify: null,
+                download: "/media/cert-iso-9001-134956.webp",
               },
               {
                 name: "CE Certification",
@@ -924,6 +997,10 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
                 issuer: "UDEM",
                 img: "/media/cert-ce-udem.webp",
                 alt: "CE certificate No. M.2022.206.C79712 issued by UDEM",
+                kind: "cert" as const,
+                // UDEM publishes a real lookup (HTTP 200 at time of writing).
+                verify: "https://www.udem.com.tr/en/search-certificate",
+                download: "/media/cert-ce-udem.webp",
               },
               {
                 // The scan on disk is the rubber compound's physical-property test
@@ -936,6 +1013,11 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
                 issuer: hs.certReportIssuer,
                 img: "/media/report-physical-properties.webp",
                 alt: hs.certReportAlt,
+                /* An in-house rubber test report, not a third-party certificate: no
+                   registry exists to check it against, so no verify link. */
+                kind: "report" as const,
+                verify: null,
+                download: "/media/report-physical-properties.webp",
               },
             ].map((c) => (
               <div className="hw-cert-item" key={c.num}>
@@ -960,9 +1042,39 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
                   </span>
                 )}
                 <div className="hw-cert-copy">
+                  <span
+                    className={
+                      "hw-cert-badge " +
+                      (c.kind === "report" ? "hw-cert-badge--report" : "hw-cert-badge--cert")
+                    }
+                  >
+                    {c.kind === "report" ? hs.certBadgeReport : hs.certBadgeCert}
+                  </span>
                   <p className="hw-cert-name">{c.name}</p>
-                  <p className="hw-cert-num">{c.num}</p>
+                  <div className="hw-cert-numrow">
+                    <p className="hw-cert-num" style={{ margin: 0 }}>{c.num}</p>
+                    <button
+                      type="button"
+                      className="hw-cert-copy"
+                      aria-label={`${hs.certCopy}: ${c.num}`}
+                      onClick={() => copyCertNumber(c.num)}
+                    >
+                      {copiedNum === c.num ? hs.certCopied : hs.certCopy}
+                    </button>
+                  </div>
                   <p className="hw-cert-issuer">{c.issuer}</p>
+                  <div className="hw-cert-actions">
+                    {c.verify ? (
+                      <a href={c.verify} target="_blank" rel="noopener noreferrer">
+                        {hs.certVerify} ↗
+                      </a>
+                    ) : null}
+                    {c.download ? (
+                      <a href={c.download} download>
+                        {hs.certDownload} ↓
+                      </a>
+                    ) : null}
+                  </div>
                 </div>
               </div>
             ))}
