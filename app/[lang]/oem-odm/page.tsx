@@ -1657,25 +1657,62 @@ export default function Page() {
                 sizes="(max-width: 1100px) 100vw, 1100px"
                 style={{ objectFit: "contain" }}
               />
-              {MARKERS.map((mk) => (
-                <span
-                  key={mk.key}
-                  aria-hidden="true"
-                  style={{
-                    position: "absolute",
-                    left: `${mk.x}%`,
-                    top: `${mk.y}%`,
-                    width: "11px",
-                    height: "11px",
-                    marginLeft: "-5.5px",
-                    marginTop: "-5.5px",
-                    borderRadius: "50%",
-                    backgroundColor: "#f97316",
-                    border: "2px solid #ffffff",
-                    boxShadow: "0 0 0 3px rgba(249,115,22,0.28)",
-                  }}
-                />
-              ))}
+              {MARKERS.map((mk, i) => {
+                /*
+                 * Map annotation: a pin dot at the country centroid plus the country
+                 * name offset onto open water. The name comes from the same localised
+                 * `markets` array the pills below use, matched by index (worldMap.ts
+                 * documents that the order must agree); if the two lists ever drift we
+                 * skip the label rather than label the wrong country.
+                 */
+                const label = c.markets.length === MARKERS.length ? c.markets[i] : null;
+                return (
+                  <span key={mk.key} aria-hidden="true">
+                    {/* dot */}
+                    <span
+                      style={{
+                        position: "absolute",
+                        left: `${mk.x}%`,
+                        top: `${mk.y}%`,
+                        width: "8px",
+                        height: "8px",
+                        marginLeft: "-4px",
+                        marginTop: "-4px",
+                        borderRadius: "50%",
+                        backgroundColor: "#0f172a",
+                        border: "2px solid #ffffff",
+                        boxShadow: "0 1px 4px rgba(15,23,42,0.4)",
+                      }}
+                    />
+                    {/* label, offset onto open water */}
+                    {label ? (
+                      <span
+                        style={{
+                          position: "absolute",
+                          left: `${mk.x}%`,
+                          top: `${mk.y}%`,
+                          transform: `translate(${
+                            mk.anchor === "end" ? "calc(-100% + " + mk.dx + "px)"
+                              : mk.anchor === "start" ? mk.dx + "px"
+                              : "calc(-50% + " + mk.dx + "px)"
+                          }, calc(-50% + ${mk.dy}px))`,
+                          fontSize: "clamp(9.5px, 1.1vw, 13px)",
+                          fontWeight: 700,
+                          letterSpacing: "0.01em",
+                          color: "#0f172a",
+                          whiteSpace: "nowrap",
+                          /* a white halo keeps the name legible over land and sea
+                             without drawing a label box */
+                          textShadow:
+                            "0 0 3px #ffffff, 0 0 4px #ffffff, 0 0 6px #ffffff, 0 0 8px #ffffff",
+                        }}
+                      >
+                        {label}
+                      </span>
+                    ) : null}
+                  </span>
+                );
+              })}
             </div>
             <figcaption
               style={{

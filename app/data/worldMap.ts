@@ -128,34 +128,30 @@ export const MAP_ENQUIRY_COUNTS: Record<string, number> = {
 };
 
 /**
- * The five priority markets: x/y are percentages of the map box so the markers can be
- * positioned in HTML (localised labels, real focus/hover targets) rather than baked
- * into the SVG.
+ * The five priority markets. x/y are percentages of the map box (the country
+ * centroid). `dx`/`dy` nudge the country name in pixels and `anchor` sets which end
+ * of the text is pinned, so every label sits over open water or empty sky instead of
+ * covering its own country:
+ *   United States  left, into the Pacific
+ *   Canada         above, into the Arctic
+ *   Australia      left, into the Indian Ocean
+ *   New Zealand    below, into the Southern Ocean
+ *   Russia         above, into the Arctic
+ *
+ * Order must match the `markets` array in the oem-odm copy — that array supplies the
+ * localised country name.
  */
-export const MAP_FOCUS: { key: string; x: number; y: number }[] = [
-  {
-    "key": "us",
-    "x": 25.17,
-    "y": 23.38
-  },
-  {
-    "key": "ca",
-    "x": 29.69,
-    "y": 14.36
-  },
-  {
-    "key": "au",
-    "x": 83.14,
-    "y": 65.49
-  },
-  {
-    "key": "nz",
-    "x": 90.3,
-    "y": 75.13
-  },
-  {
-    "key": "ru",
-    "x": 69.77,
-    "y": 13.68
-  }
+export const MAP_FOCUS: {
+  key: string;
+  x: number;
+  y: number;
+  dx: number;
+  dy: number;
+  anchor: "start" | "middle" | "end";
+}[] = [
+  { key: "us", x: 25.2, y: 25.5, dx: -14, dy: 14, anchor: "end" },
+  { key: "ca", x: 29.7, y: 13.5, dx: 14, dy: -4, anchor: "start" },
+  { key: "au", x: 83.1, y: 66.0, dx: -14, dy: 16, anchor: "end" },
+  { key: "nz", x: 90.3, y: 75.5, dx: 0, dy: 16, anchor: "middle" },
+  { key: "ru", x: 68.0, y: 16.0, dx: 0, dy: -14, anchor: "middle" },
 ];
