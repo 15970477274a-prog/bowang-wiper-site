@@ -259,6 +259,34 @@ a { color: inherit; text-decoration: none; }
    smallest height at which the baked-in strapline stays legible (~6px). */
 .header-logo { display: block; height: 54px; width: auto; }
 
+/* White spotlight behind the top-left logo while the bar floats transparent over
+   the dark hero. The logo glyphs are black and would otherwise disappear against
+   the scrim; this soft radial light lifts them out without touching the mark. */
+.header--overlay .header-brand {
+  position: relative;
+}
+.header--overlay .header-brand::before {
+  content: "";
+  position: absolute;
+  inset: -16px -26px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 45% 50%,
+    rgba(255,255,255,0.95) 0%,
+    rgba(255,255,255,0.72) 38%,
+    rgba(255,255,255,0.28) 62%,
+    rgba(255,255,255,0) 78%);
+  filter: blur(7px);
+  pointer-events: none;
+  z-index: 0;
+}
+.header--overlay .header-brand > a {
+  position: relative;
+  z-index: 1;
+}
+.header--overlay .header-logo {
+  filter: drop-shadow(0 0 10px rgba(255,255,255,0.9));
+}
+
 /* ===== Products submenu =====
    The 14 categories as one flat list in a multi-column grid. Opens on
    hover/focus-within, so it also works with keyboard tabbing. */
