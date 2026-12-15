@@ -268,13 +268,15 @@ a { color: inherit; text-decoration: none; }
 .header--overlay .header-brand::before {
   content: "";
   position: absolute;
-  inset: -16px -26px;
+  inset: -24px -36px -18px -32px;
   border-radius: 50%;
-  background: radial-gradient(ellipse at 45% 50%,
-    rgba(255,255,255,0.95) 0%,
-    rgba(255,255,255,0.72) 38%,
-    rgba(255,255,255,0.28) 62%,
-    rgba(255,255,255,0) 78%);
+  /* Sunlight from the top-left: a pale gray-blue flare that stays brightest in
+     the corner and falls off downward, echoing the hero's sunlit-left gradient. */
+  background: radial-gradient(ellipse at 20% 16%,
+    rgba(222,235,246,0.96) 0%,
+    rgba(196,216,232,0.74) 32%,
+    rgba(134,163,188,0.36) 58%,
+    rgba(134,163,188,0) 80%);
   filter: blur(7px);
   pointer-events: none;
   z-index: 0;
@@ -284,7 +286,7 @@ a { color: inherit; text-decoration: none; }
   z-index: 1;
 }
 .header--overlay .header-logo {
-  filter: drop-shadow(0 0 10px rgba(255,255,255,0.9));
+  filter: drop-shadow(0 0 12px rgba(214,229,241,0.85));
 }
 
 /* ===== Products submenu =====
@@ -501,15 +503,17 @@ a { color: inherit; text-decoration: none; }
   padding: 150px 20px;
   text-align: left;
   color: #fff;
-  /* Deep teal scrim (#0d3b3e) instead of the old navy. Only the hue changed: the
-     four stops and their alphas are untouched, so the white headline keeps 9.5:1
-     contrast over the left region it occupies. */
+  /* Sunlight pouring down from the top-left corner: pale gray-blue at the top,
+     blue-gray through the middle of the left column, deep teal-blue at the
+     bottom. The wash is translucent so the factory photo still reads through
+     and the large white headline keeps >3:1 contrast on the left. */
   background:
-    linear-gradient(90deg,
-      rgba(13,59,62,0.74) 0%,
-      rgba(13,59,62,0.60) 32%,
-      rgba(13,59,62,0.34) 56%,
-      rgba(13,59,62,0.16) 100%),
+    linear-gradient(163deg,
+      rgba(214,229,241,0.66) 0%,
+      rgba(184,205,223,0.50) 12%,
+      rgba(126,152,177,0.36) 32%,
+      rgba(62,100,124,0.38) 56%,
+      rgba(9,54,67,0.72) 100%),
     url("/hero-factory-2026.webp") center/cover no-repeat;
 }
 .hero-home-inner { max-width: 1440px; margin: 0 auto; }
@@ -521,7 +525,10 @@ a { color: inherit; text-decoration: none; }
     /* portrait viewport crops the photo horizontally: shifting the background
        left keeps the flat blue band (behind the headline) in frame */
     background:
-      linear-gradient(rgba(13,59,62,0.78), rgba(13,59,62,0.80)),
+      linear-gradient(180deg,
+        rgba(214,229,241,0.58) 0%,
+        rgba(126,152,177,0.42) 38%,
+        rgba(9,54,67,0.86) 100%),
       url("/hero-factory-2026.webp") 22% center / cover no-repeat;
   }
   .hero-home-copy { max-width: 100%; }
@@ -1672,14 +1679,22 @@ html[lang^="zh"] { --h1-hero: 56px; }
    every top banner opens on photography. Desktop keeps the wide 3:1 crop. */
 .banner-subpage-photo {
   background:
-    linear-gradient(90deg, rgba(13,59,62,0.74) 0%, rgba(13,59,62,0.60) 32%, rgba(1,54,60,0.42) 100%),
+    linear-gradient(163deg,
+      rgba(214,229,241,0.62) 0%,
+      rgba(184,205,223,0.46) 12%,
+      rgba(126,152,177,0.34) 32%,
+      rgba(62,100,124,0.36) 56%,
+      rgba(9,54,67,0.74) 100%),
     url("/hero-factory-2026.webp") center / cover no-repeat;
   color: #ffffff;
 }
 @media (max-width: 768px) {
   .banner-subpage-photo {
     background:
-      linear-gradient(rgba(13,59,62,0.78), rgba(13,59,62,0.80)),
+      linear-gradient(180deg,
+        rgba(214,229,241,0.55) 0%,
+        rgba(126,152,177,0.40) 38%,
+        rgba(9,54,67,0.86) 100%),
       url("/hero-factory-2026.webp") 22% center / cover no-repeat;
   }
 }
