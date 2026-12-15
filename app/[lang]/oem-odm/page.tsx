@@ -92,57 +92,6 @@ const STEP_DURATIONS: Record<string, Record<number, string>> = {
   zh: { 1: "\u0032\u0034 \u5c0f\u65f6\u5185\u56de\u590d", 3: "7\u201315 \u5929", 4: "\u73b0\u8d27 7 \u5929 \u00b7 \u5b9a\u5236 15\u201335 \u5929" },
 };
 
-/** Buyer lines for the 5-step dialogue. The LELION side reuses the approved
- *  step descriptions (c.steps[i].d), so only the questions are new copy. */
-const CHAT_QUESTIONS: Record<string, string[]> = {
-  en: [
-    "We're planning a private-label order. What do you need to quote it?",
-    "Can you confirm the drawing, rubber grade and connector before sampling?",
-    "Can we check fit and wipe performance on samples first?",
-    "How do we place the production order once samples are approved?",
-    "What happens before the container ships?",
-  ],
-  es: [
-    "Estamos planeando un pedido de marca propia. ¿Qué necesita para cotizarlo?",
-    "¿Pueden confirmar el plano, la calidad de goma y el conector antes de las muestras?",
-    "¿Podemos comprobar el ajuste y el rendimiento de barrido en las muestras?",
-    "¿Cómo realizamos el pedido de producción cuando aprobamos las muestras?",
-    "¿Qué ocurre antes de que salga el contenedor?",
-  ],
-  ru: [
-    "Мы планируем заказ под своей маркой. Что нужно для расчёта цены?",
-    "Можете подтвердить чертёж, класс резины и адаптер до изготовления образцов?",
-    "Можно сначала проверить посадку и качество очистки на образцах?",
-    "Как оформить производственный заказ после утверждения образцов?",
-    "Что происходит перед отправкой контейнера?",
-  ],
-  fr: [
-    "Nous préparons une commande en marque propre. Que vous faut-il pour chiffrer ?",
-    "Pouvez-vous confirmer le plan, la qualité du caoutchouc et le connecteur avant les échantillons ?",
-    "Peut-on vérifier l'ajustement et la performance d'essuyage sur les échantillons ?",
-    "Comment passer la commande de production une fois les échantillons validés ?",
-    "Que se passe-t-il avant l'expédition du conteneur ?",
-  ],
-  de: [
-    "Wir planen eine Private-Label-Bestellung. Was brauchen Sie für ein Angebot?",
-    "Können Sie Zeichnung, Gummiqualität und Anschluss vor der Bemusterung bestätigen?",
-    "Können wir Passform und Wischleistung zuerst an Mustern prüfen?",
-    "Wie erteilen wir die Produktionsfreigabe, sobald die Muster genehmigt sind?",
-    "Was passiert, bevor der Container verschifft wird?",
-  ],
-  zh: [
-    "我们计划做贴牌订单，报价需要提供哪些信息？",
-    "打样前能先确认图纸、胶料和接口吗？",
-    "可以先看样品的贴合度和刮拭效果吗？",
-    "样品确认后，生产订单怎么下？",
-    "装柜出货前有哪些环节？",
-  ],
-};
-
-const CHAT_BUYER: Record<string, string> = {
-  en: "You", es: "Usted", ru: "Вы", fr: "Vous", de: "Sie", zh: "您",
-};
-
 const oem: Record<string, Copy> = {
 
   en: {
@@ -1601,29 +1550,19 @@ export default function Page() {
         <div style={{ maxWidth: "1440px", margin: "0 auto" }}>
           <h2 style={sectionTitle}>{c.stepsTitle}</h2>
           <div style={rule} />
-          <ol className="chat-rail">
+          <ol className="proc-rail">
             {c.steps.map((s, i) => {
               const dur = (STEP_DURATIONS[lang] || STEP_DURATIONS.en)[i + 1];
-              // Step prefix is dropped: the step badge and the two bubbles carry the order.
+              // The copy prefixes each title with "Step N · " / "Paso N · " etc.
+              // The rail already shows the number, so drop the prefix.
               const title = s.t.replace(/^[^·]{1,14}·\s*/, "");
-              const question = (CHAT_QUESTIONS[lang] || CHAT_QUESTIONS.en)[i];
               return (
-                <li className="chat-row" key={i}>
-                  <span className="chat-step">{String(i + 1).padStart(2, "0")}</span>
-                  <div className="chat-turn chat-turn--buyer">
-                    <span className="chat-avatar chat-avatar--buyer" aria-hidden="true">B</span>
-                    <div className="chat-bubble">
-                      <div className="chat-name">{CHAT_BUYER[lang] || CHAT_BUYER.en} · {title}</div>
-                      <p className="chat-text">{question}</p>
-                    </div>
-                  </div>
-                  <div className="chat-turn chat-turn--seller">
-                    <span className="chat-avatar chat-avatar--seller" aria-hidden="true">L</span>
-                    <div className="chat-bubble">
-                      <div className="chat-name">LELION</div>
-                      <p className="chat-text">{s.d}</p>
-                      {dur ? <span className="chat-chip">{dur}</span> : null}
-                    </div>
+                <li className="proc-step" key={i}>
+                  <div className="proc-node">{i + 1}</div>
+                  <div className="proc-body">
+                    <h3 className="proc-title">{title}</h3>
+                    <p className="proc-desc">{s.d}</p>
+                    {dur ? <span className="proc-dur">{dur}</span> : null}
                   </div>
                 </li>
               );
