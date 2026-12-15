@@ -320,7 +320,7 @@ export default async function Page({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faq) }} />
 
-      <section className="section-dark banner-subpage-photo" style={{ padding: "64px 20px" }}>
+      <section className="section-dark banner-subpage-photo">
         <div className="container">
           {/* Visible breadcrumb matching the BreadcrumbList JSON-LD below.
               "Wiper Blade Size Chart" is a reference section, not a sub-category of

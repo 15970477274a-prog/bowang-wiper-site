@@ -81,7 +81,7 @@ export default function QualityPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       {/* Hero — conclusion first: headline test data visible immediately */}
-      <section className="banner-subpage-photo" style={{ padding: "90px 20px", color: "white", textAlign: "center" }}>
+      <section className="banner-subpage-photo" style={{ color: "white", textAlign: "center" }}>
         <div style={{ maxWidth: "920px", margin: "0 auto" }}>
           <h1 style={{ fontSize: "var(--h1-about, 48px)", fontWeight: 800, marginBottom: "20px", lineHeight: 1.2 }}>
             {c.heroTitle}

@@ -95,16 +95,9 @@ export default function ContactPage() {
         }}
       />
 {/* REPLACED WITH GLOBAL LOGISTICS / SHIPPING BANNER */}
-      <section style={{ 
-        minHeight: "min(631px, 40vw + 180px)",
-          display: "flex", flexDirection: "column", justifyContent: "center",
-        padding: "100px 20px", 
-        background: "linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), url('/media/bw-861-multifunction-wiper-blade.webp') center/cover no-repeat", 
-        color: "white", 
-        textAlign: "center" 
-      }}>
+      <section className="banner-subpage-photo" style={{ color: "white", textAlign: "center" }}>
         <h1 style={{ fontSize: "42px", fontWeight: 800, marginBottom: "15px" }}>{t.contactPageTitle}</h1>
-        <p style={{ color: "#64748b", maxWidth: "700px", margin: "0 auto" }}>{t.contactPageDesc}</p>
+        <p style={{ color: "#cbd5e1", maxWidth: "700px", margin: "0 auto" }}>{t.contactPageDesc}</p>
       </section>
 
       <section style={{ padding: "80px 20px", maxWidth: "1200px", margin: "0 auto" }}>

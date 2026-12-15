@@ -1356,22 +1356,12 @@ export default function Page() {
 
   return (
     <main style={{ fontFamily: "system-ui, -apple-system, sans-serif", color: "#1e293b", backgroundColor: "#ffffff" }}>
-      <link rel="preload" as="image" href="/banner.webp" fetchPriority="high" />
+      <link rel="preload" as="image" href="/hero-factory-2026.webp" fetchPriority="high" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       {/* 1. Hero — real photo background + trust chips so the page opens with imagery */}
-      <section
-        style={{
-          minHeight: "min(631px, 40vw + 180px)",
-          display: "flex", flexDirection: "column", justifyContent: "center",
-          padding: "112px 20px 96px",
-          textAlign: "center",
-          color: "#ffffff",
-          background:
-            "linear-gradient(112deg, rgba(15,23,42,0.94) 0%, rgba(15,23,42,0.88) 44%, rgba(3,105,161,0.76) 100%), url('/banner.webp') center/cover no-repeat",
-        }}
-      >
+      <section className="banner-subpage-photo" style={{ textAlign: "center", color: "#ffffff" }}>
         <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
           <span
             style={{

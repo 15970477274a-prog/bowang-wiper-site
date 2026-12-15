@@ -21,7 +21,7 @@ export default async function PackingPage({ params }: { params: Promise<{ lang: 
   return (
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <section className="banner-dark banner-photo-cta">
+      <section className="banner-photo">
         <div className="container">
           {/* Visible breadcrumb. Inside the dark banner because the page opens on it;
               light colours keep the contrast readable there. */}

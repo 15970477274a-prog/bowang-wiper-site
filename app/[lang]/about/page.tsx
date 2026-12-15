@@ -399,19 +399,7 @@ export default function AboutPage() {
 
 {/* REPLACED WITH MODERN FACTORY PRODUCTION LINE BANNER */}
 
-      <section style={{ 
-
-        minHeight: "min(631px, 40vw + 180px)",
-          display: "flex", flexDirection: "column", justifyContent: "center",
-        padding: "100px 20px", 
-
-        background: "linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('/media/factory-ningbo-plant.webp') center/cover no-repeat", 
-
-        color: "white", 
-
-        textAlign: "center" 
-
-      }}>
+      <section className="banner-subpage-photo" style={{ color: "white", textAlign: "center" }}>
 
         <div style={{ maxWidth: "800px", margin: "0 auto" }}>
 

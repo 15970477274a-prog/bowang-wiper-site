@@ -930,7 +930,7 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
       rgba(15,23,42,0.88) 55%,
       rgba(15,23,42,0.94) 100%),
     linear-gradient(to top, rgba(15,23,42,0.55) 0%, rgba(15,23,42,0) 45%),
-    url("/media/factory-gate-banner.webp") center 92% / cover no-repeat;
+    url("/hero-factory-2026.webp") center 44% / cover no-repeat;
 }
 .banner-gate .banner-title { font-size: var(--h1-blog, 36px); font-weight: 800; margin: 0 0 14px; text-shadow: 0 2px 14px rgba(0,0,0,0.5); }
 .banner-gate .banner-subtitle {
@@ -951,7 +951,7 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
         rgba(15,23,42,0.88) 58%,
         rgba(15,23,42,0.94) 100%),
       linear-gradient(to top, rgba(15,23,42,0.6) 0%, rgba(15,23,42,0) 50%),
-      url("/media/factory-gate-banner.webp") 60% 100% / cover no-repeat;
+      url("/hero-factory-2026.webp") 58% center / cover no-repeat;
   }
   .banner-gate .banner-title { font-size: 30px; }
   .banner-gate .banner-subtitle { font-size: 15px; }
@@ -1648,6 +1648,13 @@ html[lang^="zh"] { --h1-hero: 56px; }
 /* Sub-page photo banner — reuses the home hero still behind a dark scrim so
    every top banner opens on photography. Desktop keeps the wide 3:1 crop. */
 .banner-subpage-photo {
+  /* Same unified height as .banner-photo / .banner-gate: 631px desktop, 360px mobile. */
+  min-height: 631px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 86px 20px;
+  border-bottom: 1px solid #1e293b;
   background:
     linear-gradient(163deg,
       rgba(214,229,241,0.62) 0%,
@@ -1660,6 +1667,8 @@ html[lang^="zh"] { --h1-hero: 56px; }
 }
 @media (max-width: 768px) {
   .banner-subpage-photo {
+    min-height: 360px;
+    padding: 62px 18px;
     background:
       linear-gradient(180deg,
         rgba(214,229,241,0.55) 0%,

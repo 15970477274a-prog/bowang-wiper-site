@@ -251,7 +251,7 @@ export default function TestingPage() {
           })
         }}
       />
-      <section className="banner-subpage-photo" style={{ padding: "90px 20px 60px", color: "white", textAlign: "center" }}>
+      <section className="banner-subpage-photo" style={{ color: "white", textAlign: "center" }}>
         <h1 style={{ fontSize: "38px", fontWeight: 800, margin: "0 auto 15px", maxWidth: "900px" }}>{t.title}</h1>
         <p style={{ color: "#cbd5e1", maxWidth: "720px", margin: "0 auto", fontSize: "16px" }}>{t.subtitle}</p>
       </section>
