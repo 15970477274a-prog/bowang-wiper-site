@@ -259,36 +259,6 @@ a { color: inherit; text-decoration: none; }
    smallest height at which the baked-in strapline stays legible (~6px). */
 .header-logo { display: block; height: 54px; width: auto; }
 
-/* White spotlight behind the top-left logo while the bar floats transparent over
-   the dark hero. The logo glyphs are black and would otherwise disappear against
-   the scrim; this soft radial light lifts them out without touching the mark. */
-.header--overlay .header-brand {
-  position: relative;
-}
-.header--overlay .header-brand::before {
-  content: "";
-  position: absolute;
-  inset: -24px -36px -18px -32px;
-  border-radius: 50%;
-  /* Sunlight from the top-left: a pale gray-blue flare that stays brightest in
-     the corner and falls off downward, echoing the hero's sunlit-left gradient. */
-  background: radial-gradient(ellipse at 20% 16%,
-    rgba(222,235,246,0.96) 0%,
-    rgba(196,216,232,0.74) 32%,
-    rgba(134,163,188,0.36) 58%,
-    rgba(134,163,188,0) 80%);
-  filter: blur(7px);
-  pointer-events: none;
-  z-index: 0;
-}
-.header--overlay .header-brand > a {
-  position: relative;
-  z-index: 1;
-}
-.header--overlay .header-logo {
-  filter: drop-shadow(0 0 12px rgba(214,229,241,0.85));
-}
-
 /* ===== Products submenu =====
    The 14 categories as one flat list in a multi-column grid. Opens on
    hover/focus-within, so it also works with keyboard tabbing. */
