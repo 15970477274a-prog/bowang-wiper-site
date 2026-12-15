@@ -1639,3 +1639,19 @@ html[lang^="zh"] { --h1-hero: 56px; }
   .cf-btn .cf-icon { flex-basis: 46px; }
   .cf-btn .cf-icon svg { width: 21px; height: 21px; }
 }
+
+/* Sub-page photo banner — reuses the home hero still behind a dark scrim so
+   every top banner opens on photography. Desktop keeps the wide 3:1 crop. */
+.banner-subpage-photo {
+  background:
+    linear-gradient(90deg, rgba(13,59,62,0.74) 0%, rgba(13,59,62,0.60) 32%, rgba(1,54,60,0.42) 100%),
+    url("/hero-factory-2026.webp") center / cover no-repeat;
+  color: #ffffff;
+}
+@media (max-width: 768px) {
+  .banner-subpage-photo {
+    background:
+      linear-gradient(rgba(13,59,62,0.78), rgba(13,59,62,0.80)),
+      url("/hero-factory-2026.webp") 22% center / cover no-repeat;
+  }
+}

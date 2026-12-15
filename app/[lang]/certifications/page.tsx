@@ -84,7 +84,7 @@ export default function CertificationsPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       {/* Hero — conclusion first: the exact certificate numbers appear above the fold */}
-      <section style={{ padding: "90px 20px", background: "linear-gradient(135deg, #0f172a 0%, #0c4a6e 100%)", color: "white", textAlign: "center" }}>
+      <section className="banner-subpage-photo" style={{ padding: "90px 20px", color: "white", textAlign: "center" }}>
         <div style={{ maxWidth: "900px", margin: "0 auto" }}>
           <h1 style={{ fontSize: "var(--h1-about, 48px)", fontWeight: 800, marginBottom: "20px", lineHeight: 1.2 }}>
             {c.heroTitle}

@@ -284,7 +284,7 @@ export default async function Page({ params }: Props) {
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
 
-      <section className="section-dark" style={{ padding: "70px 20px" }}>
+      <section className="section-dark banner-subpage-photo" style={{ padding: "70px 20px" }}>
         <div className="container">
           {/* Visible breadcrumb. The BreadcrumbList JSON-LD already described this
               trail but nothing on the page showed it, which is exactly the markup /
