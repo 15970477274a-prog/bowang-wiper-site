@@ -1120,7 +1120,7 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
           279 of them were orphans: reachable from Google, not from the site. This
           band puts the section one click from the homepage, which also feeds it
           the strongest internal-link equity the site has. */}
-      <section style={{ padding: "clamp(46px, 6vw, 78px) 20px", backgroundColor: "#0f172a" }}>
+      <section className="cta-photo" style={{ padding: "clamp(46px, 6vw, 78px) 20px", backgroundColor: "#0f172a" }}>
         <div style={{ maxWidth: "1440px", margin: "0 auto", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "26px" }}>
           <div style={{ flex: "1 1 420px", minWidth: 0 }}>
             <h2 style={{ fontSize: "clamp(22px, 2.6vw, 30px)", fontWeight: 800, color: "#ffffff", margin: "0 0 10px", lineHeight: 1.25 }}>

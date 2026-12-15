@@ -192,7 +192,7 @@ export default function QualityPage() {
       </section>
 
       {/* CTA */}
-      <section style={{ backgroundColor: "#0f172a", padding: "70px 20px", color: "white", textAlign: "center" }}>
+      <section className="cta-photo-center" style={{ padding: "70px 20px", color: "white", textAlign: "center" }}>
         <div style={{ maxWidth: "760px", margin: "0 auto" }}>
           <h2 style={{ fontSize: "30px", fontWeight: 800, marginBottom: "18px" }}>{c.ctaTitle}</h2>
           <p style={{ color: "#cbd5e1", lineHeight: 1.8, marginBottom: "28px" }}>

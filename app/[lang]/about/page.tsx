@@ -491,7 +491,7 @@ export default function AboutPage() {
 
 
 
-      <section style={{ backgroundColor: "#0f172a", padding: "100px 20px", color: "white" }}>
+      <section className="cta-photo-square" style={{ backgroundColor: "#0f172a", padding: "100px 20px", color: "white" }}>
 
         <div style={{ maxWidth: "1200px", margin: "0 auto", textAlign: "center" }}>
 

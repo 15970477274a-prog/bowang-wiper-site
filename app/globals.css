@@ -814,6 +814,42 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   border-bottom: 1px solid var(--secondary);
   background-color: #0f172a;
 }
+
+/* Photo-background CTA bands. Replaces the flat navy slabs with the wiper
+   splash still; the scrim is the top layer so the copy stays readable over the
+   bright sky, the right anchor keeps the wiper blade and splash in frame on
+   wide crops. */
+.cta-photo {
+  background:
+    linear-gradient(90deg, rgba(15,23,42,0.93) 0%, rgba(15,23,42,0.82) 46%, rgba(15,23,42,0.48) 100%),
+    url("/media/wiper-cta-banner.webp") 66% 50% / cover no-repeat;
+}
+.cta-photo-center {
+  background:
+    linear-gradient(180deg, rgba(15,23,42,0.88) 0%, rgba(15,23,42,0.80) 38%, rgba(15,23,42,0.92) 100%),
+    url("/media/wiper-cta-banner.webp") 62% 50% / cover no-repeat;
+}
+.cta-photo-square {
+  background:
+    linear-gradient(180deg, rgba(15,23,42,0.90) 0%, rgba(15,23,42,0.84) 45%, rgba(15,23,42,0.92) 100%),
+    url("/media/wiper-cta-banner-square.webp") 46% 50% / cover no-repeat;
+}
+.banner-dark.banner-photo-cta {
+  background:
+    linear-gradient(90deg, rgba(15,23,42,0.93) 0%, rgba(15,23,42,0.82) 46%, rgba(15,23,42,0.48) 100%),
+    url("/media/wiper-cta-banner.webp") 66% 50% / cover no-repeat;
+}
+/* Narrow screens crop a 3:1 still to a sliver, so the same CTA bands switch to
+   the 1:1 square still instead. */
+@media (max-width: 640px) {
+  .cta-photo,
+  .cta-photo-center,
+  .banner-dark.banner-photo-cta {
+    background:
+      linear-gradient(180deg, rgba(15,23,42,0.90) 0%, rgba(15,23,42,0.84) 45%, rgba(15,23,42,0.92) 100%),
+      url("/media/wiper-cta-banner-square.webp") 46% 50% / cover no-repeat;
+  }
+}
 .banner-title { font-size: 36px; font-weight: 800; margin: 0 0 15px; }
 
 /* Photo banner for the product listings. Same still as the home hero, so the
