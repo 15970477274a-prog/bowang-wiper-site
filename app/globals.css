@@ -891,6 +891,18 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   color: #d3dce6; max-width: 620px; margin: 0 auto; font-size: 16px; line-height: 1.65;
   text-shadow: 0 1px 8px rgba(0,0,0,0.38);
 }
+.banner-photo .banner-intro {
+  max-width: 760px;
+  font-size: 15px;
+  line-height: 1.72;
+}
+@media (max-width: 768px) {
+  .banner-photo .banner-intro {
+    max-width: 100%;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+}
 .banner-photo .banner-cta { margin: 24px 0 0; }
 @media (max-width: 768px) {
   .banner-photo {
