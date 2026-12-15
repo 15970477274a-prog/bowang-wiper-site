@@ -873,12 +873,15 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   justify-content: center;
   padding: 86px 20px; color: #ffffff; text-align: center;
   border-bottom: 1px solid #1e293b;
+  /* Same sunlight gradient as .banner-subpage-photo / the home hero. */
   background:
-    radial-gradient(120% 150% at 50% 38%,
-      rgba(15,23,42,0.80) 0%,
-      rgba(15,23,42,0.88) 58%,
-      rgba(15,23,42,0.93) 100%),
-    url("/hero-factory-2026.webp") center 44% / cover no-repeat;
+    linear-gradient(163deg,
+      rgba(214,229,241,0.62) 0%,
+      rgba(184,205,223,0.46) 12%,
+      rgba(126,152,177,0.34) 32%,
+      rgba(62,100,124,0.36) 56%,
+      rgba(9,54,67,0.74) 100%),
+    url("/hero-factory-2026.webp") center / cover no-repeat;
 }
 .banner-photo .banner-title {
   font-size: 36px; font-weight: 800; margin: 0 0 15px;
@@ -898,11 +901,11 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
        the HAITIAN machine behind the headline; further left is only blurred
        ceiling, further right puts a bright machine panel under the copy. */
     background:
-      radial-gradient(140% 160% at 40% 45%,
-        rgba(15,23,42,0.80) 0%,
-        rgba(15,23,42,0.88) 60%,
-        rgba(15,23,42,0.93) 100%),
-      url("/hero-factory-2026.webp") 58% center / cover no-repeat;
+      linear-gradient(180deg,
+        rgba(214,229,241,0.55) 0%,
+        rgba(126,152,177,0.40) 38%,
+        rgba(9,54,67,0.86) 100%),
+      url("/hero-factory-2026.webp") 22% center / cover no-repeat;
   }
   .banner-photo .banner-title { font-size: 28px; }
 }
@@ -924,13 +927,15 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   justify-content: center;
   padding: 78px 20px; color: #ffffff; text-align: center;
   border-bottom: 1px solid #1e293b;
+  /* Same sunlight gradient as .banner-subpage-photo / the home hero. */
   background:
-    radial-gradient(125% 160% at 50% 42%,
-      rgba(15,23,42,0.78) 0%,
-      rgba(15,23,42,0.88) 55%,
-      rgba(15,23,42,0.94) 100%),
-    linear-gradient(to top, rgba(15,23,42,0.55) 0%, rgba(15,23,42,0) 45%),
-    url("/hero-factory-2026.webp") center 44% / cover no-repeat;
+    linear-gradient(163deg,
+      rgba(214,229,241,0.62) 0%,
+      rgba(184,205,223,0.46) 12%,
+      rgba(126,152,177,0.34) 32%,
+      rgba(62,100,124,0.36) 56%,
+      rgba(9,54,67,0.74) 100%),
+    url("/hero-factory-2026.webp") center / cover no-repeat;
 }
 .banner-gate .banner-title { font-size: var(--h1-blog, 36px); font-weight: 800; margin: 0 0 14px; text-shadow: 0 2px 14px rgba(0,0,0,0.5); }
 .banner-gate .banner-subtitle {
@@ -942,16 +947,12 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
     min-height: 360px;
     display: flex; flex-direction: column; justify-content: center;
     padding: 70px 18px 62px;
-    /* portrait crops the 3:1 still to its middle half; 60% 100% keeps the
-       sliding gate and the carved nameplate in frame instead of a stretch of
-       blank facade above them. */
     background:
-      radial-gradient(150% 175% at 46% 48%,
-        rgba(15,23,42,0.74) 0%,
-        rgba(15,23,42,0.88) 58%,
-        rgba(15,23,42,0.94) 100%),
-      linear-gradient(to top, rgba(15,23,42,0.6) 0%, rgba(15,23,42,0) 50%),
-      url("/hero-factory-2026.webp") 58% center / cover no-repeat;
+      linear-gradient(180deg,
+        rgba(214,229,241,0.55) 0%,
+        rgba(126,152,177,0.40) 38%,
+        rgba(9,54,67,0.86) 100%),
+      url("/hero-factory-2026.webp") 22% center / cover no-repeat;
   }
   .banner-gate .banner-title { font-size: 30px; }
   .banner-gate .banner-subtitle { font-size: 15px; }
