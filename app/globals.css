@@ -322,152 +322,107 @@ a { color: inherit; text-decoration: none; }
    operator and the machine readable. Below 769px `cover` crops the blue away,
    so the overlay becomes uniform instead. */
 
-/* ---------- OEM/ODM process rail ---------- */
-.proc-rail {
+/* ---------- OEM/ODM process — buyer <-> LELION dialogue ---------- */
+.chat-rail {
   list-style: none;
-  margin: 52px 0 0;
-  padding: 0 4px 6px;
-  display: flex;
-  gap: 22px;
-  position: relative;
-  counter-reset: proc;
-}
-/* muted hairline spine */
-.proc-rail::before {
-  content: "";
-  position: absolute;
-  top: 26px;
-  left: 36px;
-  right: 36px;
-  height: 1px;
-  background: #cbd5e1;
-}
-.proc-step {
-  flex: 1 1 0;
-  min-width: 0;
+  margin: 52px auto 0;
+  padding: 0;
+  max-width: 880px;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  counter-increment: proc;
-  position: relative;
+  gap: 26px;
 }
-.proc-node {
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  background: #0f172a;
-  color: #ffffff;
+.chat-row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.chat-step {
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 22px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  color: #475569;
+  font-size: 11px;
   font-weight: 700;
-  font-size: 16px;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.08em;
+}
+.chat-turn {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 82%;
+}
+.chat-turn--seller {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+.chat-avatar {
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  position: relative;
-  z-index: 2;
-  box-shadow: 0 0 0 6px #f1f5f9;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1;
 }
-.proc-body {
-  position: relative;
-  flex: 1 1 auto;
-  width: 100%;
-  margin-top: -26px;
-  padding: 46px 24px 22px;
+.chat-avatar--buyer { background: #e2e8f0; color: #334155; }
+.chat-avatar--seller { background: #0284c7; color: #ffffff; }
+.chat-bubble {
+  border-radius: 14px;
+  padding: 12px 16px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.chat-turn--buyer .chat-bubble {
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  transition: border-color 0.18s ease;
+  border-top-left-radius: 4px;
+  color: #334155;
 }
-/* small formal overline above the title */
-.proc-body::before {
-  content: "STEP " counter(proc, decimal-leading-zero);
+.chat-turn--seller .chat-bubble {
+  background: #0284c7;
+  border: 1px solid #0284c7;
+  border-top-right-radius: 4px;
+  color: #f0f9ff;
+}
+.chat-name {
   font-size: 10.5px;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #94a3b8;
-  margin-bottom: 10px;
+  margin-bottom: 4px;
 }
-.proc-title {
-  margin: 0 0 9px;
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: -0.005em;
-  line-height: 1.42;
-  color: #0f172a;
-}
-.proc-desc {
-  flex: 1 1 auto;
-  margin: 0;
-  font-size: 13px;
-  line-height: 1.62;
-  color: #64748b;
-}
-.proc-dur {
-  margin-top: 15px;
+.chat-turn--buyer .chat-name { color: #64748b; }
+.chat-turn--seller .chat-name { color: #dbeafe; }
+.chat-text { margin: 0; }
+.chat-chip {
   display: inline-flex;
   align-items: center;
+  margin-top: 10px;
   font-size: 11.5px;
   font-weight: 700;
   letter-spacing: 0.02em;
   color: #0369a1;
   background: #ffffff;
   border: 1px solid #bae6fd;
-  padding: 5px 13px;
+  padding: 4px 10px;
   border-radius: 6px;
   white-space: nowrap;
 }
-.proc-step:hover .proc-body {
-  border-color: #94a3b8;
-}
-
-/* Below 900px: vertical timeline, flat cards, overline hidden. */
-@media (max-width: 900px) {
-  .proc-rail {
-    display: block;
-    margin-top: 32px;
-    padding: 0 2px;
-  }
-  .proc-rail::before {
-    top: 26px;
-    bottom: 30px;
-    left: 25px;
-    right: auto;
-    width: 1px;
-    height: auto;
-    background: #cbd5e1;
-  }
-  .proc-step {
-    flex-direction: row;
-    align-items: flex-start;
-    gap: 18px;
-    text-align: left;
-    padding: 0;
-    margin-bottom: 18px;
-  }
-  .proc-node {
-    flex: 0 0 50px;
-    width: 50px;
-    height: 50px;
-    margin: 0;
-  }
-  .proc-body {
-    margin-top: 0;
-    padding: 16px 18px;
-    border-radius: 10px;
-    align-items: flex-start;
-    text-align: left;
-  }
-  .proc-body::before {
-    display: none;
-  }
-  .proc-desc {
-    flex: 1 1 auto;
-  }
+@media (max-width: 640px) {
+  .chat-rail { margin-top: 32px; gap: 20px; }
+  .chat-turn { max-width: 100%; }
+  .chat-avatar { flex-basis: 30px; width: 30px; height: 30px; font-size: 11px; }
+  .chat-bubble { padding: 10px 13px; font-size: 13.5px; }
 }
 .hero-home {
   padding: 150px 20px;
