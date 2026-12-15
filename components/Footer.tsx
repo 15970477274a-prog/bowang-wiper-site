@@ -37,7 +37,7 @@ export default function Footer() {
   };
 
   return (
-    <footer style={{ background: "rgba(62,100,124,0.38)", color: "#334155", fontSize: "14px", position: "relative" }}>
+    <footer style={{ background: "linear-gradient(180deg, rgba(214,229,241,0.66) 0%, rgba(184,205,223,0.50) 34%, rgba(126,152,177,0.36) 68%, rgba(62,100,124,0.38) 100%)", color: "#334155", fontSize: "14px", position: "relative" }}>
       {/* Top CTA Bar */}
       <div style={{
         borderBottom: "1px solid rgba(15,23,42,0.10)",
