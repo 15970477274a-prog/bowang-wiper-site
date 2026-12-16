@@ -64,17 +64,17 @@ const titles: Record<string, string> = {
 
 const descriptions: Record<string, string> = {
 
-  en: "China OEM/ODM wiper blade factory. ISO 9001:2015, CE-compliant, MOQ 500 pcs (100/size), 7-day stock lead, free samples, global shipping. Quote in 12h.",
+  en: "China OEM/ODM wiper blade factory. ISO 9001:2015, CE-certified listed models (No. M.2022.206.C79712), MOQ 500 pcs, 7-day stock lead, free samples.",
 
-  es: "Fabricante OEM/ODM de escobillas en China. Fábrica ISO 9001:2015, productos CE, MOQ 500 uds (100/talla), envío 7 días, muestras gratis. Cotiza en 12h.",
+  es: "Fabricante OEM/ODM de escobillas en China. ISO 9001:2015; modelos certificados CE (Nº M.2022.206.C79712). MOQ 500 uds, envío 7 días, muestras gratis.",
 
-  ru: "OEM/ODM производитель щёток в Китае. Завод ISO 9001:2015, продукция соответствует CE, MOQ 500 шт (100/размер), 7 дней со склада, бесплатные образцы.",
+  ru: "OEM/ODM производитель щёток в Китае. Завод ISO 9001:2015; часть моделей сертифицирована CE (No. M.2022.206.C79712). MOQ 500 шт, 7 дней со склада.",
 
-  fr: "Fabricant OEM/ODM de balais en Chine. Usine ISO 9001:2015, produits CE, MOQ 500 pcs (100/taille), stock 7 j, échantillons gratuits, devis sous 12h.",
+  fr: "Fabricant OEM/ODM de balais en Chine. Usine ISO 9001:2015 ; modèles certifiés CE (n° M.2022.206.C79712). MOQ 500 pcs, stock 7 j, échantillons gratuits.",
 
-  de: "OEM/ODM-Wischerhersteller aus China. ISO 9001:2015-Werk, CE-konforme Produkte, MOQ 500 Stk. (100/Größe), 7 Tage Lager, Gratismuster. Angebot in 12h.",
+  de: "OEM/ODM-Wischerhersteller aus China. ISO 9001:2015-Werk; gelistete Produkte CE-zertifiziert (Nr. M.2022.206.C79712). MOQ 500 Stk., 7 Tage Lager.",
 
-  zh: "中国 OEM/ODM 雨刮片制造商。ISO 9001:2015 工厂，CE 认证产品，起订 500 支，现货 7 天，免费打样，全球发货，12 小时报价。",
+  zh: "中国 OEM/ODM 雨刮片制造商。ISO 9001:2015 工厂，部分型号持 CE 认证（No. M.2022.206.C79712）。起订 500 支，现货 7 天，免费打样，12 小时报价。",
 
 };
 
@@ -191,6 +191,8 @@ const organizationSchema = {
   "@context": "https://schema.org",
 
   "@type": "Organization",
+
+  "@id": "https://www.lelionautopart.com/#organization",
 
   "name": SITE_FACTS.companyName,
 
@@ -348,7 +350,7 @@ const websiteSchema = {
 
   "url": SITE_FACTS.siteUrl,
 
-  "description": "Lelion is an OEM/ODM wiper blade manufacturer in China. ISO 9001:2015 certified factory producing CE-compliant wiper blades. MOQ 500 pcs, 7-day stock lead time, free samples, and global shipping.",
+  "description": "Lelion is an OEM/ODM wiper blade manufacturer in China. ISO 9001:2015 certified factory; listed models are CE-certified (No. M.2022.206.C79712). MOQ 500 pcs, 7-day stock lead time, free samples, and global shipping.",
 
   "inLanguage": ["en", "es", "ru", "fr", "de", "zh"],
 

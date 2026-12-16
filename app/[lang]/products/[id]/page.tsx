@@ -227,11 +227,7 @@ const relatedBlog = blogPosts
     "mpn": modelNo,
     "category": categoryLabel,
     "brand": { "@type": "Brand", "name": "Lelion" },
-    "manufacturer": {
-      "@type": "Organization",
-      "name": "Ningbo Zhenhai Bowang Autoparts Co., Ltd.",
-      "url": SITE_URL
-    },
+    "manufacturer": { "@id": "https://www.lelionautopart.com/#organization" },
     "url": SITE_URL + "/" + lang + "/products/" + product.id,
     ...(productSpecsForSchema.length ? { "additionalProperty": productSpecsForSchema } : {})
   };

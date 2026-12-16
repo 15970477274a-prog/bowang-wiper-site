@@ -30,34 +30,6 @@ export default function CertificationsPage() {
   const scansCopy = certificateScansSection[lang];
   const pageUrl = "https://www.lelionautopart.com/" + lang + "/certifications";
 
-  const organizationSchema = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Ningbo Zhenhai Bowang Autoparts Co., Ltd.",
-    "alternateName": "Lelion Autoparts",
-    "url": "https://www.lelionautopart.com",
-    "description": "Wiper blade manufacturer founded in 2007 with 18+ years of experience, ISO 9001:2015 (No. 134956, NQA) and CE (No. M.2022.206.C79712, UDEM) certified, exporting to 60+ countries.",
-    "foundingDate": "2007",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "No.399 Minhe Road, Zhenhai District",
-      "addressLocality": "Ningbo",
-      "addressRegion": "Zhejiang",
-      "postalCode": "315202",
-      "addressCountry": "CN",
-    },
-    "contactPoint": [
-      {
-        "@type": "ContactPoint",
-        "contactType": "sales",
-        "email": "bwb@bwwiper.com",
-        "telephone": "+8618867886795",
-        "areaServed": "Worldwide",
-        "availableLanguage": ["English", "Spanish", "Russian", "French", "German", "Chinese"],
-      },
-    ],
-  };
-
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -79,7 +51,6 @@ export default function CertificationsPage() {
 
   return (
     <main style={{ fontFamily: "system-ui, -apple-system, sans-serif", color: "#1e293b", backgroundColor: "#ffffff" }}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 

@@ -10,8 +10,8 @@ Ningbo Zhenhai Bowang Autoparts Co., Ltd. - Wiper Blade Manufacturer B2B Indepen
 
 ## Features
 - SEO & AEO optimized (FAQPage, BreadcrumbList, Organization, WebSite, Product, Article schemas)
-- Multilingual support (EN/ES/RU/FR/DE)
-- Blog module with 5 SEO articles
+- Multilingual support (EN/ES/RU/FR/DE/ZH)
+- Blog module with 12 SEO articles
 - Product category routing (universal, specific-fit, multifunction)
 - Enhanced inquiry form (WhatsApp, quantity fields)
 - Mobile responsive with hamburger menu
@@ -22,7 +22,7 @@ Ningbo Zhenhai Bowang Autoparts Co., Ltd. - Wiper Blade Manufacturer B2B Indepen
 - ✨ Mobile hamburger menu for better mobile navigation
 - ✨ Image SEO: lazy loading on all product/cert images
 - ✨ Product SEO keyword optimization with FAQ schema
-- ✨ Blog module with 5 SEO-optimized B2B articles
+- ✨ Blog module with 12 SEO-optimized B2B articles
 - ✨ Product category URL routing (`/products/category/[slug]`)
 - ✨ CSS variable theming system
 - ✨ AEO (AI Engine Optimization) structured data

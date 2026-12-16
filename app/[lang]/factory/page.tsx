@@ -23,35 +23,6 @@ export default function FactoryPage() {
   const labels = c.navLabels;
   const pageUrl = "https://www.lelionautopart.com/" + lang + "/factory";
 
-  const organizationSchema = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Ningbo Zhenhai Bowang Autoparts Co., Ltd.",
-    "alternateName": "Lelion Autoparts",
-    "url": "https://www.lelionautopart.com",
-    "description": "Wiper blade manufacturer founded in 2007 with two plants totaling 20,000+㎡ in Ningbo and Pingxiang, an 8,000㎡ Ningbo Port warehouse, 50,000 pcs daily output and 10M+ annual capacity.",
-    "foundingDate": "2007",
-    "numberOfEmployees": "128+",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "No.399 Minhe Road, Zhenhai District",
-      "addressLocality": "Ningbo",
-      "addressRegion": "Zhejiang",
-      "postalCode": "315202",
-      "addressCountry": "CN",
-    },
-    "contactPoint": [
-      {
-        "@type": "ContactPoint",
-        "contactType": "sales",
-        "email": "bwb@bwwiper.com",
-        "telephone": "+8618867886795",
-        "areaServed": "Worldwide",
-        "availableLanguage": ["English", "Spanish", "Russian", "French", "German", "Chinese"],
-      },
-    ],
-  };
-
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -73,7 +44,6 @@ export default function FactoryPage() {
 
   return (
     <main style={{ fontFamily: "system-ui, -apple-system, sans-serif", color: "#1e293b", backgroundColor: "#ffffff" }}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 

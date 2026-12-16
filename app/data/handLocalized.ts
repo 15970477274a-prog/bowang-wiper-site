@@ -11,7 +11,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
   "bw-861-multifunction-wiper-blade": {
     es: {
       longDesc:
-        "La BW-861 es una escobilla universal con buje multiadaptador que cubre más del 98 % de los vehículos en circulación: incluye 23 adaptadores (U-Hook 9x3 y 9x4, Push Button, Side Pin, Pinch Tab y BMW) en cada caja, de modo que un distribuidor puede cubrir cuentas de varias marcas sin ampliar el catálogo. El perfil aerodinámico mantiene la escobilla pegada al parabrisas a velocidad de autopista, y el borde de caucho natural con recubrimiento de teflón barre sin saltos ni chirridos. El armazón de acero de resorte con memoria reparte la presión por toda la curva del cristal. Se suministra con embalaje neutro o de marca propia para pedidos OEM/ODM.",
+        "La BW-861 es una escobilla universal con buje multiadaptador que cubre más del 95 % de los vehículos en circulación: incluye 23 adaptadores (U-Hook 9x3 y 9x4, Push Button, Side Pin, Pinch Tab y BMW) en cada caja, de modo que un distribuidor puede cubrir cuentas de varias marcas sin ampliar el catálogo. El perfil aerodinámico mantiene la escobilla pegada al parabrisas a velocidad de autopista, y el borde de caucho natural con recubrimiento de teflón barre sin saltos ni chirridos. El armazón de acero de resorte con memoria reparte la presión por toda la curva del cristal. Se suministra con embalaje neutro o de marca propia para pedidos OEM/ODM.",
       technicalDetails: {
         "Modelo de producto": "BW-861",
         "Compatibilidad": "Universal · más del 95 % de vehículos (U-Hook, Push Button, Side Pin, Pinch Tab, BMW)",
@@ -28,7 +28,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
     },
     ru: {
       longDesc:
-        "BW-861 — универсальная щётка с мультиадаптерной ступицей, закрывающая более 98 % автомобилей на дорогах: в каждой коробке 23 адаптера (U-Hook 9x3 и 9x4, Push Button, Side Pin, Pinch Tab, BMW), поэтому дистрибьютор обслуживает несколько марок без расширения склада. Аэродинамический профиль прижимает щётку к стеклу на трассовой скорости, а кромка из натурального каучука с тефлоновым покрытием работает без рывков и скрипа. Пружинный каркас с эффектом памяти распределяет прижим по всей кривизне стекла. Поставляется в нейтральной или собственной упаковке под OEM/ODM.",
+        "BW-861 — универсальная щётка с мультиадаптерной ступицей, закрывающая более 95 % автомобилей на дорогах: в каждой коробке 23 адаптера (U-Hook 9x3 и 9x4, Push Button, Side Pin, Pinch Tab, BMW), поэтому дистрибьютор обслуживает несколько марок без расширения склада. Аэродинамический профиль прижимает щётку к стеклу на трассовой скорости, а кромка из натурального каучука с тефлоновым покрытием работает без рывков и скрипа. Пружинный каркас с эффектом памяти распределяет прижим по всей кривизне стекла. Поставляется в нейтральной или собственной упаковке под OEM/ODM.",
       technicalDetails: {
         "Модель": "BW-861",
         "Совместимость": "Универсальная · более 95 % автомобилей (U-Hook, Push Button, Side Pin, Pinch Tab, BMW)",
@@ -45,7 +45,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
     },
     fr: {
       longDesc:
-        "Le BW-861 est un balai universel à moyeu multi-adaptateurs couvrant plus de 98 % des véhicules en circulation : 23 adaptateurs (U-Hook 9x3 et 9x4, Push Button, Side Pin, Pinch Tab et BMW) sont fournis dans chaque boîte, ce qui permet à un distributeur de servir plusieurs marques sans élargir son catalogue. Le profil aérodynamique plaque le balai au pare-brise à vitesse autoroutière, et le bord en caoutchouc naturel revêtu de téflon essuie sans saut ni sifflement. L’armature en acier ressort à mémoire répartit la pression sur toute la courbure du verre. Livré en emballage neutre ou à votre marque pour les commandes OEM/ODM.",
+        "Le BW-861 est un balai universel à moyeu multi-adaptateurs couvrant plus de 95 % des véhicules en circulation : 23 adaptateurs (U-Hook 9x3 et 9x4, Push Button, Side Pin, Pinch Tab et BMW) sont fournis dans chaque boîte, ce qui permet à un distributeur de servir plusieurs marques sans élargir son catalogue. Le profil aérodynamique plaque le balai au pare-brise à vitesse autoroutière, et le bord en caoutchouc naturel revêtu de téflon essuie sans saut ni sifflement. L’armature en acier ressort à mémoire répartit la pression sur toute la courbure du verre. Livré en emballage neutre ou à votre marque pour les commandes OEM/ODM.",
       technicalDetails: {
         "Modèle": "BW-861",
         "Compatibilité": "Universel · plus de 95 % des véhicules (U-Hook, Push Button, Side Pin, Pinch Tab, BMW)",
@@ -62,7 +62,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
     },
     de: {
       longDesc:
-        "Der BW-861 ist ein Universalwischer mit Multi-Adapter-Nabe, der über 98 % der Fahrzeuge auf der Straße abdeckt: 23 Adapter (U-Hook 9x3 und 9x4, Push Button, Side Pin, Pinch Tab, BMW) liegen jeder Schachtel bei, sodass ein Händler mehrere Marken bedient, ohne das Lager zu erweitern. Die aerodynamische Form hält den Wischer bei Autobahngeschwindigkeit am Glas, und die Naturkautschukkante mit Teflonbeschichtung wischt ohne Ruckeln und Quietschen. Der Federstahlrahmen mit Memory-Effekt verteilt den Anpressdruck über die gesamte Wölbung. Lieferung in neutraler oder eigener Verpackung für OEM/ODM-Aufträge.",
+        "Der BW-861 ist ein Universalwischer mit Multi-Adapter-Nabe, der über 95 % der Fahrzeuge auf der Straße abdeckt: 23 Adapter (U-Hook 9x3 und 9x4, Push Button, Side Pin, Pinch Tab, BMW) liegen jeder Schachtel bei, sodass ein Händler mehrere Marken bedient, ohne das Lager zu erweitern. Die aerodynamische Form hält den Wischer bei Autobahngeschwindigkeit am Glas, und die Naturkautschukkante mit Teflonbeschichtung wischt ohne Ruckeln und Quietschen. Der Federstahlrahmen mit Memory-Effekt verteilt den Anpressdruck über die gesamte Wölbung. Lieferung in neutraler oder eigener Verpackung für OEM/ODM-Aufträge.",
       technicalDetails: {
         "Modell": "BW-861",
         "Kompatibilität": "Universal · über 95 % der Fahrzeuge (U-Hook, Push Button, Side Pin, Pinch Tab, BMW)",
@@ -79,7 +79,7 @@ export const handLocalized: Record<string, Record<string, Locale>> = {
     },
     zh: {
       longDesc:
-        "BW-861 是一款多适配器通用雨刮片，一套即可覆盖全球 98% 以上车型：每箱随附 23 个适配器（U 型钩 9x3/9x4、按扣式、侧销式、捏扣式、BMW 接口），分销商无需扩充 SKU 就能同时供应多个品牌车型。空气动力学外形让刮片在高速行驶时仍紧贴玻璃，天然橡胶胶条加特氟龙涂层，刮拭不跳动、不发响。记忆弹簧钢骨架把压力均匀分布到整条玻璃弧度上。支持中性包装或自有品牌包装，可按 OEM/ODM 定制。",
+        "BW-861 是一款多适配器通用雨刮片，一套即可覆盖全球 95% 以上车型：每箱随附 23 个适配器（U 型钩 9x3/9x4、按扣式、侧销式、捏扣式、BMW 接口），分销商无需扩充 SKU 就能同时供应多个品牌车型。空气动力学外形让刮片在高速行驶时仍紧贴玻璃，天然橡胶胶条加特氟龙涂层，刮拭不跳动、不发响。记忆弹簧钢骨架把压力均匀分布到整条玻璃弧度上。支持中性包装或自有品牌包装，可按 OEM/ODM 定制。",
       technicalDetails: {
         "产品型号": "BW-861",
         "适配车型": "通用型 · 适配 95% 以上车型（U 型钩、按扣式、侧销式、捏扣式、BMW 接口）",

@@ -40,7 +40,7 @@ export default async function BlogDetail({ params }: { params: Promise<{ lang: s
     "datePublished": post.date,
     "dateModified": post.date,
     "author": {"@type":"Organization","name":post.author,"url":"https://www.lelionautopart.com"},
-    "publisher": {"@type":"Organization","name":"Ningbo Zhenhai Bowang Autoparts Co., Ltd."},
+    "publisher": {"@id": "https://www.lelionautopart.com/#organization"},
     "mainEntityOfPage": {"@type":"WebPage","@id":articleUrl},
     "keywords": post.tags.join(", "),
     ...(sourceBlock && sourceBlock.items.length

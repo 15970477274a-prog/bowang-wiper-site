@@ -11,7 +11,7 @@ import { exhibitionsI18n, ExhibitionsLang } from "../../data/exhibitionsI18n";
  * identical to the original page; every piece of visible copy comes from
  * app/data/exhibitionsI18n.ts. Verified facts (numbers, certificate IDs,
  * address, email, phone and social handles) are literal and unchanged in all
- * locales. organizationSchema.description stays in English by design.
+ * locales. The company Organization node is emitted once in the shared layout.
  */
 
 const languages: ExhibitionsLang[] = ["en", "es", "ru", "fr", "de", "zh"];
@@ -34,40 +34,6 @@ export default function ExhibitionsPage() {
   const nav = exhibNav[lang] || exhibNav.en;
   const pageUrl = "https://www.lelionautopart.com/" + lang + "/exhibitions";
 
-  const organizationSchema = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Ningbo Zhenhai Bowang Autoparts Co., Ltd.",
-    "alternateName": "Lelion Autoparts",
-    "url": "https://www.lelionautopart.com",
-    "description": "Wiper blade manufacturer founded in 2007, exporting to 60+ countries. We regularly attend industry trade shows and welcome buyers to visit our Ningbo factory or arrange remote video meetings.",
-    "foundingDate": "2007",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "No.399 Minhe Road, Zhenhai District",
-      "addressLocality": "Ningbo",
-      "addressRegion": "Zhejiang",
-      "postalCode": "315202",
-      "addressCountry": "CN",
-    },
-    "contactPoint": [
-      {
-        "@type": "ContactPoint",
-        "contactType": "sales",
-        "email": "bwb@bwwiper.com",
-        "telephone": "+8618867886795",
-        "areaServed": "Worldwide",
-        "availableLanguage": ["English", "Spanish", "Russian", "French", "German", "Chinese"],
-      },
-    ],
-    "sameAs": [
-      "https://www.facebook.com/lelionwiper168",
-      "https://www.instagram.com/lelionwiper/",
-      "https://www.linkedin.com/in/lelion-wiperblade/",
-      "https://www.youtube.com/@Lelion-wiper",
-    ],
-  };
-
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -89,7 +55,6 @@ export default function ExhibitionsPage() {
 
   return (
     <main style={{ fontFamily: "system-ui, -apple-system, sans-serif", color: "#1e293b", backgroundColor: "#ffffff" }}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
