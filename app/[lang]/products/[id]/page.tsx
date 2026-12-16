@@ -1,10 +1,8 @@
-"use client";
-
-import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { useParams } from "next/navigation";
-import { useLanguage } from "../../../../components/LanguageContext";
+import ProductGallery from "../../../../components/ProductGallery";
+import FaqAccordion from "../../../../components/FaqAccordion";
+import type { Locale } from "../../../translations";
 import { translations } from "../../../translations";
 import { allProducts } from "../../../data/products";
 import { WIPER_SIZE_LABELS } from "../../../data/wiperSizeLabels";
@@ -28,14 +26,10 @@ const WHOLESALE_STATUS_PRODUCT_IDS = new Set<string>([
   "bw-026-toyota-vitz-yaris-front-wiper-arm-8521152520",
 ]);
 
-export default function ProductDetail() {
-  const params = useParams();
-  const id = params.id as string;
-  const { lang } = useLanguage();
-  const [selectedImg, setSelectedImg] = useState(0);
-  const [lightboxOpen, setLightboxOpen] = useState(false);
-  const [showFaq, setShowFaq] = useState<number | null>(null);
-
+export default async function ProductDetail({ params }: { params: Promise<{ lang: string; id: string }> }) {
+  const resolved = await params;
+  const id = resolved.id;
+  const lang = resolved.lang as Locale;
   const product = allProducts.find(p => p.id === id);
   const showWholesaleStatus = WHOLESALE_STATUS_PRODUCT_IDS.has(id);
   const t = translations[lang];
@@ -280,43 +274,7 @@ const relatedBlog = blogPosts
           on every product. */}
       <section className="section product-detail-layout" id="overview" style={{maxWidth:"1200px",margin:"0 auto"}}>
         {/* Image */}
-        <div className="product-image-box">
-          <div className="gallery-main" onClick={() => setLightboxOpen(true)}>
-            {/* Prev arrow */}
-            {images.length > 1 && (
-              <button className="gallery-arrow prev" onClick={(e) => { e.stopPropagation(); setSelectedImg((selectedImg - 1 + images.length) % images.length); }}>&lsaquo;</button>
-            )}
-            <Image src={images[selectedImg]} alt={product.name + " - image " + (selectedImg + 1)} width={800} height={600} sizes="(max-width: 768px) 100vw, 50vw" priority />
-            {images.length > 1 && (
-              <button className="gallery-arrow next" onClick={(e) => { e.stopPropagation(); setSelectedImg((selectedImg + 1) % images.length); }}>&rsaquo;</button>
-            )}
-          </div>
-          {/* Thumbnails */}
-          {images.length > 1 && (
-            <div className="gallery-thumbnails">
-              {images.map((url, i) => (
-                <div key={i} className={"gallery-thumb" + (i === selectedImg ? " active" : "")} onClick={() => setSelectedImg(i)}>
-                  <Image src={url} alt={product.name + " thumbnail " + (i+1)} width={100} height={75} sizes="80px" />
-                </div>
-              ))}
-            </div>
-          )}
-
-          {/* Lightbox Modal */}
-          {lightboxOpen && (
-            <div className="gallery-overlay" onClick={() => setLightboxOpen(false)}>
-              <button className="gallery-overlay-close" onClick={() => setLightboxOpen(false)}>&times;</button>
-              {images.length > 1 && (
-                <button className="gallery-overlay-arrow prev-lb" onClick={(e) => { e.stopPropagation(); setSelectedImg((selectedImg - 1 + images.length) % images.length); }}>&lsaquo;</button>
-              )}
-              <Image src={images[selectedImg]} alt={product.name + " full view"} width={1200} height={900} style={{ maxWidth: "90vw", maxHeight: "80vh", width: "auto", height: "auto", objectFit: "contain", borderRadius: "12px" }} onClick={(e) => e.stopPropagation()} />
-              {images.length > 1 && (
-                <button className="gallery-overlay-arrow next-lb" onClick={(e) => { e.stopPropagation(); setSelectedImg((selectedImg + 1) % images.length); }}>&rsaquo;</button>
-              )}
-              <div className="gallery-overlay-counter">{selectedImg + 1} / {images.length}</div>
-            </div>
-          )}
-        </div>
+        <ProductGallery images={images} productName={product.name} />
         {/* Info */}
         <div className="product-info-box">
           <span className="tag-category">{categoryLabel}</span>
@@ -602,19 +560,7 @@ const relatedBlog = blogPosts
         <div className="container">
           <h2 className="section-title">{t.faqSectionTitle} {modelNo}</h2>
            <p className="section-subtitle">{t.faqSectionSubtitle} {product.category.toLowerCase()} {t.wiperBladesWord}.</p>
-          <div className="faq-container">
-            {faqItems.map((item, idx) => (
-              <div key={idx} className="faq-item">
-                <button onClick={() => setShowFaq(showFaq === idx ? null : idx)} className="faq-question">
-                  <span>{item.q}</span>
-                  <span style={{fontSize:"20px",transition:"transform 0.3s",transform: showFaq === idx ? "rotate(45deg)" : "rotate(0)"}}>+</span>
-                </button>
-                <div className="faq-answer" style={{maxHeight: showFaq === idx ? "500px" : "0",padding: showFaq === idx ? "0 30px 25px" : "0 30px"}}>
-                  <p style={{color:"#64748b",lineHeight:1.6,margin:0,fontSize:"15px"}}>{item.a}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <FaqAccordion items={faqItems} />
         </div>
       </section>
 

@@ -38,7 +38,7 @@ Erkundigen Sie sich nach dem QC-Prozess:
 
 ### Warum Lelion Autoparts herausragt
 
-Lelion Autoparts mit Sitz in Ningbo, China, stellt seit 2011 Premium-Wischerblätter her. Unsere 8.000 qm große Produktionsstätte fertigt jährlich über 10 Millionen Einheiten und beliefert Distributoren in über 50 Ländern.
+Lelion Autoparts mit Sitz in Ningbo, China, stellt seit 2007 Premium-Wischerblätter her. Unsere 20.000 qm großen Produktionsstätten fertigen jährlich über 10 Millionen Einheiten und beliefert Distributoren in über 60 Ländern.
 
 Wir bieten:
 - ISO 9001-zertifizierte Produktion
@@ -110,7 +110,7 @@ Beginnen Sie mit B2B-Plattformen wie Alibaba oder — noch besser — kontaktier
 
 Typische MOQ-Spannen für Wischerblätter:
 - **Standard-Universalblätter:** 500–1.000 Stück pro Modell
-- **Fahrzeugspezifische Blätter:** 300–500 Stück pro Modell
+- **Fahrzeugspezifische Blätter:** 500 Stück pro Modell
 - **Kundenspezifische OEM-Aufträge:** Verhandelbar je nach Komplexität
 
 Preisfaktoren umfassen:
@@ -310,13 +310,13 @@ Bei Lelion bieten wir flexible MOQ für neue Partnerschaften.
 
 ### Warum Lelion für Ihr OEM/ODM-Projekt wählen?
 
-- Über 15 Jahre Erfahrung in der Wischerblatt-Fertigung seit 2011
+- Über 18 Jahre Erfahrung in der Wischerblatt-Fertigung seit 2007
 - ISO 9001-zertifizierte Fabrik
 - 8.000 qm Produktionsstätte in Ningbo, China
 - Über 200 Produktmodelle in 7 Kategorien
 - Vollständige hauseigene Branding- und Verpackungskapazitäten
 - Engagierter Projektmanager für jedes OEM/ODM-Konto
-- Export in über 50 Länder weltweit
+- Export in über 60 Länder weltweit
 
 [Kontaktieren Sie noch heute unser OEM-Team](/contact), um Ihr Private-Label-Wischerblatt-Projekt zu besprechen. Kostenlose Muster für qualifizierte Einkäufer verfügbar.`,
 
@@ -438,7 +438,7 @@ Die Landed Cost liegt nur $0,07 über dem FOB-Preis — lediglich 8,2 % mehr. De
 - FCL- und LCL-Versandunterstützung
 - Vollständige Exportdokumentation (CO, Form A, Form E für FTA)
 - Engagierter Logistikkoordinator für jede Sendung
-- Über 15 Jahre Export in mehr als 50 Länder
+- Über 18 Jahre Export in mehr als 60 Länder
 
 [Fordern Sie noch heute ein Angebot an](/contact) mit Ihrer Bestellmenge und Ihrem Zielhafen für eine detaillierte Landed-Cost-Aufschlüsselung.`,
 
@@ -581,7 +581,7 @@ Eine professionelle Website und ein reaktionsschnelles Vertriebsteam sind noch k
 - Fordern Sie eine Video-Werksführung an, die Produktionslinien zeigt — nicht nur den Ausstellungsraum
 - Überprüfen Sie Zertifizierungen direkt — ISO-Zertifikate lassen sich auf den Websites der ausstellenden Stellen prüfen
 - Bitten Sie um einen Live-Videoanruf durch die Produktionshalle
-- Prüfen Sie Exportaufzeichnungen: Eine Fabrik, die in über 50 Länder liefert, baut im Laufe der Zeit Glaubwürdigkeit auf
+- Prüfen Sie Exportaufzeichnungen: Eine Fabrik, die in über 60 Länder liefert, baut im Laufe der Zeit Glaubwürdigkeit auf
 - Bei großen Aufträgen: Beauftragen Sie ein Dritt-Werksaudit (SGS, Bureau Veritas, TÜV)
 
 ### Fehler 3: MOQ-Flexibilität ignorieren
@@ -641,10 +641,10 @@ Der teuerste Einzelfehler bei der Autoteile-Beschaffung. Eine Großlieferung, di
 Wir haben jeden Fehler auf dieser Liste bei Einkäufern gesehen, bevor sie zu uns kamen. Deshalb haben wir unseren Prozess so aufgebaut, dass diese Fehler vermieden werden:
 
 - **Direkt ab Werk mit vollständiger Transparenz** — Live-Videoführungen, auditbereite Dokumentation, ISO 9001-zertifiziert
-- **Flexible MOQ** — wir unterstützen Probelieferungen ab 300–500 Stück pro Modell
+- **Flexible MOQ** — wir unterstützen Probelieferungen ab 500 Stück pro Modell
 - **Kostenlose Vorproduktionsmuster** — Sie übernehmen nur den Versand, die Kosten werden mit Ihrer ersten Großbestellung verrechnet
 - **Detaillierte Spezifikationsbestätigung** — jede Bestellung erhält eine schriftliche Bestätigung zu Material, Abmessungen, Verpackung, Kennzeichnung und Prüfnormen
-- **Vollständige Exportunterstützung** — über 15 Jahre Export in mehr als 50 Länder, mit engagierter Logistikkoordination
+- **Vollständige Exportunterstützung** — über 18 Jahre Export in mehr als 60 Länder, mit engagierter Logistikkoordination
 - **Vollständige Dokumentation** — CO, Form A, Form E, Prüfberichte und Konformitätszertifikate mit jeder Lieferung
 
 [Kontaktieren Sie noch heute unser Team](/contact), um Ihre Anforderungen zu besprechen. Nennen Sie uns Ihren Zielmarkt und Ihr Volumen, und wir helfen Ihnen, einen Beschaffungsplan zu erstellen, der jeden Fehler auf dieser Liste vermeidet.`

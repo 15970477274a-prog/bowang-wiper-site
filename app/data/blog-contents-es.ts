@@ -38,7 +38,7 @@ Pregunte sobre su proceso de control de calidad:
 
 ### Por que destaca Lelion Autoparts
 
-Ubicada en Ningbo, China, Lelion Autoparts fabrica escobillas limpiaparabrisas de alta calidad desde 2011. Nuestra planta de 8.000 m2 produce mas de 10 millones de unidades al ano, abasteciendo a distribuidores en mas de 50 paises.
+Ubicada en Ningbo, China, Lelion Autoparts fabrica escobillas limpiaparabrisas de alta calidad desde 2007. Nuestras plantas de 20.000 m2 producen mas de 10 millones de unidades al ano, abasteciendo a distribuidores en mas de 60 paises.
 
 Ofrecemos:
 - Produccion certificada ISO 9001
@@ -110,7 +110,7 @@ Comience con plataformas B2B como Alibaba o, mejor aun, contacte directamente co
 
 Rangos tipicos de MOQ para escobillas:
 - **Escobillas universales estandar:** 500-1.000 PCS por modelo
-- **Escobillas de ajuste especifico:** 300-500 PCS por modelo
+- **Escobillas de ajuste especifico:** 500 PCS por modelo
 - **Pedidos OEM personalizados:** Negociable segun complejidad
 
 Factores que influyen en el precio:
@@ -310,13 +310,13 @@ En Lelion ofrecemos MOQ flexible para nuevas colaboraciones.
 
 ### Por que elegir Lelion para su proyecto OEM/ODM?
 
-- Mas de 15 anos de fabricacion de escobillas desde 2011
+- Mas de 18 anos de fabricacion de escobillas desde 2007
 - Fabrica certificada ISO 9001
-- Planta de produccion de 8.000 m2 en Ningbo, China
+- Plantas de produccion de 20.000 m2 en Ningbo y Pingxiang, China
 - Mas de 200 modelos de productos en 7 categorias
 - Capacidades completas internas de marca y embalaje
 - Gerente de proyecto dedicado para cada cuenta OEM/ODM
-- Exportando a mas de 50 paises en todo el mundo
+- Exportando a mas de 60 paises en todo el mundo
 
 [Contacte con nuestro equipo OEM hoy](/contact) para hablar de su proyecto de escobillas de marca privada. Muestras gratuitas disponibles para compradores cualificados.`,
 
@@ -438,7 +438,7 @@ El coste en destino es solo $0.07 superior al precio FOB: apenas un 8.2% mas. Po
 - Soporte para envio FCL y LCL
 - Documentacion completa de exportacion (CO, Form A, Form E para TLC)
 - Coordinador logistico dedicado para cada envio
-- Mas de 15 anos exportando a mas de 50 paises
+- Mas de 18 anos exportando a mas de 60 paises
 
 [Solicite un presupuesto hoy](/contact) con su cantidad de pedido y puerto de destino para obtener un desglose detallado del coste en destino.`,
 
@@ -581,7 +581,7 @@ Un sitio web profesional y un equipo de ventas receptivo no equivalen a una fabr
 - Solicite un recorrido en video por la fabrica mostrando las lineas de produccion, no solo la sala de exposiciones
 - Verifique las certificaciones directamente -- los certificados ISO pueden comprobarse en los sitios web de los organismos emisores
 - Pida una videollamada en directo recorriendo la planta de produccion
-- Compruebe el historial de exportaciones: una fabrica que exporta a mas de 50 paises genera credibilidad con el tiempo
+- Compruebe el historial de exportaciones: una fabrica que exporta a mas de 60 paises genera credibilidad con el tiempo
 - Para pedidos grandes, contrate una auditoria de fabrica externa (SGS, Bureau Veritas, TUV)
 
 ### Error 3: Ignorar la flexibilidad del MOQ
@@ -641,10 +641,10 @@ El error mas caro en el abastecimiento de autopartes. Un envio al por mayor que 
 Hemos visto a compradores cometer cada error de esta lista antes de llegar a nosotros. Por eso disenamos nuestro proceso para prevenirlos:
 
 - **Directo de fabrica con total transparencia** -- recorridos en video en directo, documentacion lista para auditoria, certificado ISO 9001
-- **MOQ flexible** -- aceptamos pedidos de prueba desde 300-500 pcs por modelo
+- **MOQ flexible** -- aceptamos pedidos de prueba desde 500 pcs por modelo
 - **Muestras de preproduccion gratuitas** -- usted solo cubre el envio, y el coste se descuenta de su primer pedido al por mayor
 - **Confirmacion detallada de especificaciones** -- cada pedido recibe una confirmacion por escrito que cubre material, dimensiones, embalaje, etiquetado y estandares de prueba
-- **Soporte completo de exportacion** -- mas de 15 anos exportando a mas de 50 paises, con coordinacion logistica dedicada
+- **Soporte completo de exportacion** -- mas de 18 anos exportando a mas de 60 paises, con coordinacion logistica dedicada
 - **Documentacion completa** -- CO, Form A, Form E, informes de pruebas y certificados de cumplimiento proporcionados con cada envio
 
 [Contacte con nuestro equipo hoy](/contact) para hablar de sus necesidades. Cuentenos su mercado objetivo y volumen, y le ayudaremos a crear un plan de abastecimiento que evite todos los errores de esta lista.`

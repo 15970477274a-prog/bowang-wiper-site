@@ -244,7 +244,7 @@ Typical MOQ ranges for wiper blades:
 
 - **Standard universal blades:** 500-1000 PCS per model
 
-- **Specific fit blades:** 300-500 PCS per model
+- **Specific fit blades:** 500 PCS per model
 
 - **Custom OEM orders:** Negotiable based on complexity
 
@@ -1136,7 +1136,7 @@ We have seen every mistake on this list made by buyers before they came to us. T
 
 - **Factory-direct with full transparency** — live video tours, audit-ready documentation, ISO 9001 certified
 
-- **Flexible MOQ** — we support trial orders starting at 300-500 pcs per model
+- **Flexible MOQ** — we support trial orders starting at 500 pcs per model
 
 - **Free pre-production samples** — you only cover shipping, and the cost is credited to your first bulk order
 

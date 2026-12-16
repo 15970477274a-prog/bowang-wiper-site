@@ -1,10 +1,6 @@
-"use client";
-
-import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { useParams } from "next/navigation";
-import { useLanguage } from "../../../../components/LanguageContext";
+import type { Locale } from "../../../translations";
 import { translations } from "../../../translations";
 import { blogPosts } from "../../../data/blog";
 import { getBlogTranslation } from "../../../data/blogTranslations";
@@ -13,10 +9,10 @@ import { WIPER_SIZE_LABELS } from "../../../data/wiperSizeLabels";
 import { getBlogSourceBlock, BLOG_BYLINE_LABELS } from "../../../data/blogSources";
 import { BLOG_CATEGORY_LABELS } from "../../../data/blogCategoryLabels";
 
-export default function BlogDetail() {
-  const params = useParams();
-  const id = params.id as string;
-  const { lang } = useLanguage();
+export default async function BlogDetail({ params }: { params: Promise<{ lang: string; id: string }> }) {
+  const resolved = await params;
+  const id = resolved.id;
+  const lang = resolved.lang as Locale;
   const l = (p: string) => "/" + lang + p;
   const post = blogPosts.find(p => p.id === id);
   const t = translations[lang];

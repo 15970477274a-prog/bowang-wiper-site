@@ -6,6 +6,8 @@
 // translated. Mirrors the factoryI18n.ts / certificationsI18n.ts pattern so the
 // 278-key TranslationDict stays untouched.
 
+import { SITE_FACTS } from "../../lib/site-facts";
+
 export type ProductPageLang = "en" | "es" | "ru" | "fr" | "de" | "zh";
 
 export interface ProductPageCopy {
@@ -300,8 +302,8 @@ export const SIZE_OPTIONS = ["12", "14", "16", "17", "18", "19", "20", "21", "22
 // 60+ countries · 18+ years (est. 2007) · 20,000+㎡ two plants (Ningbo + Pingxiang)
 // · 8,000㎡ warehouse beside Ningbo port.
 export const COMPANY_METRICS: { value: string; label: keyof Pick<ProductPageCopy, "companyCountriesLabel" | "companyYearsLabel" | "companyAreaLabel" | "companyWarehouseLabel"> }[] = [
-  { value: "60+", label: "companyCountriesLabel" },
-  { value: "18+", label: "companyYearsLabel" },
-  { value: "20,000+㎡", label: "companyAreaLabel" },
-  { value: "8,000㎡", label: "companyWarehouseLabel" },
+  { value: SITE_FACTS.countriesServed, label: "companyCountriesLabel" },
+  { value: SITE_FACTS.yearsInBusiness, label: "companyYearsLabel" },
+  { value: SITE_FACTS.factoryArea, label: "companyAreaLabel" },
+  { value: SITE_FACTS.warehouseArea, label: "companyWarehouseLabel" },
 ];

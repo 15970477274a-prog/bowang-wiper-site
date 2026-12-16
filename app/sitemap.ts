@@ -3,14 +3,23 @@ import { allProducts } from "./data/products";
 import { CATEGORY_SLUGS, CATEGORY_MAP } from "./data/categories";
 import { blogPosts } from "./data/blog";
 import { WIPER_MODELS } from "./data/wiperSizeData";
+import {
+  STATIC_PAGE_LASTMOD,
+  PRODUCTS_DATA_LASTMOD,
+  BLOG_DATA_LASTMOD,
+  WIPER_SIZE_DATA_LASTMOD,
+} from "./data/contentDates";
 
 const locales = ["en", "es", "ru", "fr", "de", "zh"];
 const baseUrl = "https://www.lelionautopart.com";
-// Real last-commit dates of the content data files (from git history).
-// Products: 2026-07-27 (image migration commit); blog posts use their publish date.
-const PRODUCT_LASTMOD = new Date("2026-09-10");
+// Real last-commit dates of the content data files (see contentDates.ts).
+const PRODUCT_LASTMOD = new Date(PRODUCTS_DATA_LASTMOD);
+const BLOG_LASTMOD = new Date(BLOG_DATA_LASTMOD);
 // Wiper-size data was generated on this date from the WiperIndex catalogue.
-const WIPER_SIZE_LASTMOD = new Date("2026-12-06");
+const WIPER_SIZE_LASTMOD = new Date(WIPER_SIZE_DATA_LASTMOD);
+function staticLastmod(path: string): Date {
+  return new Date(STATIC_PAGE_LASTMOD[path] ?? "2026-12-09");
+}
 const categorySlugs = CATEGORY_SLUGS;
 
 // How many products each series holds, keyed by slug. Only series with more
@@ -44,33 +53,32 @@ function hreflangFor(pathAfterLocale: string): Record<string, string> {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
-  const now = new Date();
 
   for (const locale of locales) {
     const prefix = "/" + locale;
 
     // Static routes
     entries.push(
-      { url: baseUrl + prefix, lastModified: now, changeFrequency: "weekly" as const, priority: 1.0, alternates: { languages: hreflangFor("") } },
-      { url: baseUrl + prefix + "/products", lastModified: PRODUCT_LASTMOD, changeFrequency: "weekly" as const, priority: 0.8, alternates: { languages: hreflangFor("/products") } },
-      { url: baseUrl + prefix + "/about", lastModified: now, changeFrequency: "monthly" as const, priority: 0.7, alternates: { languages: hreflangFor("/about") } },
-      { url: baseUrl + prefix + "/oem-odm", lastModified: now, changeFrequency: "monthly" as const, priority: 0.8, alternates: { languages: hreflangFor("/oem-odm") } },
-      { url: baseUrl + prefix + "/packing", lastModified: now, changeFrequency: "monthly" as const, priority: 0.6, alternates: { languages: hreflangFor("/packing") } },
-      { url: baseUrl + prefix + "/testing", lastModified: now, changeFrequency: "monthly" as const, priority: 0.7, alternates: { languages: hreflangFor("/testing") } },
-      { url: baseUrl + prefix + "/contact", lastModified: now, changeFrequency: "monthly" as const, priority: 0.7, alternates: { languages: hreflangFor("/contact") } },
-      { url: baseUrl + prefix + "/privacy", lastModified: now, changeFrequency: "yearly" as const, priority: 0.3, alternates: { languages: hreflangFor("/privacy") } },
-      { url: baseUrl + prefix + "/blog", lastModified: now, changeFrequency: "weekly" as const, priority: 0.7, alternates: { languages: hreflangFor("/blog") } },
-      { url: baseUrl + prefix + "/certifications", lastModified: now, changeFrequency: "monthly" as const, priority: 0.6, alternates: { languages: hreflangFor("/certifications") } },
-      { url: baseUrl + prefix + "/factory", lastModified: now, changeFrequency: "monthly" as const, priority: 0.6, alternates: { languages: hreflangFor("/factory") } },
-      { url: baseUrl + prefix + "/quality", lastModified: now, changeFrequency: "monthly" as const, priority: 0.6, alternates: { languages: hreflangFor("/quality") } },
-      { url: baseUrl + prefix + "/exhibitions", lastModified: now, changeFrequency: "monthly" as const, priority: 0.5, alternates: { languages: hreflangFor("/exhibitions") } },
+      { url: baseUrl + prefix, lastModified: staticLastmod(""), changeFrequency: "weekly" as const, priority: 1.0, alternates: { languages: hreflangFor("") } },
+      { url: baseUrl + prefix + "/products", lastModified: staticLastmod("/products"), changeFrequency: "weekly" as const, priority: 0.8, alternates: { languages: hreflangFor("/products") } },
+      { url: baseUrl + prefix + "/about", lastModified: staticLastmod("/about"), changeFrequency: "monthly" as const, priority: 0.7, alternates: { languages: hreflangFor("/about") } },
+      { url: baseUrl + prefix + "/oem-odm", lastModified: staticLastmod("/oem-odm"), changeFrequency: "monthly" as const, priority: 0.8, alternates: { languages: hreflangFor("/oem-odm") } },
+      { url: baseUrl + prefix + "/packing", lastModified: staticLastmod("/packing"), changeFrequency: "monthly" as const, priority: 0.6, alternates: { languages: hreflangFor("/packing") } },
+      { url: baseUrl + prefix + "/testing", lastModified: staticLastmod("/testing"), changeFrequency: "monthly" as const, priority: 0.7, alternates: { languages: hreflangFor("/testing") } },
+      { url: baseUrl + prefix + "/contact", lastModified: staticLastmod("/contact"), changeFrequency: "monthly" as const, priority: 0.7, alternates: { languages: hreflangFor("/contact") } },
+      { url: baseUrl + prefix + "/privacy", lastModified: staticLastmod("/privacy"), changeFrequency: "yearly" as const, priority: 0.3, alternates: { languages: hreflangFor("/privacy") } },
+      { url: baseUrl + prefix + "/blog", lastModified: BLOG_LASTMOD, changeFrequency: "weekly" as const, priority: 0.7, alternates: { languages: hreflangFor("/blog") } },
+      { url: baseUrl + prefix + "/certifications", lastModified: staticLastmod("/certifications"), changeFrequency: "monthly" as const, priority: 0.6, alternates: { languages: hreflangFor("/certifications") } },
+      { url: baseUrl + prefix + "/factory", lastModified: staticLastmod("/factory"), changeFrequency: "monthly" as const, priority: 0.6, alternates: { languages: hreflangFor("/factory") } },
+      { url: baseUrl + prefix + "/quality", lastModified: staticLastmod("/quality"), changeFrequency: "monthly" as const, priority: 0.6, alternates: { languages: hreflangFor("/quality") } },
+      { url: baseUrl + prefix + "/exhibitions", lastModified: staticLastmod("/exhibitions"), changeFrequency: "monthly" as const, priority: 0.5, alternates: { languages: hreflangFor("/exhibitions") } },
     );
 
     // Full-catalogue listing. The page existed but was missing from the sitemap, so
     // the 343 product anchors it carries had no discovery path from Google.
     entries.push({
       url: baseUrl + prefix + "/products/all",
-      lastModified: PRODUCT_LASTMOD,
+      lastModified: staticLastmod("/products/all"),
       changeFrequency: "weekly" as const,
       priority: 0.7,
       alternates: { languages: hreflangFor("/products/all") },

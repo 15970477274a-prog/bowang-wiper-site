@@ -38,7 +38,7 @@ Renseignez-vous sur leur processus de contrôle qualité :
 
 ### Pourquoi Lelion Autoparts se démarque
 
-Située à Ningbo, en Chine, Lelion Autoparts fabrique des balais d'essuie-glace haut de gamme depuis 2011. Notre installation de 8 000 m² produit plus de 10 millions d'unités par an, au service de distributeurs dans plus de 50 pays.
+Située à Ningbo, en Chine, Lelion Autoparts fabrique des balais d'essuie-glace haut de gamme depuis 2007. Nos deux sites de 20 000 m² produisent plus de 10 millions d'unités par an, au service de distributeurs dans plus de 60 pays.
 
 Nous offrons :
 - Production certifiée ISO 9001
@@ -110,7 +110,7 @@ Commencez par les plateformes B2B comme Alibaba, ou mieux encore, contactez dire
 
 Fourchettes de MOQ typiques pour les balais d'essuie-glace :
 - **Balais universels standard :** 500-1 000 pièces par modèle
-- **Balais à montage spécifique :** 300-500 pièces par modèle
+- **Balais à montage spécifique :** 500 pièces par modèle
 - **Commandes OEM sur mesure :** Négociable selon la complexité
 
 Facteurs influençant le prix :
@@ -310,13 +310,13 @@ Chez Lelion, nous offrons un MOQ flexible pour les nouveaux partenariats.
 
 ### Pourquoi choisir Lelion pour votre projet OEM/ODM ?
 
-- Plus de 15 ans de fabrication de balais d'essuie-glace depuis 2011
+- Plus de 18 ans de fabrication de balais d'essuie-glace depuis 2007
 - Usine certifiée ISO 9001
-- Installation de production de 8 000 m² à Ningbo, Chine
+- Deux usines de production totalisant plus de 20 000 m² à Ningbo (Zhejiang) et Pingxiang (Jiangxi), Chine
 - Plus de 200 modèles de produits dans 7 catégories
 - Capacités complètes de marquage et d'emballage en interne
 - Chef de projet dédié pour chaque compte OEM/ODM
-- Exportation vers plus de 50 pays dans le monde
+- Exportation vers plus de 60 pays dans le monde
 
 [Contactez notre équipe OEM dès aujourd'hui](/contact) pour discuter de votre projet de balais d'essuie-glace en marque blanche. Échantillons gratuits disponibles pour les acheteurs qualifiés.`,
 
@@ -438,7 +438,7 @@ Le coût rendu n'est que de 0,07 $ supérieur au prix FOB — soit seulement 8,2
 - Support d'expédition FCL et LCL
 - Documentation d'exportation complète (CO, Form A, Form E pour ALE)
 - Coordinateur logistique dédié pour chaque expédition
-- Plus de 15 ans d'exportation vers plus de 50 pays
+- Plus de 18 ans d'exportation vers plus de 60 pays
 
 [Demandez un devis aujourd'hui](/contact) avec votre quantité de commande et votre port de destination pour une analyse détaillée du coût rendu.`,
 
@@ -581,7 +581,7 @@ Un site web professionnel et une équipe commerciale réactive ne font pas une v
 - Demandez une visite vidéo de l'usine montrant les lignes de production, pas seulement la salle d'exposition
 - Vérifiez les certifications directement — les certificats ISO peuvent être vérifiés sur les sites web des organismes émetteurs
 - Demandez un appel vidéo en direct parcourant l'atelier de production
-- Vérifiez les antécédents d'exportation : une usine qui expédie vers plus de 50 pays construit sa crédibilité au fil du temps
+- Vérifiez les antécédents d'exportation : une usine qui expédie vers plus de 60 pays construit sa crédibilité au fil du temps
 - Pour les grosses commandes, organisez un audit d'usine par un tiers (SGS, Bureau Veritas, TÜV)
 
 ### Erreur 3 : Ignorer la flexibilité du MOQ
@@ -641,10 +641,10 @@ L'erreur la plus coûteuse dans l'approvisionnement en pièces automobiles. Une 
 Nous avons vu chaque erreur de cette liste commise par des acheteurs avant qu'ils ne viennent chez nous. C'est pourquoi nous avons conçu notre processus pour les prévenir :
 
 - **Direct usine avec transparence totale** — visites vidéo en direct, documentation prête pour l'audit, certifié ISO 9001
-- **MOQ flexible** — nous soutenons les commandes d'essai à partir de 300-500 pièces par modèle
+- **MOQ flexible** — nous soutenons les commandes d'essai à partir de 500 pièces par modèle
 - **Échantillons de pré-production gratuits** — vous ne payez que l'expédition, et le coût est déduit de votre première commande en gros
 - **Confirmation détaillée des spécifications** — chaque commande reçoit une confirmation écrite couvrant le matériau, les dimensions, l'emballage, l'étiquetage et les normes de test
-- **Support complet à l'exportation** — plus de 15 ans d'exportation vers plus de 50 pays, avec coordination logistique dédiée
+- **Support complet à l'exportation** — plus de 18 ans d'exportation vers plus de 60 pays, avec coordination logistique dédiée
 - **Documentation complète** — CO, Form A, Form E, rapports de tests et certificats de conformité fournis avec chaque expédition
 
 [Contactez notre équipe dès aujourd'hui](/contact) pour discuter de vos besoins. Dites-nous votre marché cible et votre volume, et nous vous aiderons à élaborer un plan d'approvisionnement qui évite toutes les erreurs de cette liste.`,

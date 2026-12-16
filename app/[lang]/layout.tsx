@@ -4,6 +4,8 @@ import { alternatesWithHreflang, hreflangUrls, htmlLangFor } from "../../lib/hre
 
 import { buildTitle, clampDescription, DESC_MAX } from "../../lib/seo";
 
+import { SITE_FACTS } from "../../lib/site-facts";
+
 import { LanguageProvider } from "../../components/LanguageContext";
 
 import Header from "../../components/Header";
@@ -190,7 +192,7 @@ const organizationSchema = {
 
   "@type": "Organization",
 
-  "name": "Ningbo Zhenhai Bowang Autoparts Co., Ltd.",
+  "name": SITE_FACTS.companyName,
 
   "legalName": "宁波镇海博王汽车配件有限公司",
 
@@ -246,9 +248,9 @@ const organizationSchema = {
 
   ],
 
-  "foundingDate": "2007",
+  "foundingDate": String(SITE_FACTS.foundedYear),
 
-  "numberOfEmployees": "128+",
+  "numberOfEmployees": SITE_FACTS.employees,
 
   "address": {
 
@@ -342,9 +344,9 @@ const websiteSchema = {
 
   "@type": "WebSite",
 
-  "name": "Lelion Autoparts",
+  "name": SITE_FACTS.brandName,
 
-  "url": "https://www.lelionautopart.com",
+  "url": SITE_FACTS.siteUrl,
 
   "description": "Lelion is an OEM/ODM wiper blade manufacturer in China. ISO 9001:2015 certified factory producing CE-compliant wiper blades. MOQ 500 pcs, 7-day stock lead time, free samples, and global shipping.",
 

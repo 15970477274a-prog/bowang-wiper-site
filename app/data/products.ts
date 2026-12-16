@@ -1462,7 +1462,7 @@ export const allProducts: Product[] = [
 
 
 
-    longDesc: "The BW-001 is a precision-engineered front windshield wiper arm for Audi Q7 (2007-2016) in RHD configuration. Manufactured to strict OE specifications, this wiper arm ensures perfect fitment and reliable wiping performance. The durable black finish provides corrosion resistance and maintains the factory appearance. As part of Lelion's comprehensive wiper arm lineup, the BW-001 delivers the same quality and durability that global distributors have trusted since 2011. Ideal for the European, Australian, and other RHD markets.",
+    longDesc: "The BW-001 is a precision-engineered front windshield wiper arm for Audi Q7 (2007-2016) in RHD configuration. Manufactured to strict OE specifications, this wiper arm ensures perfect fitment and reliable wiping performance. The durable black finish provides corrosion resistance and maintains the factory appearance. As part of Lelion's comprehensive wiper arm lineup, the BW-001 delivers the same quality and durability that global distributors have trusted since 2007. Ideal for the European, Australian, and other RHD markets.",
 
 
 
