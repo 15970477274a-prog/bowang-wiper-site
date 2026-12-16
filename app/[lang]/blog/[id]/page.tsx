@@ -8,6 +8,8 @@ import { allProducts } from "../../../data/products";
 import { WIPER_SIZE_LABELS } from "../../../data/wiperSizeLabels";
 import { getBlogSourceBlock, BLOG_BYLINE_LABELS } from "../../../data/blogSources";
 import { BLOG_CATEGORY_LABELS } from "../../../data/blogCategoryLabels";
+import { getBlogFaq } from "../../../data/blogFaqs";
+import FaqAccordion from "../../../../components/FaqAccordion";
 
 export default async function BlogDetail({ params }: { params: Promise<{ lang: string; id: string }> }) {
   const resolved = await params;
@@ -26,6 +28,7 @@ export default async function BlogDetail({ params }: { params: Promise<{ lang: s
   const postContent = blogTrans?.content || post.content;
   const byline = BLOG_BYLINE_LABELS[lang] || BLOG_BYLINE_LABELS.en;
   const sourceBlock = getBlogSourceBlock(post.id, lang);
+  const blogFaq = getBlogFaq(post.id, lang);
 
   const articleUrl = "https://www.lelionautopart.com/" + lang + "/blog/" + post.id;
   const articleSchema = {
@@ -54,6 +57,16 @@ export default async function BlogDetail({ params }: { params: Promise<{ lang: s
       {"@type":"ListItem","position":3,"name":postTitle,"item":articleUrl}
     ]
   };
+
+  const blogFaqSchema = blogFaq && blogFaq.pairs.length ? {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": blogFaq.pairs.map((item) => ({
+      "@type": "Question",
+      "name": item.q,
+      "acceptedAnswer": {"@type": "Answer", "text": item.a}
+    }))
+  } : null;
 
   const renderInline = (text: string, key: string | number) => {
     // Render markdown links [label](/path) and **bold** segments
@@ -151,6 +164,9 @@ export default async function BlogDetail({ params }: { params: Promise<{ lang: s
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(articleSchema)}}/>
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(breadcrumbSchema)}}/>
+      {blogFaqSchema && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(blogFaqSchema)}}/>
+      )}
 
       {/* Hero Banner */}
       <section className="banner-subpage-photo" style={{ color: "white", textAlign: "center" }}>
@@ -175,6 +191,14 @@ export default async function BlogDetail({ params }: { params: Promise<{ lang: s
         <div style={{ fontSize: "16px", lineHeight: 1.9, color: "#334155" }}>
           {renderContent(postContent)}
         </div>
+
+        {blogFaq && blogFaq.pairs.length > 0 && (
+          <div style={{ marginTop: "44px", paddingTop: "32px", borderTop: "1px solid #e2e8f0" }}>
+            <h2 style={{ fontSize: "24px", fontWeight: 800, margin: "0 0 10px", color: "#0f172a" }}>{blogFaq.heading}</h2>
+            <p style={{ color: "#64748b", fontSize: "14px", lineHeight: 1.7, margin: "0 0 18px" }}>{blogFaq.intro}</p>
+            <FaqAccordion items={blogFaq.pairs} />
+          </div>
+        )}
 
         {/* Sources: every article carries an explicit provenance block. Posts
             that rest on an outside document list it with its URL; posts that

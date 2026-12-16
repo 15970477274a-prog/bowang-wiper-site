@@ -864,10 +864,10 @@ export default function HomeClient({ locale, featured, posts, tabs }: Props) {
             ))}
           </div>
           <div className="vqc-panel">
-            <div className="vqc-media" aria-hidden="true">
+            <div className="vqc-media">
               <img
                 src="https://i.ytimg.com/vi/ppMeBaDm2hk/maxresdefault.jpg"
-                alt=""
+                alt="Lelion wiper blade factory tour video thumbnail"
                 width={1280}
                 height={720}
                 loading="lazy"
