@@ -1,13 +1,170 @@
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
+import * as tls from "tls";
 
-// Use environment variable only. Never hardcode credentials in source code.
-function getResend(): Resend {
-  const apiKey = process.env.RESEND_API_KEY;
-  if (!apiKey) {
-    throw new Error("RESEND_API_KEY is not configured on the server.");
+// Use environment variables only. Never hardcode credentials in source code.
+
+interface SmtpConfig {
+  host: string;
+  port: number;
+  user: string;
+  pass: string;
+}
+
+function getSmtpConfig(): SmtpConfig | null {
+  const host = process.env.SMTP_HOST;
+  const user = process.env.SMTP_USER;
+  const pass = process.env.SMTP_PASS;
+  if (!host || !user || !pass) return null;
+  const port = parseInt(process.env.SMTP_PORT || "465", 10);
+  return { host, port, user, pass };
+}
+
+// Minimal SMTP client over implicit TLS (port 465). Built on node:tls so no
+// extra dependency is required; used as the primary transport when SMTP_* env
+// vars are configured (Resend remains a fallback when RESEND_API_KEY is set).
+function sendSmtpMail(
+  config: SmtpConfig,
+  mail: { from: string; fromName: string; to: string; subject: string; html: string; replyTo?: string }
+): Promise<void> {
+  return new Promise<void>((resolve, reject) => {
+    const socket = tls.connect({
+      host: config.host,
+      port: config.port,
+      servername: config.host,
+      rejectUnauthorized: true,
+    });
+    socket.setEncoding("utf8");
+
+    const lines: string[] = [];
+    let buf = "";
+    let error: Error | null = null;
+    const waiters: Array<{ code: string; resolve: () => void; reject: (e: Error) => void }> = [];
+
+    const drain = () => {
+      while (waiters.length) {
+        const w = waiters[0];
+        const start = lines.findIndex((l) => l.startsWith(w.code + " ") || l.startsWith(w.code + "-"));
+        if (start < 0) {
+          if (error) { waiters.shift(); w.reject(error); continue; }
+          break;
+        }
+        const term = lines.findIndex((l, i) => i >= start && l.startsWith(w.code + " "));
+        if (term < 0) {
+          if (error) { waiters.shift(); w.reject(error); continue; }
+          break;
+        }
+        lines.splice(0, term + 1);
+        waiters.shift();
+        w.resolve();
+      }
+    };
+
+    socket.on("data", (chunk: string) => {
+      buf += chunk;
+      let nl: number;
+      while ((nl = buf.indexOf("\r\n")) >= 0) {
+        const line = buf.slice(0, nl).trim();
+        buf = buf.slice(nl + 2);
+        if (line) lines.push(line);
+      }
+      drain();
+    });
+    socket.on("error", (e: Error) => { error = e; drain(); });
+    socket.on("close", () => { if (!error) error = new Error("SMTP connection closed unexpectedly"); drain(); });
+    socket.setTimeout(30000, () => {
+      if (!error) error = new Error("SMTP timeout");
+      socket.destroy();
+      drain();
+    });
+
+    const expect = (code: string): Promise<void> =>
+      new Promise<void>((res, rej) => {
+        waiters.push({ code, resolve: res, reject: rej });
+        drain();
+      });
+
+    (async () => {
+      try {
+        await expect("220");
+        socket.write(`EHLO ${config.host}\r\n`);
+        await expect("250");
+        socket.write("AUTH LOGIN\r\n");
+        await expect("334");
+        socket.write(Buffer.from(config.user, "utf8").toString("base64") + "\r\n");
+        await expect("334");
+        socket.write(Buffer.from(config.pass, "utf8").toString("base64") + "\r\n");
+        await expect("235");
+        socket.write(`MAIL FROM:<${mail.from}>\r\n`);
+        await expect("250");
+        socket.write(`RCPT TO:<${mail.to}>\r\n`);
+        await expect("250");
+        socket.write("DATA\r\n");
+        await expect("354");
+
+        const fromHeader = mail.fromName
+          ? `From: =?UTF-8?B?${Buffer.from(mail.fromName, "utf8").toString("base64")}?= <${mail.from}>`
+          : `From: ${mail.from}`;
+        const headers = [
+          fromHeader,
+          `To: ${mail.to}`,
+          `Subject: =?UTF-8?B?${Buffer.from(mail.subject, "utf8").toString("base64")}?=`,
+          ...(mail.replyTo ? [`Reply-To: ${mail.replyTo}`] : []),
+          "MIME-Version: 1.0",
+          'Content-Type: text/html; charset="UTF-8"',
+          "Content-Transfer-Encoding: base64",
+        ].join("\r\n");
+
+        const body = Buffer.from(mail.html, "utf8").toString("base64");
+        const wrapped = (body.match(/.{1,76}/g) || []).join("\r\n");
+        socket.write(headers + "\r\n\r\n" + wrapped + "\r\n.\r\n");
+        await expect("250");
+        socket.write("QUIT\r\n");
+        await expect("221");
+        resolve();
+      } catch (e) {
+        try { socket.end(); } catch (_) { /* ignore */ }
+        reject(e instanceof Error ? e : new Error(String(e)));
+      }
+    })();
+  });
+}
+
+async function sendInquiryEmail(opts: {
+  to: string;
+  subject: string;
+  html: string;
+  replyTo?: string;
+}): Promise<void> {
+  const smtp = getSmtpConfig();
+  if (smtp) {
+    const from = process.env.SMTP_FROM || smtp.user;
+    const fromName = process.env.SMTP_FROM_NAME || "Lelion Website";
+    await sendSmtpMail(smtp, {
+      from,
+      fromName,
+      to: opts.to,
+      subject: opts.subject,
+      html: opts.html,
+      replyTo: opts.replyTo,
+    });
+    return;
   }
-  return new Resend(apiKey);
+
+  const apiKey = process.env.RESEND_API_KEY;
+  if (apiKey) {
+    await new Resend(apiKey).emails.send({
+      from: "Lelion Website <onboarding@resend.dev>",
+      to: opts.to,
+      subject: opts.subject,
+      html: opts.html,
+    });
+    return;
+  }
+
+  throw new Error(
+    "No email transport configured: set SMTP_HOST/SMTP_USER/SMTP_PASS (or RESEND_API_KEY)."
+  );
 }
 
 const MAX_FIELD_LENGTH = 200;
@@ -175,11 +332,11 @@ export async function POST(request: Request) {
         '</div>' +
       '</div>';
 
-    const emailResponse = await getResend().emails.send({
-      from: "Lelion Website <onboarding@resend.dev>",
+    await sendInquiryEmail({
       to: process.env.INQUIRY_RECIPIENT_EMAIL || "15970477274a@gmail.com",
       subject: "New B2B Inquiry: " + eProduct + " from " + eName,
       html: htmlBody,
+      replyTo: email,
     });
 
     // Consent audit trail (server log). For GDPR Art.7 proof, a durable
@@ -192,7 +349,7 @@ export async function POST(request: Request) {
       source: "contact_form",
       ip: getClientIp(request)
     }));
-    console.log("Email sent successfully:", emailResponse);
+    console.log("Email sent successfully");
 
     return NextResponse.json(
       { success: true, message: "Inquiry saved and notification sent!" },
