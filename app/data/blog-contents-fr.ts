@@ -89,7 +89,7 @@ Les balais hybrides modernes combinent un bord d'essuyage en caoutchouc naturel 
 
 Chez Lelion Autoparts, nous fabriquons les trois types :
 - **Série BW-802 :** Caoutchouc naturel de qualité AA avec revêtement Teflon — notre balai universel le plus vendu
-- **Série BW-861 :** Balai multi-composé premium avec 12 adaptateurs — couvre 95 % des véhicules
+- **Série BW-861 :** Balai multi-composé premium avec 23 adaptateurs — couvre 95 % des véhicules
 - **OEM sur mesure :** Nous pouvons formuler le composé de caoutchouc selon vos spécifications
 
 [Parcourez notre gamme de produits](/products) ou [demandez un devis](/contact) avec vos spécifications cibles.`,

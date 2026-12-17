@@ -89,7 +89,7 @@ Moderne Hybridblätter kombinieren eine Wischkante aus Naturkautschuk mit einer 
 
 Bei Lelion Autoparts stellen wir alle drei Typen her:
 - **BW-802 Serie:** AA-Naturkautschuk mit Teflon-Beschichtung — unser meistverkauftes Universalblatt
-- **BW-861 Serie:** Premium-Mehrkomponentenblatt mit 12 Adaptern — deckt 95 % aller Fahrzeuge ab
+- **BW-861 Serie:** Premium-Mehrkomponentenblatt mit 23 Adaptern — deckt 95 % aller Fahrzeuge ab
 - **Kundenspezifisches OEM:** Wir können die Gummimischung nach Ihren Vorgaben formulieren
 
 [Durchsuchen Sie unser Produktsortiment](/products) oder [fordern Sie ein Angebot an](/contact) mit Ihren Zielspezifikationen.`,

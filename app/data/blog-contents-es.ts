@@ -89,7 +89,7 @@ Las escobillas hibridas modernas combinan un borde de barrido de caucho natural 
 
 En Lelion Autoparts fabricamos los tres tipos:
 - **Serie BW-802:** Caucho natural grado AA con recubrimiento de teflon -- nuestra escobilla universal mas vendida
-- **Serie BW-861:** Escobilla multicompuesto premium con 12 adaptadores -- cubre el 95% de los vehiculos
+- **Serie BW-861:** Escobilla multicompuesto premium con 23 adaptadores -- cubre el 95% de los vehiculos
 - **OEM personalizado:** Podemos formular el compuesto de caucho segun sus especificaciones
 
 [Explore nuestra gama de productos](/products) o [solicite un presupuesto](/contact) con sus especificaciones objetivo.`,

@@ -27,7 +27,7 @@ export default async function Page({ params }: Props) {
   // Deliberately curated, not `slice(0, 3)`. The three cards are the shop
   // window for the whole catalogue, so they need to be the products that best
   // represent what the factory actually sells:
-  //   BW-861  multi-adapter system — the "fewer SKUs, 98% coverage" pitch
+  //   BW-861  multi-adapter system — the "fewer SKUs, 95% coverage" pitch
   //   BW-160  multi-adapter rear blade — one SKU, 98% rear-arm coverage
   //   BW-026  Toyota Yaris/Vitz arm, supplied in RHD *and* LHD
   // The previous third card was BW-027 (Corolla 1993-1996, RHD only), which

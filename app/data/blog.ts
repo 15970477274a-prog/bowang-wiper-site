@@ -192,7 +192,7 @@ At Lelion Autoparts, we manufacture all three types:
 
 - **BW-802 Series:** AA-grade natural rubber with Teflon coating — our best-selling universal blade
 
-- **BW-861 Series:** Premium multi-compound blade with 12 adapters — covers 95% of vehicles
+- **BW-861 Series:** Premium multi-compound blade with 23 adapters — covers 95% of vehicles
 
 - **Custom OEM:** We can formulate the rubber compound to your specifications
 
