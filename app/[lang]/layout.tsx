@@ -112,6 +112,12 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
 
     },
 
+    other: {
+
+      "business-profile-verification": "AbPiNNBC4gious-LMsXiSo-rdwDVixlcj9GF61WO5Os",
+
+    },
+
     alternates: alternatesWithHreflang("", "/" + lang),
 
     openGraph: {
