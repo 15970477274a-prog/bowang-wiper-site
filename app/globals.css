@@ -1608,7 +1608,10 @@ html[lang^="zh"] { --h1-hero: 56px; }
    this audience already knows.
    -------------------------------------------------------------------------- */
 .contact-float {
-  position: fixed; bottom: 26px; right: 22px; z-index: 9999;
+  /* Sits above the Netlify "Powered by" badge: that badge is an iframe pinned to
+     bottom/right (216x92 box, visible pill ~12px from the bottom, ~40px tall),
+     so a 26px bottom offset put the WhatsApp button underneath it. */
+  position: fixed; bottom: 68px; right: 22px; z-index: 9999;
   display: flex; flex-direction: column; gap: 10px; align-items: flex-end;
 }
 .cf-btn {
@@ -1649,10 +1652,10 @@ html[lang^="zh"] { --h1-hero: 56px; }
 @media (hover: none) {
   .cf-btn { width: 50px; height: 50px; }
   .cf-btn .cf-icon { flex-basis: 50px; }
-  .contact-float { bottom: 18px; right: 16px; gap: 8px; }
+  .contact-float { bottom: 60px; right: 16px; gap: 8px; }
 }
 @media (max-width: 640px) {
-  .contact-float { bottom: 14px; right: 12px; gap: 8px; }
+  .contact-float { bottom: 58px; right: 12px; gap: 8px; }
   .cf-btn { width: 46px; height: 46px; }
   .cf-btn .cf-icon { flex-basis: 46px; }
   .cf-btn .cf-icon svg { width: 21px; height: 21px; }
