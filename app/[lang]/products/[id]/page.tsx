@@ -443,7 +443,7 @@ const relatedBlog = blogPosts
       </section>
 
       {/* Company strengths — owner-confirmed figures (60+ countries / 15+ years /
-          20,000+㎡ two plants / 8,000㎡ Ningbo-port warehouse). */}
+          20,000+㎡ two plants). */}
       <section className="section section-white">
         <div className="container">
           <h2 className="section-title">{pc.companyTitle}</h2>

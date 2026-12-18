@@ -98,7 +98,7 @@ Ask about their QC process:
 
 ### Why Lelion Autoparts Stands Out
 
-Located in Ningbo, China, Lelion Autoparts has been manufacturing premium wiper blades since 2007. Our two factories total 20,000+ sqm (Ningbo + Pingxiang, Jiangxi) plus an 8,000 sqm warehouse near Ningbo port, producing over 10 million units annually and serving distributors in 60+ countries.
+Located in Ningbo, China, Lelion Autoparts has been manufacturing premium wiper blades since 2007. Our two factories total 20,000+ sqm (Ningbo + Pingxiang, Jiangxi), producing over 10 million units annually and serving distributors in 60+ countries.
 
 We offer:
 

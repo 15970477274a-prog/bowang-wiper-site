@@ -1,6 +1,6 @@
 // Shared six-language copy for app/[lang]/exhibitions/page.tsx.
 // Verified facts appear literally and identically in every locale:
-// 2007, 60+, 20,000+㎡, 50,000 pcs/day, 8,000㎡, 1,500,000,
+// 2007, 60+, 20,000+㎡, 50,000 pcs/day, 1,500,000,
 // The kpi1Label/kpi2Label lines below carry the literal "2007" and "60+"
 // tokens so the JSON-LD facts are mirrored in every localized copy block.
 // ISO 9001:2015 No. 134956 (NQA), CE No. M.2022.206.C79712 (UDEM),
@@ -68,10 +68,10 @@ export const exhibitionsI18n: Record<ExhibitionsLang, ExhibitionsCopy> = {
       { title: "Quality evidence", text: "Review the certificate numbers — ISO 9001:2015 No. 134956 (NQA) and CE No. M.2022.206.C79712 (UDEM) — and discuss laboratory data such as 1,500,000 wipe cycles, salt spray, ozone and low-temperature flexibility testing face to face." },
       { title: "Private label and packaging", text: "See physical samples of laser-printed logos, color boxes, blister cards and export carton marking, and agree the packaging route for your retail or wholesale programme." },
       { title: "Commercial terms", text: "Discuss MOQ of 500 pcs (100 pcs per size), lead times of 7 days for stock, 15–35 days for custom orders and 30–50 days for new tooling, and T/T terms of 30% deposit plus 70% before shipment." },
-      { title: "Logistics from Ningbo Port", text: "Plan shipment consolidation through our 8,000㎡ warehouse at Ningbo Port and review export documentation requirements for your destination market." },
+      { title: "Logistics from Ningbo Port", text: "Plan shipment consolidation and loading at Ningbo Port and review export documentation requirements for your destination market." },
     ],
     visitTitle: "Planning a factory visit",
-    visitIntro: "Our registered address is No.399 Minhe Road, Zhenhai District, Ningbo, Zhejiang 315202, China. The company operates two plants — in Ningbo, Zhejiang and Pingxiang, Jiangxi — totaling 20,000+㎡, plus an 8,000㎡ warehouse at Ningbo Port. Tell us which sites and processes matter most to your audit and we will prepare the visit accordingly.",
+    visitIntro: "Our registered address is No.399 Minhe Road, Zhenhai District, Ningbo, Zhejiang 315202, China. The company operates two plants — in Ningbo, Zhejiang and Pingxiang, Jiangxi — totaling 20,000+㎡. Tell us which sites and processes matter most to your audit and we will prepare the visit accordingly.",
     visitSteps: [
       { title: "Before you travel", text: "Send your company profile, target SKUs and proposed dates. We will prepare samples, certificate copies and quality records so your time on site is productive." },
       { title: "During the visit", text: "Walk the production lines, review the laboratory and see how incoming materials, batch testing and export packing are handled." },
@@ -122,10 +122,10 @@ export const exhibitionsI18n: Record<ExhibitionsLang, ExhibitionsCopy> = {
       { title: "Pruebas y certificados", text: "Revise los números de certificado — ISO 9001:2015 No. 134956 (NQA) y CE No. M.2022.206.C79712 (UDEM) — y comente cara a cara los datos de laboratorio, como las 1,500,000 ciclos de limpieza, la niebla salina, el ozono y las pruebas de flexibilidad a baja temperatura." },
       { title: "Marca privada y embalaje", text: "Vea muestras físicas de logotipos impresos con láser, cajas de color, tarjetas blíster y marcado de cajas de exportación, y acuerde la solución de embalaje para su programa minorista o mayorista." },
       { title: "Condiciones comerciales", text: "Analice el MOQ de 500 pcs (100 pcs por tamaño), los plazos de entrega de 7 días para stock, 15–35 días para pedidos personalizados y 30–50 días para nuevos moldes, y las condiciones T/T con 30% de anticipo y 70% antes del envío." },
-      { title: "Logística desde el puerto de Ningbo", text: "Planifique la consolidación del envío a través de nuestro almacén de 8,000㎡ en el puerto de Ningbo y revise los requisitos de documentación de exportación para su mercado de destino." },
+      { title: "Logística desde el puerto de Ningbo", text: "Planifique la consolidación de su envío desde el puerto de Ningbo y revise los requisitos de documentación de exportación para su mercado de destino." },
     ],
     visitTitle: "Planificar una visita a la fábrica",
-    visitIntro: "Nuestra dirección registrada es No.399 Minhe Road, Zhenhai District, Ningbo, Zhejiang 315202, China. La empresa opera dos plantas —en Ningbo, Zhejiang y Pingxiang, Jiangxi— con un total de 20,000+㎡, además de un almacén de 8,000㎡ en el puerto de Ningbo. Díganos qué instalaciones y procesos son más importantes para su auditoría y prepararemos la visita en consecuencia.",
+    visitIntro: "Nuestra dirección registrada es No.399 Minhe Road, Zhenhai District, Ningbo, Zhejiang 315202, China. La empresa opera dos plantas —en Ningbo, Zhejiang y Pingxiang, Jiangxi— con un total de 20,000+㎡. Díganos qué instalaciones y procesos son más importantes para su auditoría y prepararemos la visita en consecuencia.",
     visitSteps: [
       { title: "Antes del viaje", text: "Envíe el perfil de su empresa, los SKU objetivo y las fechas propuestas. Prepararemos muestras, copias de certificados y registros de calidad para que su tiempo en instalaciones sea productivo." },
       { title: "Durante la visita", text: "Recorra las líneas de producción, revise el laboratorio y vea cómo se gestionan las materias primas, las pruebas por lote y el embalaje de exportación." },
@@ -176,10 +176,10 @@ export const exhibitionsI18n: Record<ExhibitionsLang, ExhibitionsCopy> = {
       { title: "Сертификаты и подтверждение качества", text: "Изучите номера сертификатов — ISO 9001:2015 No. 134956 (NQA) и CE No. M.2022.206.C79712 (UDEM) — и обсудите лицом к лицу лабораторные данные: 1,500,000 циклов очистки, соляной туман, озон и испытания на гибкость при низких температурах." },
       { title: "Собственная марка и упаковка", text: "Посмотрите образцы логотипов, нанесённых лазером, цветных коробок, блистерных карточек и маркировки экспортных коробок, и согласуйте вариант упаковки для вашей розничной или оптовой программы." },
       { title: "Коммерческие условия", text: "Обсудите MOQ 500 pcs (100 pcs на размер), сроки отгрузки 7 дней для товаров со склада, 15–35 дней для индивидуальных заказов и 30–50 дней для новой оснастки, а также условия T/T: 30% аванс и 70% перед отгрузкой." },
-      { title: "Логистика из порта Нинбо", text: "Спланируйте консолидацию отправки через наш склад 8,000㎡ в порту Нинбо и уточните требования к экспортной документации для вашего рынка сбыта." },
+      { title: "Логистика из порта Нинбо", text: "Спланируйте консолидацию отправки из порта Нинбо и уточните требования к экспортной документации для вашего рынка сбыта." },
     ],
     visitTitle: "Планирование визита на завод",
-    visitIntro: "Наш юридический адрес: No.399 Minhe Road, Zhenhai District, Ningbo, Zhejiang 315202, China. Компания управляет двумя заводами — в Нинбо (Чжэцзян) и Пинсяне (Цзянси) — общей площадью 20,000+㎡, а также складом 8,000㎡ в порту Нинбо. Сообщите, какие площадки и процессы важнее всего для вашего аудита, и мы подготовим визит соответствующим образом.",
+    visitIntro: "Наш юридический адрес: No.399 Minhe Road, Zhenhai District, Ningbo, Zhejiang 315202, China. Компания управляет двумя заводами — в Нинбо (Чжэцзян) и Пинсяне (Цзянси) — общей площадью 20,000+㎡. Сообщите, какие площадки и процессы важнее всего для вашего аудита, и мы подготовим визит соответствующим образом.",
     visitSteps: [
       { title: "Перед поездкой", text: "Отправьте профиль компании, целевые SKU и предлагаемые даты. Мы подготовим образцы, копии сертификатов и записи по качеству, чтобы время на площадке прошло с пользой." },
       { title: "Во время визита", text: "Пройдите по производственным линиям, осмотрите лабораторию и узнайте, как контролируются входящие материалы, испытания партий и экспортная упаковка." },
@@ -230,10 +230,10 @@ export const exhibitionsI18n: Record<ExhibitionsLang, ExhibitionsCopy> = {
       { title: "Preuves qualité et certificats", text: "Consultez les numéros de certificat — ISO 9001:2015 No. 134956 (NQA) et CE No. M.2022.206.C79712 (UDEM) — et discutez en face à face des données de laboratoire, notamment 1,500,000 cycles d'essuyage, le brouillard salin, l'ozone et les essais de flexibilité à basse température." },
       { title: "Marque propre et emballage", text: "Découvrez des échantillons physiques de logos gravés au laser, de boîtes colorées, de cartes blister et de marquage de cartons d'export, et définissez la solution d'emballage pour votre programme de vente au détail ou en gros." },
       { title: "Conditions commerciales", text: "Discutez du MOQ de 500 pcs (100 pcs par taille), des délais de 7 jours pour le stock, 15–35 jours pour les commandes personnalisées et 30–50 jours pour un nouvel outillage, ainsi que des conditions T/T avec 30% d'acompte et 70% avant expédition." },
-      { title: "Logistique depuis le port de Ningbo", text: "Planifiez la consolidation de vos expéditions via notre entrepôt de 8,000㎡ au port de Ningbo et vérifiez les exigences documentaires à l'export pour votre marché de destination." },
+      { title: "Logistique depuis le port de Ningbo", text: "Planifiez la consolidation de vos expéditions depuis le port de Ningbo et vérifiez les exigences documentaires à l'export pour votre marché de destination." },
     ],
     visitTitle: "Planifier une visite d'usine",
-    visitIntro: "Notre adresse enregistrée est No.399 Minhe Road, Zhenhai District, Ningbo, Zhejiang 315202, China. L'entreprise exploite deux usines — à Ningbo (Zhejiang) et Pingxiang (Jiangxi) — totalisant 20,000+㎡, ainsi qu'un entrepôt de 8,000㎡ au port de Ningbo. Indiquez-nous quels sites et processus comptent le plus pour votre audit et nous préparerons la visite en conséquence.",
+    visitIntro: "Notre adresse enregistrée est No.399 Minhe Road, Zhenhai District, Ningbo, Zhejiang 315202, China. L'entreprise exploite deux usines — à Ningbo (Zhejiang) et Pingxiang (Jiangxi) — totalisant 20,000+㎡. Indiquez-nous quels sites et processus comptent le plus pour votre audit et nous préparerons la visite en conséquence.",
     visitSteps: [
       { title: "Avant le déplacement", text: "Envoyez le profil de votre entreprise, vos SKU cibles et les dates envisagées. Nous préparerons des échantillons, des copies de certificats et des dossiers qualité afin que votre temps sur site soit productif." },
       { title: "Pendant la visite", text: "Parcourez les lignes de production, visitez le laboratoire et voyez comment sont gérés le contrôle des matières entrantes, les essais par lot et l'emballage d'export." },
@@ -284,10 +284,10 @@ export const exhibitionsI18n: Record<ExhibitionsLang, ExhibitionsCopy> = {
       { title: "Qualitätsnachweise und Zertifikate", text: "Prüfen Sie die Zertifikatsnummern — ISO 9001:2015 No. 134956 (NQA) und CE No. M.2022.206.C79712 (UDEM) — und besprechen Sie persönlich Laborwerte wie 1,500,000 Wischzyklen, Salznebel, Ozon und Tieftemperatur-Flexibilitätsprüfungen." },
       { title: "Private Label und Verpackung", text: "Sehen Sie physische Muster lasergravierter Logos, Farbkartons, Blisterkarten und Exportkarton-Kennzeichnung und legen Sie die Verpackungslösung für Ihr Einzelhandels- oder Großhandelsprogramm fest." },
       { title: "Kaufbedingungen", text: "Besprechen Sie das MOQ von 500 pcs (100 pcs pro Größe), Lieferzeiten von 7 Tagen für Lagerware, 15–35 Tagen für Sonderaufträge und 30–50 Tagen für neue Werkzeuge sowie T/T-Bedingungen mit 30% Anzahlung und 70% vor Versand." },
-      { title: "Logistik ab Hafen Ningbo", text: "Planen Sie die Sendungskonsolidierung über unser 8,000㎡ Lager im Hafen von Ningbo und prüfen Sie die Exportpapier-Anforderungen für Ihren Zielmarkt." },
+      { title: "Logistik ab Hafen Ningbo", text: "Planen Sie die Sendungskonsolidierung am Hafen von Ningbo und prüfen Sie die Exportpapier-Anforderungen für Ihren Zielmarkt." },
     ],
     visitTitle: "Werksbesuch planen",
-    visitIntro: "Unsere registrierte Anschrift lautet No.399 Minhe Road, Zhenhai District, Ningbo, Zhejiang 315202, China. Das Unternehmen betreibt zwei Werke — in Ningbo (Zhejiang) und Pingxiang (Jiangxi) — mit insgesamt 20,000+㎡ sowie ein 8,000㎡ großes Lager im Hafen von Ningbo. Sagen Sie uns, welche Standorte und Prozesse für Ihr Audit am wichtigsten sind; wir bereiten den Besuch entsprechend vor.",
+    visitIntro: "Unsere registrierte Anschrift lautet No.399 Minhe Road, Zhenhai District, Ningbo, Zhejiang 315202, China. Das Unternehmen betreibt zwei Werke — in Ningbo (Zhejiang) und Pingxiang (Jiangxi) — mit insgesamt 20,000+㎡. Sagen Sie uns, welche Standorte und Prozesse für Ihr Audit am wichtigsten sind; wir bereiten den Besuch entsprechend vor.",
     visitSteps: [
       { title: "Vor der Reise", text: "Senden Sie Ihr Firmenprofil, die Ziel-SKU und geplante Termine. Wir bereiten Muster, Zertifikatskopien und Qualitätsunterlagen vor, damit Ihre Zeit vor Ort effizient genutzt wird." },
       { title: "Während des Besuchs", text: "Begehen Sie die Produktionslinien, besichtigen Sie das Labor und erfahren Sie, wie Eingangskontrollen, Chargenprüfungen und Exportverpackung gehandhabt werden." },
@@ -338,10 +338,10 @@ export const exhibitionsI18n: Record<ExhibitionsLang, ExhibitionsCopy> = {
       { title: "质量证明与证书", text: "查看证书编号 ISO 9001:2015 No. 134956 (NQA) 与 CE No. M.2022.206.C79712 (UDEM)，并当面讨论 1,500,000 次刮擦循环、盐雾、臭氧与低温柔韧性等实验室数据。" },
       { title: "贴牌与包装", text: "查看激光 logo、彩盒、吸塑卡与出口纸箱唛头的实物样品，并为您的零售或批发项目确定包装方案。" },
       { title: "商务条款", text: "讨论 MOQ 500 pcs（每种尺寸 100 pcs）、现货 7 天、定制订单 15–35 天、新开模 30–50 天的交期，以及 T/T 付款方式：30% 定金、发货前付清 70%。" },
-      { title: "从宁波港发货的物流", text: "规划通过宁波港 8,000㎡ 仓库进行的发货集拼，并核对目的市场的出口单证要求。" },
+      { title: "从宁波港发货的物流", text: "规划经宁波港的发货集拼，并核对目的市场的出口单证要求。" },
     ],
     visitTitle: "工厂参观安排",
-    visitIntro: "我们的注册地址为 No.399 Minhe Road, Zhenhai District, Ningbo, Zhejiang 315202, China。公司运营两座厂区——浙江宁波与江西萍乡——合计 20,000+㎡，另在宁波港设有 8,000㎡ 仓库。请告知您验厂最关注的厂区与工序，我们会相应安排参观。",
+    visitIntro: "我们的注册地址为 No.399 Minhe Road, Zhenhai District, Ningbo, Zhejiang 315202, China。公司运营两座厂区——浙江宁波与江西萍乡——合计 20,000+㎡。请告知您验厂最关注的厂区与工序，我们会相应安排参观。",
     visitSteps: [
       { title: "出行前", text: "发送贵公司资料、目标 SKU 与拟定日期。我们会准备样品、证书复印件与质量记录，让您的现场时间更高效。" },
       { title: "参观期间", text: "走访生产线、查看实验室，并了解来料检验、批次测试与出口包装的具体做法。" },

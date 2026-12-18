@@ -15,8 +15,6 @@ export const SITE_FACTS = {
   countriesServed: "60+",
   /** Two production plants (Ningbo + Pingxiang), combined area. */
   factoryArea: "20,000+㎡",
-  /** Warehouse beside Ningbo port. */
-  warehouseArea: "8,000㎡",
   /** Annual blade output. */
   annualOutput: "10M+",
   /** Daily blade output. */

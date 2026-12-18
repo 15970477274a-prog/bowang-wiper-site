@@ -41,7 +41,6 @@ export interface ProductPageCopy {
   companyCountriesLabel: string;
   companyYearsLabel: string;
   companyAreaLabel: string;
-  companyWarehouseLabel: string;
   sizeTitle: string;
   sizeNote: string;
 }
@@ -78,7 +77,6 @@ export const productPageCopy: Record<ProductPageLang, ProductPageCopy> = {
     companyCountriesLabel: "Export Countries",
     companyYearsLabel: "Years in Business",
     companyAreaLabel: "Factory Area",
-    companyWarehouseLabel: "Warehouse (Ningbo Port)",
     sizeTitle: "Available Sizes",
     sizeNote: "12″–30″ (300–750mm)",
   },
@@ -113,7 +111,6 @@ export const productPageCopy: Record<ProductPageLang, ProductPageCopy> = {
     companyCountriesLabel: "Países de exportación",
     companyYearsLabel: "Años de experiencia",
     companyAreaLabel: "Área de fábrica",
-    companyWarehouseLabel: "Almacén (Puerto de Ningbo)",
     sizeTitle: "Tallas disponibles",
     sizeNote: "12″–30″ (300–750mm)",
   },
@@ -148,7 +145,6 @@ export const productPageCopy: Record<ProductPageLang, ProductPageCopy> = {
     companyCountriesLabel: "Страны экспорта",
     companyYearsLabel: "Лет на рынке",
     companyAreaLabel: "Площадь завода",
-    companyWarehouseLabel: "Склад (порт Нинбо)",
     sizeTitle: "Доступные размеры",
     sizeNote: "12″–30″ (300–750 мм)",
   },
@@ -183,7 +179,6 @@ export const productPageCopy: Record<ProductPageLang, ProductPageCopy> = {
     companyCountriesLabel: "Pays d'exportation",
     companyYearsLabel: "Années d'expérience",
     companyAreaLabel: "Surface de l'usine",
-    companyWarehouseLabel: "Entrepôt (Port de Ningbo)",
     sizeTitle: "Tailles disponibles",
     sizeNote: "12″–30″ (300–750mm)",
   },
@@ -218,7 +213,6 @@ export const productPageCopy: Record<ProductPageLang, ProductPageCopy> = {
     companyCountriesLabel: "Exportländer",
     companyYearsLabel: "Jahre im Geschäft",
     companyAreaLabel: "Werksfläche",
-    companyWarehouseLabel: "Lager (Hafen Ningbo)",
     sizeTitle: "Verfügbare Größen",
     sizeNote: "12″–30″ (300–750mm)",
   },
@@ -253,7 +247,6 @@ export const productPageCopy: Record<ProductPageLang, ProductPageCopy> = {
     companyCountriesLabel: "出口国家",
     companyYearsLabel: "行业年限",
     companyAreaLabel: "厂房面积",
-    companyWarehouseLabel: "宁波港仓库",
     sizeTitle: "可选尺寸",
     sizeNote: "12″–30″（300–750mm）",
   },
@@ -300,10 +293,8 @@ export const SIZE_OPTIONS = ["12", "14", "16", "17", "18", "19", "20", "21", "22
 // Company-level trust metrics (owner-confirmed figures). Values are numeric and
 // locale-independent; the labels above translate, the numbers stay put.
 // 60+ countries · 18+ years (est. 2007) · 20,000+㎡ two plants (Ningbo + Pingxiang)
-// · 8,000㎡ warehouse beside Ningbo port.
-export const COMPANY_METRICS: { value: string; label: keyof Pick<ProductPageCopy, "companyCountriesLabel" | "companyYearsLabel" | "companyAreaLabel" | "companyWarehouseLabel"> }[] = [
+export const COMPANY_METRICS: { value: string; label: keyof Pick<ProductPageCopy, "companyCountriesLabel" | "companyYearsLabel" | "companyAreaLabel"> }[] = [
   { value: SITE_FACTS.countriesServed, label: "companyCountriesLabel" },
   { value: SITE_FACTS.yearsInBusiness, label: "companyYearsLabel" },
   { value: SITE_FACTS.factoryArea, label: "companyAreaLabel" },
-  { value: SITE_FACTS.warehouseArea, label: "companyWarehouseLabel" },
 ];

@@ -5,12 +5,12 @@
 import type { Metadata } from "next";
 
 const SEO: Record<string, { title: string; desc: string }> = {
-  "en": { title: "Factory | 20,000㎡, 50,000 Wipers/Day | Lelion", desc: "Lelion runs two wiper blade plants totaling 20,000+㎡ in Ningbo and Pingxiang, an 8,000㎡ port warehouse, 50,000 pcs/day and 10M+ a year. Book an audit." },
-  "es": { title: "Fábrica | 20.000㎡, 50.000 limpiadores/día | Lelion", desc: "Lelion opera dos plantas de limpiaparabrisas de más de 20.000㎡ en Ningbo y Pingxiang, un almacén portuario de 8.000㎡ y 50.000 unidades diarias." },
-  "ru": { title: "Завод | 20 000㎡, 50 000 щёток/день | Lelion", desc: "Lelion управляет двумя заводами по производству щёток стеклоочистителя общей площадью более 20 000㎡ в Нинбо и Пинсяне, а также складом 8 000㎡ в порту." },
-  "fr": { title: "Usine | 20 000㎡, 50 000 essuie-glaces/jour | Lelion", desc: "Lelion exploite deux usines d'essuie-glaces totalisant plus de 20 000㎡ à Ningbo et Pingxiang, un entrepôt portuaire de 8 000㎡ et 50 000 pièces par jour." },
-  "de": { title: "Fabrik | 20.000㎡, 50.000 Wischer/Tag | Lelion", desc: "Lelion betreibt zwei Wischblattwerke mit über 20.000㎡ in Ningbo und Pingxiang, ein 8.000㎡ Hafenlager und fertigt 50.000 Stück pro Tag." },
-  "zh": { title: "工厂实力 | 20,000㎡，日产 50,000 支 | Lelion", desc: "Lelion 拥有宁波与萍乡两座雨刮器工厂，合计 20,000+㎡，另设 8,000㎡ 港口仓库，日产 50,000 支、年产 1,000 万支以上，欢迎预约验厂。" },
+  "en": { title: "Factory | 20,000㎡, 50,000 Wipers/Day | Lelion", desc: "Lelion runs two wiper blade plants totaling 20,000+㎡ in Ningbo and Pingxiang, 50,000 pcs/day and 10M+ a year. Book an audit." },
+  "es": { title: "Fábrica | 20.000㎡, 50.000 limpiadores/día | Lelion", desc: "Lelion opera dos plantas de limpiaparabrisas de más de 20.000㎡ en Ningbo y Pingxiang y 50.000 unidades diarias." },
+  "ru": { title: "Завод | 20 000㎡, 50 000 щёток/день | Lelion", desc: "Lelion управляет двумя заводами по производству щёток стеклоочистителя общей площадью более 20 000㎡ в Нинбо и Пинсяне." },
+  "fr": { title: "Usine | 20 000㎡, 50 000 essuie-glaces/jour | Lelion", desc: "Lelion exploite deux usines d'essuie-glaces totalisant plus de 20 000㎡ à Ningbo et Pingxiang et 50 000 pièces par jour." },
+  "de": { title: "Fabrik | 20.000㎡, 50.000 Wischer/Tag | Lelion", desc: "Lelion betreibt zwei Wischblattwerke mit über 20.000㎡ in Ningbo und Pingxiang und fertigt 50.000 Stück pro Tag." },
+  "zh": { title: "工厂实力 | 20,000㎡，日产 50,000 支 | Lelion", desc: "Lelion 拥有宁波与萍乡两座雨刮器工厂，合计 20,000+㎡，日产 50,000 支、年产 1,000 万支以上，欢迎预约验厂。" },
 };
 
 const LOCALES = ["en", "es", "ru", "fr", "de", "zh"];

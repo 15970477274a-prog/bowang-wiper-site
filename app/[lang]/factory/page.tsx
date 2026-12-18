@@ -7,7 +7,7 @@ import { factoryI18n, FactoryLang } from "../../data/factoryI18n";
 /**
  * /[lang]/factory — Factory strength evidence page.
  *
- * Purpose: publish the two-plant footprint, warehouse and production capacity
+ * Purpose: publish the two-plant footprint and production capacity
  * figures that previously existed only in llms.txt into visible, citable
  * on-page copy. All figures are confirmed company facts and identical across
  * all six languages (see app/data/factoryI18n.ts).
@@ -67,7 +67,6 @@ export default function FactoryPage() {
       <section style={{ backgroundColor: "#f1f5f9", padding: "44px 20px" }}>
         <div style={{ maxWidth: "1050px", margin: "0 auto", display: "flex", justifyContent: "space-around", textAlign: "center", flexWrap: "wrap", gap: "28px" }}>
           <div><span style={{ display: "block", fontSize: "36px", fontWeight: 800, color: "#0284c7" }}>20,000+㎡</span><span style={{ fontSize: "14px", color: "#475569" }}>{c.kpi1Label}</span></div>
-          <div><span style={{ display: "block", fontSize: "36px", fontWeight: 800, color: "#0284c7" }}>8,000㎡</span><span style={{ fontSize: "14px", color: "#475569" }}>{c.kpi2Label}</span></div>
           <div><span style={{ display: "block", fontSize: "36px", fontWeight: 800, color: "#0284c7" }}>50,000</span><span style={{ fontSize: "14px", color: "#475569" }}>{c.kpi3Label}</span></div>
           <div><span style={{ display: "block", fontSize: "36px", fontWeight: 800, color: "#0284c7" }}>10M+</span><span style={{ fontSize: "14px", color: "#475569" }}>{c.kpi4Label}</span></div>
         </div>
