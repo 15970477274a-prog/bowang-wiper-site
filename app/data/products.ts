@@ -462,7 +462,7 @@ export const allProducts: Product[] = [
 
 
 
-    image: "/products/ABUIABAEGAAgrtPRwwYo49Ch-QQw6Ac46Ac.jpg",
+    image: "/products/ABUIABAEGAAgrtPRwwYo49Ch-QQw6Ac46Ac.webp",
 
 
 
@@ -714,11 +714,11 @@ export const allProducts: Product[] = [
 
 
 
-      "/products/ABUIABACGAAgn_2OvwYooOy-iQUw7gU4-gE.jpg",
+      "/products/ABUIABACGAAgn_2OvwYooOy-iQUw7gU4-gE.webp",
 
 
 
-      "/products/ABUIABAEGAAg3oroygYo5qXg8wUw6Ac46Ac.jpg",
+      "/products/ABUIABAEGAAg3oroygYo5qXg8wUw6Ac46Ac.webp",
 
 
 
@@ -982,19 +982,19 @@ export const allProducts: Product[] = [
 
 
 
-      "/products/ABUIABAEGAAgwpPQxAYooJLKoQQwuBc4uBc.jpg",
+      "/products/ABUIABAEGAAgwpPQxAYooJLKoQQwuBc4uBc.webp",
 
 
 
-      "/products/ABUIABAEGAAgmZ7QxAYosMW1iwUwuBc4uBc.jpg",
+      "/products/ABUIABAEGAAgmZ7QxAYosMW1iwUwuBc4uBc.webp",
 
 
 
-      "/products/ABUIABACGAAgxoCpygYokMjkmgEwgBs4gBI.jpg",
+      "/products/ABUIABACGAAgxoCpygYokMjkmgEwgBs4gBI.webp",
 
 
 
-      "/products/ABUIABAEGAAgrJeQyAYov_-RxAIwwQI4ywE.jpg"
+      "/products/ABUIABAEGAAgrJeQyAYov_-RxAIwwQI4ywE.webp"
 
 
 
@@ -1246,7 +1246,7 @@ export const allProducts: Product[] = [
 
 
 
-    image: "/products/ABUIABACGAAg0vDQvQYo7L3S8QIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg0vDQvQYo7L3S8QIwuBc4uBc.webp",
 
 
 
@@ -1254,15 +1254,15 @@ export const allProducts: Product[] = [
 
 
 
-      "/products/ABUIABACGAAg0vDQvQYo3NWu2QUwuBc4uBc.jpg",
+      "/products/ABUIABACGAAg0vDQvQYo3NWu2QUwuBc4uBc.webp",
 
 
 
-      "/products/ABUIABACGAAg0vDQvQYo6I63lAMwuBc4uBc.jpg",
+      "/products/ABUIABACGAAg0vDQvQYo6I63lAMwuBc4uBc.webp",
 
 
 
-      "/products/ABUIABACGAAg0vDQvQYogPb2oQEw7gU4uwo.jpg"
+      "/products/ABUIABACGAAg0vDQvQYogPb2oQEw7gU4uwo.webp"
 
 
 
@@ -1506,7 +1506,7 @@ export const allProducts: Product[] = [
 
 
 
-    image: "/products/ABUIABACGAAgr-usvwYokMvmogcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgr-usvwYokMvmogcwuBc4uBc.webp",
 
 
 
@@ -1514,7 +1514,7 @@ export const allProducts: Product[] = [
 
 
 
-      "/products/ABUIABACGAAgi6WUvwYov5W02wIwuBc4uBc.jpg"
+      "/products/ABUIABACGAAgi6WUvwYov5W02wIwuBc4uBc.webp"
 
 
 
@@ -1758,7 +1758,7 @@ export const allProducts: Product[] = [
 
 
 
-    image: "/products/ABUIABACGAAgxJSUvwYou7KG_gYwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxJSUvwYou7KG_gYwuBc4uBc.webp",
 
 
 
@@ -1766,11 +1766,11 @@ export const allProducts: Product[] = [
 
 
 
-      "/products/ABUIABACGAAgnZyUvwYozsncuwQwuBc4uBc.jpg",
+      "/products/ABUIABACGAAgnZyUvwYozsncuwQwuBc4uBc.webp",
 
 
 
-      "/products/ABUIABACGAAg5JuUvwYo4OiTogQwuBc4uBc.jpg"
+      "/products/ABUIABACGAAg5JuUvwYo4OiTogQwuBc4uBc.webp"
 
 
 
@@ -2006,7 +2006,7 @@ export const allProducts: Product[] = [
 
 
 
-    image: "/products/ABUIABACGAAgtsiEvgYow7nr6wQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgtsiEvgYow7nr6wQwuBc4uBc.webp",
 
 
 

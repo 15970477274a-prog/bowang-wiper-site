@@ -43,7 +43,7 @@ export const coatedExtraZh: Record<string, string> = {
 
 那句概括值得展开来看，因为两项工作借助的是同一个动作。
 
-![镀膜硅胶雨刮条示意图：制造时疏水剂混入硅胶之中，每次刮动时转移到玻璃上](/blog/coated-silicone-wiper-coating-transfer-diagram-3x2.png|1536x1024)
+![镀膜硅胶雨刮条示意图：制造时疏水剂混入硅胶之中，每次刮动时转移到玻璃上](/media/coated-silicone-wiper-coating-transfer-diagram-3x2.webp|1200x800)
 
 当雨刮片划过挡风玻璃时，它像任何雨刮器一样把水清掉。与此同时，硅胶胶条的表面携带着一小部分已从材料中析出的疏水剂，这些疏水剂沿着刮动的轨迹被转移到玻璃上。驾驶员无需做任何额外的事情：不需要再涂第二种产品，也不需要单独的处理步骤，因为转移是在清洁挡风玻璃的过程中完成的。
 

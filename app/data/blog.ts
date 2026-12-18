@@ -472,7 +472,7 @@ We are continuously expanding our product line to meet evolving market demands:
 
     tags: ["OEM wiper blades", "private label wiper", "custom wiper blade", "wiper blade branding", "wiper blade packaging", "B2B sourcing"],
 
-    image: "/packaging/paper-box-blue.jpg",
+    image: "/packaging/paper-box-blue.webp",
 
     content: `## Why OEM & Private Label Matters for Wiper Blade Importers
 

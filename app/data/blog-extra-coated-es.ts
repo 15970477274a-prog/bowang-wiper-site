@@ -43,7 +43,7 @@ Si juntas las tres cosas, la lógica es breve: una goma de silicona, un agente h
 
 La descripción de una línea merece un análisis más detallado, porque ambas funciones usan el mismo movimiento.
 
-![Diagrama de una goma de limpiaparabrisas de silicona recubierta: agente hidrorrepelente mezclado en la silicona durante la fabricación, transferido al vidrio con cada barrido](/blog/coated-silicone-wiper-coating-transfer-diagram-3x2.png|1536x1024)
+![Diagrama de una goma de limpiaparabrisas de silicona recubierta: agente hidrorrepelente mezclado en la silicona durante la fabricación, transferido al vidrio con cada barrido](/media/coated-silicone-wiper-coating-transfer-diagram-3x2.webp|1200x800)
 
 Cuando la escobilla barre el parabrisas, elimina el agua como cualquier limpiaparabrisas. Al mismo tiempo, la superficie de la goma de silicona lleva una pequeña cantidad de agente hidrorrepelente que ha aflorado del material, y ese agente se transfiere al vidrio a lo largo de la trayectoria del barrido. El conductor no tiene que hacer nada adicional: no hay un segundo producto que aplicar ni un paso de tratamiento independiente, porque la transferencia ocurre mientras se limpia el parabrisas.
 

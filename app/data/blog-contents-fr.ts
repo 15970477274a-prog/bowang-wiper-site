@@ -772,7 +772,7 @@ La plupart des débats de catalogue perdent du temps à désigner un seul gagnan
 - **Une gamme de marge** qui porte la demande haut de gamme et hivernale et soutient vos meilleurs clients.
 - **Une gamme d'essai** avec quelques références que vous évaluez pour la saison suivante.
 
-![Logigramme de décision d'approvisionnement pour balais hybrides BW-808 et beam BW-802](/blog/hybrid-vs-beam-stocking-decision-flow.png|1200x675)
+![Logigramme de décision d'approvisionnement pour balais hybrides BW-808 et beam BW-802](/media/hybrid-vs-beam-stocking-decision-flow.webp|1200x675)
 
 Fixez ensuite une règle réellement contrôlable : quelle gamme peut tomber en rupture, et laquelle ne le peut pas. La réponse est souvent l'inverse de ce que fait l'entrepôt par défaut.
 

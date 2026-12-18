@@ -43,7 +43,7 @@ Réunissez les trois éléments, et la logique est courte : une lame en silicone
 
 La description en une phrase mérite qu'on la détaille, car les deux fonctions utilisent le même mouvement.
 
-![Schéma d'une lame d'essuie-glace en silicone traité : agent hydrofuge mélangé au silicone lors de la fabrication, transféré au verre à chaque passage](/blog/coated-silicone-wiper-coating-transfer-diagram-3x2.png|1536x1024)
+![Schéma d'une lame d'essuie-glace en silicone traité : agent hydrofuge mélangé au silicone lors de la fabrication, transféré au verre à chaque passage](/media/coated-silicone-wiper-coating-transfer-diagram-3x2.webp|1200x800)
 
 Lorsque la lame passe sur le pare-brise, elle évacue l'eau comme n'importe quel essuie-glace. En même temps, la surface de la lame en silicone porte un peu d'agent hydrofuge remonté du matériau, et cet agent est déposé sur le verre le long de la trajectoire du passage. Aucune manipulation supplémentaire n'est demandée au conducteur : pas de second produit à appliquer, pas d'étape de traitement distincte, car le transfert a lieu pendant le nettoyage du pare-brise.
 

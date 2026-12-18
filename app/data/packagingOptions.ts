@@ -27,7 +27,7 @@ export const packagingNote: L = {
 export const packagingOptions: PackagingOption[] = [
   {
     id: "pp-clear-window",
-    img: "/packaging/pp-clear-window.jpg",
+    img: "/packaging/pp-clear-window.webp",
     spec: "14–28\" · 50 / 100 pcs",
     name: {
       en: "PP Box with Clear Window",
@@ -48,7 +48,7 @@ export const packagingOptions: PackagingOption[] = [
   },
   {
     id: "pp-frosted-bw866",
-    img: "/packaging/pp-frosted-bw866.jpg",
+    img: "/packaging/pp-frosted-bw866.webp",
     spec: "14–28\" · 50 / 100 pcs",
     name: {
       en: "PP Frosted Box (BW866)",
@@ -69,7 +69,7 @@ export const packagingOptions: PackagingOption[] = [
   },
   {
     id: "pp-hex-bw857",
-    img: "/packaging/pp-hex-bw857.jpg",
+    img: "/packaging/pp-hex-bw857.webp",
     spec: "14–28\" · 50 / 100 pcs",
     name: {
       en: "PP Hexagonal Box (BW857)",
@@ -90,7 +90,7 @@ export const packagingOptions: PackagingOption[] = [
   },
   {
     id: "paper-box-truck",
-    img: "/packaging/paper-box-truck.jpg",
+    img: "/packaging/paper-box-truck.webp",
     spec: "26\" · 28\" · 50 pcs",
     name: {
       en: "Paper Box for Truck Blades",
@@ -111,7 +111,7 @@ export const packagingOptions: PackagingOption[] = [
   },
   {
     id: "paper-box-hook-line",
-    img: "/packaging/paper-box-hook-line.jpg",
+    img: "/packaging/paper-box-hook-line.webp",
     spec: "14–28\" · adaptor guide",
     name: {
       en: "Line-Art Box with Adaptor Guide",
@@ -132,7 +132,7 @@ export const packagingOptions: PackagingOption[] = [
   },
   {
     id: "paper-box-blue",
-    img: "/packaging/paper-box-blue.jpg",
+    img: "/packaging/paper-box-blue.webp",
     spec: "14–28\" · 50 pcs",
     name: {
       en: "Blue Colour Box",
@@ -153,7 +153,7 @@ export const packagingOptions: PackagingOption[] = [
   },
   {
     id: "blister-yellow-red",
-    img: "/packaging/blister-yellow-red.jpg",
+    img: "/packaging/blister-yellow-red.webp",
     spec: "14–28\" · 50 packs",
     name: {
       en: "Single-Face Blister (Yellow/Red)",
@@ -174,7 +174,7 @@ export const packagingOptions: PackagingOption[] = [
   },
   {
     id: "blister-green-classic",
-    img: "/packaging/blister-green-classic.jpg",
+    img: "/packaging/blister-green-classic.webp",
     spec: "14–28\" · 50 packs",
     name: {
       en: "Single-Face Blister (LELION Green)",
@@ -195,7 +195,7 @@ export const packagingOptions: PackagingOption[] = [
   },
   {
     id: "paper-box-neutral",
-    img: "/packaging/paper-box-neutral.jpg",
+    img: "/packaging/paper-box-neutral.webp",
     spec: "16\" rear · 50 pcs",
     name: {
       en: "Neutral White Box",
@@ -216,7 +216,7 @@ export const packagingOptions: PackagingOption[] = [
   },
   {
     id: "blister-teflon-double",
-    img: "/packaging/blister-teflon-double.jpg",
+    img: "/packaging/blister-teflon-double.webp",
     spec: "14–28\" · 50 pcs",
     name: {
       en: "Double-Face Blister (Premium)",

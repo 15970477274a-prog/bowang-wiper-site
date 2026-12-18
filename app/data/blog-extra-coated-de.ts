@@ -43,7 +43,7 @@ Nimmt man die drei Punkte zusammen, ist die Logik kurz: eine Silikon-Wischleiste
 
 Die Beschreibung in einem Satz verdient eine genauere Betrachtung, denn beide Aufgaben nutzen dieselbe Bewegung.
 
-![Schema einer beschichteten Silikon-Wischleiste: wasserabweisendes Mittel, bei der Herstellung ins Silikon gemischt, wird bei jedem Wischvorgang auf das Glas übertragen](/blog/coated-silicone-wiper-coating-transfer-diagram-3x2.png|1536x1024)
+![Schema einer beschichteten Silikon-Wischleiste: wasserabweisendes Mittel, bei der Herstellung ins Silikon gemischt, wird bei jedem Wischvorgang auf das Glas übertragen](/media/coated-silicone-wiper-coating-transfer-diagram-3x2.webp|1200x800)
 
 Wenn die Wischleiste über die Windschutzscheibe fährt, entfernt sie das Wasser wie jeder andere Wischer auch. Gleichzeitig trägt die Oberfläche der Silikon-Wischleiste ein wenig wasserabweisendes Mittel, das sich aus dem Material herausgearbeitet hat, und dieses Mittel wird entlang der Wischbahn auf das Glas übertragen. Dem Fahrer ist nichts Zusätzliches abverlangt: Es gibt kein zweites Produkt aufzutragen und keinen gesonderten Behandlungsschritt, weil die Übertragung während der Reinigung der Windschutzscheibe erfolgt.
 

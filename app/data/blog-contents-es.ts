@@ -772,7 +772,7 @@ La mayoría de los debates de catálogo pierden el tiempo intentando nombrar un 
 - **Gama de margen:** sostiene la demanda premium e invernal y respalda a sus mejores clientes.
 - **Gama de prueba:** unas pocas referencias que está evaluando para la próxima temporada.
 
-![Flujo de decisión de aprovisionamiento para escobillas BW-808 híbrida y BW-802 tipo viga](/blog/hybrid-vs-beam-stocking-decision-flow.png|1200x675)
+![Flujo de decisión de aprovisionamiento para escobillas BW-808 híbrida y BW-802 tipo viga](/media/hybrid-vs-beam-stocking-decision-flow.webp|1200x675)
 
 Después fije una regla auditable: qué gama puede agotarse y cuál no. La respuesta suele ser la contraria a lo que hace el almacén por defecto.
 

@@ -772,7 +772,7 @@ Die meisten Katalogdebatten verlieren Zeit damit, einen einzelnen Sieger zu kür
 - **Margenstufe** — trägt Premium- und Winternachfrage und stützt Ihre besten Kunden.
 - **Teststufe** — wenige Artikel, die Sie für die kommende Saison prüfen.
 
-![Entscheidungsablauf für die Bevorratung von Hybridwischern BW-808 und Flachbalkenwischern BW-802](/blog/hybrid-vs-beam-stocking-decision-flow.png|1200x675)
+![Entscheidungsablauf für die Bevorratung von Hybridwischern BW-808 und Flachbalkenwischern BW-802](/media/hybrid-vs-beam-stocking-decision-flow.webp|1200x675)
 
 Legen Sie dann eine prüfbare Regel fest: Welche Stufe darf ausgehen, welche nicht. Die Antwort ist meist das Gegenteil dessen, was das Lager standardmäßig tut.
 

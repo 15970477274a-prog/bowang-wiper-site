@@ -22,9 +22,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"24+18\"","Color":"Black","Fitment":"Auto Front Window Windshield Wiper Blade for PEUGEOT 308 2014-2020","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -54,7 +54,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg4pHmwAYo-MTRjgYw6Ac46Ac.jpg",
+    image: "/products/ABUIABACGAAg4pHmwAYo-MTRjgYw6Ac46Ac.webp",
 
     gallery: [],
 
@@ -86,7 +86,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg95PmwAYooMfg7QcwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg95PmwAYooMfg7QcwgAg4gAg.webp",
 
     gallery: [],
 
@@ -118,9 +118,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg9MCcxwYos5iaoAIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg9MCcxwYos5iaoAIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg5sCcxwYovLHlwgQwuBc4uBc.jpg", "/products/ABUIABACGAAg5sCcxwYo8uKTlwUwuBc4uBc.jpg", "/products/ABUIABACGAAg6MCcxwYouqCLpQcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg5sCcxwYovLHlwgQwuBc4uBc.webp", "/products/ABUIABACGAAg5sCcxwYo8uKTlwUwuBc4uBc.webp", "/products/ABUIABACGAAg6MCcxwYouqCLpQcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-205","Category":"Electric Spray Wiper","Size":"24+20\"","Color":"Black","Fitment":"24\"+20\" Sprayer Front Windshield Wipers Replacement for Volvo V60 2019-2022","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -150,9 +150,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgorT8vwYonuqTGjC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAgorT8vwYonuqTGjC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAgpbT8vwYo9MaYnQcw6QM46AI.jpg", "/products/ABUIABACGAAgpLT8vwYokrKQkQYwuBc4uBc.jpg", "/products/ABUIABACGAAgobT8vwYo3qaU-AIwuBc4uBc.jpg", "/products/ABUIABACGAAgqrT8vwYo6v2B1wcwuBc4uBc.jpg", "/products/ABUIABACGAAgprT8vwYops2ijQMwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgpbT8vwYo9MaYnQcw6QM46AI.webp", "/products/ABUIABACGAAgpLT8vwYokrKQkQYwuBc4uBc.webp", "/products/ABUIABACGAAgobT8vwYo3qaU-AIwuBc4uBc.webp", "/products/ABUIABACGAAgqrT8vwYo6v2B1wcwuBc4uBc.webp", "/products/ABUIABACGAAgprT8vwYops2ijQMwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-009","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"212-820-16-44 Front Windshield Wiper Arm for Benz E-CLASS 2014-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -182,9 +182,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgkoa3wAYo_KbUsQUwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgkoa3wAYo_KbUsQUwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgkYa3wAYo9uzBZzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgjoa3wAYokPS3eDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgjYa3wAYo8IOP7gIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgkYa3wAYo9uzBZzC4Fzi4Fw.webp", "/products/ABUIABACGAAgjoa3wAYokPS3eDC4Fzi4Fw.webp", "/products/ABUIABACGAAgjYa3wAYo8IOP7gIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-013","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"2006-2012 Mercedes-Benz 2518200244 windshield Wiper Arm","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -214,9 +214,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg4LKCwAYot72r4gYwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg4LKCwAYot72r4gYwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgzLKCwAYogfS47wcw6Ac48gU.jpg", "/products/ABUIABACGAAg2bKCwAYorainwgUwuBc4uBc.jpg", "/products/ABUIABACGAAgjLOCwAYo_r2oTTC4Fzi4Fw.jpg", "/products/ABUIABACGAAg7bKCwAYolt-_iAcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgzLKCwAYogfS47wcw6Ac48gU.webp", "/products/ABUIABACGAAg2bKCwAYorainwgUwuBc4uBc.webp", "/products/ABUIABACGAAgjLOCwAYo_r2oTTC4Fzi4Fw.webp", "/products/ABUIABACGAAg7bKCwAYolt-_iAcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-012","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"1668200944 Front Windshield Wiper Arm for Mercedes - Benz GLE","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -246,9 +246,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg4NX8vwYom42iqAEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg4NX8vwYom42iqAEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg29X8vwYovb3q8AQw6QM46AI.jpg", "/products/ABUIABACGAAg4NX8vwYoxcSt-QQwuBc4uBc.jpg", "/products/ABUIABACGAAg4NX8vwYoup_BvAMwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg29X8vwYovb3q8AQw6QM46AI.webp", "/products/ABUIABACGAAg4NX8vwYoxcSt-QQwuBc4uBc.webp", "/products/ABUIABACGAAg4NX8vwYoup_BvAMwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-010","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"2038203244 Front Windshield Wiper Arm for Benz C-CLASS 2003-2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -278,9 +278,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg8qb8vwYo4LGByAUwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg8qb8vwYo4LGByAUwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg8ab8vwYoueORXjC4Fzi4Fw.jpg", "/products/ABUIABACGAAg7ab8vwYozOr0nAQwuBc4uBc.jpg", "/products/ABUIABACGAAg7Kb8vwYo2Pv51AMwuBc4uBc.jpg", "/products/ABUIABACGAAg7Kb8vwYok8SwrQYwuBc4uBc.jpg", "/products/ABUIABACGAAg56b8vwYo8Iv--wYw6QM46AI.jpg"],
+    gallery: ["/products/ABUIABACGAAg8ab8vwYoueORXjC4Fzi4Fw.webp", "/products/ABUIABACGAAg7ab8vwYozOr0nAQwuBc4uBc.webp", "/products/ABUIABACGAAg7Kb8vwYo2Pv51AMwuBc4uBc.webp", "/products/ABUIABACGAAg7Kb8vwYok8SwrQYwuBc4uBc.webp", "/products/ABUIABACGAAg56b8vwYo8Iv--wYw6QM46AI.webp"],
 
     technicalDetails: {"Product Model":"BW-008","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"2048201544 Front LHD Wiper Blade for Mercedes-Benz C-CLASS 2009-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -310,9 +310,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg29aBwAYo8MvC4gUwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg29aBwAYo8MvC4gUwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgytaBwAYopeON3gQw6Ac4wwU.jpg", "/products/ABUIABACGAAg1taBwAYozJ6OiwQwuBc4uBc.jpg", "/products/ABUIABACGAAg0daBwAYo5J2BETC4Fzi4Fw.jpg", "/products/ABUIABACGAAg0daBwAYo2ubjowMwuBc4uBc.jpg", "/products/ABUIABACGAAg0taBwAYoxs3AMzC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgytaBwAYopeON3gQw6Ac4wwU.webp", "/products/ABUIABACGAAg1taBwAYozJ6OiwQwuBc4uBc.webp", "/products/ABUIABACGAAg0daBwAYo5J2BETC4Fzi4Fw.webp", "/products/ABUIABACGAAg0daBwAYo2ubjowMwuBc4uBc.webp", "/products/ABUIABACGAAg0taBwAYoxs3AMzC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-011","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"2048201744 Front Windshield Wiper Arm for Mercedes-Benz GLK Models 2010-2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -342,9 +342,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg9c3YvwYo8Yej0AMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg9c3YvwYo8Yej0AMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg_s3YvwYohPSQ_gEwuBc4uBc.jpg", "/products/ABUIABACGAAg983YvwYo-bW6GTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAg_s3YvwYohPSQ_gEwuBc4uBc.webp", "/products/ABUIABACGAAg983YvwYo-bW6GTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-006","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"61617182459 Left Wiper Arm for BMW 5 Series F10","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -374,9 +374,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg6ZHYvwYo5__WwwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg6ZHYvwYo5__WwwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg45HYvwYohIj6wgUwuBc4uBc.jpg", "/products/ABUIABACGAAg4ZHYvwYotoDAKTC4Fzi4Fw.jpg", "/products/ABUIABACGAAg4JHYvwYohMC4igEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg45HYvwYohIj6wgUwuBc4uBc.webp", "/products/ABUIABACGAAg4ZHYvwYotoDAKTC4Fzi4Fw.webp", "/products/ABUIABACGAAg4JHYvwYohMC4igEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-005","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"61617203156 Right Front Windshield Wiper Arm for BMW 5 Series 528i/535i/535i xDrive/M5","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -406,9 +406,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgy62tvwYooODMugMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgy62tvwYooODMugMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgyq2tvwYo4LHG5gMwuBc4uBc.jpg", "/products/ABUIABACGAAgzq2tvwYo0M3ExwcwuBc4uBc.jpg", "/products/ABUIABACGAAgz62tvwYomMebmgEwuBc4uBc.jpg", "/products/ABUIABACGAAg0K2tvwYoy_G7czC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgyq2tvwYo4LHG5gMwuBc4uBc.webp", "/products/ABUIABACGAAgzq2tvwYo0M3ExwcwuBc4uBc.webp", "/products/ABUIABACGAAgz62tvwYomMebmgEwuBc4uBc.webp", "/products/ABUIABACGAAg0K2tvwYoy_G7czC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-004","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"61619449959 Car Front Left Wiper Arm Replacement for BMW 5 Series E60 E63 E64","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -438,7 +438,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgnIHQxAYonempiQUwoAY4oAY.jpg",
+    image: "/products/ABUIABACGAAgnIHQxAYonempiQUwoAY4oAY.webp",
 
     gallery: [],
 
@@ -470,9 +470,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABAEGAAg5ojpwgYo05OS-QUwuBc4uBc.jpg",
+    image: "/products/ABUIABAEGAAg5ojpwgYo05OS-QUwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglYnpwgYo9tO72QMwuBc4uBc.jpg", "/products/ABUIABACGAAgmYnpwgYo_O6iLTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglYnpwgYo9tO72QMwuBc4uBc.webp", "/products/ABUIABACGAAgmYnpwgYo_O6iLTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-015","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"Auto Parts 1648200444 Front Wiper Arm for Benz M-CLASS W164 2005-2011","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -502,9 +502,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.webp", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"22+18\"","Color":"Black","Fitment":"BMW 1 Series F20 F21 Front Wiper Blade Set (Fits 2011-2019)","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -534,9 +534,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg5YetvwYo_J-gsAQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg5YetvwYo_J-gsAQwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg5IetvwYomdfanAQwuBc4uBc.jpg", "/products/ABUIABACGAAg5IetvwYozMmG8QQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg5IetvwYomdfanAQwuBc4uBc.webp", "/products/ABUIABACGAAg5IetvwYozMmG8QQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-003","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"BMW Front LHD Windscreen Wiper Arm | E60/E63 Replacement Parts","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -572,9 +572,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABAEGAAg0_S3ygYo8tH-fTC4Fzi4Fw.jpg",
+    image: "/products/ABUIABAEGAAg0_S3ygYo8tH-fTC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABAEGAAgirezygYon8qJUzDoBzjoBw.jpg", "/products/ABUIABACGAAgxoCpygYokMjkmgEwgBs4gBI.jpg", "/products/ABUIABACGAAg--uoygYompuc-AQwpAg4oQc.jpg"],
+    gallery: ["/products/ABUIABAEGAAgirezygYon8qJUzDoBzjoBw.webp", "/products/ABUIABACGAAgxoCpygYokMjkmgEwgBs4gBI.webp", "/products/ABUIABACGAAg--uoygYompuc-AQwpAg4oQc.webp"],
 
     technicalDetails: {"Product Model":"BW-867","Category":"Multifunction","Size":"14-28\"","Color":"Black","Fitment":"BW-867 Premium Hybrid Multi-Functional Wiper Blade | LELION","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -604,9 +604,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgibWEvgYolIGEtgMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgibWEvgYolIGEtgMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgibWEvgYowOHmcjC4Fzi4Fw.jpg", "/products/ABUIABACGAAgibWEvgYotvaTxAIwuBc4uBc.jpg", "/products/ABUIABACGAAgibWEvgYo4uDkKTC4Fzi4Fw.jpg", "/products/ABUIABACGAAgibWEvgYo1OjOUDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgirWEvgYoz9rIlAEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgibWEvgYowOHmcjC4Fzi4Fw.webp", "/products/ABUIABACGAAgibWEvgYotvaTxAIwuBc4uBc.webp", "/products/ABUIABACGAAgibWEvgYo4uDkKTC4Fzi4Fw.webp", "/products/ABUIABACGAAgibWEvgYo1OjOUDC4Fzi4Fw.webp", "/products/ABUIABACGAAgirWEvgYoz9rIlAEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-903-1","Category":"Bus Truck Wiper","Size":"22\"","Color":"Black","Fitment":"BW-903-1 Bus Wiper Blade for Prevost H3-45 | Heavy Duty Factory","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -636,9 +636,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgmoCfvgYoltG3xwIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgmoCfvgYoltG3xwIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgmoCfvgYogNqM0QcwuBc4uBc.jpg", "/products/ABUIABACGAAgmoCfvgYolNqKxwQwuBc4uBc.jpg", "/products/ABUIABACGAAgmoCfvgYo8ebp8AMwuBc4uBc.jpg", "/products/ABUIABACGAAgmoCfvgYokpftmAcwuBc4uBc.jpg", "/products/ABUIABACGAAgmoCfvgYo8b2OsQUwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgmoCfvgYogNqM0QcwuBc4uBc.webp", "/products/ABUIABACGAAgmoCfvgYolNqKxwQwuBc4uBc.webp", "/products/ABUIABACGAAgmoCfvgYo8ebp8AMwuBc4uBc.webp", "/products/ABUIABACGAAgmoCfvgYokpftmAcwuBc4uBc.webp", "/products/ABUIABACGAAgmoCfvgYo8b2OsQUwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0812","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Car Accessories 988112V000 Rear Windshield Wiper Blade Arm for Hyundai Veloster 2012 - 2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -668,9 +668,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg7qmFvgYo3s6L0AYwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg7qmFvgYo3s6L0AYwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg7qmFvgYooJXwBTC4Fzi4Fw.jpg", "/products/ABUIABACGAAg7qmFvgYo6uS39gMwuBc4uBc.jpg", "/products/ABUIABACGAAg7qmFvgYomoruowEwuBc4uBc.jpg", "/products/ABUIABACGAAg7qmFvgYoyMOigQcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg7qmFvgYooJXwBTC4Fzi4Fw.webp", "/products/ABUIABACGAAg7qmFvgYo6uS39gMwuBc4uBc.webp", "/products/ABUIABACGAAg7qmFvgYomoruowEwuBc4uBc.webp", "/products/ABUIABACGAAg7qmFvgYoyMOigQcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW1903","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Car Accessories Windshield Wiper Combination for Chevrolet Spark 2010-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -700,9 +700,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABAEGAAgi6XowgYoxOST_QEwuBc4uBc.jpg",
+    image: "/products/ABUIABAEGAAgi6XowgYoxOST_QEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgnaXowgYokLbWqQIwuBc4uBc.jpg", "/products/ABUIABACGAAgnaXowgYo_PbxtQEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgnaXowgYokLbWqQIwuBc4uBc.webp", "/products/ABUIABACGAAgnaXowgYo_PbxtQEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-014","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"Car External Accessories 2518200144 Stainless Steel Front Wiper Arm for Benz R - CLASS","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -732,9 +732,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"26+19\"","Color":"Black","Fitment":"Car Front Windscreen Special Wiper Blades for Ford Mondeo 2007-2014","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -764,9 +764,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"26+16\"","Color":"Black","Fitment":"Car Front windshield 26+16 Inch Soft Wiper Blades for PEUGEOT 2012 - 2017","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -796,9 +796,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"28+22\"","Color":"Black","Fitment":"Car Front Windshield Special Wiper blades for Citroen DS4 2011-2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -828,7 +828,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAghZPmwAYovs3MDzCACDiACA.jpg",
+    image: "/products/ABUIABACGAAghZPmwAYovs3MDzCACDiACA.webp",
 
     gallery: [],
 
@@ -860,9 +860,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAghNLjxQYo0oLLMDC9BDi9BA.jpg",
+    image: "/products/ABUIABACGAAghNLjxQYo0oLLMDC9BDi9BA.webp",
 
-    gallery: ["/products/ABUIABACGAAghdLjxQYogJTwPDDQDzjQDw.jpg", "/products/ABUIABACGAAghtLjxQYo6JqEgwYw0A840A8.jpg", "/products/ABUIABACGAAghdLjxQYohMStvwUw0A840A8.jpg"],
+    gallery: ["/products/ABUIABACGAAghdLjxQYogJTwPDDQDzjQDw.webp", "/products/ABUIABACGAAghtLjxQYo6JqEgwYw0A840A8.webp", "/products/ABUIABACGAAghdLjxQYohMStvwUw0A840A8.webp"],
 
     technicalDetails: {"Product Model":"BW6003","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Car Rear Windshield Wiper Blade Arm Set for GMC Envoy 2007-2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -892,7 +892,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgpZHmwAYozMPaoQYwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgpZHmwAYozMPaoQYwgAg4gAg.webp",
 
     gallery: [],
 
@@ -930,9 +930,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/bw-866-1.jpg",
+    image: "/products/bw-866-1.webp",
 
-    gallery: ["/products/bw-866-2.jpg", "/products/bw-866-3.jpg"],
+    gallery: ["/products/bw-866-2.webp", "/products/bw-866-3.webp"],
 
     technicalDetails: {"Product Model":"BW-866","Category":"Multifunction","Size":"14-28\"","Color":"Black","Fitment":"Car Windshield Wiper - Ningbo Zhenhai Bowang Auto Parts Co., Ltd","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -962,9 +962,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABAEGAAggcS4ygYokOGMXjC4Fzi4Fw.jpg",
+    image: "/products/ABUIABAEGAAggcS4ygYokOGMXjC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAgncS4ygYo3Ifg3gUw3gI43gI.jpg", "/products/ABUIABACGAAgnsS4ygYoxMz10AYw3gI43gI.jpg", "/products/ABUIABACGAAgn8S4ygYo5K6o0QYw3gI43gI.jpg", "/products/ABUIABACGAAgoMS4ygYo3NgcMN4CON4C.jpg"],
+    gallery: ["/products/ABUIABACGAAgncS4ygYo3Ifg3gUw3gI43gI.webp", "/products/ABUIABACGAAgnsS4ygYoxMz10AYw3gI43gI.webp", "/products/ABUIABACGAAgn8S4ygYo5K6o0QYw3gI43gI.webp", "/products/ABUIABACGAAgoMS4ygYo3NgcMN4CON4C.webp"],
 
     technicalDetails: {"Product Model":"BW-842","Category":"Colored Wiper Blade","Size":"14-28\"","Color":"Color","Fitment":"Colorful Multi-Functional Wiper Blades | Vibrant Car Styling | LELION","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -994,9 +994,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgu7q2vQYo1IfpzQIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgu7q2vQYo1IfpzQIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg6bm2vQYoxMa2ygEwuBc4uBc.jpg", "/products/ABUIABACGAAg6Lm2vQYomb_b4AIwuBc4uBc.jpg", "/products/ABUIABACGAAgn_2OvwYooOy-iQUw7gU4-gE.jpg"],
+    gallery: ["/products/ABUIABACGAAg6bm2vQYoxMa2ygEwuBc4uBc.webp", "/products/ABUIABACGAAg6Lm2vQYomb_b4AIwuBc4uBc.webp", "/products/ABUIABACGAAgn_2OvwYooOy-iQUw7gU4-gE.webp"],
 
     technicalDetails: {"Product Model":"BW-808","Category":"Hybrid","Size":"14-28\"","Color":"Golden","Fitment":"Custom Model BW-808 Golden Hybrid Wiper Blade adapt to U hook wiper arm","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1028,9 +1028,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgvOmGwAYo_OWmrQIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgvOmGwAYo_OWmrQIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgu_mGwAYokIT7_gMwuBc4uBc.jpg", "/products/ABUIABACGAAguumGwAYosJ_S9gEw6Ac46Ac.jpg", "/products/ABUIABACGAAguemGwAYomOClpwQwuBc4uBc.jpg", "/products/ABUIABACGAAguemGwAYo7rmR7QEw6Ac46Ac.jpg", "/products/ABUIABACGAAg6oWHwAYo6veLsgMw6Ac46Ac.jpg"],
+    gallery: ["/products/ABUIABACGAAgu_mGwAYokIT7_gMwuBc4uBc.webp", "/products/ABUIABACGAAguumGwAYosJ_S9gEw6Ac46Ac.webp", "/products/ABUIABACGAAguemGwAYomOClpwQwuBc4uBc.webp", "/products/ABUIABACGAAguemGwAYo7rmR7QEw6Ac46Ac.webp", "/products/ABUIABACGAAg6oWHwAYo6veLsgMw6Ac46Ac.webp"],
 
     technicalDetails: {"Product Model":"BW-201","Category":"Electric Spray Wiper","Size":"28\"+18\"","Color":"Black","Fitment":"Front Windscreen 28+18 Inches Electric Spray Wiper Blades for Tesla Model X","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1060,9 +1060,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.webp", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.webp", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"24+16\"","Color":"Black","Fitment":"Front Windshield 24+16 inches Soft Wiper Blades for Car VW POLO 2009-2017","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1094,9 +1094,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg08i2vQYorrq8mAUwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg08i2vQYorrq8mAUwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg08i2vQYo1LTonwMwuBc4uBc.jpg", "/products/ABUIABACGAAg08i2vQYo7Je6wwcwuBc4uBc.jpg", "/products/ABUIABACGAAg08i2vQYoguP74gcwuBc4uBc.jpg", "/products/ABUIABACGAAg08i2vQYo2OnjmQEwuBc4uBc.jpg", "/products/ABUIABACGAAg08i2vQYo9KXWHTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAg08i2vQYo1LTonwMwuBc4uBc.webp", "/products/ABUIABACGAAg08i2vQYo7Je6wwcwuBc4uBc.webp", "/products/ABUIABACGAAg08i2vQYoguP74gcwuBc4uBc.webp", "/products/ABUIABACGAAg08i2vQYo2OnjmQEwuBc4uBc.webp", "/products/ABUIABACGAAg08i2vQYo9KXWHTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-202","Category":"Electric Spray Wiper","Size":"19\"+ 26\"","Color":"Black","Fitment":"Front Windshield Spray Wiper Blade 26\"+19\" for Volvo Xc60 2018","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1126,9 +1126,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABAEGAAgxdrDxgYopI20_Qcw6Ac46Ac.jpg",
+    image: "/products/ABUIABAEGAAgxdrDxgYopI20_Qcw6Ac46Ac.webp",
 
-    gallery: ["/products/ABUIABAEGAAgktvDxgYo09Df1QUwuAg4xgo.jpg"],
+    gallery: ["/products/ABUIABAEGAAgktvDxgYo09Df1QUwuAg4xgo.webp"],
 
     technicalDetails: {"Product Model":"BW-035","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"Front Windshield Wiper Arm for Europe Man Truck 81.26430.0078","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1158,9 +1158,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg9Jn3vwYoxfusMjC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAg9Jn3vwYoxfusMjC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAg8Jn3vwYot6_dmwMw6QM46AI.jpg", "/products/ABUIABACGAAg9Jn3vwYox87A0QMwuBc4uBc.jpg", "/products/ABUIABACGAAg8pn3vwYozP6MzAIwuBc4uBc.jpg", "/products/ABUIABACGAAg9Jn3vwYouLG98QUwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg8Jn3vwYot6_dmwMw6QM46AI.webp", "/products/ABUIABACGAAg9Jn3vwYox87A0QMwuBc4uBc.webp", "/products/ABUIABACGAAg8pn3vwYozP6MzAIwuBc4uBc.webp", "/products/ABUIABACGAAg9Jn3vwYouLG98QUwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-007","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"Front Windshield Wiper Arm LHD 212-820-09-44 For Mercedes-Benz E Class 2010-2014","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1190,9 +1190,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABAEGAAg8KmKwgYorMmMnQYw6Ac46Ac.jpg",
+    image: "/products/ABUIABAEGAAg8KmKwgYorMmMnQYw6Ac46Ac.webp",
 
-    gallery: ["/products/ABUIABACGAAgsLLvvQYo58rcxAMw6Ac46Ac.jpg", "/products/ABUIABACGAAgsLLvvQYoyN3UMTDoBzjoBw.jpg", "/products/ABUIABACGAAgsLLvvQYoiK-0LTDoBzjoBw.jpg", "/products/ABUIABACGAAgsLLvvQYopLawtgUw6Ac46Ac.jpg", "/products/ABUIABACGAAgsLLvvQYoxKW7_wMw6Ac46Ac.jpg"],
+    gallery: ["/products/ABUIABACGAAgsLLvvQYo58rcxAMw6Ac46Ac.webp", "/products/ABUIABACGAAgsLLvvQYoyN3UMTDoBzjoBw.webp", "/products/ABUIABACGAAgsLLvvQYoiK-0LTDoBzjoBw.webp", "/products/ABUIABACGAAgsLLvvQYopLawtgUw6Ac46Ac.webp", "/products/ABUIABACGAAgsLLvvQYoxKW7_wMw6Ac46Ac.webp"],
 
     technicalDetails: {"Product Model":"BW-827A","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"Front Windshield Wiper Blades 24+19 Inches for Citroen C4 Cactus 2010","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1222,9 +1222,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"26+23\"","Color":"Black","Fitment":"Front Windshield Wiper Blades for Mercedes-Benz ML350 2012-2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1254,9 +1254,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"Front Wiper Blades For VW Scirocco 2008-2015 24\"+19\" Car Wiper Blades","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1286,9 +1286,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg_ricxwYo4LbKlwMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg_ricxwYo4LbKlwMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg_7icxwYo_IDonwYwuBc4uBc.jpg", "/products/ABUIABACGAAg_7icxwYopIO31QEwuBc4uBc.jpg", "/products/ABUIABACGAAg-LicxwYoqIDBhAIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg_7icxwYo_IDonwYwuBc4uBc.webp", "/products/ABUIABACGAAg_7icxwYopIO31QEwuBc4uBc.webp", "/products/ABUIABACGAAg-LicxwYoqIDBhAIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-204","Category":"Electric Spray Wiper","Size":"24\"+21\"","Color":"Black","Fitment":"Front Wiper Blades Set for Mercedes E-Class C238 A238 2017-2022","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1318,9 +1318,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgg4CUzQYooPbt6gEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgg4CUzQYooPbt6gEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg-v_TzQYo8IL5PDDuBTiPBQ.jpg", "/products/ABUIABACGAAg-f_TzQYoseTImAEw7gU4zgY.jpg", "/products/ABUIABACGAAggYCUzQYo6N6SezC4Fzi4Fw.jpg", "/products/ABUIABACGAAghYCUzQYoz972ngQwuBc4uBc.jpg", "/products/ABUIABACGAAgn_2OvwYooOy-iQUw7gU4-gE.jpg"],
+    gallery: ["/products/ABUIABACGAAg-v_TzQYo8IL5PDDuBTiPBQ.webp", "/products/ABUIABACGAAg-f_TzQYoseTImAEw7gU4zgY.webp", "/products/ABUIABACGAAggYCUzQYo6N6SezC4Fzi4Fw.webp", "/products/ABUIABACGAAghYCUzQYoz972ngQwuBc4uBc.webp", "/products/ABUIABACGAAgn_2OvwYooOy-iQUw7gU4-gE.webp"],
 
     technicalDetails: {"Product Model":"BW-808","Category":"Hybrid","Size":"14-28\"","Color":"Silver","Fitment":"Hybrid Wiper Blade BW-808 Silver Edition Adapt To U Hook Wiper Arm","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1350,9 +1350,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/bw-405-frame-wiper-blade.jpg",
+    image: "/products/bw-405-frame-wiper-blade.webp",
 
-    gallery: ["/products/ABUIABACGAAghvnLvQYojrLvuwcwuBc4uBc.jpg", "/products/ABUIABACGAAghfnLvQYo9sbrIjC4Fzi4Fw.jpg", "/products/ABUIABACGAAghfnLvQYo1qGhuQQwuBc4uBc.jpg", "/products/ABUIABACGAAghfnLvQYomN34uwcwuBc4uBc.jpg", "/products/ABUIABACGAAghvnLvQYovJmW7QYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAghvnLvQYojrLvuwcwuBc4uBc.webp", "/products/ABUIABACGAAghfnLvQYo9sbrIjC4Fzi4Fw.webp", "/products/ABUIABACGAAghfnLvQYo1qGhuQQwuBc4uBc.webp", "/products/ABUIABACGAAghfnLvQYomN34uwcwuBc4uBc.webp", "/products/ABUIABACGAAghvnLvQYovJmW7QYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-405","Category":"Frame Wiper","Size":"14-28\"","Color":"Black","Fitment":"LELION Auto Accessories Windscreen Frame Wiper Blades BW-405","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1382,9 +1382,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg9puFvgYojv_PVTC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAg9puFvgYojv_PVTC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAg9puFvgYoqILc3gEwuBc4uBc.jpg", "/products/ABUIABACGAAg9puFvgYox52q1AEwuBc4uBc.jpg", "/products/ABUIABACGAAg9puFvgYo4Km4hQIwuBc4uBc.jpg", "/products/ABUIABACGAAg9puFvgYogJCJ5AYwuBc4uBc.jpg", "/products/ABUIABACGAAg95uFvgYops_YkAYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg9puFvgYoqILc3gEwuBc4uBc.webp", "/products/ABUIABACGAAg9puFvgYox52q1AEwuBc4uBc.webp", "/products/ABUIABACGAAg9puFvgYo4Km4hQIwuBc4uBc.webp", "/products/ABUIABACGAAg9puFvgYogJCJ5AYwuBc4uBc.webp", "/products/ABUIABACGAAg95uFvgYops_YkAYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0602","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Auto Parts Car Windshield Rear Wiper Blade Arm for Mazda 3 2003-2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1414,9 +1414,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg1_SEvgYouNud6wUwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg1_SEvgYouNud6wUwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg1_SEvgYoiKG2twYwuBc4uBc.jpg", "/products/ABUIABACGAAg1_SEvgYo9tarjwYwuBc4uBc.jpg", "/products/ABUIABACGAAg1_SEvgYoyJWv4wUwuBc4uBc.jpg", "/products/ABUIABACGAAg1_SEvgYo8rScmAYwuBc4uBc.jpg", "/products/ABUIABACGAAg1_SEvgYo0LLEkwQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg1_SEvgYoiKG2twYwuBc4uBc.webp", "/products/ABUIABACGAAg1_SEvgYo9tarjwYwuBc4uBc.webp", "/products/ABUIABACGAAg1_SEvgYoyJWv4wUwuBc4uBc.webp", "/products/ABUIABACGAAg1_SEvgYo8rScmAYwuBc4uBc.webp", "/products/ABUIABACGAAg1_SEvgYo0LLEkwQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0409","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Auto Parts Rear Car Window Wiper Blade Arm for Suzuki Wagon R 2004-2017","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1446,9 +1446,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgpKKUvgYoktXFsQIw3gI43gI.jpg",
+    image: "/products/ABUIABACGAAgpKKUvgYoktXFsQIw3gI43gI.webp",
 
-    gallery: ["/products/ABUIABACGAAgpKKUvgYorP2ksAEw6Ac46Ac.jpg", "/products/ABUIABACGAAgpKKUvgYorYjw-QEw6Ac46Ac.jpg", "/products/ABUIABACGAAgpKKUvgYo6qaRggUw6Ac46Ac.jpg", "/products/ABUIABACGAAgpKKUvgYo1ouEiQYw6Ac46Ac.jpg", "/products/ABUIABACGAAgpKKUvgYonMu0HjDoBzjoBw.jpg"],
+    gallery: ["/products/ABUIABACGAAgpKKUvgYorP2ksAEw6Ac46Ac.webp", "/products/ABUIABACGAAgpKKUvgYorYjw-QEw6Ac46Ac.webp", "/products/ABUIABACGAAgpKKUvgYo6qaRggUw6Ac46Ac.webp", "/products/ABUIABACGAAgpKKUvgYo1ouEiQYw6Ac46Ac.webp", "/products/ABUIABACGAAgpKKUvgYonMu0HjDoBzjoBw.webp"],
 
     technicalDetails: {"Product Model":"BW0333","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Best Wipers honda Car Rear Windscreen Wiper Arm Combination for HONDA FIT 2014-2020","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1478,9 +1478,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgus62vQYoyrHkiwIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgus62vQYoyrHkiwIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgus62vQYo2KuZ1gQwuBc4uBc.jpg", "/products/ABUIABACGAAgus62vQYoxc6m2QMwuBc4uBc.jpg", "/products/ABUIABACGAAgus62vQYotZe15AQwuBc4uBc.jpg", "/products/ABUIABACGAAgus62vQYond6-wQQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgus62vQYo2KuZ1gQwuBc4uBc.webp", "/products/ABUIABACGAAgus62vQYoxc6m2QMwuBc4uBc.webp", "/products/ABUIABACGAAgus62vQYotZe15AQwuBc4uBc.webp", "/products/ABUIABACGAAgus62vQYond6-wQQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-862","Category":"Multifunction","Size":"14-28\"","Color":"Black","Fitment":"LELION BW-862 Multi-function front Windscreen Soft Wiper Blade","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1510,9 +1510,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgjKKFvgYonJ3xnAMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgjKKFvgYonJ3xnAMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgjaKFvgYo7quFRjC4Fzi4Fw.jpg", "/products/ABUIABACGAAgjaKFvgYokNSo4wQwuBc4uBc.jpg", "/products/ABUIABACGAAgjaKFvgYow43Z1AcwuBc4uBc.jpg", "/products/ABUIABACGAAgjaKFvgYokMavtgMwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgjaKFvgYo7quFRjC4Fzi4Fw.webp", "/products/ABUIABACGAAgjaKFvgYokNSo4wQwuBc4uBc.webp", "/products/ABUIABACGAAgjaKFvgYow43Z1AcwuBc4uBc.webp", "/products/ABUIABACGAAgjaKFvgYokMavtgMwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW2002","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for BMW X5 E70 2007-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1542,9 +1542,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg0sufvgYo0pyeQDC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAg0sufvgYo0pyeQDC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAg0sufvgYo1aGNmQIwuBc4uBc.jpg", "/products/ABUIABACGAAg0sufvgYojta73QYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg0sufvgYo1aGNmQIwuBc4uBc.webp", "/products/ABUIABACGAAg0sufvgYojta73QYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW1133","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Car Windshield Wiper Blade and Arm for CITROEN C5 2001-2008","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1574,9 +1574,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgypaFvgYo7sjn_wIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgypaFvgYo7sjn_wIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgypaFvgYo842ZnwYwuBc4uBc.jpg", "/products/ABUIABACGAAgypaFvgYoppP71gUwuBc4uBc.jpg", "/products/ABUIABACGAAgypaFvgYosIeC4QQwzAg49QY.jpg"],
+    gallery: ["/products/ABUIABACGAAgypaFvgYo842ZnwYwuBc4uBc.webp", "/products/ABUIABACGAAgypaFvgYoppP71gUwuBc4uBc.webp", "/products/ABUIABACGAAgypaFvgYosIeC4QQwzAg49QY.webp"],
 
     technicalDetails: {"Product Model":"BW1101","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Car Windshield Wiper Blade and Arm for Peugeot 206 1998-2012","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1606,9 +1606,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg-JWfvgYo8M7ylgIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg-JWfvgYo8M7ylgIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg-JWfvgYo8NHi6gcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg-JWfvgYo8NHi6gcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0506","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Nissan Livina 2007","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1638,9 +1638,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg2aSUvgYoyo7a-AcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg2aSUvgYoyo7a-AcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg2aSUvgYohdGn5gUwuBc4uBc.jpg", "/products/ABUIABACGAAg2aSUvgYo0oT0jwQwuBc4uBc.jpg", "/products/ABUIABACGAAg2aSUvgYoguTi7QYwuBc4uBc.jpg", "/products/ABUIABACGAAg2aSUvgYoqOrr7AEwuBc4uBc.jpg", "/products/ABUIABACGAAg2aSUvgYorMzbwQIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg2aSUvgYohdGn5gUwuBc4uBc.webp", "/products/ABUIABACGAAg2aSUvgYo0oT0jwQwuBc4uBc.webp", "/products/ABUIABACGAAg2aSUvgYoguTi7QYwuBc4uBc.webp", "/products/ABUIABACGAAg2aSUvgYoqOrr7AEwuBc4uBc.webp", "/products/ABUIABACGAAg2aSUvgYorMzbwQIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW8001","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Car Windshield Wiper Blade and Arm Wholesale Special Wiper Combination for Tata Nexon","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1670,9 +1670,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAggtCEvgYo1K3WhgIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAggtCEvgYo1K3WhgIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAggtCEvgYotZTk-wIwuBc4uBc.jpg", "/products/ABUIABACGAAggtCEvgYosbPmqAUwuBc4uBc.jpg", "/products/ABUIABACGAAggtCEvgYosK3JpgcwuBc4uBc.jpg", "/products/ABUIABACGAAggtCEvgYo8MGE_AcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAggtCEvgYotZTk-wIwuBc4uBc.webp", "/products/ABUIABACGAAggtCEvgYosbPmqAUwuBc4uBc.webp", "/products/ABUIABACGAAggtCEvgYosK3JpgcwuBc4uBc.webp", "/products/ABUIABACGAAggtCEvgYo8MGE_AcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW1742","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Alfa Romeo MiTo 2008-2017","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1702,7 +1702,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglvSevgYohKrzQjDADDjADA.jpg",
+    image: "/products/ABUIABACGAAglvSevgYohKrzQjDADDjADA.webp",
 
     gallery: [],
 
@@ -1734,9 +1734,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"24+20\"","Color":"Black","Fitment":"24+20 Inch Front Wiper Blades for BMW","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1766,9 +1766,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxM6EvgYo_KHg6QQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxM6EvgYo_KHg6QQwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxM6EvgYo4NruzAUwuBc4uBc.jpg", "/products/ABUIABACGAAgxc6EvgYo9cXqkAcwuBc4uBc.jpg", "/products/ABUIABACGAAgxc6EvgYohK289gQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgxM6EvgYo4NruzAUwuBc4uBc.webp", "/products/ABUIABACGAAgxc6EvgYo9cXqkAcwuBc4uBc.webp", "/products/ABUIABACGAAgxc6EvgYohK289gQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0247","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Customization Rubber Wiper Arm Blade Car Rear Wiper Combination for TOYOTA HIGHLANDER","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1798,9 +1798,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg3bC0xQYosLCmtgYwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg3bC0xQYosLCmtgYwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg3bC0xQYo7v_W2wcwuBc4uBc.jpg", "/products/ABUIABACGAAg3bC0xQYonK74GDC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAg3bC0xQYo7v_W2wcwuBc4uBc.webp", "/products/ABUIABACGAAg3bC0xQYonK74GDC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-802-Blue","Category":"Colored Wiper Blade","Size":"14-28\"","Color":"Blue","Fitment":"LELION Customization type Blue wiper blade universal windshield wiper","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1830,9 +1830,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg3rC0xQYo7KrQUDC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAg3rC0xQYo7KrQUDC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAg3rC0xQYo3uTRwwIwuBc4uBc.jpg", "/products/ABUIABACGAAg3rC0xQYo0urBiAQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg3rC0xQYo3uTRwwIwuBc4uBc.webp", "/products/ABUIABACGAAg3rC0xQYo0urBiAQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-861-Green","Category":"Colored Wiper Blade","Size":"14-28\"","Color":"Green","Fitment":"LELION Customization type Green wiper blade universal windshield wiper","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1862,9 +1862,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg3rC0xQYoorHOBTC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAg3rC0xQYoorHOBTC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAg3bC0xQYotdqv-gMwuBc4uBc.jpg", "/products/ABUIABACGAAg3bC0xQYoy6G17wQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg3bC0xQYotdqv-gMwuBc4uBc.webp", "/products/ABUIABACGAAg3bC0xQYoy6G17wQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-802-Purple","Category":"Colored Wiper Blade","Size":"14-28\"","Color":"Purple","Fitment":"LELION Customization type Purple wiper blade universal windshield wiper","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1894,9 +1894,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg5bC0xQYouNGX-AYwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg5bC0xQYouNGX-AYwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg4bC0xQYopaCBoQEwuBc4uBc.jpg", "/products/ABUIABACGAAg4LC0xQYo5JjwnQcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg4bC0xQYopaCBoQEwuBc4uBc.webp", "/products/ABUIABACGAAg4LC0xQYo5JjwnQcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-802-Yellow","Category":"Colored Wiper Blade","Size":"14-28\"","Color":"Yellow","Fitment":"LELION Customization type Yellow wiper blade universal windshield wiper","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1926,9 +1926,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg5brvvQYowZjjwQIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg5brvvQYowZjjwQIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg5brvvQYo_Y7dywIwuBc4uBc.jpg", "/products/ABUIABACGAAg5brvvQYo4LGOyAMwuBc4uBc.jpg", "/products/ABUIABACGAAg5LrvvQYo2N-PzgIwuBc4uBc.jpg", "/products/ABUIABACGAAg5LrvvQYopryxmAYwuBc4uBc.jpg", "/products/ABUIABACGAAg5LrvvQYowIDS7AQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg5brvvQYo_Y7dywIwuBc4uBc.webp", "/products/ABUIABACGAAg5brvvQYo4LGOyAMwuBc4uBc.webp", "/products/ABUIABACGAAg5LrvvQYo2N-PzgIwuBc4uBc.webp", "/products/ABUIABACGAAg5LrvvQYopryxmAYwuBc4uBc.webp", "/products/ABUIABACGAAg5LrvvQYowIDS7AQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-849","Category":"Specific Fit","Size":"18+22\"","Color":"Black","Fitment":"18+22 Inch Front Wiper Blades for BMW X1 X5","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1960,7 +1960,7 @@ export const migratedProducts: Product[] = [
 
     image: "/media/bw-904-bus-truck-wiper-blade-main.webp",
 
-    gallery: ["/products/ABUIABACGAAgvL2EvgYoqsar5gQwuBc4uBc.jpg", "/products/ABUIABACGAAgvb2EvgYo6LGb7wMwuBc4uBc.jpg", "/products/ABUIABACGAAgvb2EvgYoiPj2QDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgvb2EvgYogd7CxQQwuBc4uBc.jpg", "/products/ABUIABACGAAgvb2EvgYo7PbY0wEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgvL2EvgYoqsar5gQwuBc4uBc.webp", "/products/ABUIABACGAAgvb2EvgYo6LGb7wMwuBc4uBc.webp", "/products/ABUIABACGAAgvb2EvgYoiPj2QDC4Fzi4Fw.webp", "/products/ABUIABACGAAgvb2EvgYogd7CxQQwuBc4uBc.webp", "/products/ABUIABACGAAgvb2EvgYo7PbY0wEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-904","Category":"Bus Truck Wiper","Size":"28\"30\"31\"32\"40\"","Color":"Black","Fitment":"Bus Truck Front Wiper Blades","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -1990,9 +1990,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg7NnBwAYop6zk5gYwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg7NnBwAYop6zk5gYwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg59nBwAYo_tyi_wEwuBc4uBc.jpg", "/products/ABUIABACGAAg6NnBwAYoztiV5QQwuBc4uBc.jpg", "/products/ABUIABACGAAg6dnBwAYo_JWC2QUwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg59nBwAYo_tyi_wEwuBc4uBc.webp", "/products/ABUIABACGAAg6NnBwAYoztiV5QQwuBc4uBc.webp", "/products/ABUIABACGAAg6dnBwAYo_JWC2QUwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-861","Category":"Colored Wiper Blade","Size":"14-28\"","Color":"Pink","Fitment":"Colored Front Wiper Blades","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2022,9 +2022,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.webp", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.webp", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for VW Touran L Tiguan L","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2054,9 +2054,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAggdK2vQYo8OfGigcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAggdK2vQYo8OfGigcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAggdK2vQYo7ZOehwMwuBc4uBc.jpg", "/products/ABUIABACGAAggdK2vQYowKqwjwMwuBc4uBc.jpg", "/products/ABUIABACGAAg6YaKwgYo453_6gcw7gU4_wI.jpg", "/products/ABUIABACGAAg6YaKwgYo0L_gejCgBjigBg.jpg"],
+    gallery: ["/products/ABUIABACGAAggdK2vQYo7ZOehwMwuBc4uBc.webp", "/products/ABUIABACGAAggdK2vQYowKqwjwMwuBc4uBc.webp", "/products/ABUIABACGAAg6YaKwgYo453_6gcw7gU4_wI.webp", "/products/ABUIABACGAAg6YaKwgYo0L_gejCgBjigBg.webp"],
 
     technicalDetails: {"Product Model":"BW-203","Category":"Electric Spray Wiper","Size":"23\"+25\"","Color":"Black","Fitment":"LELION Front Window Spray Wiper Blade for Mercedes Benz W222","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2086,9 +2086,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"28+27\"","Color":"Black","Fitment":"LELION Front Windshield 28/27 Inch Wiper Blades for PEUGEOT 408 2010-2014","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2118,9 +2118,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.webp", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"24+21\"","Color":"Black","Fitment":"LELION Front Windshield Wiper Blades for Buick Enclave 2012-2017","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2150,9 +2150,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"26+14\"","Color":"Black","Fitment":"LELION Front Windshield Wiper Blades for Buick Encore 2013-2022","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2182,9 +2182,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAggLrvvQYowL6c4gMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAggLrvvQYowL6c4gMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAggLrvvQYoz_L44AcwuBc4uBc.jpg", "/products/ABUIABACGAAggLrvvQYopvWa5AUwuBc4uBc.jpg", "/products/ABUIABACGAAggLrvvQYomov2ggMwuBc4uBc.jpg", "/products/ABUIABACGAAggLrvvQYolPfc-AIwuBc4uBc.jpg", "/products/ABUIABACGAAggLrvvQYorsOkbTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAggLrvvQYoz_L44AcwuBc4uBc.webp", "/products/ABUIABACGAAggLrvvQYopvWa5AUwuBc4uBc.webp", "/products/ABUIABACGAAggLrvvQYomov2ggMwuBc4uBc.webp", "/products/ABUIABACGAAggLrvvQYolPfc-AIwuBc4uBc.webp", "/products/ABUIABACGAAggLrvvQYorsOkbTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-844","Category":"Specific Fit","Size":"22+22\"","Color":"Black","Fitment":"22+22 Inch Front Wiper Blades for Mercedes-Benz C-Class","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2214,9 +2214,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg-63vvQYoooW6jgEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg-63vvQYoooW6jgEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg-63vvQYog5eVgQcwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYo4-2iwwYwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYosc-y6QcwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYosq6PvwQwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYowJ_szQIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg-63vvQYog5eVgQcwuBc4uBc.webp", "/products/ABUIABACGAAg-63vvQYo4-2iwwYwuBc4uBc.webp", "/products/ABUIABACGAAg-63vvQYosc-y6QcwuBc4uBc.webp", "/products/ABUIABACGAAg-63vvQYosq6PvwQwuBc4uBc.webp", "/products/ABUIABACGAAg-63vvQYowJ_szQIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-824","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for BMW 3 Series 2004-2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2246,9 +2246,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgiqeUvgYoi4WeqgcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgiqeUvgYoi4WeqgcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgiqeUvgYo58mWzgQwuBc4uBc.jpg", "/products/ABUIABACGAAgiqeUvgYondCQqAcwuBc4uBc.jpg", "/products/ABUIABACGAAgiqeUvgYo2IPj0wUwuBc4uBc.jpg", "/products/ABUIABACGAAgiqeUvgYogKe61wEwuBc4uBc.jpg", "/products/ABUIABACGAAgiqeUvgYooKPUjAMwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgiqeUvgYo58mWzgQwuBc4uBc.webp", "/products/ABUIABACGAAgiqeUvgYondCQqAcwuBc4uBc.webp", "/products/ABUIABACGAAgiqeUvgYo2IPj0wUwuBc4uBc.webp", "/products/ABUIABACGAAgiqeUvgYogKe61wEwuBc4uBc.webp", "/products/ABUIABACGAAgiqeUvgYooKPUjAMwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW2011","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION High Quality Car Rear Windscreen Wiper and Arm for BMW 5 Series E39 1995-2003","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2278,9 +2278,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg76OFvgYozIGGPDC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAg76OFvgYozIGGPDC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAg76OFvgYomo-blQIwuBc4uBc.jpg", "/products/ABUIABACGAAg8KOFvgYouPypxAUwuBc4uBc.jpg", "/products/ABUIABACGAAg8KOFvgYom8yczwUwuBc4uBc.jpg", "/products/ABUIABACGAAg8KOFvgYonLmZCzC4Fzi4Fw.jpg", "/products/ABUIABACGAAg8KOFvgYo4o7IxQUwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg76OFvgYomo-blQIwuBc4uBc.webp", "/products/ABUIABACGAAg8KOFvgYouPypxAUwuBc4uBc.webp", "/products/ABUIABACGAAg8KOFvgYom8yczwUwuBc4uBc.webp", "/products/ABUIABACGAAg8KOFvgYonLmZCzC4Fzi4Fw.webp", "/products/ABUIABACGAAg8KOFvgYo4o7IxQUwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0508","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Infiniti FX 2007","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2310,9 +2310,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg-emevgYogP2fyQMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg-emevgYogP2fyQMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg-emevgYon52nngIwuBc4uBc.jpg", "/products/ABUIABACGAAg-emevgYorIuQ_wEwuBc4uBc.jpg", "/products/ABUIABACGAAg-emevgYozo232gIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg-emevgYon52nngIwuBc4uBc.webp", "/products/ABUIABACGAAg-emevgYorIuQ_wEwuBc4uBc.webp", "/products/ABUIABACGAAg-emevgYozo232gIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW4204","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Skoda Octavia 2004-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2342,9 +2342,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"LELION Hot Sales Car Front Windshield Special Wipers Blade for CITROEN C4L DS4 C5 DS5 DS6","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2374,9 +2374,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgwbe2vQYosLuo5QMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgwbe2vQYosLuo5QMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgwbe2vQYosf312gQwuBc4uBc.jpg", "/products/ABUIABACGAAgwbe2vQYojtijyAMwuBc4uBc.jpg", "/products/ABUIABACGAAgwbe2vQYohaWaiAUwuBc4uBc.jpg", "/products/ABUIABACGAAgwbe2vQYou8rxxAYwuBc4uBc.jpg", "/products/ABUIABACGAAgwbe2vQYosMafvAEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgwbe2vQYosf312gQwuBc4uBc.webp", "/products/ABUIABACGAAgwbe2vQYojtijyAMwuBc4uBc.webp", "/products/ABUIABACGAAgwbe2vQYohaWaiAUwuBc4uBc.webp", "/products/ABUIABACGAAgwbe2vQYou8rxxAYwuBc4uBc.webp", "/products/ABUIABACGAAgwbe2vQYosMafvAEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW2019","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION metal wiper Windshield Wipers rear wiper For bmw X5 E53 1999-2006","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2406,9 +2406,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for Peugeot 307 2004-2008","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2438,9 +2438,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgiMeFvgYo7tLR7wQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgiMeFvgYo7tLR7wQwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgiMeFvgYot925oQUwuBc4uBc.jpg", "/products/ABUIABACGAAgiMeFvgYojJLZ1gIwuBc4uBc.jpg", "/products/ABUIABACGAAgiMeFvgYovMaMlwIwzAg4zAg.jpg", "/products/ABUIABACGAAgiMeFvgYogJPMxgYwuBc4uBc.jpg", "/products/ABUIABACGAAgiMeFvgYooJHj0AQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgiMeFvgYot925oQUwuBc4uBc.webp", "/products/ABUIABACGAAgiMeFvgYojJLZ1gIwuBc4uBc.webp", "/products/ABUIABACGAAgiMeFvgYovMaMlwIwzAg4zAg.webp", "/products/ABUIABACGAAgiMeFvgYogJPMxgYwuBc4uBc.webp", "/products/ABUIABACGAAgiMeFvgYooJHj0AQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0202","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Rear Windshield Wiper Arm Blade Combination Car Rear Wiper for TOYOTA YARIS 2008-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2470,9 +2470,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgiPOFvgYohrG2uQQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgiPOFvgYohrG2uQQwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgiPOFvgYoxqGuwQEwuBc4uBc.jpg", "/products/ABUIABACGAAgiPOFvgYo7sCr5wMwuBc4uBc.jpg", "/products/ABUIABACGAAgiPOFvgYoxJ_siAUwuBc4uBc.jpg", "/products/ABUIABACGAAgifOFvgYoiP6x_QQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgiPOFvgYoxqGuwQEwuBc4uBc.webp", "/products/ABUIABACGAAgiPOFvgYo7sCr5wMwuBc4uBc.webp", "/products/ABUIABACGAAgiPOFvgYoxJ_siAUwuBc4uBc.webp", "/products/ABUIABACGAAgifOFvgYoiP6x_QQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0801","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Hyundai Tucson 2004-2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2502,9 +2502,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgwK3vvQYonN6ziAEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgwK3vvQYonN6ziAEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgwK3vvQYokOTPxwUwuBc4uBc.jpg", "/products/ABUIABACGAAgwK3vvQYo6fjN9gYwuBc4uBc.jpg", "/products/ABUIABACGAAgwK3vvQYooPry9gQwuBc4uBc.jpg", "/products/ABUIABACGAAgwK3vvQYopLGT9gUwuBc4uBc.jpg", "/products/ABUIABACGAAgv63vvQYoh9r1VTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgwK3vvQYokOTPxwUwuBc4uBc.webp", "/products/ABUIABACGAAgwK3vvQYo6fjN9gYwuBc4uBc.webp", "/products/ABUIABACGAAgwK3vvQYooPry9gQwuBc4uBc.webp", "/products/ABUIABACGAAgwK3vvQYopLGT9gUwuBc4uBc.webp", "/products/ABUIABACGAAgv63vvQYoh9r1VTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-822","Category":"Specific Fit","Size":"26+26\"","Color":"Black","Fitment":"LeLion Special Front Windshield Wiper Blades Manufacturers for Car VW Touareg 2010 - 20","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2534,9 +2534,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgoMDvvQYogu7gxgcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgoMDvvQYogu7gxgcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgoMDvvQYo0KatFTC4Fzi4Fw.jpg", "/products/ABUIABACGAAgoMDvvQYoisahpwIwuBc4uBc.jpg", "/products/ABUIABACGAAgocDvvQYog8Pl2gUwuBc4uBc.jpg", "/products/ABUIABACGAAgocDvvQYo-Pq6HDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgocDvvQYo3vDmiQYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgoMDvvQYo0KatFTC4Fzi4Fw.webp", "/products/ABUIABACGAAgoMDvvQYoisahpwIwuBc4uBc.webp", "/products/ABUIABACGAAgocDvvQYog8Pl2gUwuBc4uBc.webp", "/products/ABUIABACGAAgocDvvQYo-Pq6HDC4Fzi4Fw.webp", "/products/ABUIABACGAAgocDvvQYo3vDmiQYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-712","Category":"Specific Fit Frame Wiper","Size":"14+28\"","Color":"Black","Fitment":"LELION Special Wiper Blades Front Windshield Wiper Blade for Honda Odyssey 2005 - 2008","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2568,9 +2568,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"21+21\"","Color":"Black","Fitment":"21+21 Inch Front Wiper Blades for Skoda Fabia 2007-2014","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2600,9 +2600,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.webp", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"Front Wiper Blades for BMW 3 Series F30 F31 F34 F35 E90 E91","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2632,9 +2632,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgosmFvgYonIvLFDC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAgosmFvgYonIvLFDC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAgosmFvgYonPOxzAIwuBc4uBc.jpg", "/products/ABUIABACGAAgosmFvgYoqOfG1wUwuBc4uBc.jpg", "/products/ABUIABACGAAgosmFvgYo6_yz6wYwuBc4uBc.jpg", "/products/ABUIABACGAAgosmFvgYo-9vQgAEwuBc4uBc.jpg", "/products/ABUIABACGAAgosmFvgYojoGjuQQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgosmFvgYonPOxzAIwuBc4uBc.webp", "/products/ABUIABACGAAgosmFvgYoqOfG1wUwuBc4uBc.webp", "/products/ABUIABACGAAgosmFvgYo6_yz6wYwuBc4uBc.webp", "/products/ABUIABACGAAgosmFvgYo-9vQgAEwuBc4uBc.webp", "/products/ABUIABACGAAgosmFvgYojoGjuQQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0708","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Wholesale Accessories Wipers Car Rear Windshield Wiper Set for FORD FOCUS 2012-2018","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2664,9 +2664,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgtdXvvQYo2J7l2AcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgtdXvvQYo2J7l2AcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgtdXvvQYo4P2TmAEwuBc4uBc.jpg", "/products/ABUIABACGAAgtdXvvQYo7obBrAEwuBc4uBc.jpg", "/products/ABUIABACGAAgtdXvvQYo3POmgAYwuBc4uBc.jpg", "/products/ABUIABACGAAgtdXvvQYo-InS2QcwuBc4uBc.jpg", "/products/ABUIABACGAAgtdXvvQYo1NH7vAQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgtdXvvQYo4P2TmAEwuBc4uBc.webp", "/products/ABUIABACGAAgtdXvvQYo7obBrAEwuBc4uBc.webp", "/products/ABUIABACGAAgtdXvvQYo3POmgAYwuBc4uBc.webp", "/products/ABUIABACGAAgtdXvvQYo-InS2QcwuBc4uBc.webp", "/products/ABUIABACGAAgtdXvvQYo1NH7vAQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-706","Category":"Specific Fit Frame Wiper","Size":"25+25\"","Color":"Black","Fitment":"LELION Wholesale Auto Parts 61610442837 Special Wiper Blade for BMW E65 E66 740i 750i 200","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2696,9 +2696,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.webp", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.webp", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"24+20\"","Color":"Black","Fitment":"24+20 Inch Front Wiper Blades for Audi A4 2008-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2728,9 +2728,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"26+14\"","Color":"Black","Fitment":"26+14 Inch Front Wiper Blades for Hyundai iX20 2010-2019","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2764,9 +2764,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgg7TvvQYohL_3kwYwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgg7TvvQYohL_3kwYwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgg7TvvQYolI67nQQwuBc4uBc.jpg", "/products/ABUIABACGAAgg7TvvQYomJTagQUwuBc4uBc.jpg", "/products/ABUIABACGAAggrTvvQYokKW32AEwuBc4uBc.jpg", "/products/ABUIABACGAAggrTvvQYomIeFzQYwuBc4uBc.jpg", "/products/ABUIABACGAAggrTvvQYou_Oj7gIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgg7TvvQYolI67nQQwuBc4uBc.webp", "/products/ABUIABACGAAgg7TvvQYomJTagQUwuBc4uBc.webp", "/products/ABUIABACGAAggrTvvQYokKW32AEwuBc4uBc.webp", "/products/ABUIABACGAAggrTvvQYomIeFzQYwuBc4uBc.webp", "/products/ABUIABACGAAggrTvvQYou_Oj7gIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-830","Category":"Specific Fit","Size":"22+22\"","Color":"Black","Fitment":"22+22 Inch Front Wiper Blades for Audi A6L 2006-2011","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2796,9 +2796,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg_r3WvQYouMHXqQIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg_r3WvQYouMHXqQIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg_r3WvQYovJStGTC4Fzi4Fw.jpg", "/products/ABUIABACGAAg_r3WvQYooMDS9gEwuBc4uBc.jpg", "/products/ABUIABACGAAg_r3WvQYohoXerQIwuBc4uBc.jpg", "/products/ABUIABACGAAg_r3WvQYo9M6jswEwuBc4uBc.jpg", "/products/ABUIABACGAAg_r3WvQYo2u6-0wUwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg_r3WvQYovJStGTC4Fzi4Fw.webp", "/products/ABUIABACGAAg_r3WvQYooMDS9gEwuBc4uBc.webp", "/products/ABUIABACGAAg_r3WvQYohoXerQIwuBc4uBc.webp", "/products/ABUIABACGAAg_r3WvQYo9M6jswEwuBc4uBc.webp", "/products/ABUIABACGAAg_r3WvQYo2u6-0wUwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-891","Category":"Snow Wiper","Size":"14-28\"","Color":"Black","Fitment":"LELION Wholesale Car External Accessories U/J Hook Universal Winter Snow Wiper Blades","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2830,9 +2830,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgz5mUvgYokLqlzAQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgz5mUvgYokLqlzAQwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg0JmUvgYoka61pAQwuBc4uBc.jpg", "/products/ABUIABACGAAgz5mUvgYo4oyGsgMwuBc4uBc.jpg", "/products/ABUIABACGAAg0JmUvgYo5oaNigUwuBc4uBc.jpg", "/products/ABUIABACGAAg0JmUvgYomtmatwYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg0JmUvgYoka61pAQwuBc4uBc.webp", "/products/ABUIABACGAAgz5mUvgYo4oyGsgMwuBc4uBc.webp", "/products/ABUIABACGAAg0JmUvgYo5oaNigUwuBc4uBc.webp", "/products/ABUIABACGAAg0JmUvgYomtmatwYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0215","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Toyota RAV4 2006-2012","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2862,9 +2862,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgpvmevgYohbPTuwQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgpvmevgYohbPTuwQwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgpvmevgYokKyv-wYwuBc4uBc.jpg", "/products/ABUIABACGAAgpvmevgYowpDGZjC4Fzi4Fw.jpg", "/products/ABUIABACGAAgpvmevgYoyMjf7gIwuBc4uBc.jpg", "/products/ABUIABACGAAgpvmevgYo3MLM_gYwuBc4uBc.jpg", "/products/ABUIABACGAAgpvmevgYoxqnhrQUwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgpvmevgYokKyv-wYwuBc4uBc.webp", "/products/ABUIABACGAAgpvmevgYowpDGZjC4Fzi4Fw.webp", "/products/ABUIABACGAAgpvmevgYoyMjf7gIwuBc4uBc.webp", "/products/ABUIABACGAAgpvmevgYo3MLM_gYwuBc4uBc.webp", "/products/ABUIABACGAAgpvmevgYoxqnhrQUwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW2902","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Wholesale Car Rear Wiper Windshield Wiper Blade Arm Combination for Audi Q7 2006 - 2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2896,9 +2896,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx7bvvQYo_8ypxQMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx7bvvQYo_8ypxQMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx7bvvQYo9cK6-AUwuBc4uBc.jpg", "/products/ABUIABACGAAgx7bvvQYo8Inm1AcwuBc4uBc.jpg", "/products/ABUIABACGAAgx7bvvQYo7oDH3gcwuBc4uBc.jpg", "/products/ABUIABACGAAgx7bvvQYo6ZjkzgUwuBc4uBc.jpg", "/products/ABUIABACGAAgx7bvvQYowJqT3QYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx7bvvQYo9cK6-AUwuBc4uBc.webp", "/products/ABUIABACGAAgx7bvvQYo8Inm1AcwuBc4uBc.webp", "/products/ABUIABACGAAgx7bvvQYo7oDH3gcwuBc4uBc.webp", "/products/ABUIABACGAAgx7bvvQYo6ZjkzgUwuBc4uBc.webp", "/products/ABUIABACGAAgx7bvvQYowJqT3QYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-840","Category":"Specific Fit","Size":"24+24\"","Color":"Black","Fitment":"LELION Wholesale Front Windshield Special SoftWiper Blades for AUDI A8 2003-2010","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2930,7 +2930,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgjr-WvQYolp3KgQQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgjr-WvQYolp3KgQQwuBc4uBc.webp",
 
     gallery: [],
 
@@ -2962,9 +2962,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgjtiEvgYops-5lwIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgjtiEvgYops-5lwIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgjtiEvgYo6oPnsAcwuBc4uBc.jpg", "/products/ABUIABACGAAgjtiEvgYo2Y3HyQcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgjtiEvgYo6oPnsAcwuBc4uBc.webp", "/products/ABUIABACGAAgjtiEvgYo2Y3HyQcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0806","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Wholesale Rear Windshield Wiper Blade and Arm for hyundai Ix35 2009-2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -2994,9 +2994,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgk9KEvgYo9KS17QUwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgk9KEvgYo9KS17QUwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgk9KEvgYojce8jAIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgk9KEvgYojce8jAIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW2203","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Wholesale Rear Windshield Wiper Blade and Arm for Opel Zafira B 2005-2014","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3026,9 +3026,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgm5WFvgYowry4ETC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAgm5WFvgYowry4ETC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAgm5WFvgYoqISoWTC4Fzi4Fw.jpg", "/products/ABUIABACGAAgm5WFvgYo9b3S6QQwuBc4uBc.jpg", "/products/ABUIABACGAAgm5WFvgYo1-f-pQEwzAg45wY.jpg"],
+    gallery: ["/products/ABUIABACGAAgm5WFvgYoqISoWTC4Fzi4Fw.webp", "/products/ABUIABACGAAgm5WFvgYo9b3S6QQwuBc4uBc.webp", "/products/ABUIABACGAAgm5WFvgYo1-f-pQEwzAg45wY.webp"],
 
     technicalDetails: {"Product Model":"BW0230","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Toyota Prius C 2012-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3058,9 +3058,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAghJiFvgYokOvtygMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAghJiFvgYokOvtygMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAghJiFvgYo2KDT4wQwuBc4uBc.jpg", "/products/ABUIABACGAAghJiFvgYokPXQkgMwuBc4uBc.jpg", "/products/ABUIABACGAAghJiFvgYowOnGiwMwzAg4ygY.jpg"],
+    gallery: ["/products/ABUIABACGAAghJiFvgYo2KDT4wQwuBc4uBc.webp", "/products/ABUIABACGAAghJiFvgYokPXQkgMwuBc4uBc.webp", "/products/ABUIABACGAAghJiFvgYowOnGiwMwzAg4ygY.webp"],
 
     technicalDetails: {"Product Model":"BW2204","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Wholesale Rear Wiper Blades and Arm Set for Opel Astra H 5 Doors 2004-2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3090,9 +3090,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgrtTvvQYouPiF9gQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgrtTvvQYouPiF9gQwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgrtTvvQYo3szJswEwuBc4uBc.jpg", "/products/ABUIABACGAAgrtTvvQYo85TgQzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgrtTvvQYospOt7wEwuBc4uBc.jpg", "/products/ABUIABACGAAgrtTvvQYogrSe-AMwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgrtTvvQYo3szJswEwuBc4uBc.webp", "/products/ABUIABACGAAgrtTvvQYo85TgQzC4Fzi4Fw.webp", "/products/ABUIABACGAAgrtTvvQYospOt7wEwuBc4uBc.webp", "/products/ABUIABACGAAgrtTvvQYogrSe-AMwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-704","Category":"Specific Fit Frame Wiper","Size":"24+24”","Color":"Black","Fitment":"LELION Wholesale Wiper Blade Special Windshield Wiper Blades for BMW E34 1991 - 1995","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3122,7 +3122,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgusSfvgYokPe9owYwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgusSfvgYokPe9owYwuBc4uBc.webp",
 
     gallery: [],
 
@@ -3156,7 +3156,7 @@ export const migratedProducts: Product[] = [
 
     image: "/media/bw-801-universal-wiper-blade-main.webp",
 
-    gallery: ["/products/ABUIABACGAAgxaCEvgYo4K6qAzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxaCEvgYooKLWgwcwuBc4uBc.jpg", "/products/ABUIABACGAAgxaCEvgYo6IOeLzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxaCEvgYo2MiOkwMwuBc4uBc.jpg", "/products/ABUIABACGAAgxaCEvgYo3KiU-AYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgxaCEvgYo4K6qAzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxaCEvgYooKLWgwcwuBc4uBc.webp", "/products/ABUIABACGAAgxaCEvgYo6IOeLzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxaCEvgYo2MiOkwMwuBc4uBc.webp", "/products/ABUIABACGAAgxaCEvgYo3KiU-AYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-801","Category":"Universal","Size":"14-28\"","Color":"Black","Fitment":"LELION Wholesale Wiper Blades Universal Front Flat Windshield Soft Wiper Blades for Cars","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3186,9 +3186,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgqMyEvgYolKXRyAMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgqMyEvgYolKXRyAMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgqMyEvgYop-Or4wMwuBc4uBc.jpg", "/products/ABUIABACGAAgqMyEvgYo0sCHrgEwuBc4uBc.jpg", "/products/ABUIABACGAAgqMyEvgYo7IyqrQEwuBc4uBc.jpg", "/products/ABUIABACGAAgqMyEvgYo8qyc7AUwuBc4uBc.jpg", "/products/ABUIABACGAAgqcyEvgYo3YvASjC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgqMyEvgYop-Or4wMwuBc4uBc.webp", "/products/ABUIABACGAAgqMyEvgYo0sCHrgEwuBc4uBc.webp", "/products/ABUIABACGAAgqMyEvgYo7IyqrQEwuBc4uBc.webp", "/products/ABUIABACGAAgqMyEvgYo8qyc7AUwuBc4uBc.webp", "/products/ABUIABACGAAgqcyEvgYo3YvASjC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW0703","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Ford Fiesta 2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3218,9 +3218,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgqfGevgYolILDhwYwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgqfGevgYolILDhwYwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgqfGevgYouLjq7QUwuBc4uBc.jpg", "/products/ABUIABACGAAgqfGevgYoptfY0AYwuBc4uBc.jpg", "/products/ABUIABACGAAgqfGevgYo5JKUqQEwuBc4uBc.jpg", "/products/ABUIABACGAAgqfGevgYogbSRrQQwuBc4uBc.jpg", "/products/ABUIABACGAAgqfGevgYowJricTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgqfGevgYouLjq7QUwuBc4uBc.webp", "/products/ABUIABACGAAgqfGevgYoptfY0AYwuBc4uBc.webp", "/products/ABUIABACGAAgqfGevgYo5JKUqQEwuBc4uBc.webp", "/products/ABUIABACGAAgqfGevgYogbSRrQQwuBc4uBc.webp", "/products/ABUIABACGAAgqfGevgYowJricTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW2019","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Windshield Wipers Rear Wiper Blade Arm bmw Car Rear Wiper for bmw X5 E53 1999-2006","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3250,9 +3250,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgrtTvvQYouPiF9gQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgrtTvvQYouPiF9gQwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgrtTvvQYospOt7wEwuBc4uBc.jpg", "/products/ABUIABACGAAgrtTvvQYogrSe-AMwuBc4uBc.jpg", "/products/ABUIABACGAAgrtTvvQYo3szJswEwuBc4uBc.jpg", "/products/ABUIABACGAAgrtTvvQYo85TgQzC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgrtTvvQYospOt7wEwuBc4uBc.webp", "/products/ABUIABACGAAgrtTvvQYogrSe-AMwuBc4uBc.webp", "/products/ABUIABACGAAgrtTvvQYo3szJswEwuBc4uBc.webp", "/products/ABUIABACGAAgrtTvvQYo85TgQzC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-704","Category":"Specific Fit Frame Wiper","Size":"24+24\"","Color":"Black","Fitment":"24+24 Inch Front Frame Wiper Blades for BMW 5 E34","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3282,9 +3282,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"LELION Wiper Blade Car Front Windshield Special Wiper Blades for VOLVO C60 XC60 C70 V40 V60","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3314,9 +3314,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.webp", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"26+22\"","Color":"Black","Fitment":"26+22 Inch Front Wiper Blades for Ford Explorer 2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3346,9 +3346,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgt6OUvgYo_KGj5wYw6Ac46Ac.jpg",
+    image: "/products/ABUIABACGAAgt6OUvgYo_KGj5wYw6Ac46Ac.webp",
 
-    gallery: ["/products/ABUIABACGAAgt6OUvgYohtmoxQIw6Ac46Ac.jpg", "/products/ABUIABACGAAgt6OUvgYo88bkGjDoBzjoBw.jpg", "/products/ABUIABACGAAgt6OUvgYoksKz0QIw6Ac46Ac.jpg", "/products/ABUIABACGAAguKOUvgYonO3E9wIw6Ac46Ac.jpg"],
+    gallery: ["/products/ABUIABACGAAgt6OUvgYohtmoxQIw6Ac46Ac.webp", "/products/ABUIABACGAAgt6OUvgYo88bkGjDoBzjoBw.webp", "/products/ABUIABACGAAgt6OUvgYoksKz0QIw6Ac46Ac.webp", "/products/ABUIABACGAAguKOUvgYonO3E9wIw6Ac46Ac.webp"],
 
     technicalDetails: {"Product Model":"BW0208","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"LELION Wipers toyota Car Windscreen Rear Wiper Blade Combination for Toyota PREVIA 2006","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3378,9 +3378,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg9rHvvQYo0ZXE8AMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg9rHvvQYo0ZXE8AMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for Renault Scenic Megane","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3410,9 +3410,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABAEGAAg3rqSwwYo9JXFmQEw6Ac46Ac.jpg",
+    image: "/products/ABUIABAEGAAg3rqSwwYo9JXFmQEw6Ac46Ac.webp",
 
-    gallery: ["/products/ABUIABACGAAg3rqSwwYoiNyZ6gMw6Ac46Ac.jpg", "/products/ABUIABACGAAg3rqSwwYo1q6lzAMw6Ac46Ac.jpg", "/products/ABUIABACGAAg3rqSwwYomN-mzAcw6Ac46Ac.jpg"],
+    gallery: ["/products/ABUIABACGAAg3rqSwwYoiNyZ6gMw6Ac46Ac.webp", "/products/ABUIABACGAAg3rqSwwYo1q6lzAMw6Ac46Ac.webp", "/products/ABUIABACGAAg3rqSwwYomN-mzAcw6Ac46Ac.webp"],
 
     technicalDetails: {"Product Model":"BW-016","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"Mercedes Benz M-Class W164 2006-2012 Parts 1648200344 Wiper Arm","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3444,9 +3444,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABAEGAAg-Yi3wwYo_ImjSzDoBzjoBw.jpg",
+    image: "/products/ABUIABAEGAAg-Yi3wwYo_ImjSzDoBzjoBw.webp",
 
-    gallery: ["/products/ABUIABACGAAg_4i3wwYog4_v2gMw6Ac46Ac.jpg", "/products/ABUIABACGAAg-Ii3wwYo5PjQoQcw6Ac46Ac.jpg"],
+    gallery: ["/products/ABUIABACGAAg_4i3wwYog4_v2gMw6Ac46Ac.webp", "/products/ABUIABACGAAg-Ii3wwYo5PjQoQcw6Ac46Ac.webp"],
 
     technicalDetails: {"Product Model":"BW-021","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"Mercedes-Benz Vito W447 Front Right Wiper Arm (LHD) | OE: A4478200200 | Premium Replacement","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3476,9 +3476,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABAEGAAgsoWtwwYov8TshwMwuBc4uBc.jpg",
+    image: "/products/ABUIABAEGAAgsoWtwwYov8TshwMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgzYWtwwYoksaD4AYwuBc4uBc.jpg", "/products/ABUIABACGAAgz4WtwwYoxIb66AEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgzYWtwwYoksaD4AYwuBc4uBc.webp", "/products/ABUIABACGAAgz4WtwwYoxIb66AEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-020","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"Mercedes-Benz Wiper Arm fits 2016-2023 Mercedes-Benz Metris","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3508,9 +3508,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/bw-410-metal-frame-wiper-blade.jpg",
+    image: "/products/bw-410-metal-frame-wiper-blade.webp",
 
-    gallery: ["/products/ABUIABACGAAgoeyTzQYoso-qpwQw6Ac46Ac.jpg", "/products/ABUIABACGAAgoOyTzQYo_LLOzwIw6Ac46Ac.jpg", "/products/ABUIABACGAAgwPyOvwYopN6ZwgUw7gU4wgI.jpg", "/products/ABUIABACGAAgsuyTzQYogP3y_wMwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgoeyTzQYoso-qpwQw6Ac46Ac.webp", "/products/ABUIABACGAAgoOyTzQYo_LLOzwIw6Ac46Ac.webp", "/products/ABUIABACGAAgwPyOvwYopN6ZwgUw7gU4wgI.webp", "/products/ABUIABACGAAgsuyTzQYogP3y_wMwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-410","Category":"Frame Wiper","Size":"14-28\"","Color":"Black","Fitment":"Metal Frame Windshield Wiper Blade BW-410","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3540,9 +3540,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/bw-407-metal-frame-wiper-blade.jpg",
+    image: "/products/bw-407-metal-frame-wiper-blade.webp",
 
-    gallery: ["/products/ABUIABACGAAg7OLBwAYo4Ky7lwcwuBc4uBc.jpg", "/products/ABUIABACGAAg7OLBwAYo7Jq6jAEwuBc4uBc.jpg", "/products/ABUIABACGAAgwPyOvwYopN6ZwgUw7gU4wgI.jpg", "/products/ABUIABACGAAg6uLBwAYojp729wIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg7OLBwAYo4Ky7lwcwuBc4uBc.webp", "/products/ABUIABACGAAg7OLBwAYo7Jq6jAEwuBc4uBc.webp", "/products/ABUIABACGAAgwPyOvwYopN6ZwgUw7gU4wgI.webp", "/products/ABUIABACGAAg6uLBwAYojp729wIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-407","Category":"Frame Wiper","Size":"14-28\"","Color":"Black","Fitment":"Metal Frame Wiper Blade BW-407 for U-Hook Wiper Arm","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3572,7 +3572,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgnPDlwAYo_uKcmwIwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgnPDlwAYo_uKcmwIwgAg4gAg.webp",
 
     gallery: [],
 
@@ -3604,7 +3604,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgw5DmwAYoqITquQcwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgw5DmwAYoqITquQcwgAg4gAg.webp",
 
     gallery: [],
 
@@ -3636,7 +3636,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg65LmwAYoxIzChwQwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg65LmwAYoxIzChwQwgAg4gAg.webp",
 
     gallery: [],
 
@@ -3668,7 +3668,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg1ZLmwAYo8ab6ITCACDiACA.jpg",
+    image: "/products/ABUIABACGAAg1ZLmwAYo8ab6ITCACDiACA.webp",
 
     gallery: [],
 
@@ -3700,7 +3700,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgmZTmwAYolLWPxgIwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgmZTmwAYolLWPxgIwgAg4gAg.webp",
 
     gallery: [],
 
@@ -3732,7 +3732,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgjJHmwAYo_5qOejCACDiACA.jpg",
+    image: "/products/ABUIABACGAAgjJHmwAYo_5qOejCACDiACA.webp",
 
     gallery: [],
 
@@ -3764,7 +3764,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgzZLmwAYop5C8_QQwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgzZLmwAYop5C8_QQwgAg4gAg.webp",
 
     gallery: [],
 
@@ -3796,7 +3796,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglJHmwAYonJu5oAMwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAglJHmwAYonJu5oAMwgAg4gAg.webp",
 
     gallery: [],
 
@@ -3828,7 +3828,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgopTmwAYo_I71xgQwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgopTmwAYo_I71xgQwgAg4gAg.webp",
 
     gallery: [],
 
@@ -3860,9 +3860,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg1MeUvgYo9obSggMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg1MeUvgYo9obSggMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg1MeUvgYo8IG6mAEwuBc4uBc.jpg", "/products/ABUIABACGAAg1ceUvgYovYydtwYwuBc4uBc.jpg", "/products/ABUIABACGAAg1ceUvgYo1JDYzwIwuBc4uBc.jpg", "/products/ABUIABACGAAg1ceUvgYozL3GogMwuBc4uBc.jpg", "/products/ABUIABACGAAg1ceUvgYo_IOR8QYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg1MeUvgYo8IG6mAEwuBc4uBc.webp", "/products/ABUIABACGAAg1ceUvgYovYydtwYwuBc4uBc.webp", "/products/ABUIABACGAAg1ceUvgYo1JDYzwIwuBc4uBc.webp", "/products/ABUIABACGAAg1ceUvgYozL3GogMwuBc4uBc.webp", "/products/ABUIABACGAAg1ceUvgYo_IOR8QYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW3504","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Windshield Special Wiper Blade Fit for Dodge DURANGO 2004-2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -3904,7 +3904,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgvJLmwAYo3JDUVzCACDiACA.jpg",
+    image: "/products/ABUIABACGAAgvJLmwAYo3JDUVzCACDiACA.webp",
 
     gallery: [],
 
@@ -3936,7 +3936,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgwu-lwAYoiZ2psQMwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgwu-lwAYoiZ2psQMwgAg4gAg.webp",
 
     gallery: [],
 
@@ -3968,7 +3968,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg_JHmwAYol9e34gYwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg_JHmwAYol9e34gYwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4000,7 +4000,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgj5PmwAYotIbK6AQwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgj5PmwAYotIbK6AQwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4032,7 +4032,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgoZPmwAYopJyVngMwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgoZPmwAYopJyVngMwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4064,7 +4064,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgkvHlwAYosvjLqAIwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgkvHlwAYosvjLqAIwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4096,7 +4096,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgs5LmwAYoytqb4QYwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgs5LmwAYoytqb4QYwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4128,7 +4128,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxJLmwAYoyNmvKDCACDiACA.jpg",
+    image: "/products/ABUIABACGAAgxJLmwAYoyNmvKDCACDiACA.webp",
 
     gallery: [],
 
@@ -4160,7 +4160,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg2PDlwAYo5O7PCTCACDiACA.jpg",
+    image: "/products/ABUIABACGAAg2PDlwAYo5O7PCTCACDiACA.webp",
 
     gallery: [],
 
@@ -4192,9 +4192,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxMmEvgYo44GKWjC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAgxMmEvgYo44GKWjC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAgxMmEvgYo-OrntwUwuBc4uBc.jpg", "/products/ABUIABACGAAgxMmEvgYogMHbhQQwuBc4uBc.jpg", "/products/ABUIABACGAAgxMmEvgYo1O6BigIwuBc4uBc.jpg", "/products/ABUIABACGAAgxMmEvgYohNThhwYwuBc4uBc.jpg", "/products/ABUIABACGAAgxMmEvgYogriAgAMwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgxMmEvgYo-OrntwUwuBc4uBc.webp", "/products/ABUIABACGAAgxMmEvgYogMHbhQQwuBc4uBc.webp", "/products/ABUIABACGAAgxMmEvgYo1O6BigIwuBc4uBc.webp", "/products/ABUIABACGAAgxMmEvgYohNThhwYwuBc4uBc.webp", "/products/ABUIABACGAAgxMmEvgYogriAgAMwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW1803","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Windshield Wiper Blade Arm Set for VW Golf MK6 2009-2012","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -4224,7 +4224,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg6pDmwAYo5dHfkwYw6Ac46Ac.jpg",
+    image: "/products/ABUIABACGAAg6pDmwAYo5dHfkwYw6Ac46Ac.webp",
 
     gallery: [],
 
@@ -4256,7 +4256,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgz_-lwAYokJvOGDDoBzjoBw.jpg",
+    image: "/products/ABUIABACGAAgz_-lwAYokJvOGDDoBzjoBw.webp",
 
     gallery: [],
 
@@ -4288,7 +4288,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg3_-lwAYo59rj-AIwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg3_-lwAYo59rj-AIwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4320,7 +4320,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgqvDlwAYo0Meg-AcwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgqvDlwAYo0Meg-AcwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4352,7 +4352,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg8-DlwAYokPWXxwIwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg8-DlwAYokPWXxwIwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4384,7 +4384,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgjfDlwAYovtfE-QQwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgjfDlwAYovtfE-QQwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4416,7 +4416,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgg5HmwAYouLznqgYwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgg5HmwAYouLznqgYwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4448,7 +4448,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg85LmwAYo_q2M3gEwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg85LmwAYo_q2M3gEwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4480,7 +4480,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgmpLmwAYowMLCmAMwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgmpLmwAYowMLCmAMwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4512,7 +4512,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg8JHmwAYo4t6B3wQwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg8JHmwAYo4t6B3wQwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4544,7 +4544,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg5JDmwAYouPeihwQwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg5JDmwAYouPeihwQwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4576,7 +4576,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg1_-lwAYo-6DypwMwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg1_-lwAYo-6DypwMwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4608,7 +4608,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgrpPmwAYo4abFwAYwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgrpPmwAYo4abFwAYwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4640,7 +4640,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx5PmwAYopu3C6wEwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgx5PmwAYopu3C6wEwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4672,7 +4672,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg-5PmwAYo1tzksgYwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg-5PmwAYo1tzksgYwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4704,7 +4704,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg05HmwAYo-eXknAQwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg05HmwAYo-eXknAQwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4736,7 +4736,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgs-DlwAYoqNrSGjCACDiACA.jpg",
+    image: "/products/ABUIABACGAAgs-DlwAYoqNrSGjCACDiACA.webp",
 
     gallery: [],
 
@@ -4768,7 +4768,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgv5PmwAYovOGsZjCACDiACA.jpg",
+    image: "/products/ABUIABACGAAgv5PmwAYovOGsZjCACDiACA.webp",
 
     gallery: [],
 
@@ -4800,7 +4800,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAghPHlwAYo8KWx3wUwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAghPHlwAYo8KWx3wUwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4832,7 +4832,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg_5DmwAYok4H-ugUwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg_5DmwAYok4H-ugUwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4864,7 +4864,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg3JDmwAYo8PvanwMwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg3JDmwAYo8PvanwMwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4896,7 +4896,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg3JHmwAYosNz8zgIwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg3JHmwAYosNz8zgIwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4928,7 +4928,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgivHlwAYov4G55wYw6Ac46Ac.jpg",
+    image: "/products/ABUIABACGAAgivHlwAYov4G55wYw6Ac46Ac.webp",
 
     gallery: [],
 
@@ -4960,7 +4960,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgnJHmwAYo98H2yQcwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgnJHmwAYo98H2yQcwgAg4gAg.webp",
 
     gallery: [],
 
@@ -4992,7 +4992,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg35LmwAYo0LDzyQcwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg35LmwAYo0LDzyQcwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5024,7 +5024,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg-_-lwAYo2brx_AUwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg-_-lwAYo2brx_AUwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5056,7 +5056,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAghvDlwAYorNPVtwYwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAghvDlwAYorNPVtwYwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5088,7 +5088,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgopLmwAYoh-GqmgcwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgopLmwAYoh-GqmgcwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5120,7 +5120,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg6-DlwAYo8P_HXzCACDiACA.jpg",
+    image: "/products/ABUIABACGAAg6-DlwAYo8P_HXzCACDiACA.webp",
 
     gallery: [],
 
@@ -5152,7 +5152,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgm-HlwAYo8eu84wYwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgm-HlwAYo8eu84wYwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5184,7 +5184,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg8ZDmwAYoyLSf2wIw6Ac46Ac.jpg",
+    image: "/products/ABUIABACGAAg8ZDmwAYoyLSf2wIw6Ac46Ac.webp",
 
     gallery: [],
 
@@ -5216,7 +5216,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgy5DmwAYotdy2_gcwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgy5DmwAYotdy2_gcwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5248,7 +5248,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg7_-lwAYotsH0jgYwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg7_-lwAYotsH0jgYwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5280,7 +5280,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglfDlwAYol9qmhQMwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAglfDlwAYol9qmhQMwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5312,7 +5312,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxvDlwAYohvWNxgIwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgxvDlwAYohvWNxgIwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5344,7 +5344,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgs5TmwAYosY_IkgQwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgs5TmwAYosY_IkgQwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5376,7 +5376,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgz-DlwAYoqbXZgAQwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgz-DlwAYoqbXZgAQwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5408,7 +5408,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg1pPmwAYoyOj8tAEw6Ac46Ac.jpg",
+    image: "/products/ABUIABACGAAg1pPmwAYoyOj8tAEw6Ac46Ac.webp",
 
     gallery: [],
 
@@ -5442,9 +5442,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgkaCFvgYoiIPMxwMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgkaCFvgYoiIPMxwMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgkaCFvgYozvvvBjC4Fzi4Fw.jpg", "/products/ABUIABACGAAgkaCFvgYoutistwYwuBc4uBc.jpg", "/products/ABUIABACGAAgkaCFvgYopv-7_gUwuBc4uBc.jpg", "/products/ABUIABACGAAgkaCFvgYo-q3mwAUwuBc4uBc.jpg", "/products/ABUIABACGAAgkaCFvgYomseG-QcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgkaCFvgYozvvvBjC4Fzi4Fw.webp", "/products/ABUIABACGAAgkaCFvgYoutistwYwuBc4uBc.webp", "/products/ABUIABACGAAgkaCFvgYopv-7_gUwuBc4uBc.webp", "/products/ABUIABACGAAgkaCFvgYo-q3mwAUwuBc4uBc.webp", "/products/ABUIABACGAAgkaCFvgYomseG-QcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW2308","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Arm with Blade Replacement for V70 XC70 2004-2007","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -5474,7 +5474,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg6JHmwAYot5OJ4QYw6Ac46Ac.jpg",
+    image: "/products/ABUIABACGAAg6JHmwAYot5OJ4QYw6Ac46Ac.webp",
 
     gallery: [],
 
@@ -5506,7 +5506,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgiJLmwAYojtO_9wMwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgiJLmwAYojtO_9wMwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5538,7 +5538,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg3ZPmwAYo6Z3WgQQwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg3ZPmwAYo6Z3WgQQwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5570,9 +5570,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABAEGAAgqtW0yQYoxO3_jwMw6Ac46Ac.jpg",
+    image: "/products/ABUIABAEGAAgqtW0yQYoxO3_jwMw6Ac46Ac.webp",
 
-    gallery: ["/products/ABUIABACGAAgqdW0yQYoyISCrwIwoAY4oAY.jpg"],
+    gallery: ["/products/ABUIABACGAAgqdW0yQYoyISCrwIwoAY4oAY.webp"],
 
     technicalDetails: {"Product Model":"BW2409","Category":"Rear Wiper Combo","Size":"12\"","Color":"Black","Fitment":"Rear wiper blade arm for Renault Clio 2 1998-2006","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -5602,7 +5602,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgz5PmwAYog5_WvwQwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgz5PmwAYog5_WvwQwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5634,7 +5634,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg1JDmwAYo56CBugEwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg1JDmwAYo56CBugEwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5666,7 +5666,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg9_-lwAYojtOSwQQwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg9_-lwAYojtOSwQQwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5698,7 +5698,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg_-DlwAYowMn_-QMwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg_-DlwAYowMn_-QMwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5730,7 +5730,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg75PmwAYokMmZ9wYwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg75PmwAYokMmZ9wYwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5762,7 +5762,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgwpHmwAYoyMf9KDCACDiACA.jpg",
+    image: "/products/ABUIABACGAAgwpHmwAYoyMf9KDCACDiACA.webp",
 
     gallery: [],
 
@@ -5796,7 +5796,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgt5PmwAYogKDVoAEwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgt5PmwAYogKDVoAEwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5828,7 +5828,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgiJTmwAYo84bBwwIwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgiJTmwAYo84bBwwIwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5860,7 +5860,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgmJPmwAYo5OPL9wcwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgmJPmwAYo5OPL9wcwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5892,7 +5892,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgq5TmwAYour3raDCACDiACA.jpg",
+    image: "/products/ABUIABACGAAgq5TmwAYour3raDCACDiACA.webp",
 
     gallery: [],
 
@@ -5924,7 +5924,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg-5HmwAYo9oyHyQcwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg-5HmwAYo9oyHyQcwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5956,7 +5956,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgkJTmwAYo48zsiwQwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgkJTmwAYo48zsiwQwgAg4gAg.webp",
 
     gallery: [],
 
@@ -5988,7 +5988,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgq5HmwAYohO7h7wYw6Ac46Ac.jpg",
+    image: "/products/ABUIABACGAAgq5HmwAYohO7h7wYw6Ac46Ac.webp",
 
     gallery: [],
 
@@ -6020,7 +6020,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgupHmwAYogZ3LKjCACDiACA.jpg",
+    image: "/products/ABUIABACGAAgupHmwAYogZ3LKjCACDiACA.webp",
 
     gallery: [],
 
@@ -6052,7 +6052,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg4vDlwAYo0r7o3gMwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg4vDlwAYo0r7o3gMwgAg4gAg.webp",
 
     gallery: [],
 
@@ -6084,7 +6084,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgnPDlwAYo_uKcmwIwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgnPDlwAYo_uKcmwIwgAg4gAg.webp",
 
     gallery: [],
 
@@ -6116,7 +6116,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgovDlwAYolLn2mQMwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgovDlwAYolLn2mQMwgAg4gAg.webp",
 
     gallery: [],
 
@@ -6148,7 +6148,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg5pPmwAYotam2ngIwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAg5pPmwAYotam2ngIwgAg4gAg.webp",
 
     gallery: [],
 
@@ -6180,7 +6180,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgq5LmwAYop-mplgcwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAgq5LmwAYop-mplgcwgAg4gAg.webp",
 
     gallery: [],
 
@@ -6216,7 +6216,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABAEGAAgkuHRwwYo3LDjhAEw6Ac46Ac.jpg",
+    image: "/products/ABUIABAEGAAgkuHRwwYo3LDjhAEw6Ac46Ac.webp",
 
     gallery: [],
 
@@ -6250,7 +6250,7 @@ export const migratedProducts: Product[] = [
 
     image: "/media/bw-026-wiper-arm-main.webp",
 
-    gallery: ["/media/bw-026-wiper-arm-gallery-1.webp", "/media/bw-026-wiper-arm-gallery-2.webp", "/products/ABUIABAEGAAgxOHoygYo0I2lswEw6Ac46Ac.jpg"],
+    gallery: ["/media/bw-026-wiper-arm-gallery-1.webp", "/media/bw-026-wiper-arm-gallery-2.webp", "/products/ABUIABAEGAAgxOHoygYo0I2lswEw6Ac46Ac.webp"],
 
     technicalDetails: {"Product Model":"BW-026","Category":"Wiper Arm","Size":"24\"","Color":"Black","Fitment":"Toyota Yaris Vitz Front Wiper Arm | 85211-52520 (RHD) & 85221-52480 (LHD)","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6280,9 +6280,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgqtfvvQYovYH8tAEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgqtfvvQYovYH8tAEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgqtfvvQYonLyBxAYwuBc4uBc.jpg", "/products/ABUIABACGAAgqtfvvQYors3q_gUwuBc4uBc.jpg", "/products/ABUIABACGAAgqtfvvQYorMfp1QUwuBc4uBc.jpg", "/products/ABUIABACGAAgqtfvvQYou9-b9QYwuBc4uBc.jpg", "/products/ABUIABACGAAgqtfvvQYoiOj6vgIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgqtfvvQYonLyBxAYwuBc4uBc.webp", "/products/ABUIABACGAAgqtfvvQYors3q_gUwuBc4uBc.webp", "/products/ABUIABACGAAgqtfvvQYorMfp1QUwuBc4uBc.webp", "/products/ABUIABACGAAgqtfvvQYou9-b9QYwuBc4uBc.webp", "/products/ABUIABACGAAgqtfvvQYoiOj6vgIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-848A","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for Land Rover","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6312,9 +6312,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.webp", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.webp", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"Wholesale Auto External Accessories Front Windscreen Soft Wiper Blades for VW PASSAT 2010-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6344,9 +6344,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.webp", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"22+21\"","Color":"Black","Fitment":"22+21 Inch Front Wiper Blades for Land Rover Freelander","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6376,9 +6376,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgiOKevgYo75H_pAQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgiOKevgYo75H_pAQwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgiOKevgYotZ-Y2gIwuBc4uBc.jpg", "/products/ABUIABACGAAgiOKevgYo4LvmtwUwuBc4uBc.jpg", "/products/ABUIABACGAAgiOKevgYoqo7AZDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgiOKevgYooJvI2AEwuBc4uBc.jpg", "/products/ABUIABACGAAgiOKevgYozLL34wIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgiOKevgYotZ-Y2gIwuBc4uBc.webp", "/products/ABUIABACGAAgiOKevgYo4LvmtwUwuBc4uBc.webp", "/products/ABUIABACGAAgiOKevgYoqo7AZDC4Fzi4Fw.webp", "/products/ABUIABACGAAgiOKevgYooJvI2AEwuBc4uBc.webp", "/products/ABUIABACGAAgiOKevgYozLL34wIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0250","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Toyota FJ Cruiser 2007-2014","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6410,7 +6410,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg0MafvgYott3X6gMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg0MafvgYott3X6gMwuBc4uBc.webp",
 
     gallery: [],
 
@@ -6442,9 +6442,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgq6uUvgYo3pmcvQMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgq6uUvgYo3pmcvQMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgq6uUvgYo35Pz4wUwuBc4uBc.jpg", "/products/ABUIABACGAAgq6uUvgYokOzwgAMwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgq6uUvgYo35Pz4wUwuBc4uBc.webp", "/products/ABUIABACGAAgq6uUvgYokOzwgAMwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW1121","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Auto Special rear windscreen Wiper Blade and Arm for PEUGEOT 308 2007-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6474,9 +6474,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.webp", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"26+15\"","Color":"Black","Fitment":"26+15 Inch Front Wiper Blades for Chevrolet Sonic","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6506,9 +6506,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg8pefvgYo0MiedzC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAg8pefvgYo0MiedzC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAg8pefvgYolau0vgEwuBc4uBc.jpg", "/products/ABUIABACGAAg8pefvgYo1qS33AIwuBc4uBc.jpg", "/products/ABUIABACGAAg8pefvgYoyv7XoQIwuBc4uBc.jpg", "/products/ABUIABACGAAg8pefvgYome-xygUwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg8pefvgYolau0vgEwuBc4uBc.webp", "/products/ABUIABACGAAg8pefvgYo1qS33AIwuBc4uBc.webp", "/products/ABUIABACGAAg8pefvgYoyv7XoQIwuBc4uBc.webp", "/products/ABUIABACGAAg8pefvgYome-xygUwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW4602","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Cadillac SRX 2008-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6538,9 +6538,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgs5zwvQYogM_7mAEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgs5zwvQYogM_7mAEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgs5zwvQYo8JX3twQw6Ac46Ac.jpg", "/products/ABUIABACGAAgs5zwvQYo4L78MjDoBzjoBw.jpg", "/products/ABUIABACGAAgs5zwvQYo84mW8gEw6Ac46Ac.jpg", "/products/ABUIABACGAAgs5zwvQYokNj1qAcw6Ac46Ac.jpg", "/products/ABUIABACGAAgspzwvQYouNnCqwIw6Ac46Ac.jpg"],
+    gallery: ["/products/ABUIABACGAAgs5zwvQYo8JX3twQw6Ac46Ac.webp", "/products/ABUIABACGAAgs5zwvQYo4L78MjDoBzjoBw.webp", "/products/ABUIABACGAAgs5zwvQYo84mW8gEw6Ac46Ac.webp", "/products/ABUIABACGAAgs5zwvQYokNj1qAcw6Ac46Ac.webp", "/products/ABUIABACGAAgspzwvQYouNnCqwIw6Ac46Ac.webp"],
 
     technicalDetails: {"Product Model":"BW-709","Category":"Specific Fit Frame Wiper","Size":"26+22\"","Color":"Black","Fitment":"26+22 Inch Front Frame Wiper Blades for BMW","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6570,9 +6570,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg6ayEvgYokJvjywMw3gI43gI.jpg",
+    image: "/products/ABUIABACGAAg6ayEvgYokJvjywMw3gI43gI.webp",
 
-    gallery: ["/products/ABUIABACGAAg6ayEvgYozeDsRTC4Fzi4Fw.jpg", "/products/ABUIABACGAAg6ayEvgYo_4f8uwcwuBc4uBc.jpg", "/products/ABUIABACGAAg6ayEvgYoutyRpwMwuBc4uBc.jpg", "/products/ABUIABACGAAg6ayEvgYo0rH-sQMwuBc4uBc.jpg", "/products/ABUIABACGAAg6qyEvgYo0PDPkQIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg6ayEvgYozeDsRTC4Fzi4Fw.webp", "/products/ABUIABACGAAg6ayEvgYo_4f8uwcwuBc4uBc.webp", "/products/ABUIABACGAAg6ayEvgYoutyRpwMwuBc4uBc.webp", "/products/ABUIABACGAAg6ayEvgYo0rH-sQMwuBc4uBc.webp", "/products/ABUIABACGAAg6qyEvgYo0PDPkQIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-901","Category":"Bus Truck Wiper","Size":"20-28\"","Color":"Black","Fitment":"Wholesale Car External Accessories Bus and Train Wiper Blades Heavy Duty Truck Wiper Blades","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6602,9 +6602,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"26+16\"","Color":"Black","Fitment":"26+16 Inch Front Wiper Blades for Peugeot 2008 2012-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6634,9 +6634,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgqtfvvQYovYH8tAEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgqtfvvQYovYH8tAEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgqtfvvQYou9-b9QYwuBc4uBc.jpg", "/products/ABUIABACGAAgqtfvvQYors3q_gUwuBc4uBc.jpg", "/products/ABUIABACGAAgqtfvvQYorMfp1QUwuBc4uBc.jpg", "/products/ABUIABACGAAgqtfvvQYonLyBxAYwuBc4uBc.jpg", "/products/ABUIABACGAAgqtfvvQYoiOj6vgIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgqtfvvQYou9-b9QYwuBc4uBc.webp", "/products/ABUIABACGAAgqtfvvQYors3q_gUwuBc4uBc.webp", "/products/ABUIABACGAAgqtfvvQYorMfp1QUwuBc4uBc.webp", "/products/ABUIABACGAAgqtfvvQYonLyBxAYwuBc4uBc.webp", "/products/ABUIABACGAAgqtfvvQYoiOj6vgIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-848A","Category":"Specific Fit","Size":"24+20\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Window Wiper Blade for Land Rover Discovery 5","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6666,9 +6666,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg-63vvQYoooW6jgEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg-63vvQYoooW6jgEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg-63vvQYog5eVgQcwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYo4-2iwwYwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYosc-y6QcwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYosq6PvwQwuBc4uBc.jpg", "/products/ABUIABACGAAg-63vvQYowJ_szQIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg-63vvQYog5eVgQcwuBc4uBc.webp", "/products/ABUIABACGAAg-63vvQYo4-2iwwYwuBc4uBc.webp", "/products/ABUIABACGAAg-63vvQYosc-y6QcwuBc4uBc.webp", "/products/ABUIABACGAAg-63vvQYosq6PvwQwuBc4uBc.webp", "/products/ABUIABACGAAg-63vvQYowJ_szQIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-824","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"24+19 Inch Front Wiper Blades for BMW 3 Series","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6698,9 +6698,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"24+20\"","Color":"Black","Fitment":"24+20 Inch Front Wiper Blades for Hyundai Veracruz","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6730,9 +6730,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.webp", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.webp", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"26+21\"","Color":"Black","Fitment":"26+21 Inch Front Wiper Blades for Audi A1 A3 A4 A5 A6 A7 A8","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6762,9 +6762,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windscreen Soft Wiper Blades for VW GOLF6 2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6794,9 +6794,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.webp", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windscreen Wiper Blades for AUDI Q7 Audi TT A3","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6826,9 +6826,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"26+17\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windscreen Wiper Blades for CADILLAC SRX 2010-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6858,9 +6858,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"24+20\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windscreen Wiper Blades for HYUNDAI VERACRUZ 2012","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6890,9 +6890,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg9rHvvQYo0ZXE8AMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg9rHvvQYo0ZXE8AMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.jpg", "/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.webp", "/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"19+18\"","Color":"Black","Fitment":"19+18 Inch Front Wiper Blades for MINI Clubman R55 2012-2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6922,9 +6922,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for SEAT Leon Ibiza Alhambra","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6954,9 +6954,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.webp", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.webp", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windscreen Wiper Blades for VW Magotan 2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -6986,9 +6986,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAghrbvvQYo5v77rwIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAghrbvvQYo5v77rwIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAghrbvvQYo1ITM8AMwuBc4uBc.jpg", "/products/ABUIABACGAAghrbvvQYo-seEcjC4Fzi4Fw.jpg", "/products/ABUIABACGAAghrbvvQYoiriNhwMwuBc4uBc.jpg", "/products/ABUIABACGAAghrbvvQYorreewAMwuBc4uBc.jpg", "/products/ABUIABACGAAghrbvvQYotL2q-wIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAghrbvvQYo1ITM8AMwuBc4uBc.webp", "/products/ABUIABACGAAghrbvvQYo-seEcjC4Fzi4Fw.webp", "/products/ABUIABACGAAghrbvvQYoiriNhwMwuBc4uBc.webp", "/products/ABUIABACGAAghrbvvQYorreewAMwuBc4uBc.webp", "/products/ABUIABACGAAghrbvvQYotL2q-wIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-835","Category":"Specific Fit","Size":"26+26\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windscreen Wiper Blades for VW TOUAREG 2002-2017","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7018,9 +7018,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg7ZPwvQYo1tePazC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAg7ZPwvQYo1tePazC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAg7ZPwvQYojPnmeDC4Fzi4Fw.jpg", "/products/ABUIABACGAAg7ZPwvQYo2KHcugUwuBc4uBc.jpg", "/products/ABUIABACGAAg7ZPwvQYo2pe7iQYwuBc4uBc.jpg", "/products/ABUIABACGAAg7ZPwvQYosKKNnwcwuBc4uBc.jpg", "/products/ABUIABACGAAg7ZPwvQYozoWVlwIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg7ZPwvQYojPnmeDC4Fzi4Fw.webp", "/products/ABUIABACGAAg7ZPwvQYo2KHcugUwuBc4uBc.webp", "/products/ABUIABACGAAg7ZPwvQYo2pe7iQYwuBc4uBc.webp", "/products/ABUIABACGAAg7ZPwvQYosKKNnwcwuBc4uBc.webp", "/products/ABUIABACGAAg7ZPwvQYozoWVlwIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-708","Category":"Specific Fit Frame Wiper","Size":"22+22\"","Color":"Black","Fitment":"22+22 Inch Front Frame Wiper Blades for Audi 8E0998425A","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7050,9 +7050,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"24+19 Inch Front Wiper Blades for VW Jetta 2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7082,9 +7082,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.webp", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.webp", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"24+18\"","Color":"Black","Fitment":"24+18 Inch Front Wiper Blades for Skoda Octavia","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7118,9 +7118,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.webp", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.webp", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"26+16\"","Color":"Black","Fitment":"26+16 Inch Front Wiper Blades for VW Sharan 2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7152,9 +7152,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.webp", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.webp", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"26+18\"","Color":"Black","Fitment":"26+18 Inch Front Wiper Blades for Audi A1 GB 2018-2023","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7184,9 +7184,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgwK3vvQYonN6ziAEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgwK3vvQYonN6ziAEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgwK3vvQYokOTPxwUwuBc4uBc.jpg", "/products/ABUIABACGAAgwK3vvQYo6fjN9gYwuBc4uBc.jpg", "/products/ABUIABACGAAgwK3vvQYooPry9gQwuBc4uBc.jpg", "/products/ABUIABACGAAgwK3vvQYopLGT9gUwuBc4uBc.jpg", "/products/ABUIABACGAAgv63vvQYoh9r1VTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgwK3vvQYokOTPxwUwuBc4uBc.webp", "/products/ABUIABACGAAgwK3vvQYo6fjN9gYwuBc4uBc.webp", "/products/ABUIABACGAAgwK3vvQYooPry9gQwuBc4uBc.webp", "/products/ABUIABACGAAgwK3vvQYopLGT9gUwuBc4uBc.webp", "/products/ABUIABACGAAgv63vvQYoh9r1VTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-822","Category":"Specific Fit","Size":"26+26\"","Color":"Black","Fitment":"26+26 Inch Front Wiper Blades for Porsche Cayenne","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7216,9 +7216,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg9rHvvQYo0ZXE8AMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg9rHvvQYo0ZXE8AMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for Renault Scenic Mk2","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7248,9 +7248,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg5brvvQYowZjjwQIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg5brvvQYowZjjwQIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg5brvvQYo_Y7dywIwuBc4uBc.jpg", "/products/ABUIABACGAAg5brvvQYo4LGOyAMwuBc4uBc.jpg", "/products/ABUIABACGAAg5LrvvQYo2N-PzgIwuBc4uBc.jpg", "/products/ABUIABACGAAg5LrvvQYopryxmAYwuBc4uBc.jpg", "/products/ABUIABACGAAg5LrvvQYowIDS7AQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg5brvvQYo_Y7dywIwuBc4uBc.webp", "/products/ABUIABACGAAg5brvvQYo4LGOyAMwuBc4uBc.webp", "/products/ABUIABACGAAg5LrvvQYo2N-PzgIwuBc4uBc.webp", "/products/ABUIABACGAAg5LrvvQYopryxmAYwuBc4uBc.webp", "/products/ABUIABACGAAg5LrvvQYowIDS7AQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-849","Category":"Specific Fit","Size":"26+18\"","Color":"Black","Fitment":"26+18 Inch Front Wiper Blades for BMW 5 Series 7 Series 2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7280,9 +7280,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.webp", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.webp", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"26+21\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Soft Wiper Blade for AUDI Q3 A6L A8L A7","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7314,9 +7314,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg5LLvvQYo4LuegAIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg5LLvvQYo4LuegAIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg5LLvvQYomKiYXDC4Fzi4Fw.jpg", "/products/ABUIABACGAAg5LLvvQYoltCXDjC4Fzi4Fw.jpg", "/products/ABUIABACGAAg5LLvvQYoi5Xu9AYwuBc4uBc.jpg", "/products/ABUIABACGAAg5LLvvQYoquiz-AEwuBc4uBc.jpg", "/products/ABUIABACGAAg5LLvvQYos-G8qAMwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg5LLvvQYomKiYXDC4Fzi4Fw.webp", "/products/ABUIABACGAAg5LLvvQYoltCXDjC4Fzi4Fw.webp", "/products/ABUIABACGAAg5LLvvQYoi5Xu9AYwuBc4uBc.webp", "/products/ABUIABACGAAg5LLvvQYoquiz-AEwuBc4uBc.webp", "/products/ABUIABACGAAg5LLvvQYos-G8qAMwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-828","Category":"Specific Fit","Size":"22+22\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Soft Wiper Blades for Audi A4 A6","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7348,9 +7348,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.webp", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.webp", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"24+20\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Soft Wiper Blades for Audi Q3 2011-2018","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7380,9 +7380,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.webp", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for BMW E87 E88 120i 130i","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7414,9 +7414,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg7ZPwvQYo1tePazC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAg7ZPwvQYo1tePazC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAg7ZPwvQYo2KHcugUwuBc4uBc.jpg", "/products/ABUIABACGAAg7ZPwvQYozoWVlwIwuBc4uBc.jpg", "/products/ABUIABACGAAg7ZPwvQYo2pe7iQYwuBc4uBc.jpg", "/products/ABUIABACGAAg7ZPwvQYosKKNnwcwuBc4uBc.jpg", "/products/ABUIABACGAAg7ZPwvQYojPnmeDC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAg7ZPwvQYo2KHcugUwuBc4uBc.webp", "/products/ABUIABACGAAg7ZPwvQYozoWVlwIwuBc4uBc.webp", "/products/ABUIABACGAAg7ZPwvQYo2pe7iQYwuBc4uBc.webp", "/products/ABUIABACGAAg7ZPwvQYosKKNnwcwuBc4uBc.webp", "/products/ABUIABACGAAg7ZPwvQYojPnmeDC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-708","Category":"Specific Fit Frame Wiper","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Special Wiper Blades for Audi A4 1994-2000","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7446,9 +7446,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgwK3vvQYonN6ziAEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgwK3vvQYonN6ziAEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgwK3vvQYokOTPxwUwuBc4uBc.jpg", "/products/ABUIABACGAAgwK3vvQYo6fjN9gYwuBc4uBc.jpg", "/products/ABUIABACGAAgwK3vvQYooPry9gQwuBc4uBc.jpg", "/products/ABUIABACGAAgwK3vvQYopLGT9gUwuBc4uBc.jpg", "/products/ABUIABACGAAgv63vvQYoh9r1VTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgwK3vvQYokOTPxwUwuBc4uBc.webp", "/products/ABUIABACGAAgwK3vvQYo6fjN9gYwuBc4uBc.webp", "/products/ABUIABACGAAgwK3vvQYooPry9gQwuBc4uBc.webp", "/products/ABUIABACGAAgwK3vvQYopLGT9gUwuBc4uBc.webp", "/products/ABUIABACGAAgv63vvQYoh9r1VTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-822","Category":"Specific Fit","Size":"27+27\"","Color":"Black","Fitment":"Front Wiper Blades for Mercedes-Benz CL Class S CLA","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7478,9 +7478,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgs5zwvQYogM_7mAEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgs5zwvQYogM_7mAEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgs5zwvQYokNj1qAcw6Ac46Ac.jpg", "/products/ABUIABACGAAgs5zwvQYo84mW8gEw6Ac46Ac.jpg", "/products/ABUIABACGAAgs5zwvQYo4L78MjDoBzjoBw.jpg", "/products/ABUIABACGAAgs5zwvQYo8JX3twQw6Ac46Ac.jpg", "/products/ABUIABACGAAgspzwvQYouNnCqwIw6Ac46Ac.jpg"],
+    gallery: ["/products/ABUIABACGAAgs5zwvQYokNj1qAcw6Ac46Ac.webp", "/products/ABUIABACGAAgs5zwvQYo84mW8gEw6Ac46Ac.webp", "/products/ABUIABACGAAgs5zwvQYo4L78MjDoBzjoBw.webp", "/products/ABUIABACGAAgs5zwvQYo8JX3twQw6Ac46Ac.webp", "/products/ABUIABACGAAgspzwvQYouNnCqwIw6Ac46Ac.webp"],
 
     technicalDetails: {"Product Model":"BW-709","Category":"Specific Fit Frame Wiper","Size":"26+26\"","Color":"Black","Fitment":"Front Frame Wiper Blades for Land Rover Range Rover","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7512,9 +7512,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAggLrvvQYowL6c4gMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAggLrvvQYowL6c4gMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAggLrvvQYoz_L44AcwuBc4uBc.jpg", "/products/ABUIABACGAAggLrvvQYopvWa5AUwuBc4uBc.jpg", "/products/ABUIABACGAAggLrvvQYomov2ggMwuBc4uBc.jpg", "/products/ABUIABACGAAggLrvvQYolPfc-AIwuBc4uBc.jpg", "/products/ABUIABACGAAggLrvvQYorsOkbTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAggLrvvQYoz_L44AcwuBc4uBc.webp", "/products/ABUIABACGAAggLrvvQYopvWa5AUwuBc4uBc.webp", "/products/ABUIABACGAAggLrvvQYomov2ggMwuBc4uBc.webp", "/products/ABUIABACGAAggLrvvQYolPfc-AIwuBc4uBc.webp", "/products/ABUIABACGAAggLrvvQYorsOkbTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-844","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for BENZ A-CLASS CLA GLA","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7544,9 +7544,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAghq3vvQYolre7qAMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAghq3vvQYolre7qAMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAghq3vvQYojcXB3AMwuBc4uBc.jpg", "/products/ABUIABACGAAgh63vvQYo4ZSGxgMwuBc4uBc.jpg", "/products/ABUIABACGAAgh63vvQYoxOruwwIwuBc4uBc.jpg", "/products/ABUIABACGAAghq3vvQYon4iGyAMwuBc4uBc.jpg", "/products/ABUIABACGAAghq3vvQYowMv6-QcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAghq3vvQYojcXB3AMwuBc4uBc.webp", "/products/ABUIABACGAAgh63vvQYo4ZSGxgMwuBc4uBc.webp", "/products/ABUIABACGAAgh63vvQYoxOruwwIwuBc4uBc.webp", "/products/ABUIABACGAAghq3vvQYon4iGyAMwuBc4uBc.webp", "/products/ABUIABACGAAghq3vvQYowMv6-QcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-821","Category":"Specific Fit","Size":"26+26\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for Benz E CLS (W211) GLK","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7576,9 +7576,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAggq-vvQYo1pK36wcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAggq-vvQYo1pK36wcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgg6-vvQYo9dDt_gMwuBc4uBc.jpg", "/products/ABUIABACGAAggq-vvQYohuyHhQYwuBc4uBc.jpg", "/products/ABUIABACGAAggq-vvQYooquk3gEwuBc4uBc.jpg", "/products/ABUIABACGAAggq-vvQYosMS99gYwuBc4uBc.jpg", "/products/ABUIABACGAAggq-vvQYozrO27AEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgg6-vvQYo9dDt_gMwuBc4uBc.webp", "/products/ABUIABACGAAggq-vvQYohuyHhQYwuBc4uBc.webp", "/products/ABUIABACGAAggq-vvQYooquk3gEwuBc4uBc.webp", "/products/ABUIABACGAAggq-vvQYosMS99gYwuBc4uBc.webp", "/products/ABUIABACGAAggq-vvQYozrO27AEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-826","Category":"Specific Fit","Size":"24+22\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for BMW 5 SERIES 2004-2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7610,9 +7610,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgtqmEvgYowIaNqQIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgtqmEvgYowIaNqQIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgtamEvgYo9Oi_7QIwuBc4uBc.jpg", "/products/ABUIABACGAAgtqmEvgYog77_pQcwuBc4uBc.jpg", "/products/ABUIABACGAAgtqmEvgYolIfNigIwuBc4uBc.jpg", "/products/ABUIABACGAAgtqmEvgYou-_S-wcwuBc4uBc.jpg", "/products/ABUIABACGAAgtqmEvgYolrjZgwIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgtamEvgYo9Oi_7QIwuBc4uBc.webp", "/products/ABUIABACGAAgtqmEvgYog77_pQcwuBc4uBc.webp", "/products/ABUIABACGAAgtqmEvgYolIfNigIwuBc4uBc.webp", "/products/ABUIABACGAAgtqmEvgYou-_S-wcwuBc4uBc.webp", "/products/ABUIABACGAAgtqmEvgYolrjZgwIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-713","Category":"Bus Truck Wiper","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for Bus Volvo Mercedes - Benz","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7642,9 +7642,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAghJ3wvQYo_L2sogUwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAghJ3wvQYo_L2sogUwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAghJ3wvQYokLrC1AQwuBc4uBc.jpg", "/products/ABUIABACGAAghJ3wvQYoi4qFkQcwuBc4uBc.jpg", "/products/ABUIABACGAAghJ3wvQYo-qGrBzC4Fzi4Fw.jpg", "/products/ABUIABACGAAghJ3wvQYo_Ov_zAIwuBc4uBc.jpg", "/products/ABUIABACGAAghZ3wvQYomM2Z1gUwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAghJ3wvQYokLrC1AQwuBc4uBc.webp", "/products/ABUIABACGAAghJ3wvQYoi4qFkQcwuBc4uBc.webp", "/products/ABUIABACGAAghJ3wvQYo-qGrBzC4Fzi4Fw.webp", "/products/ABUIABACGAAghJ3wvQYo_Ov_zAIwuBc4uBc.webp", "/products/ABUIABACGAAghZ3wvQYomM2Z1gUwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-710","Category":"Specific Fit Frame Wiper","Size":"26+16\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for Car PEUGEOT 206","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7674,9 +7674,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAghrbvvQYo5v77rwIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAghrbvvQYo5v77rwIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAghrbvvQYo1ITM8AMwuBc4uBc.jpg", "/products/ABUIABACGAAghrbvvQYo-seEcjC4Fzi4Fw.jpg", "/products/ABUIABACGAAghrbvvQYoiriNhwMwuBc4uBc.jpg", "/products/ABUIABACGAAghrbvvQYorreewAMwuBc4uBc.jpg", "/products/ABUIABACGAAghrbvvQYotL2q-wIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAghrbvvQYo1ITM8AMwuBc4uBc.webp", "/products/ABUIABACGAAghrbvvQYo-seEcjC4Fzi4Fw.webp", "/products/ABUIABACGAAghrbvvQYoiriNhwMwuBc4uBc.webp", "/products/ABUIABACGAAghrbvvQYorreewAMwuBc4uBc.webp", "/products/ABUIABACGAAghrbvvQYotL2q-wIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-835","Category":"Specific Fit","Size":"26+26\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for Car PORSCHE Cayenne","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7708,9 +7708,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Front Wiper Blades for Land Rover Range Rover Evoque","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7740,9 +7740,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for OPEL ASTRA 2004-2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7772,9 +7772,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg9rHvvQYo0ZXE8AMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg9rHvvQYo0ZXE8AMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"24+18\"","Color":"Black","Fitment":"24+18 Inch Front Wiper Blades for Renault Grand Scenic II","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7804,9 +7804,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.webp", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for Renault Koleos 2008-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7836,9 +7836,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg9rHvvQYo0ZXE8AMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg9rHvvQYo0ZXE8AMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"24+16\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for Renault Symbol Thali","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7868,9 +7868,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for ROEWE 360 RX5","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7900,9 +7900,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.webp", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.webp", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.webp", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"26+18\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for Skoda Octavia Superb 2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7932,9 +7932,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for SKODA Yeti 2009-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7964,9 +7964,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.webp", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"20+14\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for Smart Forfour 2007-2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -7996,9 +7996,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.webp", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"28+21\"","Color":"Black","Fitment":"Front Wiper Blades for Mercedes-Benz Viano ML350 R300 R350","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8028,9 +8028,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg-azvvQYoqZ_NpgMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg-azvvQYoqZ_NpgMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg-azvvQYoq728pAEwuBc4uBc.jpg", "/products/ABUIABACGAAg-azvvQYoz8nEuwMwuBc4uBc.jpg", "/products/ABUIABACGAAg-azvvQYokdyXpQEwuBc4uBc.jpg", "/products/ABUIABACGAAg-azvvQYo0o6-gQEwuBc4uBc.jpg", "/products/ABUIABACGAAg-qzvvQYo4YHmnAYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg-azvvQYoq728pAEwuBc4uBc.webp", "/products/ABUIABACGAAg-azvvQYoz8nEuwMwuBc4uBc.webp", "/products/ABUIABACGAAg-azvvQYokdyXpQEwuBc4uBc.webp", "/products/ABUIABACGAAg-azvvQYo0o6-gQEwuBc4uBc.webp", "/products/ABUIABACGAAg-qzvvQYo4YHmnAYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-820","Category":"Specific Fit","Size":"21+19\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wiper Blades for VW GOLF V 2003-2005","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8060,9 +8060,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg5rqEvgYokLbNYzC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAg5rqEvgYokLbNYzC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAg5bqEvgYowZO_0gUw6Ac46Ac.jpg", "/products/ABUIABACGAAg5bqEvgYosNitqQUw6Ac46Ac.jpg", "/products/ABUIABACGAAg5bqEvgYo_tiOvAQw6Ac46Ac.jpg", "/products/ABUIABACGAAg5rqEvgYo5rvBwQMw6Ac46Ac.jpg"],
+    gallery: ["/products/ABUIABACGAAg5bqEvgYowZO_0gUw6Ac46Ac.webp", "/products/ABUIABACGAAg5bqEvgYosNitqQUw6Ac46Ac.webp", "/products/ABUIABACGAAg5bqEvgYo_tiOvAQw6Ac46Ac.webp", "/products/ABUIABACGAAg5rqEvgYo5rvBwQMw6Ac46Ac.webp"],
 
     technicalDetails: {"Product Model":"BW-903","Category":"Bus Truck Wiper","Size":"28\"32\"26\"","Color":"Black","Fitment":"Wholesale Car External Accessories Front Windshield Wipers Blades for bus","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8092,9 +8092,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgmoOfvgYop5-HdDDoBzjoBw.jpg",
+    image: "/products/ABUIABACGAAgmoOfvgYop5-HdDDoBzjoBw.webp",
 
-    gallery: ["/products/ABUIABACGAAgm4OfvgYo6O_j0gYw6Ac46Ac.jpg", "/products/ABUIABACGAAgmoOfvgYomP-bmAEw6Ac46Ac.jpg", "/products/ABUIABACGAAgmoOfvgYoxLy6rAUw6Ac46Ac.jpg"],
+    gallery: ["/products/ABUIABACGAAgm4OfvgYo6O_j0gYw6Ac46Ac.webp", "/products/ABUIABACGAAgmoOfvgYomP-bmAEw6Ac46Ac.webp", "/products/ABUIABACGAAgmoOfvgYoxLy6rAUw6Ac46Ac.webp"],
 
     technicalDetails: {"Product Model":"BW0302","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Car Window Wiper Blade and Arm for Fit 2004-2007","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8126,9 +8126,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg3tCVvgYo0P2HFzC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAg3tCVvgYo0P2HFzC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAg3tCVvgYomOS2yQEwuBc4uBc.jpg", "/products/ABUIABACGAAg3tCVvgYo8IrCoQIwuBc4uBc.jpg", "/products/ABUIABACGAAg3tCVvgYokI6ixgQwuBc4uBc.jpg", "/products/ABUIABACGAAg3tCVvgYo3aHI6gMwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg3tCVvgYomOS2yQEwuBc4uBc.webp", "/products/ABUIABACGAAg3tCVvgYo8IrCoQIwuBc4uBc.webp", "/products/ABUIABACGAAg3tCVvgYokI6ixgQwuBc4uBc.webp", "/products/ABUIABACGAAg3tCVvgYo3aHI6gMwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW1128","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Peugeot 107 2005","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8158,9 +8158,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg-eOevgYo-9zkkAQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg-eOevgYo-9zkkAQwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg-eOevgYokLT9wgIwuBc4uBc.jpg", "/products/ABUIABACGAAg-eOevgYotvCllwIwuBc4uBc.jpg", "/products/ABUIABACGAAg-eOevgYo_62PvwcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg-eOevgYokLT9wgIwuBc4uBc.webp", "/products/ABUIABACGAAg-eOevgYotvCllwIwuBc4uBc.webp", "/products/ABUIABACGAAg-eOevgYo_62PvwcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW6001","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for GMC Acadia 2007-2012","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8190,9 +8190,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAggomfvgYotrP4ugUwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAggomfvgYotrP4ugUwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAggomfvgYo9KWY4AUwuBc4uBc.jpg", "/products/ABUIABACGAAggomfvgYoju39pwQwuBc4uBc.jpg", "/products/ABUIABACGAAggomfvgYoiJKa7AcwuBc4uBc.jpg", "/products/ABUIABACGAAggomfvgYoksaWtwYwuBc4uBc.jpg", "/products/ABUIABACGAAggomfvgYo8N6J2QcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAggomfvgYo9KWY4AUwuBc4uBc.webp", "/products/ABUIABACGAAggomfvgYoju39pwQwuBc4uBc.webp", "/products/ABUIABACGAAggomfvgYoiJKa7AcwuBc4uBc.webp", "/products/ABUIABACGAAggomfvgYoksaWtwYwuBc4uBc.webp", "/products/ABUIABACGAAggomfvgYo8N6J2QcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW3304","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Arm and Blade Set for Jeep Grand Cherokee","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8222,9 +8222,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg_d6evgYoosD3rAYwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg_d6evgYoosD3rAYwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg_d6evgYo7f_DgAEwuBc4uBc.jpg", "/products/ABUIABACGAAg_d6evgYogN__0wYwuBc4uBc.jpg", "/products/ABUIABACGAAg_d6evgYooryTtwYwuBc4uBc.jpg", "/products/ABUIABACGAAg_d6evgYowvHSyAMwuBc4uBc.jpg", "/products/ABUIABACGAAg_d6evgYo7NCE6gQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg_d6evgYo7f_DgAEwuBc4uBc.webp", "/products/ABUIABACGAAg_d6evgYogN__0wYwuBc4uBc.webp", "/products/ABUIABACGAAg_d6evgYooryTtwYwuBc4uBc.webp", "/products/ABUIABACGAAg_d6evgYowvHSyAMwuBc4uBc.webp", "/products/ABUIABACGAAg_d6evgYo7NCE6gQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW2001","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windscreen Wiper Blade Arm for BMW X3 E83 2003-2010","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8254,9 +8254,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg_diVvgYo9435WTC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAg_diVvgYo9435WTC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAg_diVvgYo6ImRiwEwuBc4uBc.jpg", "/products/ABUIABACGAAg_diVvgYokKzb3QMwuBc4uBc.jpg", "/products/ABUIABACGAAg_tiVvgYo0vewJDC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAg_diVvgYo6ImRiwEwuBc4uBc.webp", "/products/ABUIABACGAAg_diVvgYokKzb3QMwuBc4uBc.webp", "/products/ABUIABACGAAg_tiVvgYo0vewJDC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW4601","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Cadillac Escalade 2007-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8286,9 +8286,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg-pCVvgYoxOe6iwQw6Ac46Ac.jpg",
+    image: "/products/ABUIABACGAAg-pCVvgYoxOe6iwQw6Ac46Ac.webp",
 
-    gallery: ["/products/ABUIABACGAAg-pCVvgYowqnz9AUw6Ac46Ac.jpg", "/products/ABUIABACGAAg-pCVvgYowKK6qwYw6Ac46Ac.jpg", "/products/ABUIABACGAAg-pCVvgYotvr8ywUw6Ac46Ac.jpg", "/products/ABUIABACGAAg-pCVvgYogJ2YwwUw6Ac46Ac.jpg", "/products/ABUIABACGAAg-pCVvgYo1IywXjDoBzjoBw.jpg"],
+    gallery: ["/products/ABUIABACGAAg-pCVvgYowqnz9AUw6Ac46Ac.webp", "/products/ABUIABACGAAg-pCVvgYowKK6qwYw6Ac46Ac.webp", "/products/ABUIABACGAAg-pCVvgYotvr8ywUw6Ac46Ac.webp", "/products/ABUIABACGAAg-pCVvgYogJ2YwwUw6Ac46Ac.webp", "/products/ABUIABACGAAg-pCVvgYo1IywXjDoBzjoBw.webp"],
 
     technicalDetails: {"Product Model":"BW0311","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windscreen Wiper Blade Arm for HONDA FIT 2009-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8318,9 +8318,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglIufvgYo8vbcsgEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglIufvgYo8vbcsgEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglIufvgYo34mimAEwuBc4uBc.jpg", "/products/ABUIABACGAAglIufvgYoyOrJnAUwuBc4uBc.jpg", "/products/ABUIABACGAAglIufvgYo8OSLhQYwuBc4uBc.jpg", "/products/ABUIABACGAAglIufvgYouJnk0AUwuBc4uBc.jpg", "/products/ABUIABACGAAglIufvgYopcytjgMwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAglIufvgYo34mimAEwuBc4uBc.webp", "/products/ABUIABACGAAglIufvgYoyOrJnAUwuBc4uBc.webp", "/products/ABUIABACGAAglIufvgYo8OSLhQYwuBc4uBc.webp", "/products/ABUIABACGAAglIufvgYouJnk0AUwuBc4uBc.webp", "/products/ABUIABACGAAglIufvgYopcytjgMwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW4502","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windscreen Wiper Blade Combination for SAAB 9-5 2010","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8350,9 +8350,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg3uWevgYoj8Suhgcw6Ac46Ac.jpg",
+    image: "/products/ABUIABACGAAg3uWevgYoj8Suhgcw6Ac46Ac.webp",
 
-    gallery: ["/products/ABUIABACGAAg3uWevgYowOWfgAcw6Ac46Ac.jpg", "/products/ABUIABACGAAg3uWevgYokMTAlgMw6Ac46Ac.jpg"],
+    gallery: ["/products/ABUIABACGAAg3uWevgYowOWfgAcw6Ac46Ac.webp", "/products/ABUIABACGAAg3uWevgYokMTAlgMw6Ac46Ac.webp"],
 
     technicalDetails: {"Product Model":"BW3311","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Jeep Compass 2017-2019","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8382,9 +8382,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg95afvgYolLWkCzC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAg95afvgYolLWkCzC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAg95afvgYomOebkgUwuBc4uBc.jpg", "/products/ABUIABACGAAg95afvgYorLvFhwMwuBc4uBc.jpg", "/products/ABUIABACGAAg95afvgYo0veUvAQwuBc4uBc.jpg", "/products/ABUIABACGAAg95afvgYo6Li3zQEwuBc4uBc.jpg", "/products/ABUIABACGAAg95afvgYo8MfB3AQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg95afvgYomOebkgUwuBc4uBc.webp", "/products/ABUIABACGAAg95afvgYorLvFhwMwuBc4uBc.webp", "/products/ABUIABACGAAg95afvgYo0veUvAQwuBc4uBc.webp", "/products/ABUIABACGAAg95afvgYo6Li3zQEwuBc4uBc.webp", "/products/ABUIABACGAAg95afvgYo8MfB3AQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0244","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Toyota Yaris 1999","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8414,9 +8414,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx9eVvgYo1uXUvwUwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx9eVvgYo1uXUvwUwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx9eVvgYolObkMzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgx9eVvgYo4JbvkQQwuBc4uBc.jpg", "/products/ABUIABACGAAgx9eVvgYowp6AywEwuBc4uBc.jpg", "/products/ABUIABACGAAgx9eVvgYoxMSZpQYwuBc4uBc.jpg", "/products/ABUIABACGAAgx9eVvgYo7KzMkgMwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx9eVvgYolObkMzC4Fzi4Fw.webp", "/products/ABUIABACGAAgx9eVvgYo4JbvkQQwuBc4uBc.webp", "/products/ABUIABACGAAgx9eVvgYowp6AywEwuBc4uBc.webp", "/products/ABUIABACGAAgx9eVvgYoxMSZpQYwuBc4uBc.webp", "/products/ABUIABACGAAgx9eVvgYo7KzMkgMwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0705","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade and Arm for FORD EDGE 2010-2014","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8446,9 +8446,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxeyevgYozeHfxQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxeyevgYozeHfxQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxuyevgYoiKevsAcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgxuyevgYoiKevsAcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0713","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade and Arm for ford Kuga 2008-2011","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8478,9 +8478,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg6rOVvgYogZ9bMLgXOLgX.jpg",
+    image: "/products/ABUIABACGAAg6rOVvgYogZ9bMLgXOLgX.webp",
 
-    gallery: ["/products/ABUIABACGAAg6rOVvgYokOnvpgIwuBc4uBc.jpg", "/products/ABUIABACGAAg6rOVvgYolueizgcwuBc4uBc.jpg", "/products/ABUIABACGAAg6rOVvgYou6Sf2wYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg6rOVvgYokOnvpgIwuBc4uBc.webp", "/products/ABUIABACGAAg6rOVvgYolueizgcwuBc4uBc.webp", "/products/ABUIABACGAAg6rOVvgYou6Sf2wYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0233","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Toyota 4Runner 2003-2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8510,9 +8510,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgjoKfvgYomI7puQMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgjoKfvgYomI7puQMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgjoKfvgYogMiFrAMwuBc4uBc.jpg", "/products/ABUIABACGAAgjoKfvgYo1Pnq0QUwuBc4uBc.jpg", "/products/ABUIABACGAAgjoKfvgYogunugAcwuBc4uBc.jpg", "/products/ABUIABACGAAgjoKfvgYos7i3ggYwuBc4uBc.jpg", "/products/ABUIABACGAAgj4KfvgYozoSz5wIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgjoKfvgYogMiFrAMwuBc4uBc.webp", "/products/ABUIABACGAAgjoKfvgYo1Pnq0QUwuBc4uBc.webp", "/products/ABUIABACGAAgjoKfvgYogunugAcwuBc4uBc.webp", "/products/ABUIABACGAAgjoKfvgYos7i3ggYwuBc4uBc.webp", "/products/ABUIABACGAAgj4KfvgYozoSz5wIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW1602","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for Buick Enclave 2008-2017","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8542,9 +8542,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAguJeVvgYogcv38wYwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAguJeVvgYogcv38wYwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAguJeVvgYonunl6QYwuBc4uBc.jpg", "/products/ABUIABACGAAguJeVvgYo8MCnygYwuBc4uBc.jpg", "/products/ABUIABACGAAguZeVvgYo2JGJ1wEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAguJeVvgYonunl6QYwuBc4uBc.webp", "/products/ABUIABACGAAguJeVvgYo8MCnygYwuBc4uBc.webp", "/products/ABUIABACGAAguZeVvgYo2JGJ1wEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW1913","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for Chevrolet ONIX GEN II","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8574,9 +8574,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgsLuVvgYooaOR-QUwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgsLuVvgYooaOR-QUwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgsLuVvgYo8Nb-7QQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgsLuVvgYo8Nb-7QQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW1727","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for FIAT 500 2007-2019","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8606,9 +8606,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgmb6evgYo2tLtlwQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgmb6evgYo2tLtlwQwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgmb6evgYokruD9wMwuBc4uBc.jpg", "/products/ABUIABACGAAgmb6evgYoxfa_jwQwuBc4uBc.jpg", "/products/ABUIABACGAAgmb6evgYohKC6zgEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgmb6evgYokruD9wMwuBc4uBc.webp", "/products/ABUIABACGAAgmb6evgYoxfa_jwQwuBc4uBc.webp", "/products/ABUIABACGAAgmb6evgYohKC6zgEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0718","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for ford Kuga 2013-2017","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8638,9 +8638,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgyZ2VvgYo1JuZKjC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAgyZ2VvgYo1JuZKjC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAgyZ2VvgYogNim8gUwuBc4uBc.jpg", "/products/ABUIABACGAAgyZ2VvgYo_r3WzQYwuBc4uBc.jpg", "/products/ABUIABACGAAgyZ2VvgYoxpv01wYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgyZ2VvgYogNim8gUwuBc4uBc.webp", "/products/ABUIABACGAAgyZ2VvgYo_r3WzQYwuBc4uBc.webp", "/products/ABUIABACGAAgyZ2VvgYoxpv01wYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0822","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for Hyundai HB20 2012-","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8670,9 +8670,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg1o6fvgYo182zhgIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg1o6fvgYo182zhgIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg1o6fvgYo1NDcMjC4Fzi4Fw.jpg", "/products/ABUIABACGAAg1o6fvgYoxtKU4QQwuBc4uBc.jpg", "/products/ABUIABACGAAg1o6fvgYotZfYZjC4Fzi4Fw.jpg", "/products/ABUIABACGAAg1o6fvgYo6tObvwUwuBc4uBc.jpg", "/products/ABUIABACGAAg1o6fvgYoqLr8kAQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg1o6fvgYo1NDcMjC4Fzi4Fw.webp", "/products/ABUIABACGAAg1o6fvgYoxtKU4QQwuBc4uBc.webp", "/products/ABUIABACGAAg1o6fvgYotZfYZjC4Fzi4Fw.webp", "/products/ABUIABACGAAg1o6fvgYo6tObvwUwuBc4uBc.webp", "/products/ABUIABACGAAg1o6fvgYoqLr8kAQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0802","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Hyundai Veracruz 2007-2012","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8702,9 +8702,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg-eCevgYogKD6uQIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg-eCevgYogKD6uQIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg-eCevgYogPCXlQUwuBc4uBc.jpg", "/products/ABUIABACGAAg-eCevgYo4KWZuQUwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg-eCevgYogPCXlQUwuBc4uBc.webp", "/products/ABUIABACGAAg-eCevgYo4KWZuQUwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW3302","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for Jeep Commander 2010","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8734,9 +8734,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAghduevgYorOvzkwIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAghduevgYorOvzkwIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAghduevgYosY--0wcwuBc4uBc.jpg", "/products/ABUIABACGAAghduevgYo64Le0wMwuBc4uBc.jpg", "/products/ABUIABACGAAghduevgYo_vmxggUwuBc4uBc.jpg", "/products/ABUIABACGAAghduevgYo-O6IsAQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAghduevgYosY--0wcwuBc4uBc.webp", "/products/ABUIABACGAAghduevgYo64Le0wMwuBc4uBc.webp", "/products/ABUIABACGAAghduevgYo_vmxggUwuBc4uBc.webp", "/products/ABUIABACGAAghduevgYo-O6IsAQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW3301","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade Arm Set for Jeep Grand Cherokee 2005-2010","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8766,9 +8766,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgtv6UvgYo2Ovt6gUwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgtv6UvgYo2Ovt6gUwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgtv6UvgYoqMCzmgMwuBc4uBc.jpg", "/products/ABUIABACGAAgtv6UvgYo0NuUwQEwuBc4uBc.jpg", "/products/ABUIABACGAAgt-6UvgYo_vWvuQIwuBc4uBc.jpg", "/products/ABUIABACGAAgt-6UvgYoju6S_gQwuBc4uBc.jpg", "/products/ABUIABACGAAgt-6UvgYowMvTogYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgtv6UvgYoqMCzmgMwuBc4uBc.webp", "/products/ABUIABACGAAgtv6UvgYo0NuUwQEwuBc4uBc.webp", "/products/ABUIABACGAAgt-6UvgYo_vWvuQIwuBc4uBc.webp", "/products/ABUIABACGAAgt-6UvgYoju6S_gQwuBc4uBc.webp", "/products/ABUIABACGAAgt-6UvgYowMvTogYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0914","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for KIA SEDONA 2006-2014","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8798,9 +8798,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg8d_evgYogOHTngcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg8d_evgYogOHTngcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg8d_evgYo2OvWoQMwuBc4uBc.jpg", "/products/ABUIABACGAAg8d_evgYo6K-4ggQwuBc4uBc.jpg", "/products/ABUIABACGAAg8t_evgYotIeklQIwuBc4uBc.jpg", "/products/ABUIABACGAAg8t_evgYoteT-2AYwuBc4uBc.jpg", "/products/ABUIABACGAAg8t_evgYoiouewwQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg8d_evgYo2OvWoQMwuBc4uBc.webp", "/products/ABUIABACGAAg8d_evgYo6K-4ggQwuBc4uBc.webp", "/products/ABUIABACGAAg8t_evgYotIeklQIwuBc4uBc.webp", "/products/ABUIABACGAAg8t_evgYoteT-2AYwuBc4uBc.webp", "/products/ABUIABACGAAg8t_evgYoiouewwQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0246","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for LEXUS CT200H 2011-2017","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8830,9 +8830,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgl4efvgYo09TS7wUwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgl4efvgYo09TS7wUwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgl4efvgYo8PTKyQMwuBc4uBc.jpg", "/products/ABUIABACGAAgl4efvgYomNbdrQYwuBc4uBc.jpg", "/products/ABUIABACGAAgl4efvgYoueTa2wIwuBc4uBc.jpg", "/products/ABUIABACGAAgl4efvgYok5Dq6wcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgl4efvgYo8PTKyQMwuBc4uBc.webp", "/products/ABUIABACGAAgl4efvgYomNbdrQYwuBc4uBc.webp", "/products/ABUIABACGAAgl4efvgYoueTa2wIwuBc4uBc.webp", "/products/ABUIABACGAAgl4efvgYok5Dq6wcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0606","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for Mazda CX-7 2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8862,7 +8862,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgi9mevgYoiqfnhAEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgi9mevgYoiqfnhAEwuBc4uBc.webp",
 
     gallery: [],
 
@@ -8894,9 +8894,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAggZWfvgYouu-Y0gMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAggZWfvgYouu-Y0gMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAggZWfvgYoiMbL_wUwuBc4uBc.jpg", "/products/ABUIABACGAAggZWfvgYooratjAUwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAggZWfvgYoiMbL_wUwuBc4uBc.webp", "/products/ABUIABACGAAggZWfvgYooratjAUwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW2403","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Renault Scenic RX4","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8926,9 +8926,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAggMKVvgYo-MHNNDC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAggMKVvgYo-MHNNDC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAggcKVvgYo0K77lgIwuBc4uBc.jpg", "/products/ABUIABACGAAggcKVvgYonOCrgQQwuBc4uBc.jpg", "/products/ABUIABACGAAggcKVvgYo7KrVyQYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAggcKVvgYo0K77lgIwuBc4uBc.webp", "/products/ABUIABACGAAggcKVvgYonOCrgQQwuBc4uBc.webp", "/products/ABUIABACGAAggcKVvgYo7KrVyQYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW4504","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for Saab 9-7X 2005-2009","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8958,9 +8958,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg09SVvgYolJ7n9AIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg09SVvgYolJ7n9AIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg1NSVvgYohI6oowUwuBc4uBc.jpg", "/products/ABUIABACGAAg1NSVvgYoqLjdyQUwuBc4uBc.jpg", "/products/ABUIABACGAAg1NSVvgYopN3h0AQwuBc4uBc.jpg", "/products/ABUIABACGAAg1NSVvgYo0ObI1wYwuBc4uBc.jpg", "/products/ABUIABACGAAg1NSVvgYogJul3gMwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg1NSVvgYohI6oowUwuBc4uBc.webp", "/products/ABUIABACGAAg1NSVvgYoqLjdyQUwuBc4uBc.webp", "/products/ABUIABACGAAg1NSVvgYopN3h0AQwuBc4uBc.webp", "/products/ABUIABACGAAg1NSVvgYo0ObI1wYwuBc4uBc.webp", "/products/ABUIABACGAAg1NSVvgYogJul3gMwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0205","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for TOYOTA RAV4 2000-2005","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -8990,7 +8990,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg346VvgYo7Zn1vAMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg346VvgYo7Zn1vAMwuBc4uBc.webp",
 
     gallery: [],
 
@@ -9022,9 +9022,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgnYCVvgYo7Mqo0wQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgnYCVvgYo7Mqo0wQwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgnYCVvgYooPfTwAEwuBc4uBc.jpg", "/products/ABUIABACGAAgnYCVvgYo8dO3RTC4Fzi4Fw.jpg", "/products/ABUIABACGAAgnYCVvgYol8DolAMwuBc4uBc.jpg", "/products/ABUIABACGAAgnYCVvgYonpnfhAcwuBc4uBc.jpg", "/products/ABUIABACGAAgnYCVvgYorMn7wwIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgnYCVvgYooPfTwAEwuBc4uBc.webp", "/products/ABUIABACGAAgnYCVvgYo8dO3RTC4Fzi4Fw.webp", "/products/ABUIABACGAAgnYCVvgYol8DolAMwuBc4uBc.webp", "/products/ABUIABACGAAgnYCVvgYonpnfhAcwuBc4uBc.webp", "/products/ABUIABACGAAgnYCVvgYorMn7wwIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW2312","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm for VOLVO XC60 2011-","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9054,9 +9054,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAguYKVvgYopeHr2wMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAguYKVvgYopeHr2wMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAguYKVvgYosZag3QEwuBc4uBc.jpg", "/products/ABUIABACGAAguYKVvgYosOeJYTC4Fzi4Fw.jpg", "/products/ABUIABACGAAguYKVvgYopLCd4gIwuBc4uBc.jpg", "/products/ABUIABACGAAguYKVvgYo1aD-wwMwuBc4uBc.jpg", "/products/ABUIABACGAAguYKVvgYottLDvQUwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAguYKVvgYosZag3QEwuBc4uBc.webp", "/products/ABUIABACGAAguYKVvgYosOeJYTC4Fzi4Fw.webp", "/products/ABUIABACGAAguYKVvgYopLCd4gIwuBc4uBc.webp", "/products/ABUIABACGAAguYKVvgYo1aD-wwMwuBc4uBc.webp", "/products/ABUIABACGAAguYKVvgYottLDvQUwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW2303","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Volvo XC90 2007","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9086,9 +9086,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgz-6evgYoyqSj9gIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgz-6evgYoyqSj9gIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgz-6evgYo0PnK7wQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgz-6evgYo0PnK7wQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0317","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Blade Arm Set for Honda CRV 2002-2006","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9118,9 +9118,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxYiVvgYo_uby0AYwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxYiVvgYo_uby0AYwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxYiVvgYo95_wxgcwuBc4uBc.jpg", "/products/ABUIABACGAAgxYiVvgYowO_k1AQwuBc4uBc.jpg", "/products/ABUIABACGAAgxYiVvgYogJzZgwcwuBc4uBc.jpg", "/products/ABUIABACGAAgxYiVvgYom_iayAYwuBc4uBc.jpg", "/products/ABUIABACGAAgxYiVvgYomuGChQIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgxYiVvgYo95_wxgcwuBc4uBc.webp", "/products/ABUIABACGAAgxYiVvgYowO_k1AQwuBc4uBc.webp", "/products/ABUIABACGAAgxYiVvgYogJzZgwcwuBc4uBc.webp", "/products/ABUIABACGAAgxYiVvgYom_iayAYwuBc4uBc.webp", "/products/ABUIABACGAAgxYiVvgYomuGChQIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW2307","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Windshield Wiper Combination for VOLVO V70 2000-2004","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9150,9 +9150,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgnoGfvgYogOrWiwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgnoGfvgYogOrWiwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgnoGfvgYouo_ZiwUwuBc4uBc.jpg", "/products/ABUIABACGAAgnoGfvgYo04ibwQIwuBc4uBc.jpg", "/products/ABUIABACGAAgnoGfvgYosu_pzwUwuBc4uBc.jpg", "/products/ABUIABACGAAgnoGfvgYo9I23DDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgnoGfvgYo_93B1QQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgnoGfvgYouo_ZiwUwuBc4uBc.webp", "/products/ABUIABACGAAgnoGfvgYo04ibwQIwuBc4uBc.webp", "/products/ABUIABACGAAgnoGfvgYosu_pzwUwuBc4uBc.webp", "/products/ABUIABACGAAgnoGfvgYo9I23DDC4Fzi4Fw.webp", "/products/ABUIABACGAAgnoGfvgYo_93B1QQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0216","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Wiper Arm Blade for Lexus RX450H 2009 - 2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9182,9 +9182,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgq-CevgYowOru-AEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgq-CevgYowOru-AEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgq-CevgYo3PHg2gcwuBc4uBc.jpg", "/products/ABUIABACGAAgq-CevgYouM7R9AQwuBc4uBc.jpg", "/products/ABUIABACGAAgq-CevgYo8LOp4wQwuBc4uBc.jpg", "/products/ABUIABACGAAgq-CevgYo-JynzAQwuBc4uBc.jpg", "/products/ABUIABACGAAgq-CevgYo0OORswIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgq-CevgYo3PHg2gcwuBc4uBc.webp", "/products/ABUIABACGAAgq-CevgYouM7R9AQwuBc4uBc.webp", "/products/ABUIABACGAAgq-CevgYo8LOp4wQwuBc4uBc.webp", "/products/ABUIABACGAAgq-CevgYo-JynzAQwuBc4uBc.webp", "/products/ABUIABACGAAgq-CevgYo0OORswIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0322","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Wiper Blade and Arm for HONDA ODYSSEY 2005-2010","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9216,9 +9216,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgi5SfvgYoo7Xl0wMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgi5SfvgYoo7Xl0wMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgi5SfvgYossKF6wMwuBc4uBc.jpg", "/products/ABUIABACGAAgi5SfvgYoyOeS2AEwuBc4uBc.jpg", "/products/ABUIABACGAAgi5SfvgYokI-BmAUwuBc4uBc.jpg", "/products/ABUIABACGAAgi5SfvgYo_ZzV6QIwuBc4uBc.jpg", "/products/ABUIABACGAAgi5SfvgYo9tGa0QYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgi5SfvgYossKF6wMwuBc4uBc.webp", "/products/ABUIABACGAAgi5SfvgYoyOeS2AEwuBc4uBc.webp", "/products/ABUIABACGAAgi5SfvgYokI-BmAUwuBc4uBc.webp", "/products/ABUIABACGAAgi5SfvgYo_ZzV6QIwuBc4uBc.webp", "/products/ABUIABACGAAgi5SfvgYo9tGa0QYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW1601","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Wiper Blade Arm for Buick Excelle XT 2010-2017","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9248,9 +9248,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg_byevgYovIGEpQEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg_byevgYovIGEpQEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg_byevgYogPKh6gcwuBc4uBc.jpg", "/products/ABUIABACGAAg_byevgYopPXpmAYwuBc4uBc.jpg", "/products/ABUIABACGAAg_byevgYolpm88wQwuBc4uBc.jpg", "/products/ABUIABACGAAg_byevgYo1s-msQYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg_byevgYogPKh6gcwuBc4uBc.webp", "/products/ABUIABACGAAg_byevgYopPXpmAYwuBc4uBc.webp", "/products/ABUIABACGAAg_byevgYolpm88wQwuBc4uBc.webp", "/products/ABUIABACGAAg_byevgYo1s-msQYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW3503","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Wiper Blade Arm for DODGE JOURNEY JCUV 2009-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9280,9 +9280,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg3q_VvgYooPuPJjC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAg3q_VvgYooPuPJjC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAg3a_VvgYo6LLa8QcwuBc4uBc.jpg", "/products/ABUIABACGAAg3q_VvgYolpHt_gMwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg3a_VvgYo6LLa8QcwuBc4uBc.webp", "/products/ABUIABACGAAg3q_VvgYolpHt_gMwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW2301","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Wiper Blade Arm for Volvo XC90 2002-2006","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9312,9 +9312,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg0PaevgYolN66vQEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg0PaevgYolN66vQEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg0PaevgYo5MqF4gIwzAg4zAg.jpg", "/products/ABUIABACGAAg0PaevgYoqPGn7wEwuBc4uBc.jpg", "/products/ABUIABACGAAg0PaevgYouJm6JTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAg0PaevgYo5MqF4gIwzAg4zAg.webp", "/products/ABUIABACGAAg0PaevgYoqPGn7wEwuBc4uBc.webp", "/products/ABUIABACGAAg0PaevgYouJm6JTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW1802","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Wiper Blade Arm Set for VW Multivan T5 2003 - 2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9344,9 +9344,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx6GVvgYo_JD0kAEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx6GVvgYo_JD0kAEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx6GVvgYo3YnHuQUwuBc4uBc.jpg", "/products/ABUIABACGAAgx6GVvgYotO-6_AEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx6GVvgYo3YnHuQUwuBc4uBc.webp", "/products/ABUIABACGAAgx6GVvgYotO-6_AEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0307","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Rear Wiper Blades and Arm Set for Honda Pilot 2009-2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9376,9 +9376,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"26+13\"","Color":"Black","Fitment":"26+13 Inch Front Wiper Blades for Chevrolet Trax 2012-2016","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9408,9 +9408,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAglrPvvQYom53pxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.jpg", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.jpg", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAglrPvvQYohP_C3gIwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo9K_8ywUwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYo_L-DYTC4Fzi4Fw.webp", "/products/ABUIABACGAAglrPvvQYo1K367wcwuBc4uBc.webp", "/products/ABUIABACGAAglrPvvQYooMHP7AEwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-829","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Soft Special Windshield Wiper Blades for VW Tiguan Touran","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9440,9 +9440,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.webp", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"24+19\"","Color":"Black","Fitment":"24+19 Inch Front Wiper Blades for Jaguar","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9472,9 +9472,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxrCEvgYoovikxwEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxrCEvgYoovikxwEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxrCEvgYogP3jkgEwuBc4uBc.jpg", "/products/ABUIABACGAAgxrCEvgYo7LLaoAYwuBc4uBc.jpg", "/products/ABUIABACGAAgxrCEvgYo0JbSxQcwuBc4uBc.jpg", "/products/ABUIABACGAAgxrCEvgYooPrSGTC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxrCEvgYouJPXuQYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgxrCEvgYogP3jkgEwuBc4uBc.webp", "/products/ABUIABACGAAgxrCEvgYo7LLaoAYwuBc4uBc.webp", "/products/ABUIABACGAAgxrCEvgYo0JbSxQcwuBc4uBc.webp", "/products/ABUIABACGAAgxrCEvgYooPrSGTC4Fzi4Fw.webp", "/products/ABUIABACGAAgxrCEvgYouJPXuQYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-902","Category":"Bus Truck Wiper","Size":"20-28\"","Color":"Black","Fitment":"Truck Wiper Blade with Rubber Refill","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9504,9 +9504,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgkM6VvgYokcn8djC4Fzi4Fw.jpg",
+    image: "/products/ABUIABACGAAgkM6VvgYokcn8djC4Fzi4Fw.webp",
 
-    gallery: ["/products/ABUIABACGAAgkM6VvgYo8O7s0gQw6Ac46Ac.jpg", "/products/ABUIABACGAAgkM6VvgYo56z8mwcwuBc4uBc.jpg", "/products/ABUIABACGAAgkM6VvgYouuClswEwuBc4uBc.jpg", "/products/ABUIABACGAAgkM6VvgYoj-ru-QcwuBc4uBc.jpg", "/products/ABUIABACGAAgkM6VvgYooIe79AQwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgkM6VvgYo8O7s0gQw6Ac46Ac.webp", "/products/ABUIABACGAAgkM6VvgYo56z8mwcwuBc4uBc.webp", "/products/ABUIABACGAAgkM6VvgYouuClswEwuBc4uBc.webp", "/products/ABUIABACGAAgkM6VvgYoj-ru-QcwuBc4uBc.webp", "/products/ABUIABACGAAgkM6VvgYooIe79AQwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW2005","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Windshield Wiper Arm Blade for BMW X1 E84 2010-2015","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9536,9 +9536,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAggJaVvgYosYC4gwQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAggJaVvgYosYC4gwQwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAggJaVvgYo4KyvWjC4Fzi4Fw.jpg", "/products/ABUIABACGAAggJaVvgYouJLtYTC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAggJaVvgYo4KyvWjC4Fzi4Fw.webp", "/products/ABUIABACGAAggJaVvgYouJLtYTC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW1914","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Windshield Wiper Blade and Arm for Chevrolet tracker 2021","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9568,9 +9568,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.webp", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"Standard","Color":"Black","Fitment":"Wholesale Car External Accessories Wiper Blade Front Windshield Soft Wipers for VOLVO XC90 S80","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9600,9 +9600,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgv5CfvgYo_I3K6wUwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgv5CfvgYo_I3K6wUwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgv5CfvgYokc2-6gcwuBc4uBc.jpg", "/products/ABUIABACGAAgv5CfvgYo9NuRmwQwuBc4uBc.jpg", "/products/ABUIABACGAAgv5CfvgYokbnViwUwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgv5CfvgYokc2-6gcwuBc4uBc.webp", "/products/ABUIABACGAAgv5CfvgYo9NuRmwQwuBc4uBc.webp", "/products/ABUIABACGAAgv5CfvgYokbnViwUwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0306","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Rear Wiper Blade and Arm Set for Honda Odyssey 2005-2010","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9632,9 +9632,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.webp", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"28+26\"","Color":"Black","Fitment":"Wholesale Car Front Windshield 28/26 Inches Wiper Blades for PEUGEOT 307 2004-2008","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9664,9 +9664,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg1qHwvQYo0KCQ6QQwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg1qHwvQYo0KCQ6QQwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg1aHwvQYoypLFyAIwuBc4uBc.jpg", "/products/ABUIABACGAAg1aHwvQYo95CfigUwuBc4uBc.jpg", "/products/ABUIABACGAAg1aHwvQYovdHt-gYwuBc4uBc.jpg", "/products/ABUIABACGAAg1aHwvQYooKyrkAMwuBc4uBc.jpg", "/products/ABUIABACGAAg1aHwvQYo6L33wAUwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg1aHwvQYoypLFyAIwuBc4uBc.webp", "/products/ABUIABACGAAg1aHwvQYo95CfigUwuBc4uBc.webp", "/products/ABUIABACGAAg1aHwvQYovdHt-gYwuBc4uBc.webp", "/products/ABUIABACGAAg1aHwvQYooKyrkAMwuBc4uBc.webp", "/products/ABUIABACGAAg1aHwvQYo6L33wAUwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-703","Category":"Specific Fit Frame Wiper","Size":"24+18\"","Color":"Black","Fitment":"Wholesale Car Front Windshield Special 24+18 Inch Wiper Blade for IKCO SAMMAND 2001","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9696,9 +9696,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg9rHvvQYo0ZXE8AMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg9rHvvQYo0ZXE8AMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.jpg", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAg9rHvvQYo8s_HoQQwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYonJ2ZwAYwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYossnn7gEwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYo09PRkAUwuBc4uBc.webp", "/products/ABUIABACGAAg9rHvvQYo-M6xKzC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-827","Category":"Specific Fit","Size":"24+18\"","Color":"Black","Fitment":"Front Wiper Blades for Renault Megane IV 2016-2020","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9728,9 +9728,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgtLfvvQYojsib8wEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgtLfvvQYojsib8wEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgtLfvvQYotoSE8wYwuBc4uBc.jpg", "/products/ABUIABACGAAgtLfvvQYoyOvGrQUwuBc4uBc.jpg", "/products/ABUIABACGAAgtLfvvQYo6JrCxgMwuBc4uBc.jpg", "/products/ABUIABACGAAgtLfvvQYonvHwZzC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAgtLfvvQYotoSE8wYwuBc4uBc.webp", "/products/ABUIABACGAAgtLfvvQYoyOvGrQUwuBc4uBc.webp", "/products/ABUIABACGAAgtLfvvQYo6JrCxgMwuBc4uBc.webp", "/products/ABUIABACGAAgtLfvvQYonvHwZzC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW-841","Category":"Specific Fit","Size":"26+18”","Color":"Black","Fitment":"Wholesale Front Cleaning Windshield 18+26 Inches Soft Wiper Blades for VW GOLF VII 7 Mk7","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9760,9 +9760,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgnbjvvQYot4zH1AEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgnbjvvQYot4zH1AEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgnbjvvQYo9K_QlAMwuBc4uBc.jpg", "/products/ABUIABACGAAgnbjvvQYo9PDcLTC4Fzi4Fw.jpg", "/products/ABUIABACGAAgnbjvvQYow7WjiwMwuBc4uBc.jpg", "/products/ABUIABACGAAgnbjvvQYowvS-2AQwuBc4uBc.jpg", "/products/ABUIABACGAAgnLjvvQYoxJHZkwQw6Ac46Ac.jpg"],
+    gallery: ["/products/ABUIABACGAAgnbjvvQYo9K_QlAMwuBc4uBc.webp", "/products/ABUIABACGAAgnbjvvQYo9PDcLTC4Fzi4Fw.webp", "/products/ABUIABACGAAgnbjvvQYow7WjiwMwuBc4uBc.webp", "/products/ABUIABACGAAgnbjvvQYowvS-2AQwuBc4uBc.webp", "/products/ABUIABACGAAgnLjvvQYoxJHZkwQw6Ac46Ac.webp"],
 
     technicalDetails: {"Product Model":"BW-N","Category":"Specific Fit","Size":"22+16\"","Color":"Black","Fitment":"Wholesale Front Windshield 22+16 Inches Soft Wiper Blades for Renault Dacia Dokker 2016-2020","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9792,9 +9792,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgx7XvvQYoxMfRlgcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.jpg", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.jpg", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.jpg", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgx7XvvQYowNKyiwIwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYomv6g_wYwuBc4uBc.webp", "/products/ABUIABACGAAgx7XvvQYo-LC-GDC4Fzi4Fw.webp", "/products/ABUIABACGAAgyLXvvQYohI7WqAQwuBc4uBc.webp", "/products/ABUIABACGAAgyLXvvQYo38vTvAYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-831","Category":"Specific Fit","Size":"24+16\"","Color":"Black","Fitment":"Wholesale Front windshield 24+16 inches Wiper Blade Fit for Audi A1 MK1 2010-2017","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9824,9 +9824,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAghrbvvQYo5v77rwIwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAghrbvvQYo5v77rwIwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAghrbvvQYo1ITM8AMwuBc4uBc.jpg", "/products/ABUIABACGAAghrbvvQYo-seEcjC4Fzi4Fw.jpg", "/products/ABUIABACGAAghrbvvQYoiriNhwMwuBc4uBc.jpg", "/products/ABUIABACGAAghrbvvQYorreewAMwuBc4uBc.jpg", "/products/ABUIABACGAAghrbvvQYotL2q-wIwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAghrbvvQYo1ITM8AMwuBc4uBc.webp", "/products/ABUIABACGAAghrbvvQYo-seEcjC4Fzi4Fw.webp", "/products/ABUIABACGAAghrbvvQYoiriNhwMwuBc4uBc.webp", "/products/ABUIABACGAAghrbvvQYorreewAMwuBc4uBc.webp", "/products/ABUIABACGAAghrbvvQYotL2q-wIwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-835","Category":"Specific Fit","Size":"24+21\"","Color":"Black","Fitment":"Wholesale Front Windshield 24+21Inches Soft Wiper Blades for VW Phaeton 2002-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9858,9 +9858,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABAEGAAgsc_SwwYozKjR-Qcw6Ac46Ac.jpg",
+    image: "/products/ABUIABAEGAAgsc_SwwYozKjR-Qcw6Ac46Ac.webp",
 
-    gallery: ["/products/ABUIABAEGAAgsM_SwwYo2qzvzwEw6Ac46Ac.jpg", "/products/ABUIABACGAAgsc_SwwYosOzJsQcw6Ac46Ac.jpg", "/products/ABUIABACGAAgsM_SwwYo-9u_vQQw6Ac46Ac.jpg", "/products/ABUIABACGAAgsM_SwwYoy-TYBjDoBzjoBw.jpg"],
+    gallery: ["/products/ABUIABAEGAAgsM_SwwYo2qzvzwEw6Ac46Ac.webp", "/products/ABUIABACGAAgsc_SwwYosOzJsQcw6Ac46Ac.webp", "/products/ABUIABACGAAgsM_SwwYo-9u_vQQw6Ac46Ac.webp", "/products/ABUIABACGAAgsM_SwwYoy-TYBjDoBzjoBw.webp"],
 
     technicalDetails: {"Product Model":"BW-018","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"Wholesale Mercedes Benz part 251-820-01-44 Front Arm","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9890,9 +9890,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABAEGAAgi96SwwYonP3oaTDoBzjoBw.jpg",
+    image: "/products/ABUIABAEGAAgi96SwwYonP3oaTDoBzjoBw.webp",
 
-    gallery: ["/products/ABUIABAEGAAgid6SwwYovLmI-Acw6Ac46Ac.jpg", "/products/ABUIABACGAAgid6SwwYonveG5wEw6Ac46Ac.jpg", "/products/ABUIABACGAAgi96SwwYozoq89QYw6Ac46Ac.jpg"],
+    gallery: ["/products/ABUIABAEGAAgid6SwwYovLmI-Acw6Ac46Ac.webp", "/products/ABUIABACGAAgid6SwwYonveG5wEw6Ac46Ac.webp", "/products/ABUIABACGAAgi96SwwYozoq89QYw6Ac46Ac.webp"],
 
     technicalDetails: {"Product Model":"BW-019","Category":"Wiper Arm","Size":"Standard","Color":"Black","Fitment":"Wholesale Mercedes-Benz parts 221-820-02-44 Wiper Arm","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9922,9 +9922,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg28efvgYosa6SvwMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg28efvgYosa6SvwMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg28efvgYo8P2ZiwQwuBc4uBc.jpg", "/products/ABUIABACGAAg28efvgYo57KTqQMwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg28efvgYo8P2ZiwQwuBc4uBc.webp", "/products/ABUIABACGAAg28efvgYo57KTqQMwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW2419","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Rear Windscreen Wiper Blade Arm for Renault Twingo MK1 1993 - 2007","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9954,9 +9954,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgt-KevgYo5u7NxAMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgt-KevgYo5u7NxAMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgt-KevgYoqc-WjgIwuBc4uBc.jpg", "/products/ABUIABACGAAgt-KevgYojO3OigYwuBc4uBc.jpg", "/products/ABUIABACGAAgt-KevgYozK7r-gQwuBc4uBc.jpg", "/products/ABUIABACGAAgt-KevgYo8MiGzQEwuBc4uBc.jpg", "/products/ABUIABACGAAgt-KevgYo0uXO1AcwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgt-KevgYoqc-WjgIwuBc4uBc.webp", "/products/ABUIABACGAAgt-KevgYojO3OigYwuBc4uBc.webp", "/products/ABUIABACGAAgt-KevgYozK7r-gQwuBc4uBc.webp", "/products/ABUIABACGAAgt-KevgYo8MiGzQEwuBc4uBc.webp", "/products/ABUIABACGAAgt-KevgYo0uXO1AcwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0505","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Rear Windshield Frame Wiper Blade Arm Combination for NISSAN QASHQAI 2008-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -9986,9 +9986,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgk5OVvgYoqurX_AIw6Ac46Ac.jpg",
+    image: "/products/ABUIABACGAAgk5OVvgYoqurX_AIw6Ac46Ac.webp",
 
-    gallery: ["/products/ABUIABACGAAglJOVvgYo_ISwigQw6Ac46Ac.jpg", "/products/ABUIABACGAAglJOVvgYoytHBsQYw6Ac46Ac.jpg", "/products/ABUIABACGAAglJOVvgYo-ozDjAMw6Ac46Ac.jpg", "/products/ABUIABACGAAglJOVvgYogJP5kAQw6Ac46Ac.jpg", "/products/ABUIABACGAAglJOVvgYo_Zr_-AUw6Ac46Ac.jpg"],
+    gallery: ["/products/ABUIABACGAAglJOVvgYo_ISwigQw6Ac46Ac.webp", "/products/ABUIABACGAAglJOVvgYoytHBsQYw6Ac46Ac.webp", "/products/ABUIABACGAAglJOVvgYo-ozDjAMw6Ac46Ac.webp", "/products/ABUIABACGAAglJOVvgYogJP5kAQw6Ac46Ac.webp", "/products/ABUIABACGAAglJOVvgYo_Zr_-AUw6Ac46Ac.webp"],
 
     technicalDetails: {"Product Model":"BW0816","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Rear Windshield Wiper Arm Combination for HYUNDAI New Santa Fe 2013-2017","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -10018,9 +10018,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgpPyevgYo-ZWWtQMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgpPyevgYo-ZWWtQMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgpfyevgYotPD19gQwuBc4uBc.jpg", "/products/ABUIABACGAAgpfyevgYoxJv6mwUwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgpfyevgYotPD19gQwuBc4uBc.webp", "/products/ABUIABACGAAgpfyevgYoxJv6mwUwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0204","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Rear Windshield Wiper Blade Arm Combination for Lexus RX 2004 - 2008","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -10050,9 +10050,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg5sWevgYo8LOE_wEwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg5sWevgYo8LOE_wEwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg5sWevgYo95nfAjC4Fzi4Fw.jpg", "/products/ABUIABACGAAg5sWevgYot7vqtQMwuBc4uBc.jpg", "/products/ABUIABACGAAg5sWevgYo68fBhgcwuBc4uBc.jpg", "/products/ABUIABACGAAg5sWevgYokIHubDC4Fzi4Fw.jpg"],
+    gallery: ["/products/ABUIABACGAAg5sWevgYo95nfAjC4Fzi4Fw.webp", "/products/ABUIABACGAAg5sWevgYot7vqtQMwuBc4uBc.webp", "/products/ABUIABACGAAg5sWevgYo68fBhgcwuBc4uBc.webp", "/products/ABUIABACGAAg5sWevgYokIHubDC4Fzi4Fw.webp"],
 
     technicalDetails: {"Product Model":"BW2704","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Rear Windshield Wiper Blade Arm for LAND ROVER RANGE ROVER 2006-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -10082,7 +10082,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAguu-lwAYou6_ioAYwgAg4gAg.jpg",
+    image: "/products/ABUIABACGAAguu-lwAYou6_ioAYwgAg4gAg.webp",
 
     gallery: [],
 
@@ -10114,9 +10114,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAg65aUvgYo-qDwzwMwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAg65aUvgYo-qDwzwMwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAg65aUvgYomOrD5gEwuBc4uBc.jpg", "/products/ABUIABACGAAg65aUvgYomNr9tQYwuBc4uBc.jpg", "/products/ABUIABACGAAg65aUvgYo7r6nnAcwuBc4uBc.jpg", "/products/ABUIABACGAAg65aUvgYogNTu2wUwuBc4uBc.jpg", "/products/ABUIABACGAAg65aUvgYohLDTlwUwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAg65aUvgYomOrD5gEwuBc4uBc.webp", "/products/ABUIABACGAAg65aUvgYomNr9tQYwuBc4uBc.webp", "/products/ABUIABACGAAg65aUvgYo7r6nnAcwuBc4uBc.webp", "/products/ABUIABACGAAg65aUvgYogNTu2wUwuBc4uBc.webp", "/products/ABUIABACGAAg65aUvgYohLDTlwUwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW0719","Category":"Rear Wiper Combo","Size":"Standard","Color":"Black","Fitment":"Wholesale Windshield Car Glass Wiper Rear Wiper Blade Combination for Ford Escape 2008-2012","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -10146,9 +10146,9 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.jpg",
+    image: "/products/ABUIABACGAAgxK7vvQYojtehiQcwuBc4uBc.webp",
 
-    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.jpg", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.jpg", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.jpg", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.jpg"],
+    gallery: ["/products/ABUIABACGAAgxK7vvQYotMC_IzC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYogNPbajC4Fzi4Fw.webp", "/products/ABUIABACGAAgxK7vvQYoltei1wEwuBc4uBc.webp", "/products/ABUIABACGAAgxK7vvQYosKPrqQQwuBc4uBc.webp", "/products/ABUIABACGAAgw67vvQYozurnogYwuBc4uBc.webp"],
 
     technicalDetails: {"Product Model":"BW-825","Category":"Specific Fit","Size":"23+21\"","Color":"Black","Fitment":"Wholesale Wiper Blades Hot Sells Front Windshield Soft Wiper Blades for Cadillac SLS 2005-2013","OEM Service":"Custom Logo / Custom Packaging Available"},
 
@@ -10178,7 +10178,7 @@ export const migratedProducts: Product[] = [
 
     tag: "Factory Direct",
 
-    image: "/products/ABUIABACGAAgppPmwAYojODzsgIw6Ac46Ac.jpg",
+    image: "/products/ABUIABACGAAgppPmwAYojODzsgIw6Ac46Ac.webp",
 
     gallery: [],
 
