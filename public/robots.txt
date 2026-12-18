@@ -1,0 +1,13 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ClaudeBot
+User-Agent: PerplexityBot
+User-Agent: Google-Extended
+Allow: /
+Disallow: /api/
+
+Sitemap: https://www.lelionautopart.com/sitemap.xml
